@@ -46,18 +46,18 @@ content_hash: f360c237926a
 **Used by:**
 - [`tateTwistPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/20-tateTwistPlus.md#frag-3fda279a) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`New.Selmer.evenClasses_eventually_eq_two_nsmul`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/10-New.Selmer.evenClasses_eventually_eq_two_nsmul.md#frag-72542330) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`existsUnique_unramified_char`](../../../ClassField/Places/LocalFields.lean/22-existsUnique_unramified_char.md#frag-b6e2e02a) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`artin_reciprocity`](../../../ClassField/Global/ArtinReciprocity.lean/14-artin_reciprocity.md#frag-ea25fec6) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`ofZMod_injective`](09-ofZMod_injective.md#frag-0b88ce39)
-- [`exists_mul_mem_ker_symmetrise_inf_ker`](../../../GaloisRep/Main/QuadraticStep.lean/15-exists_mul_mem_ker_symmetrise_inf_ker.md#frag-311e9c18) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
-- [`symmetrise_apply_eq_zero_iff`](../../../GaloisRep/Main/QuadraticStep.lean/14-symmetrise_apply_eq_zero_iff.md#frag-51442c5c) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`existsUnique_unramified_char`](../../../ClassField/Places/LocalFields.lean/22-existsUnique_unramified_char.md#frag-b6e2e02a) · `src/Lib/ClassField/Places/LocalFields.lean`
 - [`exists_qzChar_of_sq_eq`](../../../GaloisRep/Main/QuadraticStep.lean/06-exists_qzChar_of_sq_eq.md#frag-530a3bda) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`symmetrise_apply_eq_zero_iff`](../../../GaloisRep/Main/QuadraticStep.lean/14-symmetrise_apply_eq_zero_iff.md#frag-51442c5c) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`exists_mul_mem_ker_symmetrise_inf_ker`](../../../GaloisRep/Main/QuadraticStep.lean/15-exists_mul_mem_ker_symmetrise_inf_ker.md#frag-311e9c18) · `src/Lib/GaloisRep/Main/QuadraticStep.lean`
+- [`ofZMod_injective`](09-ofZMod_injective.md#frag-0b88ce39)
 - [`QZChar.commutator_le_commutator_ker`](../../../ClassField/Global/ExistenceTheorem.lean/29-QZChar.commutator_le_commutator_ker.md#frag-21c1f48e) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one`](../../../ClassField/Global/ExistenceTheorem.lean/32-QZChar.apply_eq_zero_of_pow_eq_one_of_artinMap_eq_one.md#frag-2bbedee1) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`mem_of_forall_abelianLift`](23-mem_of_forall_abelianLift.md#frag-33e09a75)
+- [`exists_nsmul_eq_zero_abelianLift_artinMap_eq_of_apply_principalIdele_eq_one`](../../../ClassField/Grunwald.lean/03-exists_nsmul_eq_zero_abelianLift_artinMap_eq_of_apply_princi.md#frag-e9cbc88f) · `src/Lib/ClassField/Grunwald.lean`
 - [`QZChar.abelianLift_symmetrise`](../../../ClassField/Grunwald.lean/08-QZChar.abelianLift_symmetrise.md#frag-52338933) · `src/Lib/ClassField/Grunwald.lean`
 - [`expUnit_eq_one_iff`](05-expUnit_eq_one_iff.md#frag-ca2b1001)
-- [`exists_nsmul_eq_zero_abelianLift_artinMap_eq_of_apply_principalIdele_eq_one`](../../../ClassField/Grunwald.lean/03-exists_nsmul_eq_zero_abelianLift_artinMap_eq_of_apply_princi.md#frag-e9cbc88f) · `src/Lib/ClassField/Grunwald.lean`
+- [`mem_of_forall_abelianLift`](23-mem_of_forall_abelianLift.md#frag-33e09a75)
 <!-- /frag:links -->
 
 <a id="frag-4add23b8"></a>

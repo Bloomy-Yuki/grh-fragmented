@@ -47,7 +47,7 @@ content_hash: 02195450ccc2
 ## 1 · `New.finrank_eq_finrank_inf_add_one_of_covBy` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8b5ff8bc1d93 noted=8b5ff8bc1d93 -->

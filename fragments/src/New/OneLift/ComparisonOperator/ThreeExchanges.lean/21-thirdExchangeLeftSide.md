@@ -50,17 +50,17 @@ content_hash: b4478723200e
 - [`ChoiceIndex.matrix`](../LineCoordinates.lean/13-RowChoice.classRep-and-6-more.md#frag-adcd4d46) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 
 **Used by:**
-- [`thirdExchangeLeftSide_eq_kernelClassSum`](30-thirdExchangeLeftSide_eq_kernelClassSum.md#frag-06ef3576)
 - [`firstFactorPairing_eq_mul_thirdExchangeLeftSide`](../GluingMaps.lean/20-firstFactorPairing_eq_mul_thirdExchangeLeftSide.md#frag-36f7fc7e) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`exists_mul_firstFactorPairing_eq`](../GluingMaps.lean/22-exists_mul_firstFactorPairing_eq.md#frag-3c37914b) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`exists_mul_thirdExchangeLeftSide_eq_choiceFn`](26-exists_mul_thirdExchangeLeftSide_eq_choiceFn.md#frag-51f9dd30)
+- [`thirdExchangeLeftSide_eq_kernelClassSum`](30-thirdExchangeLeftSide_eq_kernelClassSum.md#frag-06ef3576)
 <!-- /frag:links -->
 
 <a id="frag-ab6be91e"></a>
 ## 1 · `thirdExchangeLeftSide` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a76e90c2106 noted=2a76e90c2106 -->

@@ -51,7 +51,7 @@ content_hash: 504365937f97
 ## 1 · `derivative_taylorVia_translatedX_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29844d493668 noted=29844d493668 -->

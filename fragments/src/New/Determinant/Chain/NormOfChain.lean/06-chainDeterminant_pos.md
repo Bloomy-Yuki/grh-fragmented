@@ -49,7 +49,7 @@ content_hash: 788d9dd33925
 ## 1 · `chainDeterminant_pos` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d6a5ec94f418 noted=d6a5ec94f418 -->

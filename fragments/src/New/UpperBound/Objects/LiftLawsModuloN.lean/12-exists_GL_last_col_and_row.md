@@ -39,8 +39,8 @@ content_hash: a513ed2555cc
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`lastRowColGL_col_and_row`](14-lastRowColGL_col_and_row-and-2-more.md#frag-1ec0ab55)
 - [`lastRowColGL`](13-lastRowColGL.md#frag-94b15bfe)
+- [`lastRowColGL_col_and_row`](14-lastRowColGL_col_and_row-and-2-more.md#frag-1ec0ab55)
 <!-- /frag:links -->
 
 <a id="frag-3e2fda33"></a>

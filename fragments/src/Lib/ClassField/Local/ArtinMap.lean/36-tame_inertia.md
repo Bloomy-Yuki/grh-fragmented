@@ -44,16 +44,16 @@ content_hash: 92ed195707c8
 - [`isTameGenerator_tameGenerator`](34-exists_isPrimitiveRoot_tameGenerator_smul_div-and-1-more.md#frag-dc9becc5)
 
 **Used by:**
-- [`commute_affineAction`](../../../../New/Congruences/Selmer/Untied.lean/05-commute_affineAction.md#frag-76856daf) · `src/New/Congruences/Selmer/Untied.lean`
 - [`cocycle_eq_zero_on_inertia_of_tameGenerator`](../../GaloisCohomology/TameSelmerCocycles.lean/07-cocycle_eq_zero_on_inertia_of_tameGenerator.md#frag-cc0d6e50) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
 - [`eventually_span_eq_top_and_exists_scalar_of_tame_pair`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/15-eventually_span_eq_top_and_exists_scalar_of_tame_pair.md#frag-f2d4b329) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`commute_affineAction`](../../../../New/Congruences/Selmer/Untied.lean/05-commute_affineAction.md#frag-76856daf) · `src/New/Congruences/Selmer/Untied.lean`
 <!-- /frag:links -->
 
 <a id="frag-db46ab2a"></a>
 ## 1 · `tame_inertia` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec12cc2854cb noted=ec12cc2854cb -->

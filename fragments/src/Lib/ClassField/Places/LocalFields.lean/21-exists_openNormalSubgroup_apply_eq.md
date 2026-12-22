@@ -40,19 +40,19 @@ content_hash: ad04a37647df
 - [`IsProGalois`](../GaloisDefs.lean/02-fragment-and-9-more.md#frag-04d501d1) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-4bcdf2c3) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
-- [`exists_fix_roots_of_units`](../../GreenbergWiles/SelmerRelations.lean/06-exists_fix_roots_of_units.md#frag-64ae4f78) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`hilbert90_unitsRep`](../../GaloisCohomology/KummerCyclicClasses.lean/17-hilbert90_unitsRep.md#frag-67537aff) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`classOfInvariant_bijective`](../../Local/InvariantMap.lean/11-classOfInvariant_bijective.md#frag-81c2d9f7) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`finite_Z1`](../../LocalDuality/KummerFiniteness.lean/10-finite_Z1.md#frag-8edb00de) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 - [`finite_cocycles_unramified_outside`](../../GreenbergWiles/SelmerLevels.lean/08-finite_cocycles_unramified_outside.md#frag-cc5cbe23) · `src/Lib/ClassField/GreenbergWiles/SelmerLevels.lean`
+- [`exists_fix_roots_of_units`](../../GreenbergWiles/SelmerRelations.lean/06-exists_fix_roots_of_units.md#frag-64ae4f78) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
+- [`classOfInvariant_bijective`](../../Local/InvariantMap.lean/11-classOfInvariant_bijective.md#frag-81c2d9f7) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd`](../../LocalDuality/CrystallineDuality.lean/35-Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_.md#frag-4bcdf2c3) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`finite_Z1`](../../LocalDuality/KummerFiniteness.lean/10-finite_Z1.md#frag-8edb00de) · `src/Lib/ClassField/LocalDuality/KummerFiniteness.lean`
 <!-- /frag:links -->
 
 <a id="frag-5a5d7895"></a>
 ## 1 · `exists_openNormalSubgroup_apply_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f94d1797960d noted=f94d1797960d -->

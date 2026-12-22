@@ -52,9 +52,9 @@ content_hash: eaa83629eeee
 - [`polyTerm_charpoly`](09-polyTerm_charpoly-and-3-more.md#frag-21977cbb)
 
 **Used by:**
-- [`exists_classIntegral_eq`](../TraceComparison.lean/11-exists_classIntegral_eq.md#frag-17097c80) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`geometricSide_singleton_eq_zero_of_norm_ne_one`](../TraceComparison.lean/05-geometricSide_singleton_eq_zero_of_norm_ne_one.md#frag-95ebc042) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`integrable_mul_tripleKernel`](23-integrable_mul_tripleKernel.md#frag-fce7a649)
+- [`geometricSide_singleton_eq_zero_of_norm_ne_one`](../TraceComparison.lean/05-geometricSide_singleton_eq_zero_of_norm_ne_one.md#frag-95ebc042) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`exists_classIntegral_eq`](../TraceComparison.lean/11-exists_classIntegral_eq.md#frag-17097c80) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 <!-- /frag:links -->
 
 <a id="frag-8f2c0ef8"></a>

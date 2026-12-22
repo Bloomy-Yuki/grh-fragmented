@@ -41,19 +41,19 @@ content_hash: 6d8cd7b06ea6
 - [`exists_idele_divisor_hom`](11-exists_idele_divisor_hom.md#frag-80c13887)
 
 **Used by:**
+- [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../../Global/AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`index_map_artinMap_dvd_classNumber_mul_index`](../../Global/ExistenceTheorem.lean/35-index_map_artinMap_dvd_classNumber_mul_index.md#frag-e82bb0ee) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`card_u1_classGroup_dvd_classNumber`](../../HeckeCharacter/Basic.lean/25-card_u1_classGroup_dvd_classNumber.md#frag-39b4eccc) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
+- [`pow_classNumber_mem_principal_sup`](13-pow_classNumber_mem_principal_sup-and-1-more.md#frag-f84d96ee)
 - [`exists_sup_idelesUnitOff_eq_top`](14-exists_sup_idelesUnitOff_eq_top.md#frag-53eea386)
 - [`finiteIndex_idele_subgroup_of_isOpen`](16-finiteIndex_idele_subgroup_of_isOpen.md#frag-be04fd3b)
-- [`index_map_artinMap_dvd_classNumber_mul_index`](../../Global/ExistenceTheorem.lean/35-index_map_artinMap_dvd_classNumber_mul_index.md#frag-e82bb0ee) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
-- [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../../Global/AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`pow_classNumber_mem_principal_sup`](13-pow_classNumber_mem_principal_sup-and-1-more.md#frag-f84d96ee)
 <!-- /frag:links -->
 
 <a id="frag-9c50f318"></a>
 ## 1 · `exists_idele_classGroup_hom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=463f8ad73822 noted=463f8ad73822 -->

@@ -44,19 +44,19 @@ content_hash: 5864cc4a3dcc
 - [`finite_cocycles_unramified_outside`](08-finite_cocycles_unramified_outside.md#frag-3b62ecca)
 
 **Used by:**
-- [`exists_length_cocycles_le`](../../../../New/Congruences/Selmer/Count.lean/16-exists_length_cocycles_le.md#frag-06c84d5c) · `src/New/Congruences/Selmer/Count.lean`
+- [`pow_le_card_reductions_mul`](../RelationsModL.lean/05-pow_le_card_reductions_mul.md#frag-a3f4c341) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
 - [`card_torsionBy_cocycles_le`](../RelationsModL.lean/12-card_torsionBy_cocycles_le.md#frag-4657d3d7) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`card_relations_ge`](../SelmerRelations.lean/10-card_relations_ge.md#frag-e187f106) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
 - [`finite_vanishingCocycles`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/06-finite_vanishingCocycles.md#frag-62324ac5) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`New.Selmer.evenClasses_eventually_eq_two_nsmul`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/10-New.Selmer.evenClasses_eventually_eq_two_nsmul.md#frag-72542330) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`pow_le_card_reductions_mul`](../RelationsModL.lean/05-pow_le_card_reductions_mul.md#frag-a3f4c341) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
-- [`card_relations_ge`](../SelmerRelations.lean/10-card_relations_ge.md#frag-e187f106) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
+- [`exists_length_cocycles_le`](../../../../New/Congruences/Selmer/Count.lean/16-exists_length_cocycles_le.md#frag-06c84d5c) · `src/New/Congruences/Selmer/Count.lean`
 <!-- /frag:links -->
 
 <a id="frag-4fb280a3"></a>
 ## 1 · `selmerZ1.finite_unramified_cocycles` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d43625a96e1f noted=d43625a96e1f -->

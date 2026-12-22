@@ -37,15 +37,15 @@ content_hash: ebd8288750f9
 
 **Depends on:**
 - [`ThePrime`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-86ea0abe) · `src/Lib/General/Algebra/AdicCompletion.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`](../DividedPowerEnvelope.lean/README.md)
+- [`src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`](../../Primitive/PeriodCoefficients.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-a51025d3"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e70fa7d1f93d noted=e70fa7d1f93d -->
@@ -57,10 +57,7 @@ import Lib.PadicComparison.Primitive.PeriodCoefficients
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-7421e3b0"></a>

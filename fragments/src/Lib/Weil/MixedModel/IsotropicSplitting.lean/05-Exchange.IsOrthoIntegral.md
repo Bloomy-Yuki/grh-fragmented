@@ -41,29 +41,29 @@ content_hash: 99b44ef2a5a2
 - [`Ô`](../../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`Exchange.isOrthoIntegral_hyperbolicSpace_x_inv`](07-Exchange.isOrthoIntegral_hyperbolicSpace_x_inv.md#frag-03441c91)
-- [`of_eq_submatrix_mul_of_injective`](11-of_eq_submatrix_mul_of_injective.md#frag-18c981b2)
-- [`conjTranspose_map_mul_map`, `of_stdForm`, `Exchange.isOrthoIntegral_hyperbolicSpace`, `one`](08-Exchange.isOrthoIntegral_hyperbolicSpace-and-4-more.md#frag-3494e9b2)
-- [`mul`](09-mul.md#frag-49726327)
-- [`IsBaseAdapted`](../AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
-- [`block_diag`](10-block_diag.md#frag-7c3c4788)
-- [`Exchange.isOrthoIntegral_hyperbolicSpace_x`](06-Exchange.isOrthoIntegral_hyperbolicSpace_x.md#frag-815d2b1f)
-- [`exists_isBaseAdapted_comp_removePlanes`](../AdaptedSplitting.lean/13-exists_isBaseAdapted_comp_removePlanes.md#frag-86e636a3) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
-- [`of_eq_submatrix_mul`](12-of_eq_submatrix_mul.md#frag-89667111)
-- [`conjTranspose_realMatrix_mul_self`](../RealTheta.lean/13-conjTranspose_realMatrix_mul_self.md#frag-8d3d2738) · `src/Lib/Weil/MixedModel/RealTheta.lean`
-- [`frameAt_real_mul_conjTranspose`](../../../SiegelWeil/Tower/TestVector.lean/02-frameAt_real_mul_conjTranspose.md#frag-9f74a846) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`isAdapted_homSource`](../AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-b8c2e9cf) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
-- [`isAdapted_homTarget`](../TargetZeroTerm.lean/04-isAdapted_homTarget.md#frag-bfda45fe) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 - [`New.mem_maxCompact_iff_isOrthoIntegral_adeleMatrix`](../../../Adelic/Witt/IwasawaDecomposition.lean/04-New.mem_maxCompact_iff_isOrthoIntegral_adeleMatrix.md#frag-dd0d52dc) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
+- [`frameAt_real_mul_conjTranspose`](../../../SiegelWeil/Tower/TestVector.lean/02-frameAt_real_mul_conjTranspose.md#frag-9f74a846) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`IsBaseAdapted`](../AdaptedSplitting.lean/04-IsBaseAdapted-and-1-more.md#frag-5d74f69c) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
 - [`IsOrthoIntegral.kronecker`](../AdaptedSplitting.lean/08-IsOrthoIntegral.kronecker.md#frag-ded17fb1) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`isAdapted_homSource`](../AdaptedSplitting.lean/09-isAdapted_homSource.md#frag-b8c2e9cf) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`exists_isBaseAdapted_comp_removePlanes`](../AdaptedSplitting.lean/13-exists_isBaseAdapted_comp_removePlanes.md#frag-86e636a3) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
+- [`Exchange.isOrthoIntegral_hyperbolicSpace_x`](06-Exchange.isOrthoIntegral_hyperbolicSpace_x.md#frag-815d2b1f)
+- [`Exchange.isOrthoIntegral_hyperbolicSpace_x_inv`](07-Exchange.isOrthoIntegral_hyperbolicSpace_x_inv.md#frag-03441c91)
+- [`Exchange.isOrthoIntegral_hyperbolicSpace`, `of_stdForm`, `one`, `conjTranspose_map_mul_map`](08-Exchange.isOrthoIntegral_hyperbolicSpace-and-4-more.md#frag-99cb3924)
+- [`mul`](09-mul.md#frag-49726327)
+- [`block_diag`](10-block_diag.md#frag-7c3c4788)
+- [`of_eq_submatrix_mul_of_injective`](11-of_eq_submatrix_mul_of_injective.md#frag-3ab1ea0a)
+- [`of_eq_submatrix_mul`](12-of_eq_submatrix_mul.md#frag-89667111)
 - [`IsAdapted`](52-IsAdapted.md#frag-e6d632d5)
+- [`conjTranspose_realMatrix_mul_self`](../RealTheta.lean/13-conjTranspose_realMatrix_mul_self.md#frag-8d3d2738) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`isAdapted_homTarget`](../TargetZeroTerm.lean/04-isAdapted_homTarget.md#frag-bfda45fe) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-44975a09"></a>
 ## 1 · `Exchange.IsOrthoIntegral` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10a3e53fc7ae noted=10a3e53fc7ae -->

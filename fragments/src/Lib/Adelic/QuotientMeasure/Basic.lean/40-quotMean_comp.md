@@ -41,16 +41,16 @@ content_hash: 9db8e3fdc1fb
 - [`quotMean_const`](35-norm_quotMean_le-and-2-more.md#frag-60d51ae2)
 
 **Used by:**
-- [`IsThetaFunctional.comp`](../../../Weil/Construction/AdelicRepresentation.lean/41-IsThetaFunctional.comp.md#frag-13ee3211) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-- [`centreCoeff_rat_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/08-centreCoeff_rat_mul.md#frag-3ebe8aaa) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
-- [`constTerm_mul_of_mem_ratBessel`](../../../Weil/Periods/ConstantTerm.lean/29-constTerm_mul_of_mem_ratBessel.md#frag-5b75e61d) · `src/Lib/Weil/Periods/ConstantTerm.lean`
-- [`borderedCentreCoeff_eq_quotMean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/36-borderedCentreCoeff_eq_quotMean.md#frag-66c3a949) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
-- [`constTerm_eq_theta_zeroTerm`](../../../Weil/Periods/ConstantTerm.lean/16-constTerm_eq_theta_zeroTerm.md#frag-6f40e80a) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`exists_sum_normShift_eq_smul`](../../../Shimura/GoodReduction/MultiplicativeNorm.lean/13-exists_sum_normShift_eq_smul.md#frag-91f01d77) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`zeroTerm_graphSplitting`](../../../SiegelWeil/RallisInner/Doubling.lean/11-zeroTerm_graphSplitting.md#frag-45800bc5) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
+- [`centreCoeff_rat_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/08-centreCoeff_rat_mul.md#frag-3ebe8aaa) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`borderedCentreCoeff_eq_quotMean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/36-borderedCentreCoeff_eq_quotMean.md#frag-66c3a949) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
+- [`constTermAt_smul_k`](../../../SiegelWeil/Tower/ConstantTerm.lean/08-constTermAt_smul_k.md#frag-f43acc0e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`IsThetaFunctional.comp`](../../../Weil/Construction/AdelicRepresentation.lean/41-IsThetaFunctional.comp.md#frag-13ee3211) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`Space.subspaceMean_span_range`](../../../Weil/DualPair/ShortIsotropicVectors.lean/19-Space.subspaceMean_span_range.md#frag-9bd86d56) · `src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`
 - [`zeroTerm_congr`](../../../Weil/MixedModel/ZeroTerm.lean/10-zeroTerm_congr.md#frag-ea6e3280) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`constTermAt_smul_k`](../../../SiegelWeil/Tower/ConstantTerm.lean/08-constTermAt_smul_k.md#frag-f43acc0e) · `src/Lib/SiegelWeil/Tower/ConstantTerm.lean`
+- [`constTerm_eq_theta_zeroTerm`](../../../Weil/Periods/ConstantTerm.lean/16-constTerm_eq_theta_zeroTerm.md#frag-6f40e80a) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`constTerm_mul_of_mem_ratBessel`](../../../Weil/Periods/ConstantTerm.lean/29-constTerm_mul_of_mem_ratBessel.md#frag-5b75e61d) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-9b712ecf"></a>

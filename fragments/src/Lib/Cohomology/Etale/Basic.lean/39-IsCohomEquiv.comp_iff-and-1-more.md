@@ -40,13 +40,13 @@ content_hash: d97f615d26d5
 - [`H.push`, `H.map`](03-H-and-9-more.md#frag-ff6e04ec)
 
 **Used by:**
-- [`IsCohomDense.isCohomEquiv_of_fromPreimage`](../DenseSubfunctors.lean/26-IsCohomDense.isCohomEquiv_of_fromPreimage.md#frag-5d6e6841) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`isCohomEquiv_iff_range`](../DenseSubfunctors.lean/04-isCohomEquiv_iff_range.md#frag-931f616f) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`IsCohomDense.isCohomEquiv_of_fromPreimage`](../DenseSubfunctors.lean/26-IsCohomDense.isCohomEquiv_of_fromPreimage.md#frag-5d6e6841) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`EtaleChart.exists_section_isCohomEquiv`](../../Hodge/GrothendieckSymbol.lean/37-EtaleChart.exists_section_isCohomEquiv.md#frag-d35b718b) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`span_range_crysComparison_pull_eq_top`](../../../PadicComparison/Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-28192f31) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`H.pi_bijective`](../../../General/Algebra/LongExactSequences.lean/31-H.pi_bijective.md#frag-2baf8791) · `src/Lib/General/Algebra/LongExactSequences.lean`
-- [`smul_grothendieckSymbol_eq_fractionClass`](../../Hodge/GrothendieckSymbol.lean/18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`H.push_bijective_of_points`](../DenseSubfunctors.lean/16-H.push_bijective_of_points.md#frag-f33d059c) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`smul_grothendieckSymbol_eq_fractionClass`](../../Hodge/GrothendieckSymbol.lean/18-smul_grothendieckSymbol_eq_fractionClass.md#frag-5322a0ce) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`H.pi_bijective`](../../../General/Algebra/LongExactSequences.lean/31-H.pi_bijective.md#frag-2baf8791) · `src/Lib/General/Algebra/LongExactSequences.lean`
+- [`span_range_crysComparison_pull_eq_top`](../../../PadicComparison/Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-28192f31) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`faithfullyFlat_descent`](../../../PadicComparison/Descent/AlmostDescent.lean/23-faithfullyFlat_descent.md#frag-fb5922f4) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 <!-- /frag:links -->
 

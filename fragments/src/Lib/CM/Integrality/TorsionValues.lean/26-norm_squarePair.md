@@ -47,9 +47,9 @@ content_hash: 5b9ac7c24fef
 
 **Used by:**
 - [`norm_det_squarePair_halvingPoint`](../IntegralSections.lean/17-norm_det_squarePair_halvingPoint.md#frag-1bdc211d) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`norm_torsionValue_theta_halvingPoint`](../IntegralSections.lean/18-norm_torsionValue_theta_halvingPoint.md#frag-87fd3c80) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`norm_torsionValue_sigma_halvingPoint`](../IntegralSections.lean/19-norm_torsionValue_sigma_halvingPoint.md#frag-67ef7082) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`max_norm_torsionValue`](27-max_norm_torsionValue.md#frag-7b234247)
-- [`norm_torsionValue_theta_halvingPoint`](../IntegralSections.lean/18-norm_torsionValue_theta_halvingPoint.md#frag-87fd3c80) · `src/Lib/CM/Integrality/IntegralSections.lean`
 <!-- /frag:links -->
 
 <a id="frag-8370cfa3"></a>

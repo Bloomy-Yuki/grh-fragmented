@@ -45,7 +45,7 @@ content_hash: 88b274ab15c1
 ## 1 · `exists_pow_le_of_mul_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bb6ac9fd08db noted=bb6ac9fd08db -->

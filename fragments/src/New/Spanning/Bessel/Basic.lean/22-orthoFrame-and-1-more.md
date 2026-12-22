@@ -42,25 +42,25 @@ content_hash: ac6b6153ff25
 - [`unitriangularMatrix`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/12-actOnCols-and-2-more.md#frag-811bd6f8) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`orthoFrame_ne_zero`](28-orthoFrame_ne_zero.md#frag-0a94234d)
-- [`continuous_orthoFrame`](32-continuous_orthoFrame.md#frag-0e68ec39)
-- [`norm_orthoFrame_le`](26-norm_orthoFrame_le.md#frag-15993535)
-- [`orthoFrame_besselS_mul`](25-orthoFrame_besselS_mul.md#frag-16532c10)
-- [`gramSchmidtMatrix_besselS_mul`](31-gramSchmidtMatrix_besselS_mul.md#frag-1bb2d79b)
-- [`norm_orthoFrame_mem_Icc`](29-norm_orthoFrame_mem_Icc.md#frag-40539e33)
-- [`one_le_norm_mul_norm_orthoFrame`](27-one_le_norm_mul_norm_orthoFrame.md#frag-5870df18)
-- [`frameVector_eq_sum_orthoFrame`, `inner_orthoFrame_eq_zero_of_ne`](23-inner_orthoFrame_eq_zero_of_ne-and-1-more.md#frag-5c18d6e0)
-- [`IsResidueDomain.mem_frameBox`](../../RemainingTerms/Box.lean/15-IsResidueDomain.mem_frameBox.md#frag-81d22e1d) · `src/New/Spanning/RemainingTerms/Box.lean`
-- [`mul_mem_reducedPoints_iff`](../../RemainingTerms/Box.lean/07-mul_mem_reducedPoints_iff.md#frag-8bcb024a) · `src/New/Spanning/RemainingTerms/Box.lean`
-- [`linearIndependent_orthoFrame`](30-linearIndependent_orthoFrame.md#frag-a160f1ea)
+- [`inner_orthoFrame_eq_zero_of_ne`, `frameVector_eq_sum_orthoFrame`](23-inner_orthoFrame_eq_zero_of_ne-and-1-more.md#frag-691baaf0)
 - [`exists_frameVector_mul_eq_orthoFrame`](24-exists_frameVector_mul_eq_orthoFrame.md#frag-bef925f5)
+- [`orthoFrame_besselS_mul`](25-orthoFrame_besselS_mul.md#frag-16532c10)
+- [`norm_orthoFrame_le`](26-norm_orthoFrame_le.md#frag-15993535)
+- [`one_le_norm_mul_norm_orthoFrame`](27-one_le_norm_mul_norm_orthoFrame.md#frag-5870df18)
+- [`orthoFrame_ne_zero`](28-orthoFrame_ne_zero.md#frag-0a94234d)
+- [`norm_orthoFrame_mem_Icc`](29-norm_orthoFrame_mem_Icc.md#frag-40539e33)
+- [`linearIndependent_orthoFrame`](30-linearIndependent_orthoFrame.md#frag-a160f1ea)
+- [`gramSchmidtMatrix_besselS_mul`](31-gramSchmidtMatrix_besselS_mul.md#frag-1bb2d79b)
+- [`continuous_orthoFrame`](32-continuous_orthoFrame.md#frag-3fdc3c87)
 - [`besselLength_le_of_dual`](35-besselLength_le_of_dual.md#frag-cce82366)
-- [`IsResidueDomain.norm_gramSchmidtMatrix_le`](../../RemainingTerms/Box.lean/14-IsResidueDomain.norm_gramSchmidtMatrix_le.md#frag-2dcc0eaf) · `src/New/Spanning/RemainingTerms/Box.lean`
-- [`besselLength_le_of_norm_orthoFrame`](34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1)
-- [`ratTriangle_eq_sum`](../../Unfolding/ReducedPoints.lean/15-ratTriangle_eq_sum.md#frag-90f7226b) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`mul_mem_reducedPoints_iff`](../../RemainingTerms/Box.lean/07-mul_mem_reducedPoints_iff.md#frag-8bcb024a) · `src/New/Spanning/RemainingTerms/Box.lean`
+- [`IsResidueDomain.mem_frameBox`](../../RemainingTerms/Box.lean/15-IsResidueDomain.mem_frameBox.md#frag-81d22e1d) · `src/New/Spanning/RemainingTerms/Box.lean`
 - [`measurable_gramSchmidtMatrix`](33-continuous_gramSchmidtMatrix-and-1-more.md#frag-a7cba8b8)
-- [`exists_gramSchmidtMatrix_le`](../../Unfolding/Packing.lean/03-exists_gramSchmidtMatrix_le.md#frag-b49a089e) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`besselLength_le_of_norm_orthoFrame`](34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1)
 - [`ratTriangle_eq_one_apply_of_le`](../../RemainingTerms/Box.lean/11-ratTriangle_eq_one_apply_of_le.md#frag-cb56a4f4) · `src/New/Spanning/RemainingTerms/Box.lean`
+- [`IsResidueDomain.norm_gramSchmidtMatrix_le`](../../RemainingTerms/Box.lean/14-IsResidueDomain.norm_gramSchmidtMatrix_le.md#frag-2dcc0eaf) · `src/New/Spanning/RemainingTerms/Box.lean`
+- [`exists_gramSchmidtMatrix_le`](../../Unfolding/Packing.lean/03-exists_gramSchmidtMatrix_le.md#frag-b49a089e) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`ratTriangle_eq_sum`](../../Unfolding/ReducedPoints.lean/15-ratTriangle_eq_sum.md#frag-90f7226b) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 - [`ratTriangle`](../../Unfolding/Setup.lean/15-ratTriangle-and-2-more.md#frag-fe824889) · `src/New/Spanning/Unfolding/Setup.lean`
 <!-- /frag:links -->
 

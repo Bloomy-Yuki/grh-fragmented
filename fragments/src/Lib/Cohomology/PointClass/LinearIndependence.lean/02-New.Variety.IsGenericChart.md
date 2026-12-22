@@ -52,7 +52,7 @@ content_hash: b8464015c005
 ## 1 · `New.Variety.IsGenericChart` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b425c3472ba0 noted=b425c3472ba0 -->

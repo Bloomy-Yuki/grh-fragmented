@@ -41,15 +41,15 @@ content_hash: 5053d48e5e10
 - [`New.integral_rpow_neg_le_of_measure_sublevel_le`](07-New.integral_rpow_neg_le_of_measure_sublevel_le.md#frag-03c394d6)
 
 **Used by:**
-- [`tsum_le_of_separated`](../../Analysis/PackingAndSobolev.lean/03-tsum_le_of_separated.md#frag-7ad618c7) · `src/Lib/General/Analysis/PackingAndSobolev.lean`
 - [`integral_decay_le`](../../../DiscreteSeries/Haar/TotalMass.lean/20-integral_decay_le.md#frag-e71eb948) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
+- [`tsum_le_of_separated`](../../Analysis/PackingAndSobolev.lean/03-tsum_le_of_separated.md#frag-7ad618c7) · `src/Lib/General/Analysis/PackingAndSobolev.lean`
 <!-- /frag:links -->
 
 <a id="frag-9f945ffc"></a>
 ## 1 · `New.DiscreteSeries.integral_rpow_neg_le_of_measure_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=548628d84fc7 noted=548628d84fc7 -->

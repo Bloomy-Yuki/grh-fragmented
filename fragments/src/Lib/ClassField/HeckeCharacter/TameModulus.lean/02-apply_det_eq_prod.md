@@ -49,8 +49,8 @@ content_hash: 2e9155be23c7
 - [`reduceU1`](../Basic.lean/19-reduceU1.md#frag-957818fc) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
-- [`AutChar.HasWeight.apply_det_eq_charOfTamePart`](20-AutChar.HasWeight.apply_det_eq_charOfTamePart.md#frag-d41fc52b)
 - [`apply_det_eq_one_of_supportedOn`](04-apply_det_eq_one_of_supportedOn.md#frag-f65df807)
+- [`AutChar.HasWeight.apply_det_eq_charOfTamePart`](20-AutChar.HasWeight.apply_det_eq_charOfTamePart.md#frag-d41fc52b)
 <!-- /frag:links -->
 
 <a id="frag-37946421"></a>

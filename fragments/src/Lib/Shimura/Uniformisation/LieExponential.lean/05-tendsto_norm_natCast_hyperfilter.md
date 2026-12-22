@@ -38,16 +38,16 @@ content_hash: 788efb579882
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.exists_lie_exponential`](11-New.exists_lie_exponential.md#frag-01a56fff)
 - [`New.isExpLimit_add`](07-New.isExpLimit_add.md#frag-21f2e6f1)
 - [`New.isExpLimit_fderiv_apply`](10-New.isExpLimit_fderiv_apply.md#frag-772cf3fc)
+- [`New.exists_lie_exponential`](11-New.exists_lie_exponential.md#frag-01a56fff)
 <!-- /frag:links -->
 
 <a id="frag-553de229"></a>
 ## 1 · `tendsto_norm_natCast_hyperfilter` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=002c4b2bbcf0 noted=002c4b2bbcf0 -->

@@ -49,7 +49,7 @@ content_hash: 59123d17e1a1
 ## 1 · `HasBaseChange.yonedaEquiv₀_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e18b591ffa3b noted=e18b591ffa3b -->

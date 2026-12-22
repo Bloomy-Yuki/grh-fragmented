@@ -47,7 +47,7 @@ content_hash: fc0de10f89a7
 ## 1 · `sum_imposes_source` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2d2477230b71 noted=2d2477230b71 -->

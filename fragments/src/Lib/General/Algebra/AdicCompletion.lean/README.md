@@ -55,7 +55,7 @@
 | 43 | [`mem_range_of_approx`](43-mem_range_of_approx.md) | lemma | 820–841 | — | — | ⬜ | *not described yet* |
 | 44 | [`exists_eq_pow_mul_of_not_forall_dvd`](44-exists_eq_pow_mul_of_not_forall_dvd.md) | lemma | 844–853 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../../Base.lean/README.md)
 
-**Used by files:** [ValuationSubrings.lean](../../../ClassField/Places/ValuationSubrings.lean/README.md) · [IntegralPowerSeries.lean](../IntegralPowerSeries.lean/README.md) · [SeriesCongruences.lean](../SeriesCongruences.lean/README.md) · [CoefficientRings.lean](../../NumberTheory/CoefficientRings.lean/README.md) · [AxTheorem.lean](../../../PadicHodge/PeriodRings/AxTheorem.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/Places/ValuationSubrings.lean`](../../../ClassField/Places/ValuationSubrings.lean/README.md) · [`src/Lib/General/Algebra/IntegralPowerSeries.lean`](../IntegralPowerSeries.lean/README.md) · [`src/Lib/General/Algebra/SeriesCongruences.lean`](../SeriesCongruences.lean/README.md) · [`src/Lib/General/NumberTheory/CoefficientRings.lean`](../../NumberTheory/CoefficientRings.lean/README.md) · [`src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`](../../../PadicHodge/PeriodRings/AxTheorem.lean/README.md)
 <!-- /frag:index -->

@@ -49,7 +49,7 @@ content_hash: 10e64d1c2d44
 ## 1 · `QuadField.latticeEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b28b56abc0fa noted=b28b56abc0fa -->

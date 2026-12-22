@@ -41,15 +41,15 @@ content_hash: 0848b69795f9
 - [`toSubring_valRingBelow_intQpBar`](02-valuation_comap_intQpBar_lt_one-and-1-more.md#frag-1cdbebb3)
 
 **Used by:**
-- [`isLocalGalois_padic`](05-isLocalGalois_padic.md#frag-612e3d0a)
 - [`Selmer.residueCard_padic`](04-Selmer.residueCard_padic.md#frag-6c828208)
+- [`isLocalGalois_padic`](05-isLocalGalois_padic.md#frag-612e3d0a)
 <!-- /frag:links -->
 
 <a id="frag-5852f62c"></a>
 ## 1 · `valRingBelowEquivPadicInt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f94233698be0 noted=f94233698be0 -->

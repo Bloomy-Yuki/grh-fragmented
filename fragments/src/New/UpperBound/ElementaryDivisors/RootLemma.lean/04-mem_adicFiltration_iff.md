@@ -46,7 +46,7 @@ content_hash: e15fca3eeb67
 ## 1 · `mem_adicFiltration_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da5807b811d2 noted=da5807b811d2 -->

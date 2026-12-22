@@ -49,7 +49,7 @@ content_hash: 5d985228e5d7
 ## 1 · `IsProjEmbedding.pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b8b3bfeb65f0 noted=b8b3bfeb65f0 -->

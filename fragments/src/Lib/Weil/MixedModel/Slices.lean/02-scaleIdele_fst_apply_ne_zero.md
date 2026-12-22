@@ -48,7 +48,7 @@ content_hash: 7ad4cbd2db9e
 ## 1 · `scaleIdele_fst_apply_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ed858b245c3 noted=6ed858b245c3 -->

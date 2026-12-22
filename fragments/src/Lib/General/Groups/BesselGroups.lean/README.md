@@ -27,7 +27,7 @@
 | 15 | [Short definitions: `leadingMinor`, `Filling.scaleAt`, `frameImage`, `Shape.Form.frameGram`, `Shape.Form.G`, `frameMatrix`, `Shape.Form.besselU`, `Shape.Form.besselFixer`, `Shape.Form.besselU0`](15-leadingMinor-and-8-more.md) | definitions | 275–327 | — | — | ⬜ | *not described yet* |
 | 16 | [Short definitions: `levi`, `parahoric`](16-levi-and-1-more.md) | definitions | 330–354 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CongruenceSubgroups.lean](../CongruenceSubgroups.lean/README.md)
+**Uses files:** [`src/Lib/General/Groups/CongruenceSubgroups.lean`](../CongruenceSubgroups.lean/README.md)
 
-**Used by files:** [LineCount.lean](../../../Adelic/TraceFormula/LineCount.lean/README.md) · [IntegralLattices.lean](../../LinearAlgebra/IntegralLattices.lean/README.md) · [HallAlgebra.lean](../../../LocalGL/Green/HallAlgebra.lean/README.md) · [SieveSystem.lean](../../../../New/Spanning/MainTerm/SieveSystem.lean/README.md) · [InvariantAverage.lean](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/README.md) · [TwistingData.lean](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/LineCount.lean`](../../../Adelic/TraceFormula/LineCount.lean/README.md) · [`src/Lib/General/LinearAlgebra/IntegralLattices.lean`](../../LinearAlgebra/IntegralLattices.lean/README.md) · [`src/Lib/LocalGL/Green/HallAlgebra.lean`](../../../LocalGL/Green/HallAlgebra.lean/README.md) · [`src/New/Spanning/MainTerm/SieveSystem.lean`](../../../../New/Spanning/MainTerm/SieveSystem.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/TwistingData.lean`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/README.md)
 <!-- /frag:index -->

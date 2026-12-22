@@ -39,24 +39,24 @@ content_hash: 0aeda428ae37
 - [`locMap`](18-locMap.md#frag-dd5aba6b)
 
 **Used by:**
-- [`star_locIdele`](../../../ClassField/Local/ArtinMap.lean/02-star_locIdele.md#frag-02f0f5a0) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`Gf.atPlace_star`](../../Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-0ee17f47) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
-- [`finAdele_star_apply`](65-finAdele_star_apply.md#frag-11b6f813)
-- [`valuation_star`](40-valuation_star.md#frag-121ab0bc)
-- [`instance : StarRing (LocProd S)`](../SemilocalProducts.lean/20-instance-StarRing-LocProd-S.md#frag-5627e9ea) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 - [`v_conjLoc`](39-v_conjLoc.md#frag-5c5964a1)
-- [`evalAt_star_GL`, `evalAt_star_eq_conjLoc`](../../Unitary/Defs.lean/13-evalAt_star_eq_conjLoc-and-1-more.md#frag-a60a0713) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`valuation_star`](40-valuation_star.md#frag-121ab0bc)
+- [`finAdele_star_apply`](65-finAdele_star_apply.md#frag-11b6f813)
 - [`star_singleAdele`](78-star_singleAdele.md#frag-abcfd64b)
+- [`instance : StarRing (LocProd S)`](../SemilocalProducts.lean/20-instance-StarRing-LocProd-S.md#frag-5627e9ea) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`Gf.atPlace_star`](../../Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-0ee17f47) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
+- [`evalAt_star_eq_conjLoc`, `evalAt_star_GL`](../../Unitary/Defs.lean/13-evalAt_star_eq_conjLoc-and-1-more.md#frag-c0c56d6d) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`New.GaloisRep.exists_isStepOfLocalChar`](../../../ClassField/Grunwald.lean/27-New.GaloisRep.exists_isStepOfLocalChar.md#frag-f19e2678) · `src/Lib/ClassField/Grunwald.lean`
+- [`star_locIdele`](../../../ClassField/Local/ArtinMap.lean/02-star_locIdele.md#frag-02f0f5a0) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`IsStep.isNormRoot_of_one_side`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/02-IsStep.isNormRoot_of_one_side.md#frag-b8438a78) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`SiegelWeil.vacuumCoeff_eq_spaceChar`](../../../SiegelWeil/RallisInner/SharpData.lean/25-SiegelWeil.vacuumCoeff_eq_spaceChar.md#frag-dd32d511) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
-- [`New.GaloisRep.exists_isStepOfLocalChar`](../../../ClassField/Grunwald.lean/27-New.GaloisRep.exists_isStepOfLocalChar.md#frag-f19e2678) · `src/Lib/ClassField/Grunwald.lean`
 <!-- /frag:links -->
 
 <a id="frag-9d6f7cc7"></a>
 ## 1 · `conjLoc` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3232aa565a0a noted=3232aa565a0a -->

@@ -49,8 +49,8 @@ content_hash: 3ec93f698faa
 
 **Used by:**
 - [`New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm`](38-New.SiegelWeil.eq_zero_of_le_tsum_zeroTerm.md#frag-9f0e665b)
-- [`New.SiegelWeil.siegel_weil_fourierCoeff`](../../OneVector/SiegelClassSum.lean/11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-ad87365f) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`New.SiegelWeil.siegel_weil`](../WeilRange.lean/16-New.SiegelWeil.siegel_weil.md#frag-b9f90c00) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.siegel_weil_fourierCoeff`](../../OneVector/SiegelClassSum.lean/11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-ad87365f) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`theta_normalisedTorus_le`](23-theta_normalisedTorus_le.md#frag-b916fb3d)
 <!-- /frag:links -->
 

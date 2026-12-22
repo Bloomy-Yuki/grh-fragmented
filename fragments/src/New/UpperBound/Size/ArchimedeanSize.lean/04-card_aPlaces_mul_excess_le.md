@@ -53,7 +53,7 @@ content_hash: b206b075298d
 ## 1 · `card_aPlaces_mul_excess_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=55e53d9c4d03 noted=55e53d9c4d03 -->

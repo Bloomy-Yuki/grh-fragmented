@@ -63,9 +63,9 @@ content_hash: 5c902c8705d3
 - [`schrodingerOp_single_eq_mean_translate_projOn`](../../../../Lib/Weil/DualPair/Defs.lean/35-schrodingerOp_single_eq_mean_translate_projOn.md#frag-d0fe9d77) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`finHeisenbergOp_generator_smul_pointDatumY`](../UnfoldingStages.lean/34-finHeisenbergOp_generator_smul_pointDatumY.md#frag-36326601) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`isAdmissibleCombination_schrodingerOp`](38-isAdmissibleCombination_schrodingerOp.md#frag-87e28291)
 - [`schrodingerOpAt_directDatum_mem_raises`](../../Divisibility/ValuationAtLevel.lean/05-schrodingerOpAt_directDatum_mem_raises.md#frag-ceb83925) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`isAdmissibleCombination_schrodingerOp`](38-isAdmissibleCombination_schrodingerOp.md#frag-87e28291)
+- [`finHeisenbergOp_generator_smul_pointDatumY`](../UnfoldingStages.lean/34-finHeisenbergOp_generator_smul_pointDatumY.md#frag-36326601) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-1a8f234f"></a>

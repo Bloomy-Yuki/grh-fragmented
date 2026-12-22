@@ -39,15 +39,15 @@ content_hash: 202579b4963b
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`trace_mul_mean_eq`](24-trace_mul_mean_eq.md#frag-5473c9d4)
 - [`trace_restrictGenEigenspace_eq`](09-trace_restrictGenEigenspace_eq.md#frag-c0106778)
+- [`trace_mul_mean_eq`](24-trace_mul_mean_eq.md#frag-5473c9d4)
 <!-- /frag:links -->
 
 <a id="frag-77cf4ca4"></a>
 ## 1 · `exists_finset_maxGenEigenspace_eq_bot` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57cd7481e0ca noted=57cd7481e0ca -->

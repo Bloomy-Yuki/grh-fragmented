@@ -48,8 +48,8 @@ content_hash: d67464c448c3
 - [`residueRep_mem_localOperators`](../../../../Lib/GaloisRep/TaylorWiles.lean/31-residueRep_mem_localOperators.md#frag-657dd073) · `src/Lib/GaloisRep/TaylorWiles.lean`
 
 **Used by:**
-- [`norm_mul_heckeAction_apply`](../AuxiliaryPrimeTie.lean/11-norm_mul_heckeAction_apply.md#frag-2fcc569d) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`exists_deformed_norm_family`](../AuxiliaryPrimeTie.lean/07-exists_deformed_norm_family.md#frag-979bd08a) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`norm_mul_heckeAction_apply`](../AuxiliaryPrimeTie.lean/11-norm_mul_heckeAction_apply.md#frag-2fcc569d) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`heckeAction_mul_norm_mul_eq_zero`](33-heckeAction_mul_norm_mul_eq_zero.md#frag-da9d9237)
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: d67464c448c3
 ## 1 · `commute_heckeAction_residueRep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f0ce200d3897 noted=f0ce200d3897 -->

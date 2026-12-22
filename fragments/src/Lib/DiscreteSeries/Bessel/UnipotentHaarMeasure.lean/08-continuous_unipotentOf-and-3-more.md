@@ -49,10 +49,10 @@ content_hash: bddf9425cdc0
 
 **Used by:**
 - [`lintegral_fixerHaar_eq_unipotentOf`](../../../../New/Spanning/Bessel/MeanValue.lean/02-lintegral_fixerHaar-and-1-more.md#frag-25ad16a4) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`instance : IsUnimodularHaar 𝔰.besselHaar`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-1fc956e8)
 - [`injective_freeEntries_besselU`](16-injective_freeEntries_besselU.md#frag-5d1dd162)
-- [`measurePreserving_freeEntries_besselHaar`](18-measurePreserving_freeEntries_besselHaar.md#frag-aafeb073)
+- [`instance : IsUnimodularHaar 𝔰.besselHaar`](19-instance-IsUnimodularHaar-s.besselHaar-and-1-more.md#frag-1fc956e8)
 - [`isUnimodularHaar_besselHaar₀`](15-isUnimodularHaar_besselHaar0.md#frag-ce337fbc)
+- [`measurePreserving_freeEntries_besselHaar`](18-measurePreserving_freeEntries_besselHaar.md#frag-aafeb073)
 <!-- /frag:links -->
 
 <a id="frag-a509d5cf"></a>

@@ -35,16 +35,15 @@ content_hash: 71a6276922af
 <!-- frag:links -->
 **Source:** [`src/Lib/PadicHodge/PeriodRings/Ainf.lean` L2–52](../../../../../../src/Lib/PadicHodge/PeriodRings/Ainf.lean#L2-L52) · **File overview:** [Ainf.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`](../AxTheorem.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-bc2a63ba"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c72d1a3ebdbd noted=c72d1a3ebdbd -->
@@ -55,10 +54,7 @@ import Lib.PadicHodge.PeriodRings.AxTheorem
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-bbb2d668"></a>

@@ -51,7 +51,7 @@ content_hash: 13a3ffe30ff0
 ## 1 · `degreeZeroPart_mulVec_gradeProj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a7aca2244c8c noted=a7aca2244c8c -->

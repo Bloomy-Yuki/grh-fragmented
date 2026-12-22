@@ -41,9 +41,9 @@ content_hash: 0c4ee96e0614
 - [`residueOrZero`](../../../Weil/Unramified/HeckeGL.lean/08-residueOrZero-and-1-more.md#frag-cb87abc0) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 
 **Used by:**
-- [`KeepsLineMod.residue_mul_apply_self`, `KeepsLineMod.mul`, `keepsLineMod_of_mem`](40-KeepsLineMod.mul-and-2-more.md#frag-2510f68a)
+- [`KeepsLineMod.mul`, `KeepsLineMod.residue_mul_apply_self`, `keepsLineMod_of_mem`](40-KeepsLineMod.mul-and-2-more.md#frag-5b956a06)
 - [`keepsLineMod_lineElement`](41-keepsLineMod_lineElement.md#frag-428cc0d8)
-- [`keepsLineMod_of_mem_doubleCoset`](42-keepsLineMod_of_mem_doubleCoset.md#frag-9d1f3426)
+- [`keepsLineMod_of_mem_doubleCoset`](42-keepsLineMod_of_mem_doubleCoset.md#frag-ccc6be45)
 - [`lineHecke_pow_mem_spanOn`](44-lineHecke_pow_mem_spanOn.md#frag-da465f19)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 0c4ee96e0614
 ## 1 · `KeepsLineMod` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=03d1a0f7a268 noted=03d1a0f7a268 -->

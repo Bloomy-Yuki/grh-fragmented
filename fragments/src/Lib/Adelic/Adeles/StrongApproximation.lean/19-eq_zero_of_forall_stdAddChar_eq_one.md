@@ -43,18 +43,18 @@ content_hash: 4c6dce36e0cd
 - [`stdAddChar_eq_mul_ψf`](10-isOfFinOrder_-f-and-4-more.md#frag-3eb7f0a0)
 
 **Used by:**
-- [`smul_eq_of_frameChar_eq`](../../../Weil/Periods/DescentVanishing.lean/25-smul_eq_of_frameChar_eq.md#frag-0b5f8e9f) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 - [`isDualFamily_ratAdeles`](21-isDualFamily_ratAdeles.md#frag-12728dca)
+- [`eq_zero_of_forall_stdAddChar_mul_idemAdele`](24-eq_zero_of_forall_stdAddChar_mul_idemAdele.md#frag-c219fdd2)
 - [`isDualFamily_beta_sq`](../../../Weil/Construction/AdelicRepresentation.lean/27-isDualFamily_beta_sq.md#frag-657f1da3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](../../../Weil/Periods/BesselIntegral.lean/14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-9c05684a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`eq_zero_of_forall_stdAddChar_mul_idemAdele`](24-eq_zero_of_forall_stdAddChar_mul_idemAdele.md#frag-c219fdd2)
+- [`smul_eq_of_frameChar_eq`](../../../Weil/Periods/DescentVanishing.lean/25-smul_eq_of_frameChar_eq.md#frag-0b5f8e9f) · `src/Lib/Weil/Periods/DescentVanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-bbeca146"></a>
 ## 1 · `eq_zero_of_forall_stdAddChar_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6b3c83f9ab3c noted=6b3c83f9ab3c -->

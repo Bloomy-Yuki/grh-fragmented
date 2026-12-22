@@ -41,8 +41,8 @@ content_hash: 27171e7bad9a
 - [`pairWeil`](../../DualPair/Defs.lean/10-pairChar-and-2-more.md#frag-c47ff470) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`hecke_transfer_of_equivariant`](21-hecke_transfer_of_equivariant.md#frag-027e0420)
 - [`heckePolyOp_pairWeilTarget`](20-heckePolyOp_pairWeilTarget.md#frag-35c34830)
+- [`hecke_transfer_of_equivariant`](21-hecke_transfer_of_equivariant.md#frag-027e0420)
 <!-- /frag:links -->
 
 <a id="frag-6e642eff"></a>

@@ -35,16 +35,18 @@ content_hash: 2a87219fb592
 <!-- frag:links -->
 **Source:** [`src/Lib/Weil/Lift.lean` L2–70](../../../../../src/Lib/Weil/Lift.lean#L2-L70) · **File overview:** [Lift.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`](../../Adelic/AutomorphicForms/Cuspidality.lean/README.md)
+- [`src/Lib/DiscreteSeries/Theta/BlockRule.lean`](../../DiscreteSeries/Theta/BlockRule.lean/README.md)
+- [`src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`](../../DiscreteSeries/Theta/LocalCorrespondence.lean/README.md)
+- [`src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`](../DualPair/ThetaLiftConvergence.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-0c579dd6"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7a64dee163d1 noted=7a64dee163d1 -->
@@ -58,10 +60,7 @@ import Lib.Weil.DualPair.ThetaLiftConvergence
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-68b2a2d1"></a>

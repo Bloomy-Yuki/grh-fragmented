@@ -41,8 +41,8 @@ content_hash: 437d67c5a4dd
 - [`alternatingSignForm`](03-polyVec-and-2-more.md#frag-9f484833)
 
 **Used by:**
-- [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-551a7f31)
 - [`IsSteep.gram_positionIsometry_inr`](29-IsSteep.gram_positionIsometry_inr.md#frag-c61cf49a)
+- [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-551a7f31)
 <!-- /frag:links -->
 
 <a id="frag-e1fa64e2"></a>

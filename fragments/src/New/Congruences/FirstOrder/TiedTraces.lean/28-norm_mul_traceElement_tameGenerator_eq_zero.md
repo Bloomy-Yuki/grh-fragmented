@@ -59,7 +59,7 @@ content_hash: c4124b656cbe
 ## 1 · `norm_mul_traceElement_tameGenerator_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f60d8c0559e9 noted=f60d8c0559e9 -->

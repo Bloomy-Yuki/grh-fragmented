@@ -50,7 +50,7 @@ content_hash: 17e319d5690e
 ## 1 · `RealPlace.J₁_mul_frameLeftInverse_conjTranspose` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9934f007e4f9 noted=9934f007e4f9 -->

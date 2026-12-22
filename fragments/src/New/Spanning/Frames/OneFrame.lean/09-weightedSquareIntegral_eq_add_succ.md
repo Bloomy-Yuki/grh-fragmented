@@ -54,7 +54,7 @@ content_hash: e7e6e26d552f
 ## 1 · `weightedSquareIntegral_eq_add_succ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7d476560ac63 noted=7d476560ac63 -->

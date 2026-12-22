@@ -41,16 +41,16 @@ content_hash: cd9ae8880b63
 - [`floorOf`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/02-floorOf-and-1-more.md#frag-ca51c894) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`heisenbergMeasure_eq_floorModulus`](../StandardLevel.lean/30-heisenbergMeasure_eq_floorModulus.md#frag-819db102) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`measurePreserving_orbitPoint`](../Levels.lean/13-measurePreserving_orbitPoint.md#frag-8635b000) · `src/New/Spanning/Frames/Levels.lean`
 - [`lintegral_heisenbergMeasure_le`](../QuadricVolumes.lean/10-lintegral_heisenbergMeasure_le.md#frag-a223a303) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`heisenbergMeasure_eq_floorModulus`](../StandardLevel.lean/30-heisenbergMeasure_eq_floorModulus.md#frag-819db102) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-f74d55e4"></a>
 ## 1 · `card_subtype_succ_le_floorOf_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9eb64ff5381a noted=9eb64ff5381a -->

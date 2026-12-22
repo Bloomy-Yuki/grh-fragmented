@@ -42,18 +42,18 @@ content_hash: 5310c792d087
 - [`isGroupBaseChange`](04-isGroupBaseChange.md#frag-5a5662c8)
 
 **Used by:**
-- [`isGroupBaseChange`](14-isGroupBaseChange.md#frag-1b2a6899)
-- [`eq_zero_of_forall_snd_logarithm_eq_zero`](../../Deformation/TangentBound.lean/19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`levelPoints_eq_pullSection`](16-levelPoints_eq_pullSection.md#frag-973bfa59)
 - [`drinfeld_lift`](../../Deformation/TangentBound.lean/06-drinfeld_lift.md#frag-b5f56e69) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`eq_zero_of_forall_snd_logarithm_eq_zero`](../../Deformation/TangentBound.lean/19-eq_zero_of_forall_snd_logarithm_eq_zero.md#frag-6491eabe) · `src/Lib/Shimura/Deformation/TangentBound.lean`
+- [`isGroupBaseChange`](14-isGroupBaseChange.md#frag-1b2a6899)
 - [`lineBundle_eq_pull`](15-lineBundle_eq_pull-and-1-more.md#frag-b9e3905c)
+- [`levelPoints_eq_pullSection`](16-levelPoints_eq_pullSection.md#frag-973bfa59)
 <!-- /frag:links -->
 
 <a id="frag-0bcbec01"></a>
 ## 1 · `comp_toFamily` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b7d23d1f181 noted=2b7d23d1f181 -->

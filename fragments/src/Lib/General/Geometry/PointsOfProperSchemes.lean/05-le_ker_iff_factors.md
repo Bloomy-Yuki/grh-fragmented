@@ -39,16 +39,16 @@ content_hash: e84302475eb4
 - [`specMap`](../LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`exists_isReductionModEps`](../../../Shimura/Deformation/TangentBound.lean/04-exists_isReductionModEps.md#frag-0d06354e) · `src/Lib/Shimura/Deformation/TangentBound.lean`
-- [`map_eq_zero_of_vanishesAlong_of_sections`](../../../Shimura/CongruenceRelation/KernelReduction.lean/19-map_eq_zero_of_vanishesAlong_of_sections.md#frag-64003e3a) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
 - [`exists_ideal_le_ker_iff_factors`](06-exists_ideal_le_ker_iff_factors.md#frag-8cdb6f68)
+- [`map_eq_zero_of_vanishesAlong_of_sections`](../../../Shimura/CongruenceRelation/KernelReduction.lean/19-map_eq_zero_of_vanishesAlong_of_sections.md#frag-64003e3a) · `src/Lib/Shimura/CongruenceRelation/KernelReduction.lean`
+- [`exists_isReductionModEps`](../../../Shimura/Deformation/TangentBound.lean/04-exists_isReductionModEps.md#frag-0d06354e) · `src/Lib/Shimura/Deformation/TangentBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-2f79f7ad"></a>
 ## 1 · `le_ker_iff_factors` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=610750297c22 noted=610750297c22 -->

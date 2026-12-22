@@ -42,16 +42,16 @@ content_hash: c7799825adfd
 - [`inFirstCols`](03-twoSidedSubst-and-2-more.md#frag-7f4c6ed3)
 
 **Used by:**
-- [`comp_eval_stackedDetProdCoords_eq_of_toPoly_eq`](../LineCoordinates.lean/24-comp_eval_stackedDetProdCoords_eq_of_toPoly_eq.md#frag-21329cb2) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 - [`twoSidedSubst_firstColsCoord`](06-twoSidedSubst_firstColsCoord.md#frag-4168e479)
 - [`stackedDetProdCoords`](../LineCoordinates.lean/15-stackedDetProdCoords-and-1-more.md#frag-ada1905a) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`comp_eval_stackedDetProdCoords_eq_of_toPoly_eq`](../LineCoordinates.lean/24-comp_eval_stackedDetProdCoords_eq_of_toPoly_eq.md#frag-21329cb2) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 <!-- /frag:links -->
 
 <a id="frag-b14c85d5"></a>
 ## 1 · `firstColsCoord` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=051328acda1c noted=051328acda1c -->

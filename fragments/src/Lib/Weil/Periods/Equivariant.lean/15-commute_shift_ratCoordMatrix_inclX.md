@@ -51,7 +51,7 @@ content_hash: 96c583f2ada6
 ## 1 · `commute_shift_ratCoordMatrix_inclX` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fa6e0e464e11 noted=fa6e0e464e11 -->

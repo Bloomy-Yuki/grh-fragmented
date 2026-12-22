@@ -39,16 +39,16 @@ content_hash: 97bc714f2a02
 - [`signBlocks`](23-PosIndex-and-2-more.md#frag-053d2871)
 
 **Used by:**
-- [`exists_eq_signBlocks`](29-exists_eq_signBlocks.md#frag-179fcd2b)
 - [`signBlocks_mem_blockDiagAlg`](26-signBlocks_mem_blockDiagAlg-and-2-more.md#frag-9633902d)
 - [`isBorelMatrix_signBlocks`](27-isBorelMatrix_signBlocks.md#frag-c6aec30f)
+- [`exists_eq_signBlocks`](29-exists_eq_signBlocks.md#frag-179fcd2b)
 <!-- /frag:links -->
 
 <a id="frag-c7cd74ed"></a>
 ## 1 · `signBlocks_apply` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af0267b73e21 noted=af0267b73e21 -->

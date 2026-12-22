@@ -52,7 +52,7 @@ content_hash: 4c9396d0f890
 ## 1 · `ratCoordMatrixFin_isometry` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3605d7ada480 noted=3605d7ada480 -->

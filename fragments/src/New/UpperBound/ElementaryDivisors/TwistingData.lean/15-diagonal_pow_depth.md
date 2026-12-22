@@ -46,8 +46,8 @@ content_hash: 3e703d080edc
 - [`exponentOf`](../../../../Lib/GLn/SchurModule/Basic.lean/22-exponentOf-and-1-more.md#frag-016b1ba0) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`depthScaling_eq_kroneckerPi`](../Edges.lean/19-depthScaling_mulVec_apply-and-1-more.md#frag-97a46308) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`kroneckerPi_symPowMatrix_eq_letterRep`](../../Divisibility/HeckeEdges.lean/28-kroneckerPi_symPowMatrix_eq_letterRep.md#frag-c76672fe) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`depthScaling_eq_kroneckerPi`](../Edges.lean/19-depthScaling_mulVec_apply-and-1-more.md#frag-97a46308) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 <!-- /frag:links -->
 
 <a id="frag-5ab28277"></a>

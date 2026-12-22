@@ -44,16 +44,16 @@ $$\kappa_j\le\kappa+x^{42}\le 2b.$$
 - [`weight_add_x_pow_le_two_mul_b`](04-weight_le_b-and-2-more.md#frag-0df8e36a)
 
 **Used by:**
-- [`lowColumns_le`](../../../UpperBound/Divisibility/JetExponent.lean/10-lowColumns_le.md#frag-0ec3e4a6) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`CriticalPair.IsMainPair.negWeight_sub_z_mem_Icc`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/13-CriticalPair.IsMainPair.negWeight_sub_z_mem_Icc.md#frag-a08532d1) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`lowColumns_le`](../../../UpperBound/Divisibility/JetExponent.lean/10-lowColumns_le.md#frag-0ec3e4a6) · `src/New/UpperBound/Divisibility/JetExponent.lean`
 - [`lowBoxes_le`](../../../UpperBound/Divisibility/JetExponent.lean/11-lowBoxes_le.md#frag-e675d5bd) · `src/New/UpperBound/Divisibility/JetExponent.lean`
-- [`abs_conjHolomorphicWeight_le`](../../../OneLift/ComparisonOperator/ExchangeData.lean/23-abs_conjHolomorphicWeight_le.md#frag-48885956) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`norm_detCharAt_diagN_le`](../../../UpperBound/Divisibility/ValuationAtLevel.lean/02-norm_detCharAt_diagN_le.md#frag-60063303) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`squarePair`](../../../Determinant/AuxiliaryForms/Turns.lean/23-squarePair.md#frag-611c0c83) · `src/New/Determinant/AuxiliaryForms/Turns.lean`
-- [`instance : D.HasLogUpper (D.liftWeight 0 σ) (2 + D.logB)`](08-instance-D.HasLogUpper-D.liftWeight-0-2-D.logB-and-1-more.md#frag-785431a7)
 - [`two_mul_card_detIndex_add_le`](../../../OneLift/ComparisonOperator/ExchangeData.lean/18-two_mul_card_detIndex_add_le.md#frag-9f3fbf96) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`abs_gridParam_le`](../../../UpperBound/Objects/Parameters.lean/23-abs_gridParam_le.md#frag-c25e4133) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`abs_conjHolomorphicWeight_le`](../../../OneLift/ComparisonOperator/ExchangeData.lean/23-abs_conjHolomorphicWeight_le.md#frag-48885956) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`liftWeight_le_four_mul_b`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/03-k_add_six_le_t-and-6-more.md#frag-fcadddf4) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`instance : D.HasLogUpper (D.liftWeight 0 σ) (2 + D.logB)`](08-instance-D.HasLogUpper-D.liftWeight-0-2-D.logB-and-1-more.md#frag-785431a7)
+- [`norm_detCharAt_diagN_le`](../../../UpperBound/Divisibility/ValuationAtLevel.lean/02-norm_detCharAt_diagN_le.md#frag-60063303) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`abs_gridParam_le`](../../../UpperBound/Objects/Parameters.lean/23-abs_gridParam_le.md#frag-c25e4133) · `src/New/UpperBound/Objects/Parameters.lean`
 <!-- /frag:links -->
 
 <a id="frag-acab47a7"></a>

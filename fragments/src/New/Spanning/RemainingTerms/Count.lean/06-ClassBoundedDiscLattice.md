@@ -52,7 +52,7 @@ content_hash: 926050dd6978
 ## 1 · `ClassBoundedDiscLattice` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=98629ff89c10 noted=98629ff89c10 -->

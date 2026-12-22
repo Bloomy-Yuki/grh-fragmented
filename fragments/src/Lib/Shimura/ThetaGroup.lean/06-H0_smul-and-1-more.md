@@ -42,14 +42,14 @@ content_hash: f3e6ec31a517
 - [`LineBundle.picClass_eq_iff`](../../General/Geometry/LineBundles.lean/43-LineBundle.picClass_eq_iff.md#frag-007ac90a) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`Variety.exists_isThetaStructure`](../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-02aee4d4) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`thetaEval`](../ArcExtension.lean/07-thetaEval.md#frag-357482b5) · `src/Lib/Shimura/ArcExtension.lean`
 - [`exists_sections_of_translation_stable`](../ArcExtension.lean/14-exists_sections_of_translation_stable.md#frag-23459141) · `src/Lib/Shimura/ArcExtension.lean`
 - [`New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta`](../IntegralModel/UniversalFamily.lean/05-New.ThetaObject.TorusModel.pullSections_eq_smul_of_theta.md#frag-30b7a78e) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`thetaEval`](../ArcExtension.lean/07-thetaEval.md#frag-357482b5) · `src/Lib/Shimura/ArcExtension.lean`
-- [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-3851083f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.ThetaObject.TorusModel.mem_map_span_of_periodic`](../IntegralModel/UniversalFamily.lean/06-New.ThetaObject.TorusModel.mem_map_span_of_periodic.md#frag-456811af) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
-- [`IsSectionLift.pull_eq_of_coordSection`](10-IsSectionLift.pull_eq_of_coordSection.md#frag-6e997598)
+- [`New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPullbackAlong`](../IntegralModel/UniversalFamily.lean/09-New.ThetaObject.TorusModel.span_coordSection_eq_top_of_isPul.md#frag-3851083f) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`pullSections`](07-pullSections.md#frag-adb85bcd)
+- [`IsSectionLift.pull_eq_of_coordSection`](10-IsSectionLift.pull_eq_of_coordSection.md#frag-6e997598)
+- [`Variety.exists_isThetaStructure`](../ThetaModuli/FamilyFromPoints.lean/22-Variety.exists_isThetaStructure.md#frag-02aee4d4) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-4ad33df7"></a>

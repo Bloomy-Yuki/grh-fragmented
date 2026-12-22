@@ -39,15 +39,17 @@ content_hash: cbe1d310fd99
 - [`CMType`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 - [`DescentPair`](../../../UpperBound/Objects/AuxiliaryPair.lean/09-DescentPair.md#frag-37e6e5a8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/Groups/IndexOfProduct.lean`](../../../../Lib/General/Groups/IndexOfProduct.lean/README.md)
+- [`src/Lib/SiegelWeil/RallisInner/SharpData.lean`](../../../../Lib/SiegelWeil/RallisInner/SharpData.lean/README.md)
+- [`src/New/OneLift/HeckeValues/CharacterLift.lean`](../../../OneLift/HeckeValues/CharacterLift.lean/README.md)
+- [`src/New/Spanning/Multiplicities/HeckeEigensystems.lean`](../../../Spanning/Multiplicities/HeckeEigensystems.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9ec19ce6"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d257ece1ebb1 noted=d257ece1ebb1 -->
@@ -61,10 +63,7 @@ import New.Spanning.Multiplicities.HeckeEigensystems
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-8a644f8e"></a>

@@ -46,7 +46,7 @@ content_hash: e7a73299b5e0
 ## 1 · `qPochhammer_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6de453bc7a2f noted=6de453bc7a2f -->

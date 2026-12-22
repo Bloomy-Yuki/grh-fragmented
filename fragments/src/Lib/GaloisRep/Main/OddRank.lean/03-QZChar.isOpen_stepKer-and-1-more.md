@@ -44,9 +44,9 @@ content_hash: da5d553775d7
 - [`QZChar.stepField`](../../../ClassField/Grunwald.lean/09-QZChar.stepField.md#frag-02e94216) · `src/Lib/ClassField/Grunwald.lean`
 
 **Used by:**
+- [`IsWeakBaseChange.attached_comp_stepKerInclusion`](09-IsWeakBaseChange.attached_comp_stepKerInclusion.md#frag-eaa4904a)
 - [`IsWeakBaseChange.descendsAt`](10-IsWeakBaseChange.descendsAt.md#frag-768a6322)
 - [`New.GaloisRep.sphericalCompat_of_odd`](15-New.GaloisRep.sphericalCompat_of_odd.md#frag-bc2367c8)
-- [`IsWeakBaseChange.attached_comp_stepKerInclusion`](09-IsWeakBaseChange.attached_comp_stepKerInclusion.md#frag-eaa4904a)
 - [`QZChar.stepKerInclusion`](04-QZChar.stepKerInclusion.md#frag-63f226a6)
 <!-- /frag:links -->
 

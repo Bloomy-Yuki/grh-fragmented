@@ -47,10 +47,10 @@ content_hash: eded05822f15
 
 **Used by:**
 - [`mem_ramified_of_mem_ramifiedSourceForms`](../../Divisibility/SetupAtLevel.lean/11-mem_ramified_of_mem_ramifiedSourceForms.md#frag-2b1c5646) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`scalarFin_scalingGenerator_pow_mem_levelX_iff`](28-scalarFin_scalingGenerator_pow_mem_levelX_iff.md#frag-794d3082)
 - [`tensorChainLift_eq_zero_of_ramified`](../../Objects/CharactersAtLevel.lean/09-tensorChainLift_eq_zero_of_ramified.md#frag-8c4d7acc) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
-- [`scalarFin_scalingGenerator_mem_maxCompactAt`](27-scalarFin_scalingGenerator_mem_maxCompactAt-and-1-more.md#frag-ad97070d)
 - [`unfoldStage_eq_zero_of_latticeSplitsAt`](../../Seesaw/UnfoldingStages.lean/38-unfoldStage_eq_zero_of_latticeSplitsAt.md#frag-c8071916) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`scalarFin_scalingGenerator_mem_maxCompactAt`](27-scalarFin_scalingGenerator_mem_maxCompactAt-and-1-more.md#frag-ad97070d)
+- [`scalarFin_scalingGenerator_pow_mem_levelX_iff`](28-scalarFin_scalingGenerator_pow_mem_levelX_iff.md#frag-794d3082)
 <!-- /frag:links -->
 
 <a id="frag-2a6d0e9b"></a>

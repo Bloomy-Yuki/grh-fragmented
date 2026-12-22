@@ -43,16 +43,16 @@ content_hash: 6ca5d479af36
 - [`blockU`](../../Fock/Basic.lean/37-blockU.md#frag-4e7042e6) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
-- [`vacuumFn_mulVec_of_mem_maxCompact`](../../DualPair/WeilAction.lean/24-vacuumFn_mulVec_of_mem_maxCompact.md#frag-7a11123a) · `src/Lib/Weil/DualPair/WeilAction.lean`
 - [`adelicAction`](09-adelicAction.md#frag-9c3e95d9)
 - [`omega_integrated`](../VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`vacuumFn_mulVec_of_mem_maxCompact`](../../DualPair/WeilAction.lean/24-vacuumFn_mulVec_of_mem_maxCompact.md#frag-7a11123a) · `src/Lib/Weil/DualPair/WeilAction.lean`
 <!-- /frag:links -->
 
 <a id="frag-9170ee9f"></a>
 ## 1 · `adeleMatrix_mulVec_adelicSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=05f1a31d910f noted=05f1a31d910f -->

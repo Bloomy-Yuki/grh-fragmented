@@ -44,16 +44,16 @@ content_hash: 824d0b6ddac2
 - [`cmSign`](02-cmSign-and-1-more.md#frag-1bf43c85)
 
 **Used by:**
-- [`New.Selmer.IsMainSummandWeights.le_two_mul_natAbs`](../CrystallineDefect.lean/11-New.Selmer.IsMainSummandWeights.le_two_mul_natAbs.md#frag-190556f8) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`isMainSummandWeights_mainPair`](../../GaloisRepresentations/RowsFromEigensystems.lean/08-isMainSummandWeights_mainPair.md#frag-a275b198) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`countP_low_weights_descentPair`](../../GaloisRepresentations/RowsFromEigensystems.lean/05-countP_low_weights_descentPair.md#frag-efa5f3c5) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`isMainSummandWeights_mainPair`](../../GaloisRepresentations/RowsFromEigensystems.lean/08-isMainSummandWeights_mainPair.md#frag-a275b198) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`New.Selmer.IsMainSummandWeights.le_two_mul_natAbs`](../CrystallineDefect.lean/11-New.Selmer.IsMainSummandWeights.le_two_mul_natAbs.md#frag-190556f8) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 <!-- /frag:links -->
 
 <a id="frag-1e9d130c"></a>
 ## 1 · `lt_natAbs_of_abs_add_liftWeight_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8fb490f565cc noted=8fb490f565cc -->

@@ -39,9 +39,9 @@ content_hash: e547740d552f
 - [`FinPlace`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-05eff02d) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`liftGL`](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/09-inclGL-and-2-more.md#frag-5249a91e) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
-- [`heckeSplit_comp_baseChangeGf`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/03-heckeSplit_comp_baseChangeGf.md#frag-b6c9607e) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`reduceGL_surjective`](05-reduceGL_surjective-and-1-more.md#frag-f03df962)
+- [`heckeSplit_comp_baseChangeGf`](../../../GaloisRep/BaseChange/StepMatchingPairs.lean/03-heckeSplit_comp_baseChangeGf.md#frag-b6c9607e) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`liftGL`](../../../../New/UpperBound/Objects/LiftLawsModuloN.lean/09-inclGL-and-2-more.md#frag-5249a91e) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 <!-- /frag:links -->
 
 <a id="frag-0aa1c7ea"></a>

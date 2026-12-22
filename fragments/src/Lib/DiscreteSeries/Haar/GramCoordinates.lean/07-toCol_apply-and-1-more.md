@@ -39,8 +39,8 @@ content_hash: 2aa44e705c87
 - [`toCol`](06-toCol.md#frag-7c72c346)
 
 **Used by:**
-- [`measurePreserving_joinCol`](11-joinCol_inl-and-7-more.md#frag-4eb717ce)
 - [`measurePreserving_toCorner`](09-toCorner_apply-and-1-more.md#frag-534552db)
+- [`measurePreserving_joinCol`](11-joinCol_inl-and-7-more.md#frag-4eb717ce)
 - [`LeGramFibre.append_vector`](../GramFibre.lean/13-LeGramFibre.append_vector.md#frag-e180a52f) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 <!-- /frag:links -->
 

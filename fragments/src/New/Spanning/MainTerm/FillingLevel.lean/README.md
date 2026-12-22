@@ -33,7 +33,7 @@
 | 21 | [`charOnPlaces_add_star`](21-charOnPlaces_add_star.md) | lemma | 549–560 | — | — | ⬜ | *not described yet* |
 | 22 | [`exists_isFillingData`](22-exists_isFillingData.md) | theorem | 563–597 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [StandardLevel.lean](../../Frames/StandardLevel.lean/README.md) · [GlobalSieve.lean](../GlobalSieve.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/StandardLevel.lean`](../../Frames/StandardLevel.lean/README.md) · [`src/New/Spanning/MainTerm/GlobalSieve.lean`](../GlobalSieve.lean/README.md)
 
-**Used by files:** [FixedLines.lean](../../Frames/FixedLines.lean/README.md) · [GlobalToLocal.lean](../GlobalToLocal.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/FixedLines.lean`](../../Frames/FixedLines.lean/README.md) · [`src/New/Spanning/MainTerm/GlobalToLocal.lean`](../GlobalToLocal.lean/README.md)
 <!-- /frag:index -->

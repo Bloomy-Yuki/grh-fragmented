@@ -44,9 +44,9 @@ content_hash: 7bc74b5d0e1b
 - [`reduceAt_eq_zero`](../../Adeles/Basic.lean/74-idem_of_mem-and-3-more.md#frag-b27a3e56) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
+- [`New.Rows.span_piM`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/02-New.Rows.span_piM.md#frag-89391b2a) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`natCast_levelPrime_dvd_iff`](../../../../New/Spanning/Bessel/FillingData.lean/15-natCast_levelPrime_dvd_iff.md#frag-31c9fb66) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`relIndex_latticeStabilizer`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`New.Rows.span_piM`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/02-New.Rows.span_piM.md#frag-89391b2a) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 <!-- /frag:links -->
 
 <a id="frag-db8ac15f"></a>

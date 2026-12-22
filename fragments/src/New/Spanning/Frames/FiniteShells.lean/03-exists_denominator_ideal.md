@@ -45,8 +45,8 @@ content_hash: be398aa79381
 - [`exists_ideal_cardQuot_eq`](../../../../Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean/06-exists_ideal_cardQuot_eq.md#frag-ee58c4a8) · `src/Lib/SiegelWeil/OneVector/FinitePlaceDensity.lean`
 
 **Used by:**
-- [`lintegral_shells_le`](10-lintegral_shells_le.md#frag-7fb7aa2d)
 - [`exists_generator_of_mem_idealShell`](04-exists_generator_of_mem_idealShell.md#frag-858a1c10)
+- [`lintegral_shells_le`](10-lintegral_shells_le.md#frag-7fb7aa2d)
 <!-- /frag:links -->
 
 <a id="frag-65f28df9"></a>

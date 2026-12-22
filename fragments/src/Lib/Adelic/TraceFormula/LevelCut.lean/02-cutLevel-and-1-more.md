@@ -46,21 +46,21 @@ content_hash: ab471c371a75
 - [`Gf.continuous_atPlace`](../../Unitary/ComponentsAndBlockSums.lean/06-Gf.continuous_atPlace-and-2-more.md#frag-fec86399) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`mem_levelSpace_iff_offRep_localRep`](09-mem_levelSpace_iff_offRep_localRep.md#frag-01e5e28b)
-- [`coe_lowerAt_apply`, `coe_raiseAt_apply`, `coe_cutInclusion_meanAt_apply`](17-coe_raiseAt_apply-and-4-more.md#frag-184110d2)
-- [`mem_levelSpace_cutLevel_iff`](08-mem_levelSpace_cutLevel_iff.md#frag-1c692210)
-- [`coe_offAction_pow_mul_raiseAt_pow_apply`](19-coe_offAction_pow_mul_raiseAt_pow_apply.md#frag-41ede5b6)
 - [`trace_eq_of_isCuspidalAt`](../CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-46bca3af) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
-- [`raiseAt`, `lowerAt`](15-raiseAt-and-1-more.md#frag-613766d7)
-- [`coe_offAction_mul_localAction_apply`](14-coe_offAction_mul_localAction_apply.md#frag-66a249af)
-- [`lineRelation_offAction`](20-lineRelation_offAction.md#frag-6e0cc975)
-- [`meanAt`](16-meanAt.md#frag-84570b53)
-- [`coe_localAction_apply`, `coe_offAction_apply`](12-coe_offAction_apply-and-1-more.md#frag-8a7c6409)
-- [`offAction`](10-offAction.md#frag-9de24d9e)
 - [`cutInclusion`](07-cutInclusion.md#frag-b4aa4854)
+- [`mem_levelSpace_cutLevel_iff`](08-mem_levelSpace_cutLevel_iff.md#frag-1c692210)
+- [`mem_levelSpace_iff_offRep_localRep`](09-mem_levelSpace_iff_offRep_localRep.md#frag-01e5e28b)
+- [`offAction`](10-offAction.md#frag-9de24d9e)
 - [`localAction`](11-localAction.md#frag-cc5664c1)
-- [`trace_eq_of_trace_cutLevel_eq`](21-trace_eq_of_trace_cutLevel_eq.md#frag-e848ddc3)
+- [`coe_offAction_apply`, `coe_localAction_apply`](12-coe_offAction_apply-and-1-more.md#frag-b169b6da)
+- [`coe_offAction_mul_localAction_apply`](14-coe_offAction_mul_localAction_apply.md#frag-66a249af)
+- [`raiseAt`, `lowerAt`](15-raiseAt-and-1-more.md#frag-613766d7)
+- [`meanAt`](16-meanAt.md#frag-84570b53)
+- [`coe_raiseAt_apply`, `coe_lowerAt_apply`, `coe_cutInclusion_meanAt_apply`](17-coe_raiseAt_apply-and-4-more.md#frag-68cb3cd4)
 - [`trace_offAction_mul_mean`](18-trace_offAction_mul_mean.md#frag-f9ab2138)
+- [`coe_offAction_pow_mul_raiseAt_pow_apply`](19-coe_offAction_pow_mul_raiseAt_pow_apply.md#frag-41ede5b6)
+- [`lineRelation_offAction`](20-lineRelation_offAction.md#frag-6e0cc975)
+- [`trace_eq_of_trace_cutLevel_eq`](21-trace_eq_of_trace_cutLevel_eq.md#frag-e848ddc3)
 <!-- /frag:links -->
 
 <a id="frag-a7d63c3d"></a>

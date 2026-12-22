@@ -55,26 +55,26 @@ content_hash: 1d06b80fff50
 - [`zetaInt`](05-zetaInt.md#frag-fa46a62f)
 
 **Used by:**
-- [`finiteImage_dualVector_mem`](../../Vacuum/ShortVectors.lean/20-finiteImage_dualVector_mem.md#frag-66f93328) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`betaKInE_mem_or_star_mem`](../WeilData.lean/12-betaKInE_mem_or_star_mem.md#frag-81d448b7) · `src/New/Derivatives/Field/WeilData.lean`
 - [`q₁_mul_alpha_mem`](../WeilData.lean/20-q1_mul_alpha_mem.md#frag-c4327881) · `src/New/Derivatives/Field/WeilData.lean`
+- [`finiteImage_dualVector_mem`](../../Vacuum/ShortVectors.lean/20-finiteImage_dualVector_mem.md#frag-66f93328) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`valuation_map_relDifferentGen`](../WeilData.lean/10-valuation_map_relDifferentGen.md#frag-5b9de8ec) · `src/New/Derivatives/Field/WeilData.lean`
-- [`exists_coe_eq_trace_of_isIntegral`](../../Vacuum/TightFrames.lean/10-exists_coe_eq_trace_of_isIntegral.md#frag-4c35b346) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`ideleAbs_alpha_eq_prod`](../WeilData.lean/30-ideleAbs_alpha_eq_prod.md#frag-67d741f9) · `src/New/Derivatives/Field/WeilData.lean`
-- [`α`](../WeilData.lean/13-fragment.md#frag-ada03329) · `src/New/Derivatives/Field/WeilData.lean`
 - [`exists_abs_log_le_and_apply_deltaE_eq`](../ChosenPlaces.lean/19-exists_abs_log_le_and_apply_deltaE_eq.md#frag-cccd2f9c) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`α`](../WeilData.lean/13-fragment.md#frag-ada03329) · `src/New/Derivatives/Field/WeilData.lean`
+- [`ideleAbs_alpha_eq_prod`](../WeilData.lean/30-ideleAbs_alpha_eq_prod.md#frag-67d741f9) · `src/New/Derivatives/Field/WeilData.lean`
+- [`exists_coe_eq_trace_of_isIntegral`](../../Vacuum/TightFrames.lean/10-exists_coe_eq_trace_of_isIntegral.md#frag-4c35b346) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 - [`differentIdeal_eq_span_deltaE`](23-deltaE_def-and-2-more.md#frag-345053b4)
 - [`v_neg_inv_sqrtNegDInE_mul_alpha_mul_star`](../WeilData.lean/24-v_neg_inv_sqrtNegDInE_mul_alpha_mul_star.md#frag-53bb82e9) · `src/New/Derivatives/Field/WeilData.lean`
-- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-03e95203) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`span_isShort_eq_top`](../../../UpperBound/Size/ShortColumns.lean/49-span_isShort_eq_top.md#frag-3db16392) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`Parameters.logLevelMin_mem_Icc`](../../../Reduction/Data/AdmissibleData.lean/11-Parameters.logLevelMin_mem_Icc.md#frag-40c816aa) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`natCast_notMem_sq`](43-natCast_notMem_sq.md#frag-5dff7fb8)
-- [`card_stdClasses_le_exp_mul_log`](../../../UpperBound/Size/Estimates.lean/14-card_stdClasses_le_exp_mul_log.md#frag-8b33b50b) · `src/New/UpperBound/Size/Estimates.lean`
-- [`exists_datum_norm_modKernel_sub_polyMatrixCoeff_le`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/03-exists_datum_norm_modKernel_sub_polyMatrixCoeff_le.md#frag-8eb0c46e) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`norm_shortRows_mul_transpose_le_one`](../../../OneLift/ComparisonOperator/FirstFactors.lean/07-norm_shortRows_mul_transpose_le_one.md#frag-9f454e31) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`New.Exchange.norm_le_half_of_firstMinimum_lt`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/10-New.Exchange.norm_le_half_of_firstMinimum_lt.md#frag-03e95203) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 - [`span_isShort_eq_top_gridLevelForms`](../../../Determinant/AuxiliaryForms/SpanningForms.lean/27-span_isShort_eq_top_gridLevelForms.md#frag-c89268e1) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`sqrt_weylNormSq_smul_eval_stackedDetProdCoords_le`](../../../OneLift/ComparisonOperator/FirstFactors.lean/12-sqrt_weylNormSq_smul_eval_stackedDetProdCoords_le.md#frag-e09b7672) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`shortRows`](../../../OneLift/ComparisonOperator/ExchangeData.lean/07-instance-NeZero-D.m-and-8-more.md#frag-f05cf9f1) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`norm_shortRows_mul_transpose_le_one`](../../../OneLift/ComparisonOperator/FirstFactors.lean/07-norm_shortRows_mul_transpose_le_one.md#frag-9f454e31) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`sqrt_weylNormSq_smul_eval_stackedDetProdCoords_le`](../../../OneLift/ComparisonOperator/FirstFactors.lean/12-sqrt_weylNormSq_smul_eval_stackedDetProdCoords_le.md#frag-e09b7672) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`exists_datum_norm_modKernel_sub_polyMatrixCoeff_le`](../../../OneLift/ComparisonOperator/ProductsSpan.lean/03-exists_datum_norm_modKernel_sub_polyMatrixCoeff_le.md#frag-8eb0c46e) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`Parameters.logLevelMin_mem_Icc`](../../../Reduction/Data/AdmissibleData.lean/11-Parameters.logLevelMin_mem_Icc.md#frag-40c816aa) · `src/New/Reduction/Data/AdmissibleData.lean`
+- [`card_stdClasses_le_exp_mul_log`](../../../UpperBound/Size/Estimates.lean/14-card_stdClasses_le_exp_mul_log.md#frag-8b33b50b) · `src/New/UpperBound/Size/Estimates.lean`
+- [`span_isShort_eq_top`](../../../UpperBound/Size/ShortColumns.lean/49-span_isShort_eq_top.md#frag-3db16392) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`exists_unit_mul_relDifferentGen_real`](19-exists_unit_mul_relDifferentGen_real.md#frag-b40c1497)
 <!-- /frag:links -->
 

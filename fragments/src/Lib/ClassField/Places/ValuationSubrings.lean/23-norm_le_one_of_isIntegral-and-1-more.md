@@ -39,15 +39,15 @@ content_hash: d7dc6caac283
 - [`PadicField`](../../../General/Algebra/AdicCompletion.lean/02-ThePrime-and-2-more.md#frag-78f2e812) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`norm_star_piMBar_le_one`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/10-norm_star_piMBar_le_one.md#frag-c18fdd53) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/07-chosenGroupOrder_nsmul_typeProjection_mem_ellIntegralForms.md#frag-ed98481f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`norm_star_piMBar_le_one`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/10-norm_star_piMBar_le_one.md#frag-c18fdd53) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`goodProjTranslate_mem_integralForms`](../../../../New/UpperBound/Size/ArchimedeanSize.lean/18-goodProjTranslate_mem_integralForms.md#frag-f88085c8) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`norm_map_zeta_mul_dualVector`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/27-norm_map_zeta_mul_dualVector.md#frag-8462050e) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`mem_normPairClosure_of_pow_eq`](../../../General/NumberTheory/PadicLimitsValuation.lean/10-mem_normPairClosure_of_pow_eq.md#frag-85ed920b) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
-- [`norm_taylorScale_eq_one_of_not_dvd`](../../../../New/Derivatives/Sharpness/Cases.lean/10-norm_taylorScale_eq_one_of_not_dvd.md#frag-a81b7552) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`norm_pow_sub_conj_partner_le`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`CMLattice.norm_prod_le_one`](../../../CM/ChowlaSelberg.lean/11-CMLattice.norm_prod_le_one.md#frag-d52fff76) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`exists_mul_conj_eq_pow`](../../../CM/FormalGroup/PrimeNotation.lean/24-exists_mul_conj_eq_pow.md#frag-f2cb7da5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`mem_normPairClosure_of_pow_eq`](../../../General/NumberTheory/PadicLimitsValuation.lean/10-mem_normPairClosure_of_pow_eq.md#frag-85ed920b) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
+- [`norm_pow_sub_conj_partner_le`](../../../../New/Derivatives/FormalGroup/ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`norm_taylorScale_eq_one_of_not_dvd`](../../../../New/Derivatives/Sharpness/Cases.lean/10-norm_taylorScale_eq_one_of_not_dvd.md#frag-a81b7552) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`norm_map_zeta_mul_dualVector`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/27-norm_map_zeta_mul_dualVector.md#frag-8462050e) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-a8685b3e"></a>

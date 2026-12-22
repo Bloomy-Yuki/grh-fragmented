@@ -49,7 +49,7 @@ content_hash: f8467c0bbbdf
 ## 1 · `conjForm_mem_forms` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff5d95d0c5e5 noted=ff5d95d0c5e5 -->

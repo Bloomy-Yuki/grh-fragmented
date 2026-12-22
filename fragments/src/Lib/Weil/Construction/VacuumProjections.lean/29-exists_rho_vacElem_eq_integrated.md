@@ -54,7 +54,7 @@ content_hash: 107a94f9f054
 ## 1 · `exists_rho_vacElem_eq_integrated` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4c4b43ddddd8 noted=4c4b43ddddd8 -->

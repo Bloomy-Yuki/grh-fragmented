@@ -45,19 +45,19 @@ content_hash: d41fc0c342fb
 - [`finAdeleMatrix_conjTranspose`](../SiegelLemma.lean/03-finAdeleMatrix_conjTranspose-and-3-more.md#frag-dd4ca03f) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 
 **Used by:**
+- [`framePair_translateByClassReps_mul_classCoord`](17-framePair_translateByClassReps_mul_classCoord.md#frag-fb95c6b2)
 - [`HasIntegralLifts.isIntMatrix_linkForm`](../Cut.lean/18-HasIntegralLifts.isIntMatrix_linkForm.md#frag-1407c4d9) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`gram_classOf`](../LinkLattice.lean/05-gram_classOf.md#frag-21f1e326) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`exists_lifts_linkDiscSq_le`](../LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 - [`sub_one_mulVec_mem_colSpan_isotropicFramePair`](../Gain.lean/23-sub_one_mulVec_mem_colSpan_isotropicFramePair.md#frag-917a5202) · `src/New/Spanning/RemainingTerms/Gain.lean`
 - [`classCoord_orthogonal`](../LinkLattice.lean/04-classCoord_orthogonal.md#frag-9e8012ee) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`framePair_translateByClassReps_mul_classCoord`](17-framePair_translateByClassReps_mul_classCoord.md#frag-fb95c6b2)
+- [`gram_classOf`](../LinkLattice.lean/05-gram_classOf.md#frag-21f1e326) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`exists_lifts_linkDiscSq_le`](../LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
 <!-- /frag:links -->
 
 <a id="frag-d90977c2"></a>
 ## 1 · `classCoord_gram` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2cf154ee9097 noted=2cf154ee9097 -->

@@ -38,12 +38,12 @@ content_hash: 4261ea96f6f6
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`measurePreserving_append_last`](../../../../New/Spanning/Frames/FiberMeasures.lean/05-measurePreserving_append_last.md#frag-4aae4aaf) · `src/New/Spanning/Frames/FiberMeasures.lean`
 - [`Place.plancherel_inequality`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/64-Place.plancherel_inequality.md#frag-60e8dc89) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`skewMeasure_le_of_sub_mem`](24-skewMeasure_le_of_sub_mem.md#frag-6f09e1ca)
-- [`lintegral_weylRatio_mul`](../../../../New/Spanning/Frames/Levels.lean/20-lintegral_weylRatio_mul.md#frag-d51a2549) · `src/New/Spanning/Frames/Levels.lean`
 - [`map_skewMeasure_hermitianMul`](19-map_skewMeasure_hermitianMul.md#frag-f0dc0e77)
+- [`skewMeasure_le_of_sub_mem`](24-skewMeasure_le_of_sub_mem.md#frag-6f09e1ca)
 - [`lintegral_form_eq_lintegral_flatChart`](29-lintegral_form_eq_lintegral_flatChart.md#frag-faae3716)
+- [`measurePreserving_append_last`](../../../../New/Spanning/Frames/FiberMeasures.lean/05-measurePreserving_append_last.md#frag-4aae4aaf) · `src/New/Spanning/Frames/FiberMeasures.lean`
+- [`lintegral_weylRatio_mul`](../../../../New/Spanning/Frames/Levels.lean/20-lintegral_weylRatio_mul.md#frag-d51a2549) · `src/New/Spanning/Frames/Levels.lean`
 <!-- /frag:links -->
 
 <a id="frag-b2208de4"></a>

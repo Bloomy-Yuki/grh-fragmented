@@ -43,21 +43,21 @@ content_hash: e9c9c1071d22
 - [`map_id`, `map_comp`](../../../Cohomology/Etale/Basic.lean/33-map_id-and-2-more.md#frag-d4746a98) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`algCompletion.of`](../../Completion.lean/22-algCompletion.of-and-2-more.md#frag-9085e0ac) · `src/Lib/PadicComparison/Completion.lean`
-- [`crysBaseChange`](../../Crystalline/ComparisonMap.lean/32-crysBaseChange-and-1-more.md#frag-912c6a7c) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`periodAlg`](21-periodAlg-and-1-more.md#frag-92b22a1b)
 - [`moduleCompletionIso`](../../Completion.lean/23-moduleCompletionIso.md#frag-99bab0ec) · `src/Lib/PadicComparison/Completion.lean`
+- [`hasCrysComparison_of_witt`](../../Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`crysBaseChange`](../../Crystalline/ComparisonMap.lean/32-crysBaseChange-and-1-more.md#frag-912c6a7c) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`exists_period_twist`](../../CrystallineFrobenius.lean/09-exists_period_twist.md#frag-a16ac4b2) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`CoeffCompBijective.periodAlg_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bc4bb9a3) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`periodAlg`](21-periodAlg-and-1-more.md#frag-92b22a1b)
 - [`exists_periodAlg_iso_genericAlg`](../../HodgeTate/GenericFibre.lean/24-exists_periodAlg_iso_genericAlg.md#frag-f561851e) · `src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`
+- [`CoeffCompBijective.periodAlg_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/13-CoeffCompBijective.periodAlg_of_almostCoeff.md#frag-bc4bb9a3) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-9d08880e"></a>
 ## 1 · `algCompletion` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3a167575af0 noted=a3a167575af0 -->

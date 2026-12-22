@@ -42,15 +42,15 @@ content_hash: c622233f45d3
 - [`trace_pow_mul_eq_sum`](06-trace_pow_mul_eq_sum.md#frag-206948e1)
 
 **Used by:**
-- [`charpoly_eq_of_trace_pow_eq`](13-charpoly_eq_of_trace_pow_eq-and-1-more.md#frag-0a564e16)
 - [`trace_restrictGenEigenspace_eq_of_ne_zero`](10-trace_restrictGenEigenspace_eq_of_ne_zero.md#frag-17e67d7f)
+- [`charpoly_eq_of_trace_pow_eq`](13-charpoly_eq_of_trace_pow_eq-and-1-more.md#frag-0a564e16)
 <!-- /frag:links -->
 
 <a id="frag-c0106778"></a>
 ## 1 · `trace_restrictGenEigenspace_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f246201bfe24 noted=f246201bfe24 -->

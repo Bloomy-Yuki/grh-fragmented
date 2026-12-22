@@ -47,7 +47,7 @@
 | 35 | [`log_chosenGroupOrder_le`](35-log_chosenGroupOrder_le.md) | lemma | 655–673 | — | — | ⬜ | *not described yet* |
 | 36 | [`instance : D.HasLogUpper (log D.chosenGroupOrder) (32 * D.l…`](36-instance-D.HasLogUpper-log-D.chosenGroupOrder-32-D.l.md) | instance | 676–683 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BlockEmbeddings.lean](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/README.md) · [HeckeData.lean](../../../../Lib/Shimura/HeckeTower/HeckeData.lean/README.md) · [ThetaKernelDefs.lean](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/README.md) · [Sizes.lean](../../../Reduction/Data/Sizes.lean/README.md) · [LabelsAndIndexTypes.lean](../LabelsAndIndexTypes.lean/README.md) · [LiftLawsModuloN.lean](../LiftLawsModuloN.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/README.md) · [`src/Lib/Shimura/HeckeTower/HeckeData.lean`](../../../../Lib/Shimura/HeckeTower/HeckeData.lean/README.md) · [`src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/README.md) · [`src/New/Reduction/Data/Sizes.lean`](../../../Reduction/Data/Sizes.lean/README.md) · [`src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`](../LabelsAndIndexTypes.lean/README.md) · [`src/New/UpperBound/Objects/LiftLawsModuloN.lean`](../LiftLawsModuloN.lean/README.md)
 
-**Used by files:** [Columns.lean](../Columns.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Objects/Columns.lean`](../Columns.lean/README.md)
 <!-- /frag:index -->

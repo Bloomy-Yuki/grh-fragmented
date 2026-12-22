@@ -45,9 +45,9 @@ content_hash: 0dbc14f1d6fc
 - [`augmentationIdeal`](15-augmentationIdeal.md#frag-d3256818)
 
 **Used by:**
-- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-1dc8623e)
-- [`coordRows_tau_sub_mem_tiedRows`](29-coordRows_tau_sub_mem_tiedRows.md#frag-60899dbe)
 - [`mem_tiedRows_of_forall_eq_zero`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-f1886122)
+- [`coordRows_tau_sub_mem_tiedRows`](29-coordRows_tau_sub_mem_tiedRows.md#frag-60899dbe)
+- [`sub_one_smul_normaliserRow_mem_tiedRows`](31-sub_one_smul_normaliserRow_mem_tiedRows.md#frag-1dc8623e)
 - [`smul_mem_tiedRows`](28-smul_mem_tiedRows.md#frag-3c4688b3)
 <!-- /frag:links -->
 

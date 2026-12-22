@@ -47,41 +47,41 @@ content_hash: 6a8f02f5a4a4
 - [`algebraMap_mem_hodgeFil_zero`, `mul_mem_hodgeFil`](../../../../Lib/PadicHodge/TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-42917478) · `src/Lib/PadicHodge/TateSen.lean`
 
 **Used by:**
-- [`Hom.wittMap_mem_withOrders`](26-Hom.wittMap_mem_withOrders.md#frag-07508b20)
-- [`letterProj_mem_stdOrdersPart`](../HodgeExpansion.lean/19-letterProj_mem_stdOrdersPart.md#frag-0eb1b0ac) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`JumpLattice.exists_isMonicOfDegree_aeval_smul_mem`](../LongGap.lean/12-JumpLattice.exists_isMonicOfDegree_aeval_smul_mem.md#frag-118ccd46) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`exists_sum_smul_mem_locKisinPart_sup`](../HodgeExpansion.lean/30-exists_sum_smul_mem_locKisinPart_sup.md#frag-135e7a6d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`withOrders_le_letterPart`, `mem_withOrders_iff`, `valueAt_mem_hodgeFil_of_mem_withOrders`, `withOrders_le_kisinLocAinf`](22-mem_withOrders_iff-and-3-more.md#frag-143d3d02)
-- [`JumpLattice.mem_withOrders_of_expansion_mem`](../LongGap.lean/07-JumpLattice.mem_withOrders_of_expansion_mem.md#frag-1ac875f5) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`JumpLattice.constantsModE`](../LongGap.lean/02-JumpLattice.shiftedStdOrders-and-1-more.md#frag-1b31f388) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`JumpLattice.mem_withOrders_of_add_E_smul_mem`](../LongGap.lean/06-JumpLattice.mem_withOrders_of_add_E_smul_mem.md#frag-1ba26dbe) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`mem_withOrders_stdOrders_iff`](../HodgeExpansion.lean/14-mem_withOrders_stdOrders_iff.md#frag-24e40f58) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`frobEUnit_zpow_smul_mem_withOrders`](29-frobEUnit_zpow_smul_mem_withOrders.md#frag-29de14d2)
 - [`JumpLattice.tau_pow_smul_mem_ainfLattice_of_eq_chi_pow_smul`](../CupProductBound.lean/19-JumpLattice.tau_pow_smul_mem_ainfLattice_of_eq_chi_pow_smul.md#frag-3373ae81) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`smul_sub_mem_withOrders`](34-smul_sub_mem_withOrders.md#frag-4f44d5d4)
-- [`mem_withOrders_of_mem_hodgeFil`](23-mem_withOrders_of_mem_hodgeFil.md#frag-5653fef4)
-- [`phi_pow_smul_mem_withOrders`](../HodgeExpansion.lean/11-phi_pow_smul_mem_withOrders.md#frag-57fcfc86) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`mem_saturateBy_powers_of_mem_withOrders`](../HodgeExpansion.lean/13-mem_saturateBy_powers_of_mem_withOrders.md#frag-5eada9a4) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`stdOrdersPart`](14-stdOrdersPart.md#frag-6e9a6afa)
-- [`coordRetract_mem_withOrders`](../HodgeExpansion.lean/09-coordRetract_mem_withOrders.md#frag-776a19d0) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`JumpLattice.mem_withOrders_shiftedStdOrders_of_le`, `JumpLattice.frobEUnit_zpow_smul_mem_withOrders_shiftedStdOrders`](../LongGap.lean/03-JumpLattice.mem_withOrders_shiftedStdOrders_of_le-and-2-more.md#frag-8cb9956b) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`exists_sub_sum_smul_mem_withOrders_raiseOrder`](../HodgeExpansion.lean/27-exists_sub_sum_smul_mem_withOrders_raiseOrder.md#frag-8cf255ca) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`JumpLattice.kisinModule_eq_span_of_trivial`](../CupProductBound.lean/20-JumpLattice.kisinModule_eq_span_of_trivial.md#frag-90e51c69) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`mem_invariantsMod_withOrders_iff`](57-mem_invariantsMod_withOrders_iff.md#frag-948fa1bd)
-- [`prod_frobEUnit_zpow_smul_mem_kisinLoc_and_withOrders_iff`](../HodgeExpansion.lean/17-prod_frobEUnit_zpow_smul_mem_kisinLoc_and_withOrders_iff.md#frag-98f8022e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`zTauUnit_inv_smul_sub_mem_withOrders`](51-zTauUnit_inv_smul_sub_mem_withOrders.md#frag-b8a07429)
-- [`smul_mem_ainfLattice_of_frobE_smul_mem`](../HodgeExpansion.lean/12-smul_mem_ainfLattice_of_frobE_smul_mem.md#frag-bd11f0ed) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`letterProj_mem_withOrders`](../HodgeExpansion.lean/18-letterProj_mem_withOrders.md#frag-be8b0e15) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`mem_withOrders_improvedOrders`](58-mem_withOrders_improvedOrders.md#frag-c942aa2f)
-- [`prod_frobEUnit_zpow_smul_mem_withOrders_add_iff`](31-prod_frobEUnit_zpow_smul_mem_withOrders_add_iff.md#frag-d18d07cf)
-- [`wittPairing_mem_withOrders`](../HodgeExpansion.lean/24-wittPairing_mem_withOrders.md#frag-d72d1bd4) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`frobEUnit_zpow_smul_mem_withOrders_add`](28-frobEUnit_zpow_smul_mem_withOrders_add.md#frag-d97e606f)
-- [`prod_frobEUnit_zpow_smul_mem_withOrders_stdOrders_add_iff`](../HodgeExpansion.lean/16-prod_frobEUnit_zpow_smul_mem_withOrders_stdOrders_add_iff.md#frag-dc1be0fe) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`valueAt_mem_of_hodgeFil_le`](50-valueAt_mem_of_hodgeFil_le.md#frag-dc305040)
+- [`stdOrdersPart`](14-stdOrdersPart.md#frag-6e9a6afa)
+- [`mem_withOrders_iff`, `withOrders_le_kisinLocAinf`, `withOrders_le_letterPart`, `valueAt_mem_hodgeFil_of_mem_withOrders`](22-mem_withOrders_iff-and-3-more.md#frag-aa604738)
+- [`mem_withOrders_of_mem_hodgeFil`](23-mem_withOrders_of_mem_hodgeFil.md#frag-5653fef4)
 - [`mem_withOrders_of_le`](24-mem_withOrders_of_le.md#frag-e556f23c)
+- [`Hom.wittMap_mem_withOrders`](26-Hom.wittMap_mem_withOrders.md#frag-07508b20)
 - [`mem_withOrders_of_smul`](27-mem_withOrders_of_smul.md#frag-f085f4c7)
-- [`frobEUnit_pow_smul_mem_frobKisinAinf_one`](../HodgeExpansion.lean/20-frobEUnit_pow_smul_mem_frobKisinAinf_one.md#frag-f281541f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`frobEUnit_zpow_smul_mem_withOrders_add`](28-frobEUnit_zpow_smul_mem_withOrders_add.md#frag-d97e606f)
+- [`frobEUnit_zpow_smul_mem_withOrders`](29-frobEUnit_zpow_smul_mem_withOrders.md#frag-29de14d2)
 - [`frobEUnit_zpow_smul_mem_withOrders_add_iff`](30-frobEUnit_zpow_smul_mem_withOrders_add_iff.md#frag-fc193a15)
+- [`prod_frobEUnit_zpow_smul_mem_withOrders_add_iff`](31-prod_frobEUnit_zpow_smul_mem_withOrders_add_iff.md#frag-d18d07cf)
+- [`smul_sub_mem_withOrders`](34-smul_sub_mem_withOrders.md#frag-4f44d5d4)
+- [`valueAt_mem_of_hodgeFil_le`](50-valueAt_mem_of_hodgeFil_le.md#frag-dc305040)
+- [`zTauUnit_inv_smul_sub_mem_withOrders`](51-zTauUnit_inv_smul_sub_mem_withOrders.md#frag-b8a07429)
+- [`mem_invariantsMod_withOrders_iff`](57-mem_invariantsMod_withOrders_iff.md#frag-948fa1bd)
+- [`mem_withOrders_improvedOrders`](58-mem_withOrders_improvedOrders.md#frag-c942aa2f)
+- [`coordRetract_mem_withOrders`](../HodgeExpansion.lean/09-coordRetract_mem_withOrders.md#frag-776a19d0) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`phi_pow_smul_mem_withOrders`](../HodgeExpansion.lean/11-phi_pow_smul_mem_withOrders.md#frag-57fcfc86) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`smul_mem_ainfLattice_of_frobE_smul_mem`](../HodgeExpansion.lean/12-smul_mem_ainfLattice_of_frobE_smul_mem.md#frag-bd11f0ed) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`mem_saturateBy_powers_of_mem_withOrders`](../HodgeExpansion.lean/13-mem_saturateBy_powers_of_mem_withOrders.md#frag-5eada9a4) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`mem_withOrders_stdOrders_iff`](../HodgeExpansion.lean/14-mem_withOrders_stdOrders_iff.md#frag-24e40f58) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`prod_frobEUnit_zpow_smul_mem_withOrders_stdOrders_add_iff`](../HodgeExpansion.lean/16-prod_frobEUnit_zpow_smul_mem_withOrders_stdOrders_add_iff.md#frag-dc1be0fe) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`prod_frobEUnit_zpow_smul_mem_kisinLoc_and_withOrders_iff`](../HodgeExpansion.lean/17-prod_frobEUnit_zpow_smul_mem_kisinLoc_and_withOrders_iff.md#frag-98f8022e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`letterProj_mem_withOrders`](../HodgeExpansion.lean/18-letterProj_mem_withOrders.md#frag-be8b0e15) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`letterProj_mem_stdOrdersPart`](../HodgeExpansion.lean/19-letterProj_mem_stdOrdersPart.md#frag-0eb1b0ac) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`frobEUnit_pow_smul_mem_frobKisinAinf_one`](../HodgeExpansion.lean/20-frobEUnit_pow_smul_mem_frobKisinAinf_one.md#frag-f281541f) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`wittPairing_mem_withOrders`](../HodgeExpansion.lean/24-wittPairing_mem_withOrders.md#frag-d72d1bd4) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`exists_sub_sum_smul_mem_withOrders_raiseOrder`](../HodgeExpansion.lean/27-exists_sub_sum_smul_mem_withOrders_raiseOrder.md#frag-8cf255ca) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`exists_sum_smul_mem_locKisinPart_sup`](../HodgeExpansion.lean/30-exists_sum_smul_mem_locKisinPart_sup.md#frag-135e7a6d) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`JumpLattice.constantsModE`](../LongGap.lean/02-JumpLattice.shiftedStdOrders-and-1-more.md#frag-1b31f388) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`JumpLattice.mem_withOrders_shiftedStdOrders_of_le`, `JumpLattice.frobEUnit_zpow_smul_mem_withOrders_shiftedStdOrders`](../LongGap.lean/03-JumpLattice.mem_withOrders_shiftedStdOrders_of_le-and-2-more.md#frag-8cb9956b) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`JumpLattice.mem_withOrders_of_add_E_smul_mem`](../LongGap.lean/06-JumpLattice.mem_withOrders_of_add_E_smul_mem.md#frag-1ba26dbe) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`JumpLattice.mem_withOrders_of_expansion_mem`](../LongGap.lean/07-JumpLattice.mem_withOrders_of_expansion_mem.md#frag-1ac875f5) · `src/New/Congruences/Lifting/LongGap.lean`
+- [`JumpLattice.exists_isMonicOfDegree_aeval_smul_mem`](../LongGap.lean/12-JumpLattice.exists_isMonicOfDegree_aeval_smul_mem.md#frag-118ccd46) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`JumpLattice.mem_withOrders_raisedOrdersAtZero_of_gap`](../SidePoints.lean/10-JumpLattice.mem_withOrders_raisedOrdersAtZero_of_gap.md#frag-fe3f5544) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
@@ -89,7 +89,7 @@ content_hash: 6a8f02f5a4a4
 ## 1 · `withOrders` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2af5d1a6b0bc noted=2af5d1a6b0bc -->

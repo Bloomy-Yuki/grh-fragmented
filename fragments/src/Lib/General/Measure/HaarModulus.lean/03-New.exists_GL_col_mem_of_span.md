@@ -39,15 +39,15 @@ content_hash: 1cea6cd746ce
 
 **Used by:**
 - [`exists_short_basis`](../../../Adelic/Reduction/FirstMinimumShortBases.lean/40-exists_short_basis.md#frag-7bfdf037) · `src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`
-- [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-e69d6d09) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 - [`IsPotentiallyCrystalline.exists_hodge_basis`](../../../PadicHodge/BlochKato.lean/06-IsPotentiallyCrystalline.exists_hodge_basis.md#frag-f4ed18ce) · `src/Lib/PadicHodge/BlochKato.lean`
+- [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](../../../PadicHodge/Crystalline/HodgeTateJumps.lean/13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-e69d6d09) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
 <!-- /frag:links -->
 
 <a id="frag-e4a411f1"></a>
 ## 1 · `New.exists_GL_col_mem_of_span` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=44dfba030621 noted=44dfba030621 -->

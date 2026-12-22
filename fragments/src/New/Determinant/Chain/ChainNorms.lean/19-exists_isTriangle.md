@@ -62,9 +62,9 @@ content_hash: dae13582834a
 - [`exists_inner_triangleLift_eq`](17-exists_inner_triangleLift_eq.md#frag-bb43cdca)
 
 **Used by:**
-- [`exists_inner_weightedChain_eq`](../NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-701e7be5) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`lowerChainAtLevel_injective`](25-lowerChainAtLevel_injective.md#frag-c56b15d2)
 - [`eq_zero_of_weightedChain_triangleLift_eq_zero`](../../AuxiliaryForms/FirstPath.lean/07-eq_zero_of_weightedChain_triangleLift_eq_zero.md#frag-f901a338) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`lowerChainAtLevel_injective`](25-lowerChainAtLevel_injective.md#frag-c56b15d2)
+- [`exists_inner_weightedChain_eq`](../NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-701e7be5) · `src/New/Determinant/Chain/NormOfChain.lean`
 <!-- /frag:links -->
 
 <a id="frag-33956eca"></a>

@@ -45,7 +45,7 @@
 | 33 | [`exact_mulMu_proj`](33-exact_mulMu_proj.md) | lemma | 490–535 | — | — | ⬜ | *not described yet* |
 | 34 | [`teichmullerLift`](34-teichmullerLift.md) | def | 538–550 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Completion.lean](../../Completion.lean/README.md) · [TestCovers.lean](../../Descent/TestCovers.lean/README.md) · [CrystallineRings.lean](../../../PadicHodge/PeriodRings/CrystallineRings.lean/README.md)
+**Uses files:** [`src/Lib/PadicComparison/Completion.lean`](../../Completion.lean/README.md) · [`src/Lib/PadicComparison/Descent/TestCovers.lean`](../../Descent/TestCovers.lean/README.md) · [`src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/README.md)
 
-**Used by files:** [PeriodCoefficients.lean](../../Primitive/PeriodCoefficients.lean/README.md)
+**Used by files:** [`src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`](../../Primitive/PeriodCoefficients.lean/README.md)
 <!-- /frag:index -->

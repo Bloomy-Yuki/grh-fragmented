@@ -39,8 +39,8 @@ content_hash: 93a4c62743f0
 - [`copySubst`](06-copySubst.md#frag-14afff71)
 
 **Used by:**
-- [`map_copySubst`](09-map_copySubst.md#frag-2c82df98)
 - [`pderiv_copySubst`](08-pderiv_copySubst.md#frag-47592f6d)
+- [`map_copySubst`](09-map_copySubst.md#frag-2c82df98)
 - [`killCompl_copySubst`](10-killCompl_copySubst.md#frag-4cafd79d)
 - [`rescale_copySubst`](11-rescale_copySubst.md#frag-93da7f05)
 <!-- /frag:links -->

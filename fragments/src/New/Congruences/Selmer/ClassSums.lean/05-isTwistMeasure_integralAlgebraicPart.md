@@ -55,7 +55,7 @@ content_hash: 22d78ea15e7f
 ## 1 · `isTwistMeasure_integralAlgebraicPart` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a6db2d21d254 noted=a6db2d21d254 -->

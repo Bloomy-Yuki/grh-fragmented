@@ -49,7 +49,7 @@ content_hash: b106f7e4e81a
 ## 1 · `eq_zero_of_forall_theta_rho_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34fe316772fa noted=34fe316772fa -->

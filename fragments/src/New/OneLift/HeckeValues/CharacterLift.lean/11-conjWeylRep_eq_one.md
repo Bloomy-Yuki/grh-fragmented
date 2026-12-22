@@ -49,7 +49,7 @@ content_hash: 8b62a4269653
 ## 1 · `conjWeylRep_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4044834cc2be noted=4044834cc2be -->

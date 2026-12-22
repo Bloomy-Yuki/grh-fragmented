@@ -44,8 +44,8 @@ content_hash: 6580ad710cab
 - [`dvd_pderiv_couplingSum_sub`](23-dvd_pderiv_couplingSum_sub.md#frag-59826532)
 
 **Used by:**
-- [`exists_eq_single_of_residue_coeff_pderiv_ne_zero`](26-exists_eq_single_of_residue_coeff_pderiv_ne_zero.md#frag-cb704d9c)
 - [`residue_coeff_pderiv_couplingSum`](25-residue_coeff_pderiv_couplingSum.md#frag-d800967c)
+- [`exists_eq_single_of_residue_coeff_pderiv_ne_zero`](26-exists_eq_single_of_residue_coeff_pderiv_ne_zero.md#frag-cb704d9c)
 <!-- /frag:links -->
 
 <a id="frag-c0155c92"></a>

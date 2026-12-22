@@ -49,7 +49,7 @@ content_hash: 2f43d93ee10d
 ## 1 · `dagger_resolutionVectors` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74c342d165cc noted=74c342d165cc -->

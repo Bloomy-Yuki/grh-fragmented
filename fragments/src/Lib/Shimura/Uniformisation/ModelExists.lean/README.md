@@ -22,7 +22,7 @@
 | 10 | [`isPeriodMap_vecMulVec_sub_one_of_sub_smul_eq`](10-isPeriodMap_vecMulVec_sub_one_of_sub_smul_eq.md) | lemma | 370–403 | — | — | ⬜ | *not described yet* |
 | 11 | [`exists_torusModel`](11-exists_torusModel.md) | lemma | 406–484 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Model.lean](../../HeckeTower/Model.lean/README.md) · [TorusModel.lean](../TorusModel.lean/README.md)
+**Uses files:** [`src/Lib/Shimura/HeckeTower/Model.lean`](../../HeckeTower/Model.lean/README.md) · [`src/Lib/Shimura/Uniformisation/TorusModel.lean`](../TorusModel.lean/README.md)
 
-**Used by files:** [BallImmersion.lean](../../IntegralModel/BallImmersion.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/IntegralModel/BallImmersion.lean`](../../IntegralModel/BallImmersion.lean/README.md)
 <!-- /frag:index -->

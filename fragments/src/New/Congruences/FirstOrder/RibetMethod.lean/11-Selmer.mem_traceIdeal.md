@@ -46,7 +46,7 @@ content_hash: 886fdad57ed4
 ## 1 · `Selmer.mem_traceIdeal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f1fb0fe2f790 noted=f1fb0fe2f790 -->

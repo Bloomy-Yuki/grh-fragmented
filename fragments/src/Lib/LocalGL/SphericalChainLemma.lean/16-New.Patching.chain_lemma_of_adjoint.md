@@ -36,6 +36,7 @@ content_hash: b706890892dd
 **Source:** [`src/Lib/LocalGL/SphericalChainLemma.lean` L377–461](../../../../../src/Lib/LocalGL/SphericalChainLemma.lean#L377-L461) · **File overview:** [SphericalChainLemma.lean](README.md)
 
 **Depends on:**
+- [`IsSmoothRep`](../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040) · `src/Lib/GaloisRep/Main/Defs.lean`
 - [`New.Patching.aeval_heckePoly_apply`](13-New.Patching.aeval_heckePoly_apply.md#frag-477e4ede)
 - [`New.Patching.exists_mul_eq_sub_eval_and_apply`](14-New.Patching.exists_mul_eq_sub_eval_and_apply.md#frag-04c9a006)
@@ -82,7 +83,7 @@ lemma New.Patching.chain_lemma_of_adjoint (U U' : End ℂ ρ) (T : ℕ → ρ)
       P = (∏ i ∈ range k, (C d * X - C (q ^ i : ℂ))) * R →
       aeval U' (R.map (starRingEnd ℂ)) (T 0) = 0 := by
 ```
-<sub>`frag:8ec76958` · L377–401 · uses [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040)</sub>
+<sub>`frag:8ec76958` · L377–401 · uses [`IsSmoothRep`](../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`heckePoly`](../../GaloisRep/Main/Defs.lean/02-Weight-and-5-more.md#frag-637e9040)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

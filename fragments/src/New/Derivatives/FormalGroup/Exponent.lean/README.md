@@ -48,7 +48,7 @@
 | 36 | [`CMLattice.exists_exponentSeries_tsum_of_ramified`](36-CMLattice.exists_exponentSeries_tsum_of_ramified.md) | lemma | 711–747 | — | — | ⬜ | *not described yet* |
 | 37 | [`CMLattice.exists_exponent_tsum`](37-CMLattice.exists_exponent_tsum.md) | theorem | 750–807 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SeriesCongruences.lean](../../../../Lib/General/Algebra/SeriesCongruences.lean/README.md) · [FrobeniusCongruence.lean](../FrobeniusCongruence.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/SeriesCongruences.lean`](../../../../Lib/General/Algebra/SeriesCongruences.lean/README.md) · [`src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`](../FrobeniusCongruence.lean/README.md)
 
-**Used by files:** [ThetaProducts.lean](../ThetaProducts.lean/README.md)
+**Used by files:** [`src/New/Derivatives/FormalGroup/ThetaProducts.lean`](../ThetaProducts.lean/README.md)
 <!-- /frag:index -->

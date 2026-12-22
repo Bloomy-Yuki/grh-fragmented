@@ -62,7 +62,7 @@ content_hash: aeb4387a10ee
 ## 1 · `CriticalPair.kernelForm_eq_modKernelStdSpace_of_hasEmptyRow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=025dc14252ed noted=025dc14252ed -->

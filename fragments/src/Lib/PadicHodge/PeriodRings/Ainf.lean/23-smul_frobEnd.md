@@ -40,20 +40,20 @@ content_hash: 8c6e3aa38f42
 - [`FrobGal`](03-FrobGal-and-5-more.md#frag-0bcca950)
 
 **Used by:**
-- [`associated_smul_tau`](63-Ainf.prime_xi-and-1-more.md#frag-06032463)
 - [`exists_tate_twist_unit`](../../Crystalline/Basic.lean/34-exists_tate_twist_unit.md#frag-22ba93d1) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
-- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`exists_tPeriod`](../DeRhamPeriods.lean/07-exists_tPeriod.md#frag-9fb4ef35) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
-- [`radius_lemma`](../../RadiusLemma.lean/20-radius_lemma.md#frag-c8c981a9) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`isUnit_smul_of_dvd_mu`](../CrystallineRings.lean/17-isUnit_smul_of_dvd_mu.md#frag-d4c86d15) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`thetaPhiInv_smul`](../../Kisin/Charts.lean/43-thetaPhiInv_smul.md#frag-db36b746) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`associated_smul_tau`](63-Ainf.prime_xi-and-1-more.md#frag-06032463)
+- [`isUnit_smul_of_dvd_mu`](../CrystallineRings.lean/17-isUnit_smul_of_dvd_mu.md#frag-d4c86d15) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
+- [`exists_tPeriod`](../DeRhamPeriods.lean/07-exists_tPeriod.md#frag-9fb4ef35) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
+- [`tau_mul_z_dvd_smul_sub`](../../RadiusLemma.lean/08-tau_mul_z_dvd_smul_sub.md#frag-46ea0f34) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`radius_lemma`](../../RadiusLemma.lean/20-radius_lemma.md#frag-c8c981a9) · `src/Lib/PadicHodge/RadiusLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-ff34c960"></a>
 ## 1 · `smul_frobEnd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=353761b3b2ce noted=353761b3b2ce -->

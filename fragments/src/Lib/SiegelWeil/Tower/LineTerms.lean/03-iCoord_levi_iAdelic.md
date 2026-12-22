@@ -53,7 +53,7 @@ content_hash: 781be514ab0b
 ## 1 · `iCoord_levi_iAdelic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aaa7302e68bb noted=aaa7302e68bb -->

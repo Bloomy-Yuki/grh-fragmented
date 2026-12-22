@@ -51,7 +51,7 @@ content_hash: e956ae50c022
 ## 1 · `IsNearPair.exponent_unique` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=33b1e7daf7e7 noted=33b1e7daf7e7 -->

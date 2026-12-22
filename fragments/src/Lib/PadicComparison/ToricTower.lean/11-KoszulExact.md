@@ -39,19 +39,19 @@ content_hash: 1b3dc410a799
 - [`Comparison.id`](../../Cohomology/Etale/Basic.lean/04-CoeffAction-and-9-more.md#frag-ea07a652) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`koszulExact_baseChange_of_sub_comp_eq_smul`](../Crystalline/DividedPowerEnvelope.lean/19-koszulExact_baseChange_of_sub_comp_eq_smul.md#frag-112f2688) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`periodicSeq.koszulExact_shift`](20-periodicSeq.koszulExact_shift.md#frag-2a6f89d7)
 - [`koszulExact_lineEnvelope`](../Crystalline/ComparisonMap.lean/20-koszulExact_lineEnvelope.md#frag-6519221e) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`koszulExact_pd_line`](../Crystalline/DividedPowerEnvelope.lean/20-koszulExact_pd_line.md#frag-86d5ee7a) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`koszulExact_of_bijective_sub`](../Crystalline/DividedPowerEnvelope.lean/18-koszulExact_of_bijective_sub.md#frag-9b01870f) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`koszulExact_baseChange_of_sub_comp_eq_smul`](../Crystalline/DividedPowerEnvelope.lean/19-koszulExact_baseChange_of_sub_comp_eq_smul.md#frag-f72d8d99) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`koszulExact_pd_line`](../Crystalline/DividedPowerEnvelope.lean/20-koszulExact_pd_line.md#frag-86d5ee7a) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
 - [`IsLine.of_acyclic`](12-IsLine.of_acyclic.md#frag-cd592827)
+- [`periodicSeq.koszulExact_shift`](20-periodicSeq.koszulExact_shift.md#frag-2a6f89d7)
 <!-- /frag:links -->
 
 <a id="frag-eb2a9e7a"></a>
 ## 1 · `KoszulExact` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f07cb20a274d noted=f07cb20a274d -->

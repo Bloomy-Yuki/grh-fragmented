@@ -43,14 +43,14 @@ content_hash: a8968802bb41
 - [`Lift.AdicBasis`](34-Lift.AdicBasis.md#frag-02bfae41)
 
 **Used by:**
-- [`baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero`](../../../PadicHodge/Limit/CrystallineLimit.lean/17-baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero.md#frag-585f4a0a) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`mem_span_of_forall_mem_span_preimage`](../../../PadicHodge/Limit/CrystallineLimit.lean/16-mem_span_of_forall_mem_span_preimage.md#frag-7b7afa5c) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
+- [`baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero`](../../../PadicHodge/Limit/CrystallineLimit.lean/17-baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero.md#frag-585f4a0a) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`isCrystalline_of_trace_limit`](../../../PadicHodge/Limit/CrystallineLimit.lean/18-isCrystalline_of_trace_limit.md#frag-cc40d147) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`exists_pos_mem_pow_of_norm_trace_le`](../../../PadicHodge/Limit/CrystallineLimit.lean/10-exists_pos_mem_pow_of_norm_trace_le.md#frag-170bcce0) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`exists_pos_mem_pow_of_norm_trace_le`](../../../PadicHodge/Limit/CrystallineLimit.lean/10-exists_pos_mem_pow_of_norm_trace_le.md#frag-170bcce0) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`separated_and_complete_of_free`](../../../PadicHodge/Limit/CrystallineLimit.lean/13-separated_and_complete_of_free.md#frag-f54db3c0) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
-- [`exists_monotone_coord_support`](../../../PadicHodge/Limit/CrystallineLimit.lean/15-exists_monotone_coord_support.md#frag-3ce2bc96) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 - [`eventually_sub_sum_mem`](39-eventually_sub_sum_mem.md#frag-f4418603)
+- [`exists_monotone_coord_support`](../../../PadicHodge/Limit/CrystallineLimit.lean/15-exists_monotone_coord_support.md#frag-3ce2bc96) · `src/Lib/PadicHodge/Limit/CrystallineLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-d38b017a"></a>

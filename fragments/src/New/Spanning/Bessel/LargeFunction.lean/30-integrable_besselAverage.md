@@ -51,8 +51,8 @@ content_hash: cd5c22de0817
 - [`lintegral_unfold_besselGraphMeasure`](04-lintegral_unfold_besselGraphMeasure.md#frag-73dafbba)
 
 **Used by:**
-- [`besselBallVolume_le_of_period`](32-besselBallVolume_le_of_period.md#frag-168f8a40)
 - [`exists_isCutPair_besselAverage`](../CutTailBound.lean/17-exists_isCutPair_besselAverage.md#frag-2296eaa4) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`besselBallVolume_le_of_period`](32-besselBallVolume_le_of_period.md#frag-168f8a40)
 <!-- /frag:links -->
 
 <a id="frag-44bd8187"></a>

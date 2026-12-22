@@ -44,15 +44,15 @@ content_hash: 32e63771562f
 
 **Used by:**
 - [`Hom.wittMap_mem_kisinLoc`](19-Hom.wittMap_mem_kisinLoc.md#frag-2347337f)
-- [`phi_smul_mem_kisinLoc`](39-phi_smul_mem_kisinLoc.md#frag-2e5500ee)
 - [`zTauUnit_inv_smul_sub_mem_kisinLocAinf`](37-zTauUnit_inv_smul_sub_mem_kisinLocAinf.md#frag-bf474911)
+- [`phi_smul_mem_kisinLoc`](39-phi_smul_mem_kisinLoc.md#frag-2e5500ee)
 <!-- /frag:links -->
 
 <a id="frag-2cb59156"></a>
 ## 1 · `kisinLoc_induction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d5e43eb21732 noted=d5e43eb21732 -->

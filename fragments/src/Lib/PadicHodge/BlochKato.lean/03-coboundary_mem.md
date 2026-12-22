@@ -40,16 +40,16 @@ content_hash: 1f8c39591fdd
 - [`tensorAction`](../Crystalline/Basic.lean/04-instance-CoeSort-GroupOverGp-p-Type-and-4-more.md#frag-d801845b) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
+- [`IsPotentiallyCrystalline.holdsCorestrictions`](20-IsPotentiallyCrystalline.holdsCorestrictions.md#frag-e155c430)
 - [`IsPotentiallyCrystalline.exists_coboundary_eq_smul`](31-IsPotentiallyCrystalline.exists_coboundary_eq_smul.md#frag-28aac951)
 - [`IsMainSummandLike.eventually_exists_selmerDatum`](../../../New/Congruences/Selmer/MainSummands.lean/15-IsMainSummandLike.eventually_exists_selmerDatum.md#frag-c81b418e) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`IsPotentiallyCrystalline.holdsCorestrictions`](20-IsPotentiallyCrystalline.holdsCorestrictions.md#frag-e155c430)
 <!-- /frag:links -->
 
 <a id="frag-65554889"></a>
 ## 1 · `coboundary_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f31fa72bf8a noted=0f31fa72bf8a -->

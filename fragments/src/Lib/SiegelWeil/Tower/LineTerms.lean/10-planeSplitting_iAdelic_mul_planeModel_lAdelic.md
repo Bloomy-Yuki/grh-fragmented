@@ -54,7 +54,7 @@ content_hash: 145aafd9b905
 ## 1 · `planeSplitting_iAdelic_mul_planeModel_lAdelic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e3a420ff08e noted=1e3a420ff08e -->

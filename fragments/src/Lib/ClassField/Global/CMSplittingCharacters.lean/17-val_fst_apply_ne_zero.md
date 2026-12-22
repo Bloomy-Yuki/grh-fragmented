@@ -40,16 +40,16 @@ content_hash: 5383e74ab93e
 
 **Used by:**
 - [`exists_quadraticIdeleChar_eq_neg_one`](18-exists_quadraticIdeleChar_eq_neg_one.md#frag-8a9ae701)
-- [`New.nonempty_splittingChar`](29-New.nonempty_splittingChar.md#frag-92d077a7)
-- [`New.prod_div_norm_eq_one_of_mem_idelesUnitOff`](28-New.prod_div_norm_eq_one_of_mem_idelesUnitOff.md#frag-b66fe8ec)
 - [`exists_signs_of_upsilon_eq_one`](21-exists_signs_of_upsilon_eq_one.md#frag-c0d755a2)
+- [`New.prod_div_norm_eq_one_of_mem_idelesUnitOff`](28-New.prod_div_norm_eq_one_of_mem_idelesUnitOff.md#frag-b66fe8ec)
+- [`New.nonempty_splittingChar`](29-New.nonempty_splittingChar.md#frag-92d077a7)
 <!-- /frag:links -->
 
 <a id="frag-f2467be5"></a>
 ## 1 · `val_fst_apply_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f336edb08cb0 noted=f336edb08cb0 -->

@@ -46,7 +46,7 @@ content_hash: 211c18ea2533
 ## 1 · `IsIdempotentKernel.integral_inv_mul_translate` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a344fa1f6ddf noted=a344fa1f6ddf -->

@@ -46,7 +46,7 @@ content_hash: 937c67ae2690
 ## 1 · `asAlgebraHom_eq_sum_support` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5bf92e52bea9 noted=5bf92e52bea9 -->

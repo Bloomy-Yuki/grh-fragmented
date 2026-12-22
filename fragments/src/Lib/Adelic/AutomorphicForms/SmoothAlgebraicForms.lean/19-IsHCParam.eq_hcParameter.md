@@ -41,12 +41,12 @@ content_hash: e6fd3ac2a193
 - [`hcParameter_strictAnti`](12-hcParameter_strictAnti-and-1-more.md#frag-9d910148)
 
 **Used by:**
-- [`exists_lowestKType_eq_ite`](../../../../New/Spanning/Bessel/FillingData.lean/10-exists_lowestKType_eq_ite.md#frag-345dc67e) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`IsHCParam.hcParameter_rev`](../../../GLn/Dual.lean/36-IsHCParam.hcParameter_rev.md#frag-6a64a474) · `src/Lib/GLn/Dual.lean`
-- [`map_jumps_sub_eq_map_targetParameter`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/14-map_jumps_sub_eq_map_targetParameter.md#frag-82df9650) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`IsHCParam.exists_decreasingPosition_eq`](20-IsHCParam.exists_decreasingPosition_eq.md#frag-9be3ca61)
 - [`IsHCParam.hasGap`](22-IsHCParam.hasGap.md#frag-c877aabb)
 - [`IsHCParam.lowestKType_eq`](23-IsHCParam.lowestKType_eq.md#frag-f020f4b3)
+- [`IsHCParam.hcParameter_rev`](../../../GLn/Dual.lean/36-IsHCParam.hcParameter_rev.md#frag-6a64a474) · `src/Lib/GLn/Dual.lean`
+- [`map_jumps_sub_eq_map_targetParameter`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/14-map_jumps_sub_eq_map_targetParameter.md#frag-82df9650) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`exists_lowestKType_eq_ite`](../../../../New/Spanning/Bessel/FillingData.lean/10-exists_lowestKType_eq_ite.md#frag-345dc67e) · `src/New/Spanning/Bessel/FillingData.lean`
 <!-- /frag:links -->
 
 <a id="frag-5a0d2e84"></a>

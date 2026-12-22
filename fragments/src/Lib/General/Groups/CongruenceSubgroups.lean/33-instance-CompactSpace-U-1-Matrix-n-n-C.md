@@ -47,7 +47,7 @@ content_hash: 64355bc9af52
 ## 1 · `instance : CompactSpace (U (1 : Matrix n n ℂ))` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f09b350a2a5d noted=f09b350a2a5d -->

@@ -49,8 +49,8 @@ content_hash: 2841502d976a
 - [`map_locConstClass`](../../Etale/FilteredLimits.lean/07-map_locConstClass.md#frag-19eeb415) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 
 **Used by:**
-- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-260c5eaa)
 - [`New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitting`](12-New.Variety.ResiduePlace.exists_locConstClass_eq_of_isSplitt.md#frag-e1a90565)
+- [`New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn`](13-New.Variety.ResiduePlace.exists_isAcyclicOver_placesFiniteOn.md#frag-260c5eaa)
 <!-- /frag:links -->
 
 <a id="frag-844a4472"></a>

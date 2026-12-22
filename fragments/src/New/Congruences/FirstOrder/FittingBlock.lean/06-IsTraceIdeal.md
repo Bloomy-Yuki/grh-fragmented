@@ -38,19 +38,19 @@ content_hash: d820e297fbb6
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`exists_heckeAlgebra_ribetElement`](../AuxiliaryPrimeTie.lean/15-exists_heckeAlgebra_ribetElement.md#frag-b4a583e3) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`exists_diagOp_mem_ellIntegralForms`](../AuxiliaryPrimeTie.lean/16-exists_diagOp_mem_ellIntegralForms.md#frag-0c99a703) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`tieIdeal_le`](../RibetMatrices.lean/35-tieIdeal_le.md#frag-180b7fea) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-3118872d) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-417810d7) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`exists_heckeAlgebra_ribetElement`](../AuxiliaryPrimeTie.lean/15-exists_heckeAlgebra_ribetElement.md#frag-627f36f9) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`tie_mem_traceLeftIdeal`](../RibetMatrices.lean/34-tie_mem_traceLeftIdeal.md#frag-7d6a267b) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`IsTraceIdeal.of_isLatticeIn`](../TraceRelations.lean/14-IsTraceIdeal.of_isLatticeIn.md#frag-89a9ae40) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`exists_traceIdeal_multiplier_eq_sum_det`](../RibetLemma.lean/09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-993bdbf1) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`exists_mulVec_eq_add_mul_of_mem_tiedRows`](../RibetLemma.lean/04-exists_mulVec_eq_add_mul_of_mem_tiedRows.md#frag-afebcad2) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`smul_one_mem_traceLeftIdeal`](../RibetMatrices.lean/33-smul_one_mem_traceLeftIdeal.md#frag-b2e98672) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
-- [`isTraceIdeal_withConjInv`](../TraceRelations.lean/12-isTraceIdeal_withConjInv.md#frag-c1b980e0) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`exists_isCommonRibetElement_ellVal_le`](../DenominatorBound.lean/16-exists_isCommonRibetElement_ellVal_le.md#frag-d464fe9a) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-3118872d) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`exists_mulVec_eq_add_mul_of_mem_tiedRows`](../RibetLemma.lean/04-exists_mulVec_eq_add_mul_of_mem_tiedRows.md#frag-afebcad2) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_traceIdeal_multiplier_eq_sum_det`](../RibetLemma.lean/09-exists_traceIdeal_multiplier_eq_sum_det.md#frag-993bdbf1) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-5d2610c4) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`smul_one_mem_traceLeftIdeal`](../RibetMatrices.lean/33-smul_one_mem_traceLeftIdeal.md#frag-b2e98672) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`tie_mem_traceLeftIdeal`](../RibetMatrices.lean/34-tie_mem_traceLeftIdeal.md#frag-7d6a267b) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`tieIdeal_le`](../RibetMatrices.lean/35-tieIdeal_le.md#frag-180b7fea) · `src/New/Congruences/FirstOrder/RibetMatrices.lean`
+- [`isTraceIdeal_withConjInv`](../TraceRelations.lean/12-isTraceIdeal_withConjInv.md#frag-c1b980e0) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`IsTraceIdeal.of_isLatticeIn`](../TraceRelations.lean/14-IsTraceIdeal.of_isLatticeIn.md#frag-ba4503a6) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 <!-- /frag:links -->
 
 <a id="frag-cd7d7b34"></a>

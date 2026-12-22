@@ -24,7 +24,7 @@
 | 12 | [`IsMarked.exists_frobeniusCycle`](12-IsMarked.exists_frobeniusCycle.md) | theorem | 311–353 | — | — | ⬜ | *not described yet* |
 | 13 | [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md) | theorem | 356–437 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HeckeEdges.lean](../HeckeEdges.lean/README.md)
+**Uses files:** [`src/New/UpperBound/Divisibility/HeckeEdges.lean`](../HeckeEdges.lean/README.md)
 
-**Used by files:** [LocalDivisibility.lean](../LocalDivisibility.lean/README.md)
+**Used by files:** [`src/New/UpperBound/Divisibility/LocalDivisibility.lean`](../LocalDivisibility.lean/README.md)
 <!-- /frag:index -->

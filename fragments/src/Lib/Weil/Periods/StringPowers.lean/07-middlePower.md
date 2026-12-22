@@ -40,15 +40,15 @@ content_hash: c8cfcfbd3cc2
 
 **Used by:**
 - [`middlePower_eq_single`](08-middlePower_eq_single.md#frag-4b6ed850)
-- [`form_middlePower`](10-form_middlePower.md#frag-5ca5bc5d)
 - [`middlePower_apply_eq_zero`](09-middlePower_apply_eq_zero.md#frag-fc64545b)
+- [`form_middlePower`](10-form_middlePower.md#frag-5ca5bc5d)
 <!-- /frag:links -->
 
 <a id="frag-be2e7c67"></a>
 ## 1 · `middlePower` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cfcd2ca9637c noted=cfcd2ca9637c -->

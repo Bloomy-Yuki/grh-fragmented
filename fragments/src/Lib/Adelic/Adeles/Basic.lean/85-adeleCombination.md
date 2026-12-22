@@ -39,10 +39,10 @@ content_hash: aae03d5cb4b7
 - [`𝔸f`](03-instance-priority-and-9-more.md#frag-920b21c9)
 
 **Used by:**
-- [`isHomeomorph_adeleCombination`](89-isHomeomorph_adeleCombination.md#frag-36a2d91c)
+- [`adeleCombination_repr`, `continuous_adeleCombination`](86-adeleCombination_repr-and-1-more.md#frag-926540ae)
 - [`apply_mem_of_adeleCombination_mul_traceDual_mem_Ô`](87-apply_mem_of_adeleCombination_mul_traceDual_mem_O.md#frag-5774189a)
-- [`continuous_adeleCombination`, `adeleCombination_repr`](86-adeleCombination_repr-and-1-more.md#frag-623aceaa)
 - [`isInducing_adeleCombination`](88-isInducing_adeleCombination.md#frag-a5203e36)
+- [`isHomeomorph_adeleCombination`](89-isHomeomorph_adeleCombination.md#frag-683fc543)
 - [`adeleBasis`](90-adeleBasis.md#frag-eecb3581)
 - [`mem_range_finAdeleIncl_iff`](91-mem_range_finAdeleIncl_iff.md#frag-f0ae6447)
 <!-- /frag:links -->

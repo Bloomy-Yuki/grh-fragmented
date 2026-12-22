@@ -51,7 +51,7 @@ content_hash: ef5d80cf6496
 ## 1 · `HasAbsUpToNormPower.exists_norm_div_eq_mul_prod_quotientRatio` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd96b2d5b373 noted=cd96b2d5b373 -->

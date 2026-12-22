@@ -45,8 +45,8 @@ content_hash: 0e8794bf57b3
 - [`toGalPlus_ofGalPlus`](09-toGalPlus_ofGalPlus-and-3-more.md#frag-34186c83)
 
 **Used by:**
-- [`comp_ofGalPlus_mem_Z1`](33-comp_ofGalPlus_mem_Z1.md#frag-16db78cb)
 - [`continuous_cyclotomicPlus`](15-cyclotomicPlus_apply-and-3-more.md#frag-e747eec7)
+- [`comp_ofGalPlus_mem_Z1`](33-comp_ofGalPlus_mem_Z1.md#frag-16db78cb)
 - [`exists_apply_eq_nsmul_of_mem_evenClasses`](38-exists_apply_eq_nsmul_of_mem_evenClasses.md#frag-e832409b)
 <!-- /frag:links -->
 

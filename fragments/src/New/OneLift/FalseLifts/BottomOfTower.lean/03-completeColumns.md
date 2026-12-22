@@ -39,7 +39,7 @@ content_hash: 51804e50c5e3
 - [`inclMatrix`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`map_completeColumns`, `completeColumns_mul_inclMatrix`, `det_completeColumns`, `completeColumns_apply_of_notMem`](04-completeColumns_mul_inclMatrix-and-4-more.md#frag-440428c2)
+- [`completeColumns_mul_inclMatrix`, `det_completeColumns`, `completeColumns_apply_of_notMem`, `map_completeColumns`](04-completeColumns_mul_inclMatrix-and-4-more.md#frag-637ecabd)
 - [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-d48a33dc)
 <!-- /frag:links -->
 
@@ -47,7 +47,7 @@ content_hash: 51804e50c5e3
 ## 1 · `completeColumns` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7b781f0286b4 noted=7b781f0286b4 -->

@@ -42,7 +42,7 @@
 | 30 | [`abs_defect_sub_copyWeight_le`](30-abs_defect_sub_copyWeight_le.md) | lemma | 772–837 | — | — | ⬜ | *not described yet* |
 | 31 | [`degree_le_of_coeff_substitutionOperator`](31-degree_le_of_coeff_substitutionOperator.md) | lemma | 840–879 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RootLemma.lean](../RootLemma.lean/README.md)
+**Uses files:** [`src/New/UpperBound/ElementaryDivisors/RootLemma.lean`](../RootLemma.lean/README.md)
 
-**Used by files:** [AveragingMap.lean](../AveragingMap.lean/README.md)
+**Used by files:** [`src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`](../AveragingMap.lean/README.md)
 <!-- /frag:index -->

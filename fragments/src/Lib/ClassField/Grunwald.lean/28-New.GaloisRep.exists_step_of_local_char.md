@@ -57,7 +57,7 @@ content_hash: cb9981c4ea61
 ## 1 · `New.GaloisRep.exists_step_of_local_char` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e4fdcd12c2fe noted=e4fdcd12c2fe -->

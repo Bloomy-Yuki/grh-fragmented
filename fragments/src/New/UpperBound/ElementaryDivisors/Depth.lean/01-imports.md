@@ -37,15 +37,14 @@ content_hash: b3b54aa4dc9a
 
 **Depends on:**
 - [`FrobeniusCycle`](../TwistingData.lean/04-FrobeniusCycle.md#frag-8206d67e) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/General/Algebra/MultivariatePolynomials.lean`](../../../../Lib/General/Algebra/MultivariatePolynomials.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-d1f37a7b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=992576b9ef9f noted=992576b9ef9f -->
@@ -57,10 +56,7 @@ import New.UpperBound.ElementaryDivisors.TwistingData
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-b8e5db8f"></a>

@@ -44,11 +44,11 @@ content_hash: 07b2d6208d91
 - [`scalarCoeff`](09-toSqZero-and-4-more.md#frag-79401dfe)
 
 **Used by:**
-- [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](../../../Cohomology/WoodsHole.lean/04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2e40cb1c) · `src/Lib/Cohomology/WoodsHole.lean`
-- [`PairH.map`](17-PairH.map.md#frag-4f4f19f5)
-- [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d)
-- [`restrictToPairs`](18-restrictToPairs.md#frag-951ec312)
+- [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](../../../Cohomology/WoodsHole.lean/04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2f930d76) · `src/Lib/Cohomology/WoodsHole.lean`
 - [`New.Variety.ellAdicCohom.woods_hole`](../../../Cohomology/WoodsHole.lean/05-New.Variety.ellAdicCohom.woods_hole.md#frag-9c0cde14) · `src/Lib/Cohomology/WoodsHole.lean`
+- [`hodgeTateMap`](16-hodgeTateMap.md#frag-6a86489d)
+- [`PairH.map`](17-PairH.map.md#frag-4f4f19f5)
+- [`restrictToPairs`](18-restrictToPairs.md#frag-951ec312)
 - [`New.Variety.exists_hasHodgeTateWeight`](../PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-efac18c5) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: 07b2d6208d91
 ## 1 · `PairH` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b2bd92a2c42 noted=2b2bd92a2c42 -->

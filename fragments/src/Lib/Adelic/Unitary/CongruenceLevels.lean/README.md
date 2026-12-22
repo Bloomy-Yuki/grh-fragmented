@@ -54,7 +54,7 @@
 | 42 | [`map_liftResidue_mem_levelSpace`](42-map_liftResidue_mem_levelSpace.md) | lemma | 587–608 | — | — | ⬜ | *not described yet* |
 | 43 | [`levelRep`](43-levelRep.md) | def | 611–634 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ComponentsAndBlockSums.lean](../ComponentsAndBlockSums.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`](../ComponentsAndBlockSums.lean/README.md)
 
-**Used by files:** [LocalFactors.lean](../../Adeles/LocalFactors.lean/README.md) · [HeckeGL.lean](../../../Weil/Unramified/HeckeGL.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Adeles/LocalFactors.lean`](../../Adeles/LocalFactors.lean/README.md) · [`src/Lib/Weil/Unramified/HeckeGL.lean`](../../../Weil/Unramified/HeckeGL.lean/README.md)
 <!-- /frag:index -->

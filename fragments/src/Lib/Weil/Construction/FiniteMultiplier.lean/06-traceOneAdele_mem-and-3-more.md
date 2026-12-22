@@ -48,25 +48,25 @@ content_hash: 7b6b276f17ac
 - [`WeilData`](../WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 
 **Used by:**
-- [`Exchange.isOrthoIntegral_hyperbolicSpace_x_inv`](../../MixedModel/IsotropicSplitting.lean/07-Exchange.isOrthoIntegral_hyperbolicSpace_x_inv.md#frag-03441c91) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`selfDualAddChar_traceOne_dot_congr`](../FiniteCocycle.lean/04-selfDualAddChar_traceOne_dot_congr.md#frag-44f71a72) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`exists_add_star_eq`](../../../SiegelWeil/NeighbourLattices.lean/22-exists_add_star_eq.md#frag-45978c5a) · `src/Lib/SiegelWeil/NeighbourLattices.lean`
+- [`New.norm_sub_one_le_of_normDensity_eq`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/20-New.norm_sub_one_le_of_normDensity_eq.md#frag-d0c80e8a) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`selfDualAddChar_traceOne_dot_congr`](../FiniteCocycle.lean/04-selfDualAddChar_traceOne_dot_congr.md#frag-44f71a72) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`finVac_add`](18-finVac_add.md#frag-5debbf4c)
+- [`semichar_finiteImage_add`](../ThetaDictionary.lean/20-semichar_finiteImage_add.md#frag-8f367ce4) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
 - [`finHeisenbergOp_add`](../VacuumProjections.lean/19-finHeisenbergOp_add.md#frag-7f816c70) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`Exchange.isOrthoIntegral_hyperbolicSpace_x`](../../MixedModel/IsotropicSplitting.lean/06-Exchange.isOrthoIntegral_hyperbolicSpace_x.md#frag-859f6660) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`semichar_finiteImage_add`](../ThetaDictionary.lean/20-semichar_finiteImage_add.md#frag-8f367ce4) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`Exchange.isOrthoIntegral_hyperbolicSpace_x_inv`](../../MixedModel/IsotropicSplitting.lean/07-Exchange.isOrthoIntegral_hyperbolicSpace_x_inv.md#frag-03441c91) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 - [`schrodingerAct_boxIndicator`](../../MixedModel/SchwartzBruhat.lean/22-schrodingerAct_boxIndicator.md#frag-c71f975a) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
-- [`New.norm_sub_one_le_of_normDensity_eq`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/20-New.norm_sub_one_le_of_normDensity_eq.md#frag-d0c80e8a) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`code`](07-selfDualAddChar_eq_one_of_mem-and-1-more.md#frag-4257707d)
+- [commands](07-selfDualAddChar_eq_one_of_mem-and-1-more.md#frag-4257707d)
 - [`semichar_smul_schrodingerAct`](../../MixedModel/SchwartzBruhat.lean/21-semichar_smul_schrodingerAct.md#frag-c03068f8) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
-- [`schrodingerAct_star_idem_smul`](../../MixedModel/SchwartzBruhat.lean/24-schrodingerAct_star_idem_smul.md#frag-4eaae9b0) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`isVacuum_finVac`](22-isVacuum_finVac.md#frag-8009b44b)
 - [`ratPhase_eq`](../ThetaDictionary.lean/15-ratPhase_eq-and-3-more.md#frag-dba32969) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`schrodingerAct_star_idem_smul`](../../MixedModel/SchwartzBruhat.lean/24-schrodingerAct_star_idem_smul.md#frag-4eaae9b0) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`New.Space.map_selfDualAddChar_of_isJetConjugate`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/03-New.Space.map_selfDualAddChar_of_isJetConjugate.md#frag-fe37433f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`schrodingerAct_schrodingerAct`](../../MixedModel/SchwartzBruhat.lean/20-schrodingerAct_schrodingerAct.md#frag-088505a4) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
-- [`flipCoords`](../../DualPair/Flip.lean/03-flipCoords.md#frag-1f5c93d0) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`semichar_eq_ψf`](09-semichar_eq_-f.md#frag-45d80bbc)
 - [`semichar_add`](17-semichar_add.md#frag-bcd6d825)
+- [`flipCoords`](../../DualPair/Flip.lean/03-flipCoords.md#frag-1f5c93d0) · `src/Lib/Weil/DualPair/Flip.lean`
+- [`schrodingerAct_schrodingerAct`](../../MixedModel/SchwartzBruhat.lean/20-schrodingerAct_schrodingerAct.md#frag-088505a4) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 <!-- /frag:links -->
 
 <a id="frag-a48525c3"></a>

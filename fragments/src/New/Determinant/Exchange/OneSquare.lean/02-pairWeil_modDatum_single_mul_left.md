@@ -56,7 +56,7 @@ content_hash: f3e703b7a644
 ## 1 · `pairWeil_modDatum_single_mul_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=154fc9dcc974 noted=154fc9dcc974 -->

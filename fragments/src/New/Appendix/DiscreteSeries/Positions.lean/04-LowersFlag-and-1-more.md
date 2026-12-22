@@ -39,28 +39,28 @@ content_hash: 9e2b5eb58c84
 - [`initCols`](02-formAdjoint-and-1-more.md#frag-534f234a)
 
 **Used by:**
-- [`lowersFlag_positionSum`](../PositionGroup.lean/05-lowersFlag_positionSum-and-2-more.md#frag-0c595747) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`IsStationary.phase_eq`](19-IsStationary.phase_eq.md#frag-0c7e1222)
-- [`lowersFlag_conj_inl_sub_one`](../PositionGroup.lean/23-lowersFlag_conj_inl_sub_one.md#frag-16de41d0) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`positionGroup`](../PositionGroup.lean/04-positionGroup-and-1-more.md#frag-1a7d3486) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](../PositionGroup.lean/29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md#frag-402e2b59) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`LowersFlag.mul`](15-LowersFlag.mul.md#frag-5b9453cc)
-- [`IsStationary.isLaplaceDatum`](../PositionGroup.lean/16-IsStationary.isLaplaceDatum.md#frag-654129fd) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`exists_inducedHom_eq`](../PositionGroup.lean/15-exists_inducedHom_eq.md#frag-818fc2b8) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`lowersFlag_unique`](14-lowersFlag_unique.md#frag-82a9e042)
 - [`LowersFlag.inv`](../PositionGroup.lean/03-LowersFlag.inv.md#frag-985733bd) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`positionGroup`](../PositionGroup.lean/04-positionGroup-and-1-more.md#frag-1a7d3486) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`lowersFlag_positionSum`](../PositionGroup.lean/05-lowersFlag_positionSum-and-2-more.md#frag-0c595747) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`exists_inducedHom_eq`](../PositionGroup.lean/15-exists_inducedHom_eq.md#frag-818fc2b8) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`IsStationary.isLaplaceDatum`](../PositionGroup.lean/16-IsStationary.isLaplaceDatum.md#frag-654129fd) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`IsStationary.period_lower_bound_of_surjective`](../PositionGroup.lean/18-IsStationary.period_lower_bound_of_surjective.md#frag-e4253116) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`lowersFlag_conj_inl_sub_one`](../PositionGroup.lean/23-lowersFlag_conj_inl_sub_one.md#frag-16de41d0) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](../PositionGroup.lean/29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md#frag-402e2b59) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`lowersFlag_unique`](14-lowersFlag_unique.md#frag-82a9e042)
+- [`LowersFlag.mul`](15-LowersFlag.mul.md#frag-5b9453cc)
 - [`IsPosition.trace_eq`](18-IsPosition.trace_eq.md#frag-b394a30d)
+- [`IsStationary.phase_eq`](19-IsStationary.phase_eq.md#frag-0c7e1222)
 - [`IsStationary.trace_eq_and_phase_eq`](20-IsStationary.trace_eq_and_phase_eq.md#frag-ca06d5bb)
 - [`lowersFlag_besselPairHom`](../../../Spanning/Bessel/LargeFunction.lean/13-lowersFlag_besselPairHom.md#frag-e28fcdc2) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`IsStationary.period_lower_bound_of_surjective`](../PositionGroup.lean/18-IsStationary.period_lower_bound_of_surjective.md#frag-e4253116) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`inducesOn`](../PositionGroup.lean/08-inducesOn.md#frag-b53850ea) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`formAdjoint_conj_mul`](../PositionGroup.lean/09-formAdjoint_conj_mul.md#frag-fc567b0f) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`inducedHom_eq`](../PositionGroup.lean/13-inducedHom_eq.md#frag-c7a83ddd) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
+- [`inducesOn_conj_inl_sub_one`](../PositionGroup.lean/24-inducesOn_conj_inl_sub_one.md#frag-e8ef7a4b) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`IsPosition.exists_conj_inl_eq`](../PositionGroup.lean/25-IsPosition.exists_conj_inl_eq.md#frag-1b5a5bef) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`trace_mul_eq_of_mul_initCols_eq_zero`](12-trace_mul_eq_of_mul_initCols_eq_zero.md#frag-27cfc2e3)
 - [`trace_mul_eq_trace_add_sum_of_inducesOn`](13-trace_mul_eq_trace_add_sum_of_inducesOn.md#frag-6d299eda)
-- [`inducesOn`](../PositionGroup.lean/08-inducesOn.md#frag-b53850ea) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`inducedHom_eq`](../PositionGroup.lean/13-inducedHom_eq.md#frag-c7a83ddd) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
-- [`inducesOn_conj_inl_sub_one`](../PositionGroup.lean/24-inducesOn_conj_inl_sub_one.md#frag-e8ef7a4b) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 - [`inducesOn_besselPairHom`](../../../Spanning/Bessel/LargeFunction.lean/14-inducesOn_besselPairHom.md#frag-f696b89b) · `src/New/Spanning/Bessel/LargeFunction.lean`
-- [`formAdjoint_conj_mul`](../PositionGroup.lean/09-formAdjoint_conj_mul.md#frag-fc567b0f) · `src/New/Appendix/DiscreteSeries/PositionGroup.lean`
 <!-- /frag:links -->
 
 <a id="frag-8ecf344a"></a>

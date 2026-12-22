@@ -57,8 +57,8 @@ content_hash: fd935fb78180
 - [`projOn_vacElem`](../../Construction/VacuumProjections.lean/26-projOn_vacElem-and-2-more.md#frag-a602871a) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
-- [`pointTransposedLift_eq_sum`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/18-pointTransposedLift_eq_sum.md#frag-c9bd6b17) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 - [`modKernel_factor`](24-modKernel_factor.md#frag-d093b3c1)
+- [`pointTransposedLift_eq_sum`](../../../../New/Determinant/AuxiliaryForms/GridFirstColumns.lean/18-pointTransposedLift_eq_sum.md#frag-c9bd6b17) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-0e90ff92"></a>

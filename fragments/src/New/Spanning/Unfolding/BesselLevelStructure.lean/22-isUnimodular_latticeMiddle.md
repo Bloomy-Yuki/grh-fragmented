@@ -44,32 +44,32 @@ content_hash: 1967eee4a129
 - [`isUnimodular_latticeMiddleGram`](19-isUnimodular_latticeMiddleGram.md#frag-625c5eca)
 
 **Used by:**
+- [`isMulLeftInvariant_haar_inv`](../../MainTerm/FillingLevel.lean/19-isMulLeftInvariant_haar_inv.md#frag-e4a1f71e) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`isIntegralOff_of_mem_termsOver`](../../MainTerm/GlobalToLocal.lean/09-isIntegralOff_of_mem_termsOver.md#frag-87da0b24) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`isIntegralOff_weylElem_mul`](../../MainTerm/GlobalToLocal.lean/10-isIntegralOff_weylElem_mul.md#frag-43432c03) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`isIntegral_conjTranspose_mul`](../../RemainingTerms/ColumnLattice.lean/09-isIntegral_conjTranspose_mul.md#frag-d9556f61) · `src/New/Spanning/RemainingTerms/ColumnLattice.lean`
 - [`HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal`](../../RemainingTerms/Cut.lean/06-HasIntegralLifts.le_genIndex_det_zRowBlockDiagonal.md#frag-0c310f64) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`HasIntegralLifts.isIntMatrix_linkForm`](../../RemainingTerms/Cut.lean/18-HasIntegralLifts.isIntMatrix_linkForm.md#frag-1407c4d9) · `src/New/Spanning/RemainingTerms/Cut.lean`
-- [`gram_classOf`](../../RemainingTerms/LinkLattice.lean/05-gram_classOf.md#frag-21f1e326) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`instance [StarRing F] : IsHermitianUnit (S.latticeMiddle F)`](23-instance-StarRing-F-IsHermitianUnit-S.latticeMiddle-F.md#frag-23ab12d4)
-- [`isIntegralOff_weylElem_mul`](../../MainTerm/GlobalToLocal.lean/10-isIntegralOff_weylElem_mul.md#frag-43432c03) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../../RemainingTerms/LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`isIntegral_frameProducts`](../Terms.lean/37-isIntegral_frameProducts.md#frag-4ac60188) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`isIntMatrix_conjTranspose_mul_of_classCoordX₀`](../../RemainingTerms/Data.lean/06-isIntMatrix_conjTranspose_mul_of_classCoordX0.md#frag-5f22be7e) · `src/New/Spanning/RemainingTerms/Data.lean`
-- [`isIntMatrix_ideleM_inv_smul_eichler`](../ReducedPoints.lean/04-isIntMatrix_ideleM_inv_smul_eichler.md#frag-7b8d6270) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`isIntegralOff_of_mem_termsOver`](../../MainTerm/GlobalToLocal.lean/09-isIntegralOff_of_mem_termsOver.md#frag-87da0b24) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`exists_lifts_linkDiscSq_le`](../../RemainingTerms/LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
-- [`exists_mem_classUnipotent_eq_one_add_smul`](../ReducedPoints.lean/05-exists_mem_classUnipotent_eq_one_add_smul.md#frag-92f3a725) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`isotropicRowsIndex_mul_dvd_submoduleIndex`](../../RemainingTerms/OrthogonalLifts.lean/19-isotropicRowsIndex_mul_dvd_submoduleIndex.md#frag-99afde7a) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
-- [`mem_latticeStabilizer_iff_isIntMatrix_sub_one`](../Climbing.lean/26-mem_latticeStabilizer_iff_isIntMatrix_sub_one.md#frag-9b23b374) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`isIntMatrix_lastFramePair_mul`](../../RemainingTerms/LinkVectors.lean/08-isIntMatrix_lastFramePair_mul.md#frag-9d771ea1) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
-- [`exists_eichler_classUnipotent`](../ReducedPoints.lean/06-exists_eichler_classUnipotent.md#frag-a8d16093) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`isIntegral_conjTranspose_mul`](../../RemainingTerms/ColumnLattice.lean/09-isIntegral_conjTranspose_mul.md#frag-d9556f61) · `src/New/Spanning/RemainingTerms/ColumnLattice.lean`
 - [`col_eq_zero_of_norm_lt_one`](../../RemainingTerms/FrameCount.lean/03-col_eq_zero_of_norm_lt_one.md#frag-dbf5f8d8) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
-- [`isMulLeftInvariant_haar_inv`](../../MainTerm/FillingLevel.lean/19-isMulLeftInvariant_haar_inv.md#frag-e4a1f71e) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`gram_classOf`](../../RemainingTerms/LinkLattice.lean/05-gram_classOf.md#frag-21f1e326) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](../../RemainingTerms/LinkLattice.lean/10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`exists_lifts_linkDiscSq_le`](../../RemainingTerms/LinkLattice.lean/11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4) · `src/New/Spanning/RemainingTerms/LinkLattice.lean`
+- [`isIntMatrix_lastFramePair_mul`](../../RemainingTerms/LinkVectors.lean/08-isIntMatrix_lastFramePair_mul.md#frag-9d771ea1) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`isotropicRowsIndex_mul_dvd_submoduleIndex`](../../RemainingTerms/OrthogonalLifts.lean/19-isotropicRowsIndex_mul_dvd_submoduleIndex.md#frag-99afde7a) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
+- [`instance [StarRing F] : IsHermitianUnit (S.latticeMiddle F)`](23-instance-StarRing-F-IsHermitianUnit-S.latticeMiddle-F.md#frag-23ab12d4)
+- [`mem_latticeStabilizer_iff_isIntMatrix_sub_one`](../Climbing.lean/26-mem_latticeStabilizer_iff_isIntMatrix_sub_one.md#frag-9b23b374) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`isIntMatrix_ideleM_inv_smul_eichler`](../ReducedPoints.lean/04-isIntMatrix_ideleM_inv_smul_eichler.md#frag-7b8d6270) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`exists_mem_classUnipotent_eq_one_add_smul`](../ReducedPoints.lean/05-exists_mem_classUnipotent_eq_one_add_smul.md#frag-92f3a725) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`exists_eichler_classUnipotent`](../ReducedPoints.lean/06-exists_eichler_classUnipotent.md#frag-a8d16093) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
+- [`isIntegral_frameProducts`](../Terms.lean/37-isIntegral_frameProducts.md#frag-4ac60188) · `src/New/Spanning/Unfolding/Terms.lean`
 <!-- /frag:links -->
 
 <a id="frag-7bec2837"></a>
 ## 1 · `isUnimodular_latticeMiddle` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=331d54191351 noted=331d54191351 -->

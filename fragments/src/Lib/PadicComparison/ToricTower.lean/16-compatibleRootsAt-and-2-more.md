@@ -51,23 +51,23 @@ content_hash: 9a48eb0b4ec9
 - [`OFlat`](../../PadicHodge/PeriodRings/Ainf.lean/03-FrobGal-and-5-more.md#frag-ad08605d) · `src/Lib/PadicHodge/PeriodRings/Ainf.lean`
 
 **Used by:**
-- [`PadicTest.isLine_compatibleRoots`](31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c)
-- [`compatibleRootsAreLines_padicTest`](../Crystalline/ComparisonMap.lean/24-compatibleRootsAreLines_padicTest.md#frag-0f4b2b77) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`compatibleRootsAreLines_crysTest`](../Crystalline/ComparisonMap.lean/21-compatibleRootsAreLines_crysTest.md#frag-7a83fcef) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`lineEnvelope.point`](../Crystalline/ComparisonMap.lean/18-lineEnvelope.point.md#frag-7f146d80) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`compatibleRootsAreLines_crysTest`](../Crystalline/ComparisonMap.lean/21-compatibleRootsAreLines_crysTest.md#frag-7a83fcef) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`compatibleRootsAreLines_padicTest`](../Crystalline/ComparisonMap.lean/24-compatibleRootsAreLines_padicTest.md#frag-0f4b2b77) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`PadicTest.isLine_compatibleRoots`](31-PadicTest.isLine_compatibleRoots.md#frag-b0b81430)
 - [`Comparison.IsBijective.isBijectiveOn_of_compatibleRoots`](../Crystalline/ComparisonMap.lean/23-Comparison.IsBijective.isBijectiveOn_of_compatibleRoots.md#frag-4d89c331) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`PadicTest.exists_rootSystem_periodicSeq`](30-PadicTest.exists_rootSystem_periodicSeq.md#frag-10f7caa5)
+- [`periodicSeq.shift`](17-periodicSeq.shift.md#frag-767d0f69)
+- [`periodicSeq.mem_of_periodic`](19-periodicSeq.mem_of_periodic.md#frag-5b736be8)
 - [`periodicSeq.koszulExact_shift`](20-periodicSeq.koszulExact_shift.md#frag-2a6f89d7)
 - [`periodicSeq.exists_eq_eval`](21-periodicSeq.exists_eq_eval.md#frag-4ef60144)
-- [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-4f74f7d5)
-- [`periodicSeq.existsUnique_hom`](22-periodicSeq.existsUnique_hom.md#frag-54fb7f60)
-- [`periodicSeq.mem_of_periodic`](19-periodicSeq.mem_of_periodic.md#frag-5b736be8)
-- [`periodicSeq.shift`](17-periodicSeq.shift.md#frag-767d0f69)
+- [`periodicSeq.existsUnique_hom`](22-periodicSeq.existsUnique_hom.md#frag-b3660120)
+- [`periodicSeq.perfectRing`](23-periodicSeq.perfectRing.md#frag-d87bcb47)
 - [`PadicTest.baseOfHom`](25-PadicTest.baseOfHom.md#frag-8ac6436f)
+- [`PadicTest.tiltMap_baseOfHom_apply`](26-PadicTest.tiltMap_baseOfHom_apply.md#frag-ef71b607)
 - [`PadicTest.baseOfHom_eq_of_forall_algebraMap`](27-PadicTest.baseOfHom_eq_of_forall_algebraMap.md#frag-a812cacf)
 - [`PadicTest.untilt_map_eq_mul_of_forall`](28-PadicTest.untilt_map_eq_mul_of_forall.md#frag-b09e2568)
-- [`periodicSeq.perfectRing`](23-periodicSeq.perfectRing.md#frag-d87bcb47)
-- [`PadicTest.tiltMap_baseOfHom_apply`](26-PadicTest.tiltMap_baseOfHom_apply.md#frag-ef71b607)
+- [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-f03d8a78)
+- [`PadicTest.exists_rootSystem_periodicSeq`](30-PadicTest.exists_rootSystem_periodicSeq.md#frag-6fb130d5)
 <!-- /frag:links -->
 
 <a id="frag-7ae0e6f7"></a>

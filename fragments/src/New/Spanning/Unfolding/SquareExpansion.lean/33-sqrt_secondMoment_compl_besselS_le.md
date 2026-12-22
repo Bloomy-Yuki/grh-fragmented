@@ -56,8 +56,8 @@ content_hash: 29b4be5806a1
 - [`sqrt_add_le_sqrt_add_sqrt`](05-sqrt_add_le_sqrt_add_sqrt.md#frag-844b2638)
 
 **Used by:**
-- [`secondMoment_fixer_isOpenElement_le`](../MomentBounds.lean/11-secondMoment_fixer_isOpenElement_le.md#frag-041e8624) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`secondMoment_fixer_univ_le`](../MomentBounds.lean/10-secondMoment_fixer_univ_le.md#frag-b90eae66) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`secondMoment_fixer_isOpenElement_le`](../MomentBounds.lean/11-secondMoment_fixer_isOpenElement_le.md#frag-041e8624) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`secondMoment_compl_besselS_le`](37-secondMoment_compl_besselS_le.md#frag-fb3cc66f)
 <!-- /frag:links -->
 

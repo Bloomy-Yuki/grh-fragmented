@@ -46,7 +46,7 @@ content_hash: 1dce49227965
 ## 1 · `frontPermutation` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=26eec8b29c1f noted=26eec8b29c1f -->

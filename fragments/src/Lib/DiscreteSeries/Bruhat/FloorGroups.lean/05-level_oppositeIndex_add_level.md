@@ -49,7 +49,7 @@ content_hash: 5dd4834eece5
 ## 1 · `level_oppositeIndex_add_level` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0fb39bcf8ee5 noted=0fb39bcf8ee5 -->

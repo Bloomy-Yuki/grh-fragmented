@@ -43,12 +43,12 @@ content_hash: 9b87b896790c
 - [`mk`](../../ArtinSchreierSequence.lean/08-instance-DistribMulAction-FrobGroup-DiagTensor-and-4-more.md#frag-3546321d) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
 
 **Used by:**
-- [`smul_comb_eq_latticeVec`](11-smul_comb_eq_latticeVec.md#frag-8e9ac8bc)
 - [`ainfLattice_eq_range_latticeVec`](06-ainfLattice_eq_range_latticeVec.md#frag-b90fd7e0)
-- [`tau_pow_smul_sum_eq_latticeVec`](12-tau_pow_smul_sum_eq_latticeVec.md#frag-c4f825cf)
 - [`Frame`](08-Frame.md#frag-c5f5b98d)
-- [`frobE_pow_smul_apply_comb`](15-frobE_pow_smul_apply_comb.md#frag-d927bdd5)
 - [`nonempty_frame`](09-nonempty_frame.md#frag-eff733ea)
+- [`smul_comb_eq_latticeVec`](11-smul_comb_eq_latticeVec.md#frag-8e9ac8bc)
+- [`tau_pow_smul_sum_eq_latticeVec`](12-tau_pow_smul_sum_eq_latticeVec.md#frag-c4f825cf)
+- [`frobE_pow_smul_apply_comb`](15-frobE_pow_smul_apply_comb.md#frag-d927bdd5)
 <!-- /frag:links -->
 
 <a id="frag-181cc95a"></a>

@@ -45,8 +45,8 @@ content_hash: 63ab7c9b55c3
 - [`baseChange_eq_periodTensorMap`](../Basic.lean/27-baseChange_eq_periodTensorMap-and-1-more.md#frag-3df65cec) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`IsEigenQuotient.isKilledBy`](../../../Shimura/Eigenspace.lean/05-IsEigenQuotient.isKilledBy.md#frag-38a08194) · `src/Lib/Shimura/Eigenspace.lean`
 - [`IsKilledBy.of_jointly_injective`](21-IsKilledBy.of_jointly_injective.md#frag-c61724c4)
+- [`IsEigenQuotient.isKilledBy`](../../../Shimura/Eigenspace.lean/05-IsEigenQuotient.isKilledBy.md#frag-38a08194) · `src/Lib/Shimura/Eigenspace.lean`
 - [`aeval_linearFrob_extensionLattice_eq_zero`](../../../../New/Congruences/Lifting/TameCharts.lean/06-aeval_linearFrob_extensionLattice_eq_zero.md#frag-d21a4bf5) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 

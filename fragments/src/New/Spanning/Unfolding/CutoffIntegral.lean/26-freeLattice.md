@@ -45,16 +45,16 @@ content_hash: ff76a10eb38c
 
 **Used by:**
 - [`exists_fundamental_domain_freeLattice`](27-exists_fundamental_domain_freeLattice.md#frag-160fd94c)
-- [`exists_box_existsUnique_rowCoords_mem`](32-exists_box_existsUnique_rowCoords_mem.md#frag-608041bd)
-- [`exists_rowCoords_fst_eq`](29-exists_rowCoords_fst_eq.md#frag-85c12f54)
 - [`rowCoords_fst_mem_freeLattice`](28-rowCoords_fst_mem_freeLattice.md#frag-d4f5bf41)
+- [`exists_rowCoords_fst_eq`](29-exists_rowCoords_fst_eq.md#frag-85c12f54)
+- [`exists_box_existsUnique_rowCoords_mem`](32-exists_box_existsUnique_rowCoords_mem.md#frag-608041bd)
 <!-- /frag:links -->
 
 <a id="frag-4e8207fe"></a>
 ## 1 · `freeLattice` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=75cc3682692b noted=75cc3682692b -->

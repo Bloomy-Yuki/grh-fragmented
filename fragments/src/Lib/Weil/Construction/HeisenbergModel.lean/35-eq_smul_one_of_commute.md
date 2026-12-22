@@ -51,7 +51,7 @@ content_hash: 17aa0a377f95
 ## 1 · `eq_smul_one_of_commute` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=54ed63bdeb2c noted=54ed63bdeb2c -->

@@ -44,17 +44,17 @@ content_hash: 7c6577b8e62b
 
 **Used by:**
 - [`GaugeLe.restrictToY_of_diag`](../../Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-6c29516e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`weylNormSq_restrictToY_le`](../../Divisibility/ChainValuation.lean/13-weylNormSq_restrictToY_le.md#frag-f43f8ed4) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`isBranchingMap_branching`](40-isBranchingMap_branching-and-1-more.md#frag-c0b37e6d)
 - [`restrictToY`](42-restrictToY.md#frag-7b0d9475)
 - [`exists_integral_eq_mul_inner_restrictToFormY`](../../Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`isBranchingMap_branching`](40-isBranchingMap_branching-and-1-more.md#frag-c0b37e6d)
-- [`weylNormSq_restrictToY_le`](../../Divisibility/ChainValuation.lean/13-weylNormSq_restrictToY_le.md#frag-f43f8ed4) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 <!-- /frag:links -->
 
 <a id="frag-317acad5"></a>
 ## 1 · `branching` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=69bc05a39714 noted=69bc05a39714 -->

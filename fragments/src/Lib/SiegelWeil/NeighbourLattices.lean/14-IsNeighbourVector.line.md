@@ -50,7 +50,7 @@ content_hash: 92bd22f7f651
 ## 1 · `IsNeighbourVector.line` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c52c73849e4d noted=c52c73849e4d -->

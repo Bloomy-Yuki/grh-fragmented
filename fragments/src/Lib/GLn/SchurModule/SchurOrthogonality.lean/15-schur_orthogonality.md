@@ -47,10 +47,10 @@ content_hash: d3232bfaec4b
 - [`mem_range_scalar_of_commute_schur`](../WeylKernel.lean/33-mem_range_scalar_of_commute_schur.md#frag-1f36c80f) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 
 **Used by:**
-- [`apply_eq_zero_of_mul_gramForm_highestVector`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/14-apply_eq_zero_of_mul_gramForm_highestVector.md#frag-13cd83ee) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
-- [`span_conjWeylRep_eq_top`](../Polarisation.lean/02-span_conjWeylRep_eq_top.md#frag-30b02961) · `src/Lib/GLn/SchurModule/Polarisation.lean`
 - [`toAlgFormFun_ofAlgForm`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/09-toAlgFormFun_ofAlgForm.md#frag-537a61e5) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
+- [`apply_eq_zero_of_mul_gramForm_highestVector`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/14-apply_eq_zero_of_mul_gramForm_highestVector.md#frag-13cd83ee) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
 - [`IsHCParam.prod_formalDegree`](../../../Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/25-IsHCParam.prod_formalDegree.md#frag-77d466d0) · `src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean`
+- [`span_conjWeylRep_eq_top`](../Polarisation.lean/02-span_conjWeylRep_eq_top.md#frag-30b02961) · `src/Lib/GLn/SchurModule/Polarisation.lean`
 <!-- /frag:links -->
 
 <a id="frag-10aa3741"></a>

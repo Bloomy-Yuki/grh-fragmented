@@ -52,7 +52,7 @@ content_hash: 0a109f8755f5
 ## 1 · `wittLocConstBaseChange` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c5f6bbd108bc noted=c5f6bbd108bc -->

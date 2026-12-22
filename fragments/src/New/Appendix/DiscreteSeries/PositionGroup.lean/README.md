@@ -40,7 +40,7 @@
 | 28 | [`IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one`](28-IsSteep.exists_isStationary_conjTranspose_mul_mul_eq_one.md) | lemma | 683–711 | — | — | ⬜ | *not described yet* |
 | 29 | [`IsSteep.exists_volume_le_mul_norm_integral_dsCoeff`](29-IsSteep.exists_volume_le_mul_norm_integral_dsCoeff.md) | theorem | 714–794 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Periods.lean](../Periods.lean/README.md) · [StationaryPosition.lean](../StationaryPosition.lean/README.md)
+**Uses files:** [`src/New/Appendix/DiscreteSeries/Periods.lean`](../Periods.lean/README.md) · [`src/New/Appendix/DiscreteSeries/StationaryPosition.lean`](../StationaryPosition.lean/README.md)
 
-**Used by files:** [DeepLevelVanishing.lean](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/README.md) · [LargeFunction.lean](../../../Spanning/Bessel/LargeFunction.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`](../../../Determinant/AuxiliaryForms/DeepLevelVanishing.lean/README.md) · [`src/New/Spanning/Bessel/LargeFunction.lean`](../../../Spanning/Bessel/LargeFunction.lean/README.md)
 <!-- /frag:index -->

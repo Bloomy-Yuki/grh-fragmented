@@ -45,10 +45,10 @@ content_hash: 37b1a840f2b6
 
 **Used by:**
 - [`add_rowUnit_eq`](30-add_rowUnit_eq.md#frag-2e8d72f7)
-- [`cocycle`](36-cocycle.md#frag-3f90edcb)
 - [`isUnit_fst_unimodularRow_map`](34-isUnit_fst_unimodularRow_map.md#frag-795afd6b)
-- [`pullbackAlong_etaClass_eq_zero_of_isUnit`](48-pullbackAlong_etaClass_eq_zero_of_isUnit.md#frag-8359bdc1)
+- [`cocycle`](36-cocycle.md#frag-3f90edcb)
 - [`map_rowDet`](38-map_rowDet.md#frag-b5eb7037)
+- [`pullbackAlong_etaClass_eq_zero_of_isUnit`](48-pullbackAlong_etaClass_eq_zero_of_isUnit.md#frag-8359bdc1)
 - [`multihomFamily`](../../../PadicComparison/Duality/GoodPairs.lean/09-multihomFamily.md#frag-d2875e14) · `src/Lib/PadicComparison/Duality/GoodPairs.lean`
 <!-- /frag:links -->
 
@@ -56,7 +56,7 @@ content_hash: 37b1a840f2b6
 ## 1 · `unimodularRow_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ba1899042911 noted=ba1899042911 -->

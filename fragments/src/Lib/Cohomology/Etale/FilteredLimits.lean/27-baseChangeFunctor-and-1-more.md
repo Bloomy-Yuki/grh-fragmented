@@ -42,15 +42,15 @@ content_hash: 5322a8dded18
 
 **Used by:**
 - [`IsCohomContinuous.isFilteredColimit_adjoin`](28-IsCohomContinuous.isFilteredColimit_adjoin.md#frag-d0a3f0d0)
-- [`IsProperOver.isTestCohomEquiv_field_extension`](../../ProperBaseChange/Theorem.lean/20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-178fb277) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
-- [`IsProperOver.isOpen_zero_set_and_eq_zero`](../../ProperBaseChange/Theorem.lean/25-IsProperOver.isOpen_zero_set_and_eq_zero.md#frag-590df3ed) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-66779847) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`IsProperOver.injective_map_residue`](../../ProperBaseChange/Theorem.lean/19-IsProperOver.injective_map_residue.md#frag-8d1e024f) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-973e6988) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`ellAdicCohom.galoisAction`](../EllAdicCohomology.lean/06-ellAdicCohom.galoisAction.md#frag-af582656) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
+- [`IsProperOver.injective_map_residue`](../../ProperBaseChange/Theorem.lean/19-IsProperOver.injective_map_residue.md#frag-8d1e024f) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`IsProperOver.isTestCohomEquiv_field_extension`](../../ProperBaseChange/Theorem.lean/20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-178fb277) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../../ProperBaseChange/Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-c4bfad3b) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`IsProperOver.isOpen_zero_set_and_eq_zero`](../../ProperBaseChange/Theorem.lean/25-IsProperOver.isOpen_zero_set_and_eq_zero.md#frag-590df3ed) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`IdealFamily.isDetectedAtPoints_of_proper`](../../ProperBaseChange/Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-bf682a54) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-66779847) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`ellAdicCohom.continuous_galoisAction`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/12-ellAdicCohom.continuous_galoisAction.md#frag-dda74c4c) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 <!-- /frag:links -->
 
 <a id="frag-6c90ab60"></a>

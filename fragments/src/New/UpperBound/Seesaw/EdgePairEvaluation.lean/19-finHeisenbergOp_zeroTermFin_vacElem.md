@@ -48,15 +48,15 @@ content_hash: d84268681fa5
 - [`finHeisenbergOp_vacElem`](../../../../Lib/Weil/Construction/VacuumProjections.lean/25-finHeisenbergOp_vacElem.md#frag-eb51987a) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
-- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069)
 - [`exists_zeroTermFin_vacElem_eq_sum`](30-exists_zeroTermFin_vacElem_eq_sum.md#frag-e2755334)
+- [`exists_zeroTermFin_finHeisenbergOp_eq_smul`](31-exists_zeroTermFin_finHeisenbergOp_eq_smul.md#frag-614de069)
 <!-- /frag:links -->
 
 <a id="frag-e63d24a6"></a>
 ## 1 · `finHeisenbergOp_zeroTermFin_vacElem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74e30e94a66d noted=74e30e94a66d -->

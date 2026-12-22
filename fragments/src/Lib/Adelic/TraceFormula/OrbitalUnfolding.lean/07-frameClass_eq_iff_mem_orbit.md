@@ -52,7 +52,7 @@ content_hash: 18204074c678
 ## 1 · `frameClass_eq_iff_mem_orbit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb736c4b1727 noted=cb736c4b1727 -->

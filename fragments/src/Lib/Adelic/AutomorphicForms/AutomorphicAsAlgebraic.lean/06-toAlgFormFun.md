@@ -42,19 +42,19 @@ content_hash: afb8f46b6e8e
 - [`conjWeylRep`, `highestVector`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-f9dcede3) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
 
 **Used by:**
-- [`realConv_typeKernel`](08-realConv_typeKernel.md#frag-0756237b)
-- [`toAlgFormFun_ofAlgForm`](09-toAlgFormFun_ofAlgForm.md#frag-537a61e5)
-- [`toAlgForm`](11-toAlgForm.md#frag-54106751)
-- [`integral_mul_eq_classIntegral_toAlgFormFun`](17-integral_mul_eq_classIntegral_toAlgFormFun.md#frag-599f9ff9)
 - [`toAlgFormFun_mem_algForm`](07-toAlgFormFun_mem_algForm.md#frag-af06ceb4)
+- [`realConv_typeKernel`](08-realConv_typeKernel.md#frag-80b3e4ee)
+- [`toAlgFormFun_ofAlgForm`](09-toAlgFormFun_ofAlgForm.md#frag-9483c73d)
+- [`toAlgForm`](11-toAlgForm.md#frag-54106751)
 - [`toAlgForm_eq_toAlgFormFun`](12-ofAlgForm_toAlgForm-and-1-more.md#frag-c1bde261)
+- [`integral_mul_eq_classIntegral_toAlgFormFun`](17-integral_mul_eq_classIntegral_toAlgFormFun.md#frag-599f9ff9)
 <!-- /frag:links -->
 
 <a id="frag-b43baf0c"></a>
 ## 1 · `toAlgFormFun` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=be8de1667cf0 noted=be8de1667cf0 -->

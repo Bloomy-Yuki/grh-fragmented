@@ -47,8 +47,8 @@ content_hash: 62e5b56e6a86
 - [`lastBasisVector`](11-diagNInv-and-2-more.md#frag-1a360044)
 
 **Used by:**
-- [`mirror_eq_upOperator_direct`](47-mirror_eq_upOperator_direct.md#frag-b415f5cf)
 - [`mirabolic_fix_upOperator`](35-mirabolic_fix_upOperator.md#frag-d2119160)
+- [`mirror_eq_upOperator_direct`](47-mirror_eq_upOperator_direct.md#frag-b415f5cf)
 - [`mirror_eq_direct_upOperator`](48-mirror_eq_direct_upOperator.md#frag-b4927e32)
 <!-- /frag:links -->
 

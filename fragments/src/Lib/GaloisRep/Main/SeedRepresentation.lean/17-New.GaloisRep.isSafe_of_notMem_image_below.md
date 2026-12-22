@@ -58,7 +58,7 @@ content_hash: ed88cacb4870
 ## 1 · `New.GaloisRep.isSafe_of_notMem_image_below` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f497b2872360 noted=f497b2872360 -->

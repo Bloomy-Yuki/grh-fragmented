@@ -53,7 +53,7 @@ content_hash: 220422af24e0
 ## 1 · `exists_eq_radicalElement_mul_lineLevi_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6a0955600da4 noted=6a0955600da4 -->

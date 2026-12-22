@@ -48,8 +48,8 @@ content_hash: 862172bdebbc
 - [`hilbertSchmidtNorm_le_of_norm_le`](../../SecondMoment/FewTranslates.lean/04-hilbertSchmidtNorm_le_of_norm_le.md#frag-5024a79c) · `src/New/Spanning/SecondMoment/FewTranslates.lean`
 
 **Used by:**
-- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTranslate_sq_le`](25-HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTra.md#frag-715077b0)
 - [`HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le`](21-HasAmplitudeBlocks.hilbertSchmidtNorm_sub_one_sq_le.md#frag-a7077044)
+- [`HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTranslate_sq_le`](25-HasAmplitudeBlocks.hilbertSchmidtNorm_sum_smul_sub_besselTra.md#frag-715077b0)
 <!-- /frag:links -->
 
 <a id="frag-21a1b998"></a>

@@ -51,7 +51,7 @@ content_hash: 3ea12e2a88a4
 ## 1 · `New.Variety.asAlgebraHom_prod_map_tauHecke_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cb0b1e36f9aa noted=cb0b1e36f9aa -->

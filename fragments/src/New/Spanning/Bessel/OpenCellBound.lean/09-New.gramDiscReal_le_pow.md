@@ -54,7 +54,7 @@ content_hash: c0e370d29c9d
 ## 1 · `New.gramDiscReal_le_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e90d3acc4e38 noted=e90d3acc4e38 -->

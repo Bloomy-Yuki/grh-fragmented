@@ -48,7 +48,7 @@ content_hash: b45b872a08f0
 ## 1 · `IsWeilPair.inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8915aeb4ecf5 noted=8915aeb4ecf5 -->

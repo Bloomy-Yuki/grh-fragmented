@@ -62,10 +62,10 @@ content_hash: 4128eb11efe1
 
 **Used by:**
 - [`mem_dilationGroup_of_ratEmbed_mem_radical`](07-mem_dilationGroup_of_ratEmbed_mem_radical.md#frag-893e60e2)
-- [`Space.IsForm.isCuspidal`](25-Space.IsForm.isCuspidal.md#frag-08978fb0)
-- [`Space.isCocompact_radical`](19-Space.isCocompact_radical.md#frag-8a70766b)
 - [`Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem`](17-Space.exists_mem_Gamma_adeleMatrix_mul_eq_radicalElem.md#frag-e7314a73)
+- [`Space.isCocompact_radical`](19-Space.isCocompact_radical.md#frag-8a70766b)
 - [`Space.norm_le_of_oscillation`](22-Space.norm_le_of_oscillation.md#frag-e81ea1b3)
+- [`Space.IsForm.isCuspidal`](25-Space.IsForm.isCuspidal.md#frag-08978fb0)
 - [`Space.CuspFrame.radicalCovered`](20-Space.CuspFrame.radicalCovered.md#frag-13eea91d)
 - [`Space.fixesLeft_move`](24-Space.fixesLeft_move.md#frag-7d79a532)
 <!-- /frag:links -->

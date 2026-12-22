@@ -48,7 +48,7 @@ content_hash: c818b53eb006
 ## 1 · `differentIdeal_eq_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e17c1fffe4fc noted=e17c1fffe4fc -->

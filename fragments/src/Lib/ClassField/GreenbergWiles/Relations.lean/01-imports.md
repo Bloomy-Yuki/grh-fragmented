@@ -37,15 +37,15 @@ content_hash: f451e9547c80
 
 **Depends on:**
 - [`EmbeddedNumberField`](../../Places/DecompositionCompletion.lean/13-EmbeddedNumberField-and-1-more.md#frag-49eb8922) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`](../CocycleCounts.lean/README.md)
+- [`src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`](../SelmerRelations.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-5f3360a7"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=da25982a32ba noted=da25982a32ba -->
@@ -57,10 +57,7 @@ import Lib.ClassField.GreenbergWiles.SelmerRelations
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-09217fb2"></a>

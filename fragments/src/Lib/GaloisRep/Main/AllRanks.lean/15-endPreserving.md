@@ -48,7 +48,7 @@ content_hash: 09907abee34f
 ## 1 · `endPreserving` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ce5c1371d37f noted=ce5c1371d37f -->

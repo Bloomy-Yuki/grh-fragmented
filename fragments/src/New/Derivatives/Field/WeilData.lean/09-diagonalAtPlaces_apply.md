@@ -40,15 +40,15 @@ content_hash: b62e3d3bc62f
 - [`diagonalAtPlaces`](07-diagonalAtPlaces.md#frag-f1dea6ae)
 
 **Used by:**
-- [`inv_alpha_apply`](15-inv_alpha_apply.md#frag-67edd312)
 - [`alpha_apply`](14-alpha_apply.md#frag-d85fdab6)
+- [`inv_alpha_apply`](15-inv_alpha_apply.md#frag-67edd312)
 <!-- /frag:links -->
 
 <a id="frag-2044a3c1"></a>
 ## 1 · `diagonalAtPlaces_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee68cb036793 noted=ee68cb036793 -->

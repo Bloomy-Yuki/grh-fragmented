@@ -51,7 +51,7 @@ content_hash: 8bdb892a2447
 ## 1 · `negIndex_posRowIndex_injective_and_padSigns` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5c23df6a81ed noted=5c23df6a81ed -->

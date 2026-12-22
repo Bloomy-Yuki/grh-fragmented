@@ -47,7 +47,7 @@ content_hash: 08798a30efa2
 ## 1 · `instance : Fintype (h.MulKernel a)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f9a5cd6a6bd8 noted=f9a5cd6a6bd8 -->

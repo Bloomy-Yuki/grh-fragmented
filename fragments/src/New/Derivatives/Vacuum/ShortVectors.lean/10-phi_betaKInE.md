@@ -42,16 +42,16 @@ content_hash: ba245e6e422c
 - [`phi_algebraMap`](../../../Reduction/Data/FieldsAndPlaces.lean/22-phi_algebraMap.md#frag-fc3d6126) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
+- [`sum_dualVector_mul_conj`](17-sum_dualVector_mul_conj.md#frag-c75782b4)
 - [`exists_hasUnitLinearForm`](29-exists_hasUnitLinearForm.md#frag-43ff6b09)
 - [`norm_phi_dualVector_le`](34-norm_phi_dualVector_le.md#frag-aded160b)
-- [`sum_dualVector_mul_conj`](17-sum_dualVector_mul_conj.md#frag-c75782b4)
 <!-- /frag:links -->
 
 <a id="frag-1b450cfc"></a>
 ## 1 · `phi_betaKInE` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=edf0e534408e noted=edf0e534408e -->

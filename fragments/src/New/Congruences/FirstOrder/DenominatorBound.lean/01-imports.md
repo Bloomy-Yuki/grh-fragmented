@@ -35,16 +35,16 @@ content_hash: 23c37dfb6ebe
 <!-- frag:links -->
 **Source:** [`src/New/Congruences/FirstOrder/DenominatorBound.lean` L2–59](../../../../../../src/New/Congruences/FirstOrder/DenominatorBound.lean#L2-L59) · **File overview:** [DenominatorBound.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Congruences/FirstOrder/`](../README.md)
+- [`src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`](../../GaloisRepresentations/BaseLevelOfLabel.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-84f97283"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6b3bff6e6473 noted=6b3bff6e6473 -->
@@ -59,10 +59,7 @@ import New.Congruences.GaloisRepresentations.BaseLevelOfLabel
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-8bf9828e"></a>

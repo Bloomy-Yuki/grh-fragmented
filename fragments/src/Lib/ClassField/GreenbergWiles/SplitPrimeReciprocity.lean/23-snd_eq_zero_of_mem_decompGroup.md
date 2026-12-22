@@ -55,7 +55,7 @@ content_hash: 27e0e1cf3002
 ## 1 · `snd_eq_zero_of_mem_decompGroup` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf43803bdc13 noted=cf43803bdc13 -->

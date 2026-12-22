@@ -43,15 +43,15 @@ content_hash: 00dcfde59878
 - [`weylOn`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/08-weylOn.md#frag-80ae30c5) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`Gauge.sectionPoint_mem_vecsOfSize_of_isNear`](22-Gauge.sectionPoint_mem_vecsOfSize_of_isNear.md#frag-0f427076)
 - [`congrBelow_sectionPoint_orbitPoint`](20-congrBelow_sectionPoint_orbitPoint.md#frag-f76b9e38)
+- [`Gauge.sectionPoint_mem_vecsOfSize_of_isNear`](22-Gauge.sectionPoint_mem_vecsOfSize_of_isNear.md#frag-0f427076)
 <!-- /frag:links -->
 
 <a id="frag-e25968b2"></a>
 ## 1 · `orbitPoint_weylElem_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0897af6cfa1 noted=c0897af6cfa1 -->

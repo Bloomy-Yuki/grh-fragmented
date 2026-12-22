@@ -44,8 +44,8 @@ content_hash: 8f7983b4db98
 - [`identitySecondMoment_nonneg`](../Terms.lean/31-tailScale_pow_four-and-9-more.md#frag-dff6883d) · `src/New/Spanning/Unfolding/Terms.lean`
 
 **Used by:**
-- [`secondMoment_fixer_isOpenElement_le`](11-secondMoment_fixer_isOpenElement_le.md#frag-041e8624)
 - [`eight_mul_M_pow_mul_identitySecondMoment_le`](08-eight_mul_M_pow_mul_identitySecondMoment_le.md#frag-ea5ddb38)
+- [`secondMoment_fixer_isOpenElement_le`](11-secondMoment_fixer_isOpenElement_le.md#frag-041e8624)
 <!-- /frag:links -->
 
 <a id="frag-89d5f7ef"></a>

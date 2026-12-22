@@ -46,7 +46,7 @@ content_hash: 495456ee03bd
 ## 1 · `HasGaussianIntegral.pi` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb8a8c2172d2 noted=eb8a8c2172d2 -->

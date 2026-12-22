@@ -55,7 +55,7 @@ content_hash: "605802245982"
 ## 1 · `CharsAgree.normOnePairOccursFrom_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5bb5e2802e47 noted=5bb5e2802e47 -->

@@ -50,7 +50,7 @@ content_hash: 9df26474db35
 ## 1 · `zetaCoord_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6fef52a7e740 noted=6fef52a7e740 -->

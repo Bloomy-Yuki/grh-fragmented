@@ -22,7 +22,7 @@
 | 10 | [`asAlgebraHom_mem_levelSpace_of_mem_levelSpace`](10-asAlgebraHom_mem_levelSpace_of_mem_levelSpace.md) | lemma | 326–332 | — | — | ⬜ | *not described yet* |
 | 11 | [`exists_test_function`](11-exists_test_function.md) | theorem | 335–404 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [QuadraticRelation.lean](../../../LocalGL/Iwahori/QuadraticRelation.lean/README.md) · [Model.lean](../../HeckeTower/Model.lean/README.md)
+**Uses files:** [`src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`](../../../LocalGL/Iwahori/QuadraticRelation.lean/README.md) · [`src/Lib/Shimura/HeckeTower/Model.lean`](../../HeckeTower/Model.lean/README.md)
 
-**Used by files:** [WeightOccurs.lean](../../Transfer/WeightOccurs.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/Transfer/WeightOccurs.lean`](../../Transfer/WeightOccurs.lean/README.md)
 <!-- /frag:index -->

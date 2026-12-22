@@ -54,7 +54,7 @@ content_hash: b40edbdd2952
 ## 1 · `derivativeSum_commutatorLog_self_eq_zero_of_isJacobiFamily` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e7145e43e2d noted=5e7145e43e2d -->

@@ -58,7 +58,7 @@ content_hash: 704dc470626e
 ## 1 · `N_sub_one_le_relIndex_levelX` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=faf05456023a noted=faf05456023a -->

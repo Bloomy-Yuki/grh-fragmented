@@ -40,12 +40,12 @@ content_hash: f5e204365749
 - [`bijective_ofZMod_comp`](11-bijective_ofZMod_comp.md#frag-5c286503)
 
 **Used by:**
-- [`exists_char_trivial_of_prime_dvd_index`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/10-exists_char_trivial_of_prime_dvd_index.md#frag-05ab56ac) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`index_ker_flip_dvd`](../../../ClassField/GaloisCohomology/KummerCyclicClasses.lean/07-index_ker_flip_dvd.md#frag-3b3bc381) · `src/Lib/ClassField/GaloisCohomology/KummerCyclicClasses.lean`
-- [`length_torsionBy_characterModule_le`](../../../../New/Congruences/Selmer/SelmerData.lean/35-length_torsionBy_characterModule_le.md#frag-61b011ef) · `src/New/Congruences/Selmer/SelmerData.lean`
 - [`mem_sup_of_kummerChar_artinMap_eq_one`](../../../ClassField/Global/ExistenceTheorem.lean/25-mem_sup_of_kummerChar_artinMap_eq_one.md#frag-947b035b) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`pow_le_card_reductions_mul`](../../../ClassField/GreenbergWiles/RelationsModL.lean/05-pow_le_card_reductions_mul.md#frag-a3f4c341) · `src/Lib/ClassField/GreenbergWiles/RelationsModL.lean`
+- [`exists_char_trivial_of_prime_dvd_index`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/10-exists_char_trivial_of_prime_dvd_index.md#frag-05ab56ac) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`exists_eval_eq_on_finset`](20-exists_eval_eq_on_finset.md#frag-e38a978c)
+- [`length_torsionBy_characterModule_le`](../../../../New/Congruences/Selmer/SelmerData.lean/35-length_torsionBy_characterModule_le.md#frag-61b011ef) · `src/New/Congruences/Selmer/SelmerData.lean`
 <!-- /frag:links -->
 
 <a id="frag-ac171152"></a>

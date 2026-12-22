@@ -46,16 +46,16 @@ content_hash: b63bcf781cb8
 - [`omega_projOn`](../../Construction/VacuumProjections.lean/37-omega_projOn.md#frag-de752449) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
-- [`DescentsVanish.integral_homSlice_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/05-DescentsVanish.integral_homSlice_eq_zero.md#frag-20f6af71) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`weilMatrixCoeff_mul`](../../../SiegelWeil/RallisInner/Doubling.lean/25-weilMatrixCoeff_mul.md#frag-86ecc3bc) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`DescentsVanish.comp_mul_right`](../../Periods/DescentVanishing.lean/03-DescentsVanish.comp_mul_right.md#frag-9a5a3b9b) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`DescentsVanish.integral_homSlice_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/05-DescentsVanish.integral_homSlice_eq_zero.md#frag-20f6af71) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-ac58b403"></a>
 ## 1 · `SiegelWeil.projOn_pairWeil` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=81b93cbafebe noted=81b93cbafebe -->

@@ -41,17 +41,17 @@ content_hash: 3ef0e458f863
 - [`isometryScale`, `polyVec`](03-polyVec-and-2-more.md#frag-87aa2143)
 
 **Used by:**
-- [`exists_intDiagonal_mul_positionIsometry`](33-exists_intDiagonal_mul_positionIsometry.md#frag-1f072cf3)
-- [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-551a7f31)
 - [`AreSeparatedNodes.norm_positionIsometry_le`](24-AreSeparatedNodes.norm_positionIsometry_le.md#frag-995f28d4)
 - [`IsSteep.gram_positionIsometry_inr`](29-IsSteep.gram_positionIsometry_inr.md#frag-c61cf49a)
+- [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-551a7f31)
+- [`exists_intDiagonal_mul_positionIsometry`](33-exists_intDiagonal_mul_positionIsometry.md#frag-1f072cf3)
 <!-- /frag:links -->
 
 <a id="frag-9a6895e4"></a>
 ## 1 · `positionIsometry_apply_inr_inr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ff19b898dab1 noted=ff19b898dab1 -->

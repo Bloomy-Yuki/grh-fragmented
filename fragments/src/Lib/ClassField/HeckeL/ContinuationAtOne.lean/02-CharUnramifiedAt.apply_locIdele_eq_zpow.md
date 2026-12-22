@@ -53,7 +53,7 @@ content_hash: c9ece552ff60
 ## 1 · `CharUnramifiedAt.apply_locIdele_eq_zpow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f5f8fcf8afbb noted=f5f8fcf8afbb -->

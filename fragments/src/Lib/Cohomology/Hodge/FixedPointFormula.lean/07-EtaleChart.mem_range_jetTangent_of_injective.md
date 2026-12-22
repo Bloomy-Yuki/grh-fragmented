@@ -45,15 +45,15 @@ content_hash: 8fbd432ffc5b
 - [`EtaleChart.tangent_mem_range_of_jet`](06-EtaleChart.tangent_mem_range_of_jet.md#frag-bca4ecd2)
 
 **Used by:**
-- [`IsTangentPoly.constIfCoincident`](10-IsTangentPoly.constIfCoincident.md#frag-4b6f573b)
 - [`IsTangentPoly.hasJacobianRatio_eval_div`](09-IsTangentPoly.hasJacobianRatio_eval_div.md#frag-cfa4025d)
+- [`IsTangentPoly.constIfCoincident`](10-IsTangentPoly.constIfCoincident.md#frag-4b6f573b)
 <!-- /frag:links -->
 
 <a id="frag-3f2aed91"></a>
 ## 1 · `EtaleChart.mem_range_jetTangent_of_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=14b5a23224cc noted=14b5a23224cc -->

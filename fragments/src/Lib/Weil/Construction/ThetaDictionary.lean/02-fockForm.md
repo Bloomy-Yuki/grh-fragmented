@@ -39,18 +39,18 @@ content_hash: 7046faf6745d
 - [`RealComplexForm`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/05-instance-FinComplexSpace-C-and-6-more.md#frag-d51fc47a) · `src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`
 
 **Used by:**
-- [`isAppellHumbert_realLattice`](38-isAppellHumbert_realLattice.md#frag-101f667a)
-- [`isAppellHumbert_fockForm`, `fockForm_apply`, `re_fockForm_comm`](03-fockForm_apply-and-2-more.md#frag-1c79b102)
-- [`semichar_finiteImage_eq_exp`](27-semichar_finiteImage_eq_exp.md#frag-1f260580)
-- [`ratRiemannForm`, `ratShift`](10-ratShift-and-2-more.md#frag-35df2dc7)
-- [`dualLattice_fockForm_le_realLattice`](39-dualLattice_fockForm_le_realLattice.md#frag-364c359a)
-- [`Space.isThetaFunction_iff`](41-Space.isThetaFunction_iff.md#frag-36ee3f94)
-- [`mem_thetaSpace_iff_isThetaFunction`](37-mem_thetaSpace_iff_isThetaFunction.md#frag-40c0a0c8)
-- [`finrank_thetaSpace_realLattice`](40-finrank_thetaSpace_realLattice.md#frag-5702ea1b)
-- [`exp_ratRiemannForm`](14-exp_ratRiemannForm.md#frag-7a4f7f39)
-- [`normalizedShift_realImage`](25-normalizedShift_realImage.md#frag-9564ca92)
-- [`canonicalMultiplier_realImage`](24-canonicalMultiplier_realImage.md#frag-97ae8987)
+- [`fockForm_apply`, `re_fockForm_comm`, `isAppellHumbert_fockForm`](03-fockForm_apply-and-2-more.md#frag-7826874e)
 - [`isPosRiemann_fockForm`](04-isPosRiemann_fockForm.md#frag-b71a867b)
+- [`ratShift`, `ratRiemannForm`](10-ratShift-and-2-more.md#frag-be75cef0)
+- [`exp_ratRiemannForm`](14-exp_ratRiemannForm.md#frag-7a4f7f39)
+- [`canonicalMultiplier_realImage`](24-canonicalMultiplier_realImage.md#frag-97ae8987)
+- [`normalizedShift_realImage`](25-normalizedShift_realImage.md#frag-9564ca92)
+- [`semichar_finiteImage_eq_exp`](27-semichar_finiteImage_eq_exp.md#frag-1f260580)
+- [`mem_thetaSpace_iff_isThetaFunction`](37-mem_thetaSpace_iff_isThetaFunction.md#frag-40c0a0c8)
+- [`isAppellHumbert_realLattice`](38-isAppellHumbert_realLattice.md#frag-101f667a)
+- [`dualLattice_fockForm_le_realLattice`](39-dualLattice_fockForm_le_realLattice.md#frag-364c359a)
+- [`finrank_thetaSpace_realLattice`](40-finrank_thetaSpace_realLattice.md#frag-5702ea1b)
+- [`Space.isThetaFunction_iff`](41-Space.isThetaFunction_iff.md#frag-36ee3f94)
 - [`exists_isResolutionProduct_of_isTightFrame`](../../../../New/Derivatives/Vacuum/TightFrames.lean/39-exists_isResolutionProduct_of_isTightFrame.md#frag-dc04d8f7) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
@@ -58,7 +58,7 @@ content_hash: 7046faf6745d
 ## 1 · `fockForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3b60c0ffebf noted=a3b60c0ffebf -->

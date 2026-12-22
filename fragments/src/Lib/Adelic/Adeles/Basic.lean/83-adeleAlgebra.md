@@ -46,7 +46,7 @@ content_hash: c50dcb233584
 ## 1 · `adeleAlgebra` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15fefa1d4335 noted=15fefa1d4335 -->

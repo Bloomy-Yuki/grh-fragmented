@@ -48,7 +48,7 @@ content_hash: 66063e35a4b7
 ## 1 · `instance : IsLevel (𝔪.levelOfSubgroup H)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=536eeb2422d5 noted=536eeb2422d5 -->

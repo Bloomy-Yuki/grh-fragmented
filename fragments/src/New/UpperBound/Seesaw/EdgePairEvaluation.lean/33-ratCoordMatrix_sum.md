@@ -51,7 +51,7 @@ content_hash: cf753cb44a04
 ## 1 · `ratCoordMatrix_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d66f1625148b noted=d66f1625148b -->

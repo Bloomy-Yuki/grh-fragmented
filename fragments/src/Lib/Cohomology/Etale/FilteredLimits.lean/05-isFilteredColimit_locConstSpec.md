@@ -43,8 +43,8 @@ content_hash: 0df341187e8a
 - [`locallyConstant_mem_of_indicator`](../Basic.lean/20-locallyConstant_mem_of_indicator.md#frag-b2515778) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup`](../../ProperBaseChange/Theorem.lean/02-New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup.md#frag-78ac465f) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`continuousUpTo_locConstCoeff`](13-continuousUpTo_locConstCoeff.md#frag-82a80f09)
+- [`New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup`](../../ProperBaseChange/Theorem.lean/02-New.Variety.absIntegrallyClosedSubrings.exists_cocone_iSup.md#frag-78ac465f) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-ce37e015"></a>

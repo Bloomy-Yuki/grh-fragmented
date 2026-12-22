@@ -40,23 +40,23 @@ content_hash: 4ea29fe6a4c0
 - [`reprBy`](../../Etale/Basic.lean/03-H-and-9-more.md#frag-cc596e93) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`IsInducedByCoords.map_symbolClass`](../GrothendieckSymbol.lean/21-IsInducedByCoords.map_symbolClass.md#frag-077bc558) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`IsInducedByCoords`](../GrothendieckSymbol.lean/13-volumeForm-and-3-more.md#frag-10322725) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`EtaleChart.subsingleton_hodgeH_offDiagonal`](../DiagonalClass.lean/03-EtaleChart.subsingleton_hodgeH_offDiagonal.md#frag-41629b89) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
 - [`DepthVanishing.subsingleton_of_isWeaklyRegular`](09-DepthVanishing.subsingleton_of_isWeaklyRegular.md#frag-4198f03d)
 - [`isCohomEquiv_someUnitLocus_of_span_eq_top`](10-isCohomEquiv_someUnitLocus_of_span_eq_top.md#frag-745c48cd)
+- [`hodge_vanishing_along_diagonal`](12-hodge_vanishing_along_diagonal.md#frag-e1b2101c)
+- [`EtaleChart.subsingleton_hodgeH_offDiagonal`](../DiagonalClass.lean/03-EtaleChart.subsingleton_hodgeH_offDiagonal.md#frag-41629b89) · `src/Lib/Cohomology/Hodge/DiagonalClass.lean`
+- [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-c90e86c7) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`IsInducedByCoords`](../GrothendieckSymbol.lean/13-volumeForm-and-3-more.md#frag-10322725) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`someUnitLocus_le_unimodularLocus`](../GrothendieckSymbol.lean/14-someUnitLocus_le_unimodularLocus.md#frag-b33cc5c6) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
+- [`IsInducedByCoords.map_symbolClass`](../GrothendieckSymbol.lean/21-IsInducedByCoords.map_symbolClass.md#frag-077bc558) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`symbolClass_transformation`](../GrothendieckSymbol.lean/22-symbolClass_transformation.md#frag-7a9d2c90) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`EtaleChart.exists_section_isCohomEquiv`](../GrothendieckSymbol.lean/37-EtaleChart.exists_section_isCohomEquiv.md#frag-aa3a3cfb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`someUnitLocus_le_unimodularLocus`](../GrothendieckSymbol.lean/14-someUnitLocus_le_unimodularLocus.md#frag-b33cc5c6) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`map_pointMap_map_scaledGraph_eq_smul_symbolClass`](../FixedPointFormula.lean/18-map_pointMap_map_scaledGraph_eq_smul_symbolClass.md#frag-c90e86c7) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
-- [`hodge_vanishing_along_diagonal`](12-hodge_vanishing_along_diagonal.md#frag-e1b2101c)
 <!-- /frag:links -->
 
 <a id="frag-0d9b520e"></a>
 ## 1 · `someUnitLocus` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6b32cef12bc6 noted=6b32cef12bc6 -->

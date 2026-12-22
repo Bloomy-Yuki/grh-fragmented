@@ -46,7 +46,7 @@ content_hash: 620743db39ae
 ## 1 · `coeff_partnerPowerSum_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0fa6b74bafb1 noted=0fa6b74bafb1 -->

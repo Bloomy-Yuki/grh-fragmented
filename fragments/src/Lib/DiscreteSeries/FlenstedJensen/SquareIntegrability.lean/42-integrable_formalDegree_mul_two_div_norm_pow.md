@@ -50,7 +50,7 @@ content_hash: a0c6a31496eb
 ## 1 · `integrable_formalDegree_mul_two_div_norm_pow` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=04d47cedd5f9 noted=04d47cedd5f9 -->

@@ -40,17 +40,17 @@ content_hash: 819ecdbe73e1
 - [`basicDoubleCoset`](../../../Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-19ee12da) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`heckeGL_zero`](34-heckeGL_zero.md#frag-1eec708e)
-- [`card_echelonRows_mem_residueKer`](../../../LocalGL/Iwahori/HeckeDegrees.lean/20-card_echelonRows_mem_residueKer.md#frag-24dd1f2f) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`mem_partialCosets_iff_residueKer`](../../../LocalGL/Iwahori/HeckeDegrees.lean/16-mem_partialCosets_iff_residueKer.md#frag-25f13855) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`card_echelonRows_mem_residueKer`](../../../LocalGL/Iwahori/HeckeDegrees.lean/20-card_echelonRows_mem_residueKer.md#frag-24dd1f2f) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`heckeGL_eq_sum`](31-heckeGL_eq_sum.md#frag-290281da)
+- [`heckeGL_zero`](34-heckeGL_zero.md#frag-1eec708e)
 <!-- /frag:links -->
 
 <a id="frag-7fa13e05"></a>
 ## 1 · `transposeGL_mem_basicDoubleCoset` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8f765721ce20 noted=8f765721ce20 -->

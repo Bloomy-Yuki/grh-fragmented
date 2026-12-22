@@ -45,15 +45,15 @@ content_hash: f6d317c06f31
 - [`mem_boxedPoints_of_reducedIndicator_ne_zero`](../../RemainingTerms/Box.lean/09-inCut_of_mem_boxedPoints-and-1-more.md#frag-a317ec94) · `src/New/Spanning/RemainingTerms/Box.lean`
 
 **Used by:**
-- [`exists_classUnipotent_mul_mem_boxedPoints`](17-exists_classUnipotent_mul_mem_boxedPoints.md#frag-756a07ba)
 - [`amplitudeMajorant_sq_le`](../../RemainingTerms/SchurTest.lean/05-amplitudeMajorant_sq_le.md#frag-ef3c81c0) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
+- [`exists_classUnipotent_mul_mem_boxedPoints`](17-exists_classUnipotent_mul_mem_boxedPoints.md#frag-756a07ba)
 <!-- /frag:links -->
 
 <a id="frag-fa64effa"></a>
 ## 1 · `mem_boxedPoints_of_classCutoff_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=595b29fcf01c noted=595b29fcf01c -->

@@ -41,7 +41,7 @@
 | 29 | [`New.Space.exists_form_eq_tsum_of_fixesLeft`](29-New.Space.exists_form_eq_tsum_of_fixesLeft.md) | theorem | 601–639 | — | — | ⬜ | *not described yet* |
 | 30 | [`New.Space.exists_form_eq_tsum`](30-New.Space.exists_form_eq_tsum.md) | theorem | 642–659 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../Basic.lean/README.md) · [IwasawaUnfolding.lean](../../QuotientMeasure/IwasawaUnfolding.lean/README.md) · [KernelFixes.lean](../../../DiscreteSeries/Rigidity/KernelFixes.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/Basic.lean`](../Basic.lean/README.md) · [`src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean`](../../QuotientMeasure/IwasawaUnfolding.lean/README.md) · [`src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/README.md)
 
-**Used by files:** [AutomorphicAsAlgebraic.lean](../AutomorphicAsAlgebraic.lean/README.md) · [UnipotentRadical.lean](../UnipotentRadical.lean/README.md) · [KernelBound.lean](../../TraceFormula/KernelBound.lean/README.md) · [ThetaLiftConvergence.lean](../../../Weil/DualPair/ThetaLiftConvergence.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`](../AutomorphicAsAlgebraic.lean/README.md) · [`src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean`](../UnipotentRadical.lean/README.md) · [`src/Lib/Adelic/TraceFormula/KernelBound.lean`](../../TraceFormula/KernelBound.lean/README.md) · [`src/Lib/Weil/DualPair/ThetaLiftConvergence.lean`](../../../Weil/DualPair/ThetaLiftConvergence.lean/README.md)
 <!-- /frag:index -->

@@ -45,10 +45,10 @@ content_hash: 73473bcb55ba
 - [`Rep`](../HeisenbergModel.lean/03-Rep.md#frag-1119c5ba) · `src/Lib/Weil/Construction/HeisenbergModel.lean`
 
 **Used by:**
-- [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-2788c67c)
-- [`theta_omega_rho_vacElem_eq_prod_lineTheta`](../CanonicalTheta.lean/06-theta_omega_rho_vacElem_eq_prod_lineTheta.md#frag-2c287c14) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
-- [`theta_omega_eq_of_mapsTo_ratVectors`](../CanonicalTheta.lean/05-theta_omega_eq_of_mapsTo_ratVectors.md#frag-5262e52d) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 - [`rawTheta`](42-rawTheta-and-1-more.md#frag-75ebf9b8)
+- [`isThetaFunctional_rawTheta`](44-isThetaFunctional_rawTheta.md#frag-2788c67c)
+- [`theta_omega_eq_of_mapsTo_ratVectors`](../CanonicalTheta.lean/05-theta_omega_eq_of_mapsTo_ratVectors.md#frag-ff785b95) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
+- [`theta_omega_rho_vacElem_eq_prod_lineTheta`](../CanonicalTheta.lean/06-theta_omega_rho_vacElem_eq_prod_lineTheta.md#frag-2c287c14) · `src/Lib/Weil/Construction/CanonicalTheta.lean`
 <!-- /frag:links -->
 
 <a id="frag-fd8c7fd9"></a>

@@ -47,7 +47,7 @@ content_hash: 88af874c6970
 ## 1 · `diagChar_signBlocks` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f8e851ce0d55 noted=f8e851ce0d55 -->

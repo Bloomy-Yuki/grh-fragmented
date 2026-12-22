@@ -40,11 +40,11 @@ content_hash: e76dcbcc8a2e
 - [`PerfectAlg.isClosedUnderColimitsOfShape_widePushoutShape`](09-PerfectAlg.isClosedUnderColimitsOfShape_widePushoutShape.md#frag-184883f1)
 
 **Used by:**
+- [`perfectRing_tensorLeft_tilt`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/15-perfectRing_tensorLeft_tilt.md#frag-d07f11ab) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`injective_rTensor_of_field_maps_factor`](13-injective_rTensor_of_field_maps_factor.md#frag-47d5229b)
+- [`faithfullyFlat_descent`](../../../PadicComparison/Descent/AlmostDescent.lean/23-faithfullyFlat_descent.md#frag-fb5922f4) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`exists_tensorPush_ne_zero_and_dvd_total`](../../../PadicComparison/Descent/AlmostDescent.lean/25-exists_tensorPush_ne_zero_and_dvd_total.md#frag-5a517696) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`isPerfectTorsionFree_oFlatLocConst`](../../../PadicComparison/Primitive/Periods.lean/11-isPerfectTorsionFree_oFlatLocConst.md#frag-b10fd158) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`perfectRing_tensorLeft_tilt`](../../../Cohomology/ProjectiveLine/PerfectLine.lean/15-perfectRing_tensorLeft_tilt.md#frag-d07f11ab) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`faithfullyFlat_descent`](../../../PadicComparison/Descent/AlmostDescent.lean/23-faithfullyFlat_descent.md#frag-fb5922f4) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 <!-- /frag:links -->
 
 <a id="frag-9d52e459"></a>

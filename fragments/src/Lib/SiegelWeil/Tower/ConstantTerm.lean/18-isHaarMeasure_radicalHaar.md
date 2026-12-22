@@ -49,7 +49,7 @@ content_hash: 7d7a0e0e9474
 ## 1 · `isHaarMeasure_radicalHaar` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5d3bef04bcf7 noted=5d3bef04bcf7 -->

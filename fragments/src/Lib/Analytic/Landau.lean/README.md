@@ -19,7 +19,7 @@
 | 7 | [`exists_Ioi_subset_integrableExpSet`](07-exists_Ioi_subset_integrableExpSet.md) | lemma | 191–224 | — | — | ⬜ | *not described yet* |
 | 8 | [`IsPolar.landau`](08-IsPolar.landau.md) | lemma | 227–277 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [EntireLFunction.lean](../EntireLFunction.lean/README.md)
+**Uses files:** [`src/Lib/Analytic/EntireLFunction.lean`](../EntireLFunction.lean/README.md)
 
-**Used by files:** [Criterion.lean](../../../New/Reduction/Zeros/Criterion.lean/README.md)
+**Used by files:** [`src/New/Reduction/Zeros/Criterion.lean`](../../../New/Reduction/Zeros/Criterion.lean/README.md)
 <!-- /frag:index -->

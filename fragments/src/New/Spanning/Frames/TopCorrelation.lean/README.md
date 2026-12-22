@@ -42,7 +42,7 @@
 | 30 | [`_root_.New.Floors.integral_prod_prod_prod_prod_symm`](30-_root_.New.Floors.integral_prod_prod_prod_prod_symm.md) | lemma | 730–741 | — | — | ⬜ | *not described yet* |
 | 31 | [`floorForm_top_eq_integral`](31-floorForm_top_eq_integral.md) | lemma | 744–813 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BesselVector.lean](../BesselVector.lean/README.md)
+**Uses files:** [`src/New/Spanning/Frames/BesselVector.lean`](../BesselVector.lean/README.md)
 
-**Used by files:** [TopFloor.lean](../TopFloor.lean/README.md) · [GlobalToLocal.lean](../../MainTerm/GlobalToLocal.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/TopFloor.lean`](../TopFloor.lean/README.md) · [`src/New/Spanning/MainTerm/GlobalToLocal.lean`](../../MainTerm/GlobalToLocal.lean/README.md)
 <!-- /frag:index -->

@@ -40,8 +40,8 @@ content_hash: f9aaa7d0372c
 - [`root_pow_card_pow_eq_self_iff`](../../../General/NumberTheory/FrobeniusOrbits.lean/09-pow_pred_eq_one_iff-and-2-more.md#frag-8b1108de) · `src/Lib/General/NumberTheory/FrobeniusOrbits.lean`
 
 **Used by:**
-- [`exists_isChar_descendsTo_labelChar`](08-exists_isChar_descendsTo_labelChar.md#frag-2eabcfa4)
 - [`exists_rankInner_labelChar_eq_finMean`](05-exists_rankInner_labelChar_eq_finMean.md#frag-e397a6f4)
+- [`exists_isChar_descendsTo_labelChar`](08-exists_isChar_descendsTo_labelChar.md#frag-2eabcfa4)
 <!-- /frag:links -->
 
 <a id="frag-7e5bbba2"></a>

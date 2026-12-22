@@ -42,8 +42,8 @@ content_hash: 63bf8edc633b
 
 **Used by:**
 - [`transfer_firstEntry_diagGL`](24-transfer_firstEntry_diagGL.md#frag-cfcf148b)
-- [`firstEntry_conj_diagGL`](23-firstEntry_conj_diagGL.md#frag-0d6bacf9)
 - [`firstEntry`](21-firstEntry.md#frag-237e64bc)
+- [`firstEntry_conj_diagGL`](23-firstEntry_conj_diagGL.md#frag-0d6bacf9)
 <!-- /frag:links -->
 
 <a id="frag-a40973fb"></a>

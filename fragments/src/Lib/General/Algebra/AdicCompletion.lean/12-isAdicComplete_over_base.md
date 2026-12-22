@@ -38,19 +38,19 @@ content_hash: 6a065b778df8
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`instance [Algebra R Amax] : IsAdicComplete (span {(p : R)})…`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-627f75ed) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`IsCompleteTorsionFree.isDerivedComplete`](../../../PadicComparison/Completion.lean/15-IsCompleteTorsionFree.isDerivedComplete-and-1-more.md#frag-989b934d) · `src/Lib/PadicComparison/Completion.lean`
 - [`moduleCompletionIso`](../../../PadicComparison/Completion.lean/23-moduleCompletionIso.md#frag-99bab0ec) · `src/Lib/PadicComparison/Completion.lean`
 - [`IsCompletionBijective.comp_bijective`](../../../PadicComparison/Crystalline/DividedPowerEnvelope.lean/07-IsCompletionBijective.comp_bijective.md#frag-c4267aa8) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
-- [`instance {f : ℕ+} : Module.Finite ℤ_[p] (WittFq f)`](../../../PadicHodge/Kisin/Charts.lean/08-instance-f-N-Module.Finite-Z_-p-WittFq-f.md#frag-c744ffe4) · `src/Lib/PadicHodge/Kisin/Charts.lean`
 - [`koszulExact_pd_line`](../../../PadicComparison/Crystalline/DividedPowerEnvelope.lean/20-koszulExact_pd_line.md#frag-d7aafc8c) · `src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`
+- [`instance {f : ℕ+} : Module.Finite ℤ_[p] (WittFq f)`](../../../PadicHodge/Kisin/Charts.lean/08-instance-f-N-Module.Finite-Z_-p-WittFq-f.md#frag-c744ffe4) · `src/Lib/PadicHodge/Kisin/Charts.lean`
+- [`instance [Algebra R Amax] : IsAdicComplete (span {(p : R)})…`](../../../PadicHodge/PeriodRings/CrystallineRings.lean/03-instance-Algebra-R-Amax-IsAdicComplete-span-p-R-and-1-more.md#frag-627f75ed) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 <!-- /frag:links -->
 
 <a id="frag-52ba5c4b"></a>
 ## 1 · `isAdicComplete_over_base` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d208677780ee noted=d208677780ee -->

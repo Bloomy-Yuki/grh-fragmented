@@ -39,18 +39,18 @@ content_hash: 3f6ab850b6da
 - [`IsContPeriodic`](34-IsContPeriodic-and-4-more.md#frag-3d297cda)
 
 **Used by:**
-- [`average_quotMeasure_eq_quotMean`](41-average_quotMeasure_eq_quotMean.md#frag-08002e44)
-- [`quotMean_translate`](38-IsContPeriodic.integrable_out-and-1-more.md#frag-2e41a049)
 - [`IsContPeriodic.continuous_out`](37-IsContPeriodic.continuous_out.md#frag-36e75759)
-- [`fourier_inversion`](../../../General/Analysis/FourierTransforms.lean/09-fourier_inversion.md#frag-bee5ffbc) · `src/Lib/General/Analysis/FourierTransforms.lean`
+- [`quotMean_translate`](38-IsContPeriodic.integrable_out-and-1-more.md#frag-2e41a049)
 - [`quotMean_quotMean`](39-quotMean_quotMean.md#frag-c6fb436c)
+- [`average_quotMeasure_eq_quotMean`](41-average_quotMeasure_eq_quotMean.md#frag-08002e44)
+- [`fourier_inversion`](../../../General/Analysis/FourierTransforms.lean/09-fourier_inversion.md#frag-bee5ffbc) · `src/Lib/General/Analysis/FourierTransforms.lean`
 <!-- /frag:links -->
 
 <a id="frag-bec2d76a"></a>
 ## 1 · `IsContPeriodic.apply_out_mk` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5ba2d7db238b noted=5ba2d7db238b -->

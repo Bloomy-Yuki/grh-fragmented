@@ -43,15 +43,15 @@ content_hash: 619233293fe9
 - [`formAdjoint`](../Positions.lean/02-formAdjoint-and-1-more.md#frag-994a93c8) · `src/New/Appendix/DiscreteSeries/Positions.lean`
 
 **Used by:**
-- [`IsStationary.integrable_periodIntegrand_and_measure_le`](17-IsStationary.integrable_periodIntegrand_and_measure_le.md#frag-139633ec)
 - [`inducedHom_eq`](13-inducedHom_eq.md#frag-60c86489)
+- [`IsStationary.integrable_periodIntegrand_and_measure_le`](17-IsStationary.integrable_periodIntegrand_and_measure_le.md#frag-139633ec)
 <!-- /frag:links -->
 
 <a id="frag-44493351"></a>
 ## 1 · `inducedHom_val` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1bb1953640f3 noted=1bb1953640f3 -->

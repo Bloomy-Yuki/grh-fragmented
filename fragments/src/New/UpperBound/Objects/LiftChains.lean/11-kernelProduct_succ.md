@@ -48,7 +48,7 @@ content_hash: 9677707baefd
 ## 1 · `kernelProduct_succ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d3ca4a3782f1 noted=d3ca4a3782f1 -->

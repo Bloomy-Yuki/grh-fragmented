@@ -74,8 +74,8 @@ content_hash: 5da64202da45
 - [`gram_mul_of_gram_eq`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/18-map_conjTranspose_mul_mul-and-3-more.md#frag-b3803452) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`isStd_spaceY_of_le`, `spaceY_gram_eq`](15-isStd_spaceY_of_le-and-1-more.md#frag-2fbf9966)
 - [`spaceY`](14-spaceY.md#frag-48fc5aa2)
+- [`isStd_spaceY_of_le`, `spaceY_gram_eq`](15-isStd_spaceY_of_le-and-1-more.md#frag-2fbf9966)
 - [`exists_spaceY_xFin_eq`](16-exists_spaceY_xFin_eq.md#frag-90bc5b0b)
 <!-- /frag:links -->
 

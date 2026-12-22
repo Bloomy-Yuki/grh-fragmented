@@ -38,8 +38,8 @@ content_hash: 1ed2b850a782
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`existsUnique_mul_unitriangular_mem`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/14-existsUnique_mul_unitriangular_mem.md#frag-487b6d4f) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 - [`exists_box_existsUnique_rowCoords_mem`](../../../../New/Spanning/Unfolding/CutoffIntegral.lean/32-exists_box_existsUnique_rowCoords_mem.md#frag-608041bd) · `src/New/Spanning/Unfolding/CutoffIntegral.lean`
+- [`existsUnique_mul_unitriangular_mem`](../../../../New/Spanning/Unfolding/ReducedPoints.lean/14-existsUnique_mul_unitriangular_mem.md#frag-487b6d4f) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-c4e96816"></a>

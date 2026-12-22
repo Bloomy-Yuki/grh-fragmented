@@ -61,7 +61,7 @@ content_hash: d5b3d60f8f8e
 ## 1 · `HeckeEdges` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=60914c4183b8 noted=60914c4183b8 -->

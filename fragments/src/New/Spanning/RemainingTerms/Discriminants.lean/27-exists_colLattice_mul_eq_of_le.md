@@ -49,8 +49,8 @@ content_hash: 4bdeb3edbed5
 - [`submoduleIndex_colLattice_intVectors`](../../../../Lib/General/Measure/HaarModulus.lean/26-submoduleIndex_colLattice_intVectors.md#frag-e51b5e45) · `src/Lib/General/Measure/HaarModulus.lean`
 
 **Used by:**
-- [`IsLatticeOfRank.discriminant_eq_mul_submoduleIndex`](29-IsLatticeOfRank.discriminant_eq_mul_submoduleIndex.md#frag-690c9c9d)
 - [`IsLatticeOfRank.of_submoduleIndex_ne_zero`](28-IsLatticeOfRank.of_submoduleIndex_ne_zero.md#frag-d4c1423d)
+- [`IsLatticeOfRank.discriminant_eq_mul_submoduleIndex`](29-IsLatticeOfRank.discriminant_eq_mul_submoduleIndex.md#frag-690c9c9d)
 <!-- /frag:links -->
 
 <a id="frag-c653c8b2"></a>

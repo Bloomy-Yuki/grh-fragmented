@@ -58,16 +58,16 @@ content_hash: 44be430717ba
 - [`IsComplexConj.false_of_isTotallyComplex`](../../../../Lib/ClassField/Global/AlbertBrauerHasseNoether.lean/07-IsComplexConj.false_of_isTotallyComplex.md#frag-a57c8e47) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 
 **Used by:**
-- [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-5ff3ab72)
 - [`ofGalPlus_toGalPlus`](09-toGalPlus_ofGalPlus-and-3-more.md#frag-bc2b218e)
 - [`continuous_ofGalPlus`](10-continuous_ofGalPlus.md#frag-c9c10d25)
 - [`ofGalPlus_mul_eq_or`](11-ofGalPlus_mul_eq_or.md#frag-d81c55b4)
 - [`cyclotomicKerPlus`](16-cyclotomicKerPlus.md#frag-df404b76)
-- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
+- [`IsKummerMap.hasKummerType`](32-IsKummerMap.hasKummerType.md#frag-5ff3ab72)
 - [`exists_toGalPlus_eq_ite`](07-exists_toGalPlus_eq_ite.md#frag-b8f70751)
+- [`two_nsmul_comp_ofGalPlus_mem_cocycles`](34-two_nsmul_comp_ofGalPlus_mem_cocycles.md#frag-1892c76d)
 - [`cyclotomicPlus_eq_one_of_isComplexConj`](15-cyclotomicPlus_apply-and-3-more.md#frag-75c17d90)
-- [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-bec0046a)
 - [`exists_isFrob_familyPlace`](23-exists_familyPlace_eq-and-2-more.md#frag-e31c3ac4)
+- [`IsKummerMap.sum_eq_zero`](36-IsKummerMap.sum_eq_zero.md#frag-bec0046a)
 - [`ofGalPlus_mem_inertiaAbove`](13-ofGalPlus_mem_inertiaAbove.md#frag-abd8747e)
 - [`kummerSetting`](27-kummerSetting.md#frag-1e38cfa9)
 <!-- /frag:links -->

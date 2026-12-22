@@ -40,11 +40,11 @@ Chooses real numbers $\mathrm{err}_l$, for $l\in\mathbb{N}$, that measure how mu
 - [`exists_err_gaugeLe_compositeLift`](../../UpperBound/Divisibility/LocalDivisibility.lean/15-exists_err_gaugeLe_compositeLift.md#frag-0f498d36) · `src/New/UpperBound/Divisibility/LocalDivisibility.lean`
 
 **Used by:**
-- [`divisibilityError_eq_zero`, `sum_divisibilityError_mul_log_le`, `divisibilityError_nonneg`](03-divisibilityError_nonneg-and-2-more.md#frag-2357ebd2)
+- [`divisibilityError_nonneg`, `divisibilityError_eq_zero`, `sum_divisibilityError_mul_log_le`](03-divisibilityError_nonneg-and-2-more.md#frag-6e87e324)
 - [`exists_colengthDvd_gaugeLe_divisibilityError`](04-exists_colengthDvd_gaugeLe_divisibilityError.md#frag-3f62351a)
+- [`gainExponent`](05-gainExponent-and-1-more.md#frag-824f6625)
 - [`log_invGainFactor_le`](09-log_invGainFactor_le.md#frag-4178d27f)
 - [`normalizedPoincare_mem_integralVectors`](18-normalizedPoincare_mem_integralVectors.md#frag-42b8ccc8)
-- [`gainExponent`](05-gainExponent-and-1-more.md#frag-824f6625)
 - [`indexLe_of_mem_image_normalizedPoincare`](19-indexLe_of_mem_image_normalizedPoincare.md#frag-e01f8667)
 <!-- /frag:links -->
 

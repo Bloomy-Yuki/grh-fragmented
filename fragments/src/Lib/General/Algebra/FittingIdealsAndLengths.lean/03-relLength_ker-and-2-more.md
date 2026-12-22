@@ -39,21 +39,21 @@ content_hash: d16d79b5d6fa
 - [`relLength`](02-DVR-and-8-more.md#frag-dc015919)
 
 **Used by:**
-- [`IsTiedPrimes.relLength_tied_le_sum_ker`](../../../../New/Congruences/Selmer/Untied.lean/21-IsTiedPrimes.relLength_tied_le_sum_ker.md#frag-39b37745) · `src/New/Congruences/Selmer/Untied.lean`
-- [`length_add_length_tiedSelmer_le`](../../../../New/Congruences/Selmer/Count.lean/15-length_add_length_tiedSelmer_le.md#frag-429a348b) · `src/New/Congruences/Selmer/Count.lean`
-- [`exists_length_localCocycles_tied_le`](../../../../New/Congruences/Selmer/Count.lean/14-exists_length_localCocycles_tied_le.md#frag-4a3e1daa) · `src/New/Congruences/Selmer/Count.lean`
-- [`relLength_bot`](06-relLength_bot-and-6-more.md#frag-61464b55)
 - [`length_localCocycles_le`](../../../ClassField/GaloisCohomology/TameSelmerCocycles.lean/09-length_localCocycles_le.md#frag-7037e816) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
-- [`tilting`](../../../../New/Congruences/Selmer/Descent.lean/02-tilting.md#frag-a18cf630) · `src/New/Congruences/Selmer/Descent.lean`
+- [`relLength_bot`](06-relLength_bot-and-6-more.md#frag-61464b55)
 - [`exists_matrix_addVal_det_le_length`](15-exists_matrix_addVal_det_le_length.md#frag-e82270ce)
-- [`ColengthDvd.relLength_le`](../../../../New/Reduction/Lattices/Colength.lean/14-ColengthDvd.relLength_le.md#frag-08298eea) · `src/New/Reduction/Lattices/Colength.lean`
-- [`KummerChart.dualDefect_le_of_few_low_weights`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/14-KummerChart.dualDefect_le_of_few_low_weights.md#frag-29870343) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
-- [`fittingIdeal.exists_addVal_le_relLength`](30-fittingIdeal.exists_addVal_le_relLength.md#frag-a7c03b93)
+- [`exists_length_localCocycles_tied_le`](../../../../New/Congruences/Selmer/Count.lean/14-exists_length_localCocycles_tied_le.md#frag-4a3e1daa) · `src/New/Congruences/Selmer/Count.lean`
+- [`length_add_length_tiedSelmer_le`](../../../../New/Congruences/Selmer/Count.lean/15-length_add_length_tiedSelmer_le.md#frag-429a348b) · `src/New/Congruences/Selmer/Count.lean`
+- [`tilting`](../../../../New/Congruences/Selmer/Descent.lean/02-tilting.md#frag-a18cf630) · `src/New/Congruences/Selmer/Descent.lean`
+- [`IsTiedPrimes.relLength_tied_le_sum_ker`](../../../../New/Congruences/Selmer/Untied.lean/21-IsTiedPrimes.relLength_tied_le_sum_ker.md#frag-39b37745) · `src/New/Congruences/Selmer/Untied.lean`
 - [`relLength_trans`](16-relLength_trans.md#frag-f9c35e5e)
-- [`New.Selmer.relLength_ribetCocycles_le`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/07-New.Selmer.relLength_ribetCocycles_le.md#frag-20e50362) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
-- [`relLength_deepConstants_add_one_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/15-relLength_deepConstants_add_one_le.md#frag-a79a644b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`fittingIdeal.exists_addVal_le_relLength`](30-fittingIdeal.exists_addVal_le_relLength.md#frag-a7c03b93)
+- [`KummerChart.dualDefect_le_of_few_low_weights`](../../../../New/Congruences/Lifting/CupOrthogonalityBounds.lean/14-KummerChart.dualDefect_le_of_few_low_weights.md#frag-29870343) · `src/New/Congruences/Lifting/CupOrthogonalityBounds.lean`
+- [`ColengthDvd.relLength_le`](../../../../New/Reduction/Lattices/Colength.lean/14-ColengthDvd.relLength_le.md#frag-08298eea) · `src/New/Reduction/Lattices/Colength.lean`
 - [`relLength_deepConstants_raiseOrder_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/08-relLength_deepConstants_raiseOrder_le.md#frag-abd62554) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`relLength_deepConstants_add_one_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/15-relLength_deepConstants_add_one_le.md#frag-a79a644b) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`relLength_iInf_comap_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/27-relLength_iInf_comap_deepConstants_le.md#frag-d0f4e726) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`New.Selmer.relLength_ribetCocycles_le`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/07-New.Selmer.relLength_ribetCocycles_le.md#frag-20e50362) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-0f3f3c2d"></a>

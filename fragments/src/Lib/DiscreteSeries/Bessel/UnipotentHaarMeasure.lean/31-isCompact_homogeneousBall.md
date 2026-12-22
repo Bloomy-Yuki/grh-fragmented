@@ -51,7 +51,7 @@ content_hash: 8310c335f5e9
 ## 1 · `isCompact_homogeneousBall` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=05d575ec2e7d noted=05d575ec2e7d -->

@@ -46,7 +46,7 @@ content_hash: b63117e59c88
 ## 1 · `IsTight.modEq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0490870c5818 noted=0490870c5818 -->

@@ -48,7 +48,7 @@ content_hash: ae8576f629e8
 ## 1 · `rTensor_frobenius_sub_id_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30b7f58bd1ac noted=30b7f58bd1ac -->

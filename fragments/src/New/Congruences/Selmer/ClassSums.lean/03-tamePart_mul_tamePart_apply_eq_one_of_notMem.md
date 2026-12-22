@@ -43,16 +43,16 @@ content_hash: d22829e1216b
 - [`places_twistModulus`](../../../OneLift/ComparisonOperator/ExchangeData.lean/31-places_twistModulus.md#frag-9d1f8097) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 
 **Used by:**
+- [`integralAlgebraicPart_insert`](04-integralAlgebraicPart_insert.md#frag-ac7a7400)
 - [`detPeriod_mul_upsilonU1_insert`](08-detPeriod_mul_upsilonU1_insert.md#frag-2c472b0a)
 - [`exists_isIntegralMeasure_norm_sq_detPeriod`](09-exists_isIntegralMeasure_norm_sq_detPeriod.md#frag-55861ca8)
-- [`integralAlgebraicPart_insert`](04-integralAlgebraicPart_insert.md#frag-ac7a7400)
 <!-- /frag:links -->
 
 <a id="frag-f48a1ed3"></a>
 ## 1 · `tamePart_mul_tamePart_apply_eq_one_of_notMem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4d830c03f296 noted=4d830c03f296 -->

@@ -43,10 +43,10 @@ content_hash: 36e07bbcca76
 - [`frameImage_one_mulVec`](../BesselLevelStructure.lean/20-frameImage_one_mulVec-and-2-more.md#frag-1ecd34d4) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
 **Used by:**
-- [`frameImage_mulVec_mem_commonIsotropic`](../TermStructure.lean/37-frameImage_mulVec_mem_commonIsotropic.md#frag-76871c85) · `src/New/Spanning/Unfolding/TermStructure.lean`
-- [`HasCellRank.exists_isotropic_inter_vector`](../../RemainingTerms/OrthogonalLifts.lean/04-HasCellRank.exists_isotropic_inter_vector.md#frag-a09c3d2d) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`HasCellRank.abs_norm_det_updateRow_paddedLeading`](../../RemainingTerms/BorderedDeterminant.lean/32-HasCellRank.abs_norm_det_updateRow_paddedLeading.md#frag-d4204116) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`HasCellRank.exists_isotropic_inter_vector`](../../RemainingTerms/OrthogonalLifts.lean/04-HasCellRank.exists_isotropic_inter_vector.md#frag-a09c3d2d) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
 - [`CharsAgree.mul_star_eq_of_pairOccursAt`](../Climbing.lean/42-CharsAgree.mul_star_eq_of_pairOccursAt.md#frag-f5b805f3) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`frameImage_mulVec_mem_commonIsotropic`](../TermStructure.lean/37-frameImage_mulVec_mem_commonIsotropic.md#frag-76871c85) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
 <a id="frag-c21a6e8e"></a>

@@ -41,15 +41,15 @@ content_hash: 8a2835f1a59e
 - [`differentiableAt_regularL`](../LFunctionGrowth.lean/11-differentiableAt_regularL.md#frag-cf1ee719) · `src/Lib/Analytic/PrimeNumberTheorem/LFunctionGrowth.lean`
 
 **Used by:**
-- [`New.eventually_norm_logDeriv_entireL_le_near_one`](../../Primes.lean/06-New.eventually_norm_logDeriv_entireL_le_near_one.md#frag-9b7782e8) · `src/Lib/Analytic/Primes.lean`
 - [`eventually_norm_logDeriv_entireL_le`](07-eventually_norm_logDeriv_entireL_le.md#frag-9edcb0cb)
+- [`New.eventually_norm_logDeriv_entireL_le_near_one`](../../Primes.lean/06-New.eventually_norm_logDeriv_entireL_le_near_one.md#frag-9b7782e8) · `src/Lib/Analytic/Primes.lean`
 <!-- /frag:links -->
 
 <a id="frag-9deb8c73"></a>
 ## 1 · `eventually_le_norm_regularL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7b81d9981ac0 noted=7b81d9981ac0 -->

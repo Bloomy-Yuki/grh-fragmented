@@ -43,8 +43,8 @@ content_hash: 47d739067a59
 - [`mem_range_of_approx`](../../../General/Algebra/AdicCompletion.lean/43-mem_range_of_approx.md#frag-0c2600b8) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
-- [`Bmax.exists_frobEnd_sub_eq_and_coe_eq`](24-Bmax.exists_frobEnd_sub_eq_and_coe_eq.md#frag-347be1bb)
 - [`exists_tPeriod`](07-exists_tPeriod.md#frag-9fb4ef35)
+- [`Bmax.exists_frobEnd_sub_eq_and_coe_eq`](24-Bmax.exists_frobEnd_sub_eq_and_coe_eq.md#frag-347be1bb)
 <!-- /frag:links -->
 
 <a id="frag-086d7549"></a>

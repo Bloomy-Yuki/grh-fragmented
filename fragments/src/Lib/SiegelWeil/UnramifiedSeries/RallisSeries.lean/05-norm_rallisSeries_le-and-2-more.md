@@ -50,8 +50,8 @@ content_hash: 9846beaf9171
 - [`tendstoUniformly_rallisSeries`](04-tendstoUniformly_rallisSeries.md#frag-1247cc55)
 
 **Used by:**
-- [`isForm_rallisSeries`](13-isForm_rallisSeries.md#frag-3fc5b1a2)
 - [`realConv_eq_zero_of_lift_eq_zero`](../../RallisInner/SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-7171c42d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`isForm_rallisSeries`](13-isForm_rallisSeries.md#frag-3fc5b1a2)
 - [`eq_zero_of_rallisSeries_eq_zero`](19-eq_zero_of_rallisSeries_eq_zero.md#frag-af454cfe)
 - [`isAutomorphic_rallisSeries`](12-isAutomorphic_rallisSeries.md#frag-2ad652ab)
 <!-- /frag:links -->

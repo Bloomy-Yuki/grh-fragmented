@@ -61,16 +61,16 @@ content_hash: 28796255d0e1
 - [`PadicTest.mem_nearZeros_of_rTensor_eq_zero`](22-PadicTest.mem_nearZeros_of_rTensor_eq_zero.md#frag-b271f8fc)
 
 **Used by:**
-- [`finite_and_primitive_comparison`](../ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`hasLineFormula_tiltTheory`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/24-hasLineFormula_tiltTheory.md#frag-9a3c7f40) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`hasLineFormula_locallyConstant`](../../../Cohomology/ProjectiveLine/ConstantLineFormula.lean/15-hasLineFormula_locallyConstant.md#frag-dedec35f) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`hasLineFormula_tiltTheory`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/24-hasLineFormula_tiltTheory.md#frag-9a3c7f40) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`finite_and_primitive_comparison`](../ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-b101fe2c"></a>
 ## 1 · `tiltTheory` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af84cbfb19d5 noted=af84cbfb19d5 -->

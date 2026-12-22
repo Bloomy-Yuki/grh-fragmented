@@ -46,7 +46,7 @@ content_hash: 13b8d3796a55
 ## 1 · `star_nextDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=416a475f6c7f noted=416a475f6c7f -->

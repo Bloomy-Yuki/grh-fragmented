@@ -49,13 +49,13 @@ content_hash: 57d6f754b795
 **Used by:**
 - [`exists_arc`](../BallImmersion.lean/09-exists_arc.md#frag-303facdc) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
 - [`exists_comp_datumPoint_act`](33-exists_comp_datumPoint_act.md#frag-9ddae274)
-- [`isDenseFamily_datumPoint`](32-isDenseFamily_datumPoint.md#frag-a3154960)
 - [`UniversalFamily.isHolomorphicImmersionAt_datumPoint`](../BallImmersion.lean/07-UniversalFamily.isHolomorphicImmersionAt_datumPoint.md#frag-b99d9269) · `src/Lib/Shimura/IntegralModel/BallImmersion.lean`
+- [`isDenseFamily_datumPoint`](32-isDenseFamily_datumPoint.md#frag-a3154960)
 - [`New.Variety.UniversalFamily.GraphClosure.isTangentPoly_localTerm_of_translate`](../TowerExistence.lean/04-New.Variety.UniversalFamily.GraphClosure.isTangentPoly_local.md#frag-4082c9dd) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](../TowerExistence.lean/12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-41076ddc) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq`](../TowerExistence.lean/05-New.Variety.UniversalFamily.GraphClosure.exists_point_act_eq.md#frag-498413bf) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
-- [`UniversalFamily.GraphClosure.point_comp_proj_towerPairs`](../TowerExistence.lean/10-UniversalFamily.GraphClosure.point_comp_proj_towerPairs.md#frag-65c73f67) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_apply_mk_of_translate`](../TowerExistence.lean/06-New.Variety.UniversalFamily.GraphClosure.exists_forall_eq_ap.md#frag-72258596) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`UniversalFamily.GraphClosure.point_comp_proj_towerPairs`](../TowerExistence.lean/10-UniversalFamily.GraphClosure.point_comp_proj_towerPairs.md#frag-65c73f67) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
+- [`UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq`](../TowerExistence.lean/12-UniversalFamily.GraphClosure.eq_of_point_comp_deck_eq.md#frag-41076ddc) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`New.Variety.exists_model`](../TowerExistence.lean/13-New.Variety.exists_model.md#frag-857ea4e3) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`GraphClosure.exists_level_point_eq`](28-GraphClosure.exists_level_point_eq.md#frag-e8e0125c)
 <!-- /frag:links -->

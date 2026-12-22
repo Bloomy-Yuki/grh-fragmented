@@ -47,7 +47,7 @@ content_hash: c80606338699
 ## 1 · `invert_toLaurent_C_sub_C_mul_X` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=be3c4f708e14 noted=be3c4f708e14 -->

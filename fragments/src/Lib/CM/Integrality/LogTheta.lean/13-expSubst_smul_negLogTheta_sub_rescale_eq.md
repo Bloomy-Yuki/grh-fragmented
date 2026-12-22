@@ -46,16 +46,16 @@ content_hash: 5fd1cbf0ee6a
 - [`expSubst_sub_rescale_eq`](12-expSubst_sub_rescale_eq.md#frag-a5fb9fb1)
 
 **Used by:**
+- [`expSubst_sub_rescale_mem_of_mem_quadInt`](16-expSubst_sub_rescale_mem_of_mem_quadInt.md#frag-511ace4b)
 - [`exists_rescale_theta_eq_pow_mul_one_add_smul`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/11-exists_rescale_theta_eq_pow_mul_one_add_smul.md#frag-35d9e2d8) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`exists_negLogTheta_frobenius_congruence`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/12-exists_negLogTheta_frobenius_congruence.md#frag-4e485e7a) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
-- [`expSubst_sub_rescale_mem_of_mem_quadInt`](16-expSubst_sub_rescale_mem_of_mem_quadInt.md#frag-511ace4b)
 <!-- /frag:links -->
 
 <a id="frag-3f840c9e"></a>
 ## 1 · `expSubst_smul_negLogTheta_sub_rescale_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f3124006074b noted=f3124006074b -->

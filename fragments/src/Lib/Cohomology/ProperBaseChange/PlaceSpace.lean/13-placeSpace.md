@@ -42,22 +42,22 @@ content_hash: e23ffbaeefec
 - [`numerator`, `denominator`](08-denominator-and-1-more.md#frag-c691d6ed)
 
 **Used by:**
-- [`exists_algebraMap_residueField_comp_eq`](15-exists_algebraMap_residueField_comp_eq.md#frag-1ba118eb)
-- [`finiteValueSubring_mem_or_inv_mem`](30-finiteValueSubring_mem_or_inv_mem.md#frag-23314bc3)
-- [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e)
 - [`placeSpaceMap`](14-placeSpaceMap.md#frag-573fb4cd)
-- [`exists_isLocalHom_eq_projHom_comp`](27-exists_isLocalHom_eq_projHom_comp.md#frag-594e7945)
-- [`baseRingMap_mem_placeGraph`](26-baseRingMap_mem_placeGraph.md#frag-8576050a)
-- [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-c50ae303)
-- [`exists_eq_projHom_comp_of_le_finiteValueSubring`](31-exists_eq_projHom_comp_of_le_finiteValueSubring.md#frag-d9104f7c)
+- [`exists_algebraMap_residueField_comp_eq`](15-exists_algebraMap_residueField_comp_eq.md#frag-1ba118eb)
 - [`placeGraph_map`](17-placeGraph_map.md#frag-e290dc8c)
+- [`killingPlaces`](18-killingPlaces-and-1-more.md#frag-52a01d1e)
+- [`baseRingMap_mem_placeGraph`](26-baseRingMap_mem_placeGraph.md#frag-8576050a)
+- [`exists_isLocalHom_eq_projHom_comp`](27-exists_isLocalHom_eq_projHom_comp.md#frag-c79ca62f)
+- [`exists_valuationSubring_eq_finiteValueSubring`](29-exists_valuationSubring_eq_finiteValueSubring.md#frag-c50ae303)
+- [`finiteValueSubring_mem_or_inv_mem`](30-finiteValueSubring_mem_or_inv_mem.md#frag-23314bc3)
+- [`exists_eq_projHom_comp_of_le_finiteValueSubring`](31-exists_eq_projHom_comp_of_le_finiteValueSubring.md#frag-d9104f7c)
 <!-- /frag:links -->
 
 <a id="frag-fabe6882"></a>
 ## 1 · `placeSpace` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30fcf46988f3 noted=30fcf46988f3 -->

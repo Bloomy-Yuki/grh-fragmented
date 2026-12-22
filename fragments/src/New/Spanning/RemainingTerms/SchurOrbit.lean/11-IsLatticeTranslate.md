@@ -47,19 +47,19 @@ content_hash: 4c3a739318c0
 - [`initialIsotropicIndex`](10-initialIsotropicIndex-and-3-more.md#frag-caaf5629)
 
 **Used by:**
-- [`HasCellRank.exists_isLatticeTranslate`](17-HasCellRank.exists_isLatticeTranslate.md#frag-5034c049)
-- [`tsum_schurWeight_fibre_le`](19-tsum_schurWeight_fibre_le.md#frag-9580c1ea)
-- [`frameX₀Part_eichlerShift_inv_mul`](14-frameX0Part_eichlerShift_inv_mul.md#frag-abe292d9)
 - [`IsLatticeTranslate.frameX₀Part_eq`](13-IsLatticeTranslate.frameX0Part_eq.md#frag-d89f9054)
+- [`frameX₀Part_eichlerShift_inv_mul`](14-frameX0Part_eichlerShift_inv_mul.md#frag-abe292d9)
+- [`HasCellRank.exists_isLatticeTranslate`](17-HasCellRank.exists_isLatticeTranslate.md#frag-5034c049)
+- [`tsum_orbit_le_of_isLatticeTranslate`](18-tsum_orbit_le_of_isLatticeTranslate.md#frag-f54e980e)
+- [`tsum_schurWeight_fibre_le`](19-tsum_schurWeight_fibre_le.md#frag-9580c1ea)
 - [`exists_tsum_schurWeight_le`](21-exists_tsum_schurWeight_le.md#frag-e2c6aa3c)
-- [`tsum_orbit_le_of_isLatticeTranslate`](18-tsum_orbit_le_of_isLatticeTranslate.md#frag-e62a5152)
 <!-- /frag:links -->
 
 <a id="frag-66dcee70"></a>
 ## 1 · `IsLatticeTranslate` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=04bfd7ca146d noted=04bfd7ca146d -->

@@ -45,9 +45,9 @@ content_hash: d93df09f09e4
 - [`star_half`](06-traceOneAdele_mem-and-3-more.md#frag-d6c76316)
 
 **Used by:**
+- [`cocycleIntegrand_eq`](../FiniteCocycle.lean/03-cocycleIntegrand_eq.md#frag-9714d218) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`finVac_add`](18-finVac_add.md#frag-5debbf4c)
 - [`semichar_finiteImage_add`](../ThetaDictionary.lean/20-semichar_finiteImage_add.md#frag-8f367ce4) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
-- [`cocycleIntegrand_eq`](../FiniteCocycle.lean/03-cocycleIntegrand_eq.md#frag-9714d218) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
 - [`finHeisenbergOp_finHeisenbergOp`](../VacuumProjections.lean/03-finHeisenbergOp_finHeisenbergOp.md#frag-d1fe100d) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 <!-- /frag:links -->
 

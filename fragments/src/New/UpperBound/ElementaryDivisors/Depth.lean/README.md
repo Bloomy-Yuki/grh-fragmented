@@ -44,7 +44,7 @@
 | 32 | [`New.FrobeniusCycle.sum_deepIndicator_div_le`](32-New.FrobeniusCycle.sum_deepIndicator_div_le.md) | lemma | 776–802 | — | — | ⬜ | *not described yet* |
 | 33 | [`New.FrobeniusCycle.sum_finrank_deepForms_le`](33-New.FrobeniusCycle.sum_finrank_deepForms_le.md) | lemma | 805–853 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MultivariatePolynomials.lean](../../../../Lib/General/Algebra/MultivariatePolynomials.lean/README.md) · [TwistingData.lean](../TwistingData.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/MultivariatePolynomials.lean`](../../../../Lib/General/Algebra/MultivariatePolynomials.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/TwistingData.lean`](../TwistingData.lean/README.md)
 
-**Used by files:** [ElementaryDivisorTheorem.lean](../ElementaryDivisorTheorem.lean/README.md)
+**Used by files:** [`src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`](../ElementaryDivisorTheorem.lean/README.md)
 <!-- /frag:index -->

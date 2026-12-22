@@ -28,7 +28,7 @@
 | 16 | [`fixesLeft_modKernelStdSpace`](16-fixesLeft_modKernelStdSpace.md) | lemma | 485–514 | — | — | ⬜ | *not described yet* |
 | 17 | [`stdClassSum_rowStabilizer_eq`](17-stdClassSum_rowStabilizer_eq.md) | lemma | 517–595 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PAdicGauge.lean](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/README.md) · [BlockEmbeddings.lean](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/README.md) · [MatchingPartners.lean](../../../Determinant/Exchange/MatchingPartners.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/README.md) · [`src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/README.md) · [`src/New/Determinant/Exchange/MatchingPartners.lean`](../../../Determinant/Exchange/MatchingPartners.lean/README.md)
 
-**Used by files:** [ExplicitMatching.lean](../../../Determinant/Exchange/ExplicitMatching.lean/README.md) · [GluedLattices.lean](../GluedLattices.lean/README.md)
+**Used by files:** [`src/New/Determinant/Exchange/ExplicitMatching.lean`](../../../Determinant/Exchange/ExplicitMatching.lean/README.md) · [`src/New/OneLift/ComparisonOperator/GluedLattices.lean`](../GluedLattices.lean/README.md)
 <!-- /frag:index -->

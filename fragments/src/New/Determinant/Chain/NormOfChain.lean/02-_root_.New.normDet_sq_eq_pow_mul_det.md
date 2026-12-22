@@ -47,7 +47,7 @@ content_hash: 0c09c83d12d7
 ## 1 · `_root_.New.normDet_sq_eq_pow_mul_det` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a32afc0ffe39 noted=a32afc0ffe39 -->

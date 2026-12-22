@@ -48,7 +48,7 @@ content_hash: b3074d9c0498
 ## 1 · `fockPairing_monomial_monomial_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=99863a168946 noted=99863a168946 -->

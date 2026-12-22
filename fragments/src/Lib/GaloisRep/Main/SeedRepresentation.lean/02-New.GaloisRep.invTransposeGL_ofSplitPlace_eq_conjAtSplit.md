@@ -53,7 +53,7 @@ content_hash: 2896a8b9d73a
 ## 1 · `New.GaloisRep.invTransposeGL_ofSplitPlace_eq_conjAtSplit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=18642f666153 noted=18642f666153 -->

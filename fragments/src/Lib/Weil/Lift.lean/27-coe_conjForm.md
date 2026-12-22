@@ -46,7 +46,7 @@ content_hash: c2b4c928fd7f
 ## 1 · `coe_conjForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=859d6cb4c414 noted=859d6cb4c414 -->

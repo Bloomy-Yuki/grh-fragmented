@@ -43,22 +43,22 @@ content_hash: 204094520ffd
 - [`Ô`](../../Adelic/Adeles/Basic.lean/12-O.md#frag-dfbdf214) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`polarResidue_eq_of_add_mul_eq`](11-polarResidue_eq_of_add_mul_eq.md#frag-2069067b)
-- [`polarResidue_eq_mul_iff`, `polarResidue_add_mul`, `polarResidue_eq_iff`](08-v_add_mul_le-and-4-more.md#frag-38239ed7)
-- [`IsNeighbourVector.exists_smul_sub_mem`](16-IsNeighbourVector.exists_smul_sub_mem.md#frag-5d3c6c81)
-- [`MapsNeighbour.of_polarResidue_eq`](26-MapsNeighbour.of_polarResidue_eq.md#frag-643e3b6b)
-- [`card_neighbourResidues_sq_le`](12-card_neighbourResidues_sq_le.md#frag-76ce4fa9)
-- [`polarResidue_eq_zero_iff`](07-polarResidue_eq_zero_iff.md#frag-96157783)
-- [`IsNeighbourVector.polarResidue_ne_zero`](13-IsNeighbourVector.polarResidue_ne_zero.md#frag-9cb0dc32)
-- [`exists_family_mapsNeighbour`](27-exists_family_mapsNeighbour.md#frag-a4692fe0)
 - [`polarResidue_eq_residue`](06-uniformizer_mul_mem-and-1-more.md#frag-c9c79530)
+- [`polarResidue_eq_zero_iff`](07-polarResidue_eq_zero_iff.md#frag-96157783)
+- [`polarResidue_add_mul`, `polarResidue_eq_mul_iff`, `polarResidue_eq_iff`](08-v_add_mul_le-and-4-more.md#frag-430812c3)
+- [`polarResidue_eq_of_add_mul_eq`](11-polarResidue_eq_of_add_mul_eq.md#frag-2069067b)
+- [`card_neighbourResidues_sq_le`](12-card_neighbourResidues_sq_le.md#frag-76ce4fa9)
+- [`IsNeighbourVector.polarResidue_ne_zero`](13-IsNeighbourVector.polarResidue_ne_zero.md#frag-9cb0dc32)
 - [`IsNeighbourVector.line`](14-IsNeighbourVector.line.md#frag-de877639)
+- [`IsNeighbourVector.exists_smul_sub_mem`](16-IsNeighbourVector.exists_smul_sub_mem.md#frag-5d3c6c81)
 - [`IsNeighbourVector.polarResidue_dot_sub_mem`](25-IsNeighbourVector.polarResidue_dot_sub_mem.md#frag-e0e72bb6)
-- [`stepWeight_le_of_isSplit`](../UnramifiedSeries/VacuumCoefficients.lean/30-stepWeight_le_of_isSplit.md#frag-280df06f) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
+- [`MapsNeighbour.of_polarResidue_eq`](26-MapsNeighbour.of_polarResidue_eq.md#frag-643e3b6b)
+- [`exists_family_mapsNeighbour`](27-exists_family_mapsNeighbour.md#frag-a4692fe0)
 - [`card_neighbourResidues_le_one`](09-card_neighbourResidues_le_one.md#frag-413457b6)
 - [`NeighbourStep`](../UnramifiedSeries/VacuumCoefficients.lean/26-NeighbourStep.md#frag-464b9390) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
+- [`stepWeight_le_card_div`](../UnramifiedSeries/VacuumCoefficients.lean/29-stepWeight_le_card_div.md#frag-f45305d2) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
+- [`stepWeight_le_of_isSplit`](../UnramifiedSeries/VacuumCoefficients.lean/30-stepWeight_le_of_isSplit.md#frag-280df06f) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 - [`stepWeight_le`](../UnramifiedSeries/VacuumCoefficients.lean/31-stepWeight_le.md#frag-5e5c04a3) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
-- [`stepWeight_le_card_div`](../UnramifiedSeries/VacuumCoefficients.lean/29-stepWeight_le_card_div.md#frag-687d69fc) · `src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean`
 <!-- /frag:links -->
 
 <a id="frag-7f905c55"></a>

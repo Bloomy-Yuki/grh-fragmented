@@ -56,7 +56,7 @@ content_hash: 2d9c09d81a56
 ## 1 · `gram_linkMetric_eq_gram_sourceCols` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=88fd17ea7011 noted=88fd17ea7011 -->

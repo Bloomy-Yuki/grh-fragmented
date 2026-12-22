@@ -51,8 +51,8 @@ content_hash: 34a31a1d9ea0
 - [`hasPrimeDensity_card_degree_one`](../../HeckeL/EulerProduct.lean/22-hasPrimeDensity_card_degree_one.md#frag-afff7a94) · `src/Lib/ClassField/HeckeL/EulerProduct.lean`
 
 **Used by:**
-- [`index_le_finrank_of_adeleNorm_mem`](14-index_le_finrank_of_adeleNorm_mem.md#frag-0f25cdc5)
 - [`hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem`](13-hasPrimeDensity_addChar_uniformizer_of_adeleNorm_mem.md#frag-fd1373db)
+- [`index_le_finrank_of_adeleNorm_mem`](14-index_le_finrank_of_adeleNorm_mem.md#frag-0f25cdc5)
 <!-- /frag:links -->
 
 <a id="frag-16d758fc"></a>

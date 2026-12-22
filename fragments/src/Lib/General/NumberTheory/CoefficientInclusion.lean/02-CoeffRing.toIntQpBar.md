@@ -41,20 +41,20 @@ content_hash: b9a29723b999
 - [`CoeffRing.norm_le_one`](../CoefficientRings.lean/08-CoeffRing.exists_mem_iff-and-1-more.md#frag-84f0a021) · `src/Lib/General/NumberTheory/CoefficientRings.lean`
 
 **Used by:**
-- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-05bd067e) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`twistedLengthLe_pointChar`](../../../../New/Congruences/Selmer/Line.lean/16-twistedLengthLe_pointChar.md#frag-1841537d) · `src/New/Congruences/Selmer/Line.lean`
-- [`CoeffRing.toIntQpBar_comp_inclusion`, `CoeffRing.dvd_of_toIntQpBar_dvd`, `CoeffRing.normLength_addVal_eval₂`, `CoeffRing.coe_toIntQpBar`](03-CoeffRing.coe_toIntQpBar-and-4-more.md#frag-1d9e592d)
-- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`exists_boundsSelmer_ellVal_eval_le`](../../../../New/Congruences/Selmer/Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a) · `src/New/Congruences/Selmer/Line.lean`
+- [`CoeffRing.coe_toIntQpBar`, `CoeffRing.toIntQpBar_comp_inclusion`, `CoeffRing.dvd_of_toIntQpBar_dvd`, `CoeffRing.normLength_addVal_eval₂`](03-CoeffRing.coe_toIntQpBar-and-4-more.md#frag-92ae4797)
 - [`CoeffRing.eventually_exists_toIntQpBar_eq`](04-CoeffRing.eventually_exists_toIntQpBar_eq.md#frag-cc010f92)
+- [`exists_boundsSelmer_ellVal_eval_le`](../../../../New/Congruences/Selmer/Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-d98f79bb) · `src/New/Congruences/Selmer/Line.lean`
+- [`twistedLengthLe_pointChar`](../../../../New/Congruences/Selmer/Line.lean/16-twistedLengthLe_pointChar.md#frag-1841537d) · `src/New/Congruences/Selmer/Line.lean`
 - [`nonempty_twistPolynomials_of_isTiedPrimes`](../../../../New/Congruences/Selmer/Line.lean/20-nonempty_twistPolynomials_of_isTiedPrimes.md#frag-e9c36238) · `src/New/Congruences/Selmer/Line.lean`
+- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-05bd067e) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`exists_mFoldTwist_hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/12-exists_mFoldTwist_hasDivisibleSelmerLengthLe.md#frag-2b94ecbc) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-a5948727"></a>
 ## 1 · `CoeffRing.toIntQpBar` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0b1b52d830bc noted=0b1b52d830bc -->

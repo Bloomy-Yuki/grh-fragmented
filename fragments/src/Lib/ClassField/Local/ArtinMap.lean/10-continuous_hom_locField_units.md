@@ -44,8 +44,8 @@ content_hash: 03bcc0a7450b
 - [`isOpen_of_forall_pow_mem`](09-isOpen_of_forall_pow_mem.md#frag-df9537d4)
 
 **Used by:**
-- [`QZChar.eventually_artinAt_eq_one`](../../Global/ArtinMap.lean/09-QZChar.eventually_artinAt_eq_one.md#frag-280dbd1c) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`abelianLift_artinAt_eq_one_of_mem_closure`](../../Global/AlbertBrauerHasseNoether.lean/19-abelianLift_artinAt_eq_one_of_mem_closure.md#frag-ad78d6ac) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`QZChar.eventually_artinAt_eq_one`](../../Global/ArtinMap.lean/09-QZChar.eventually_artinAt_eq_one.md#frag-280dbd1c) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`isLocalArtin_localArtin`](13-isLocalArtin_localArtin.md#frag-c05249d8)
 - [`exists_localArtin_eq_of_isFrob_pow`](23-exists_localArtin_eq_of_isFrob_pow.md#frag-ca0e4062)
 <!-- /frag:links -->

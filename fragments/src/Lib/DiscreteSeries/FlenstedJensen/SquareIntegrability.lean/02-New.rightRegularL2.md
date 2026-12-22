@@ -39,26 +39,26 @@ content_hash: 43a95611653a
 - [`USign`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-32d03717) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`inner_toL2_rightRegularL2`, `continuous_rightRegularL2_toL2_dsGenerator`](25-inner_toL2_rightRegularL2-and-1-more.md#frag-070ce3a3)
-- [`_root_.New.inner_toLp_rightRegularL2_toLp`](24-_root_.New.inner_toLp_rightRegularL2_toLp.md#frag-1afd8e2a)
-- [`New.isUnitaryRep_rightRegularL2`](03-New.isUnitaryRep_rightRegularL2.md#frag-22d74342)
-- [`exists_isKHighest_inner_eq_mean_coefficient`](../../Character/MultiplicityOrbitalIntegral.lean/05-exists_isKHighest_inner_eq_mean_coefficient.md#frag-32b213cf) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-37a44107)
-- [`isDerivedAction_toL2`](28-isDerivedAction_toL2.md#frag-3b158337)
 - [`mean_coefficient_lowering`](../../Character/MultiplicityOrbitalIntegral.lean/04-mean_coefficient_lowering.md#frag-4ef0deaf) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`isDerivedAction_toL2_and_inner_toL2`](30-isDerivedAction_toL2_and_inner_toL2.md#frag-7c8edde7)
-- [`HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral`](../../../../New/Spanning/Bessel/SchurBound.lean/06-HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral.md#frag-91378ede) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`exists_isKHighest_inner_eq_mean_coefficient`](../../Character/MultiplicityOrbitalIntegral.lean/05-exists_isKHighest_inner_eq_mean_coefficient.md#frag-32b213cf) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`mean_coefficient_eq_sum_norm_sq`](../../Character/MultiplicityOrbitalIntegral.lean/06-mean_coefficient_eq_sum_norm_sq.md#frag-d29e1e73) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`New.isUnitaryRep_rightRegularL2`](03-New.isUnitaryRep_rightRegularL2.md#frag-22d74342)
+- [`_root_.New.inner_toLp_rightRegularL2_toLp`](24-_root_.New.inner_toLp_rightRegularL2_toLp.md#frag-1afd8e2a)
+- [`inner_toL2_rightRegularL2`, `continuous_rightRegularL2_toL2_dsGenerator`](25-inner_toL2_rightRegularL2-and-1-more.md#frag-070ce3a3)
 - [`inner_smear_rightRegularL2_toL2_dsGenerator`](26-inner_smear_rightRegularL2_toL2_dsGenerator.md#frag-9f62f855)
 - [`rightRegularL2_toL2_eq_smear`](27-rightRegularL2_toL2_eq_smear.md#frag-a12e99ff)
+- [`isDerivedAction_toL2`](28-isDerivedAction_toL2.md#frag-3b158337)
+- [`inner_toL2_dsGenerator_rightRegularL2`](29-inner_toL2_dsGenerator_rightRegularL2.md#frag-b31654a2)
+- [`isDerivedAction_toL2_and_inner_toL2`](30-isDerivedAction_toL2_and_inner_toL2.md#frag-7c8edde7)
 - [`norm_apply_le_norm`](34-norm_apply_le_norm.md#frag-b23e86ea)
-- [`mean_coefficient_eq_sum_norm_sq`](../../Character/MultiplicityOrbitalIntegral.lean/06-mean_coefficient_eq_sum_norm_sq.md#frag-d29e1e73) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral`](../../../../New/Spanning/Bessel/SchurBound.lean/06-HCParam.HasLargeGap.norm_sq_eq_formalDegree_mul_integral.md#frag-91378ede) · `src/New/Spanning/Bessel/SchurBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-92c9286a"></a>
 ## 1 · `New.rightRegularL2` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1dcae4c1a088 noted=1dcae4c1a088 -->

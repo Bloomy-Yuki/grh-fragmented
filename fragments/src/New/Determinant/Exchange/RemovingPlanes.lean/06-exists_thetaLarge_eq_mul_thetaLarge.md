@@ -50,15 +50,15 @@ content_hash: 899d9c6bb026
 - [`SplitTameChar.readsAt`](../../../../Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean/12-SplitTameChar.readsAt.md#frag-1d478c15) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 
 **Used by:**
-- [`RowColExchangeIdentity.congr_second_space`](15-RowColExchangeIdentity.congr_second_space.md#frag-417f5b7a)
 - [`exists_thetaLarge_thetaSmall_eq_circle_mul`](07-exists_thetaLarge_thetaSmall_eq_circle_mul.md#frag-e801f9df)
+- [`RowColExchangeIdentity.congr_second_space`](15-RowColExchangeIdentity.congr_second_space.md#frag-417f5b7a)
 <!-- /frag:links -->
 
 <a id="frag-aab1df31"></a>
 ## 1 · `exists_thetaLarge_eq_mul_thetaLarge` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6bcaecce1e76 noted=6bcaecce1e76 -->

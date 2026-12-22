@@ -43,15 +43,15 @@ content_hash: 0a1be3001495
 - [`range_pointMap_prod`](41-range_pointMap_prod.md#frag-2e0ac04b)
 
 **Used by:**
-- [`EtaleChart.exists_locus_eq_inf`](46-EtaleChart.exists_locus_eq_inf.md#frag-47ac7382)
 - [`IsChartCovered.prod`](45-IsChartCovered.prod.md#frag-be95d6dd)
+- [`EtaleChart.exists_locus_eq_inf`](46-EtaleChart.exists_locus_eq_inf.md#frag-47ac7382)
 <!-- /frag:links -->
 
 <a id="frag-e3b9173d"></a>
 ## 1 · `EtaleChart.mem_locus_prod_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=43d8eab1a1eb noted=43d8eab1a1eb -->

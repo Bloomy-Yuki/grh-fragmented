@@ -50,7 +50,7 @@ content_hash: b7b62c93fdd2
 ## 1 · `moebius_add_one_sub_constOne_pow_succ_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29e719647209 noted=29e719647209 -->

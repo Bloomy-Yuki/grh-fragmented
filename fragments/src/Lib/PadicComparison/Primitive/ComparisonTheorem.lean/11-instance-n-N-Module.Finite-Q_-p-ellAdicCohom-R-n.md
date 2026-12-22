@@ -47,7 +47,7 @@ content_hash: e05fca6d7c7b
 ## 1 · `instance {n : ℕ} : Module.Finite ℚ_[p] (ellAdicCohom R Ω n…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eea190f03cd7 noted=eea190f03cd7 -->

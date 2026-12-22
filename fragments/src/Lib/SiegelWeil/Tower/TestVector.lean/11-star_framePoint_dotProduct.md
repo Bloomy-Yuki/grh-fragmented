@@ -50,7 +50,7 @@ content_hash: 78adaed7dd6d
 ## 1 · `star_framePoint_dotProduct` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=17af2475a05b noted=17af2475a05b -->

@@ -38,15 +38,19 @@ content_hash: 1758c9525a47
 **Depends on:**
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean`](../../../Congruences/GaloisRepresentations/SelmerHypotheses.lean/README.md)
+- [`src/New/Derivatives/Sharpness/BoundAttained.lean`](../../../Derivatives/Sharpness/BoundAttained.lean/README.md)
+- [`src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`](../../ComparisonOperator/ThreeExchanges.lean/README.md)
+- [`src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`](../../FalseLifts/PeriodsOfFalseLifts.lean/README.md)
+- [`src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`](../AlgebraicPartSize.lean/README.md)
+- [`src/New/OneLift/HeckeValues/CentralAction.lean`](../CentralAction.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-80ca17b9"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fcde7d0883af noted=fcde7d0883af -->
@@ -62,10 +66,7 @@ import New.OneLift.HeckeValues.CentralAction
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-9d542259"></a>

@@ -45,14 +45,14 @@ content_hash: 2a932576f6cf
 - [`withOrders`](../ExponentLattices.lean/13-withOrders.md#frag-d076e758) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 
 **Used by:**
-- [`JumpLattice.shiftedStdOrders_zero`, `JumpLattice.mem_withOrders_shiftedStdOrders_of_le`](03-JumpLattice.mem_withOrders_shiftedStdOrders_of_le-and-2-more.md#frag-1d94dc54)
-- [`JumpLattice.letterProj_mem_constantsModE`](08-JumpLattice.letterProj_mem_constantsModE.md#frag-3e99f371)
 - [`pointsOver_longGapDepth_nonempty`](../CutExponentBounds.lean/18-pointsOver_longGapDepth_nonempty.md#frag-8d7d5948) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
-- [`JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart`](10-JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart.md#frag-01ee71d9)
-- [`JumpLattice.mem_withOrders_of_expansion_mem`](07-JumpLattice.mem_withOrders_of_expansion_mem.md#frag-1ac875f5)
-- [`JumpLattice.mem_withOrders_of_add_E_smul_mem`](06-JumpLattice.mem_withOrders_of_add_E_smul_mem.md#frag-1ba26dbe)
+- [`JumpLattice.mem_withOrders_shiftedStdOrders_of_le`, `JumpLattice.shiftedStdOrders_zero`](03-JumpLattice.mem_withOrders_shiftedStdOrders_of_le-and-2-more.md#frag-8cb9956b)
+- [`JumpLattice.letterProj_mem_constantsModE`](08-JumpLattice.letterProj_mem_constantsModE.md#frag-3e99f371)
 - [`JumpLattice.wittFq_smul_mem_constantsModE`](04-JumpLattice.wittFq_smul_mem_constantsModE.md#frag-62d6e99e)
 - [`JumpLattice.Hom.wittMap_mem_constantsModE`](05-JumpLattice.Hom.wittMap_mem_constantsModE-and-1-more.md#frag-a0377e38)
+- [`JumpLattice.mem_withOrders_of_add_E_smul_mem`](06-JumpLattice.mem_withOrders_of_add_E_smul_mem.md#frag-1ba26dbe)
+- [`JumpLattice.mem_withOrders_of_expansion_mem`](07-JumpLattice.mem_withOrders_of_expansion_mem.md#frag-1ac875f5)
+- [`JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart`](10-JumpLattice.exists_taylor_expansion_of_mem_stdOrdersPart.md#frag-87e43bbf)
 <!-- /frag:links -->
 
 <a id="frag-3abb55e6"></a>

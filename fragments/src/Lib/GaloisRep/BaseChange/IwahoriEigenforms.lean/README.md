@@ -34,7 +34,7 @@
 | 22 | [`heckeFun_iwahoriDoubleCoset_mul`](22-heckeFun_iwahoriDoubleCoset_mul.md) | lemma | 771–787 | — | — | ⬜ | *not described yet* |
 | 23 | [`exists_baseChange_isIwahoriEigen`](23-exists_baseChange_isIwahoriEigen.md) | lemma | 790–877 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PrimeDegreeTransfer.lean](../PrimeDegreeTransfer.lean/README.md) · [LocalFormTypes.lean](../../LocalGlobal/LocalFormTypes.lean/README.md) · [HeckeDegrees.lean](../../../LocalGL/Iwahori/HeckeDegrees.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`](../PrimeDegreeTransfer.lean/README.md) · [`src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`](../../LocalGlobal/LocalFormTypes.lean/README.md) · [`src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`](../../../LocalGL/Iwahori/HeckeDegrees.lean/README.md)
 
-**Used by files:** [IwahoriCompatibility.lean](../../LocalGlobal/IwahoriCompatibility.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`](../../LocalGlobal/IwahoriCompatibility.lean/README.md)
 <!-- /frag:index -->

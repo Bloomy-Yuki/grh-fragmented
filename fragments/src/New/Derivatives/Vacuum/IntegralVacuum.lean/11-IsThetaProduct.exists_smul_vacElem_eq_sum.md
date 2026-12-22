@@ -56,7 +56,7 @@ content_hash: bf4e4409cbf4
 ## 1 · `IsThetaProduct.exists_smul_vacElem_eq_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe1d3933c5b0 noted=fe1d3933c5b0 -->

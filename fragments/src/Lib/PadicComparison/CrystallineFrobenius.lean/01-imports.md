@@ -35,16 +35,16 @@ content_hash: 293d2929cebc
 <!-- frag:links -->
 **Source:** [`src/Lib/PadicComparison/CrystallineFrobenius.lean` L2–95](../../../../../src/Lib/PadicComparison/CrystallineFrobenius.lean#L2-L95) · **File overview:** [CrystallineFrobenius.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`](../Crystalline/ComparisonMap.lean/README.md)
+- [`src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`](../HodgeTate/PeriodMap.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-f42bf62e"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=db64d5edabda noted=db64d5edabda -->
@@ -56,10 +56,7 @@ import Lib.PadicComparison.HodgeTate.PeriodMap
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-592cf1cf"></a>

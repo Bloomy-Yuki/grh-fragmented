@@ -39,16 +39,16 @@ content_hash: d95f0dc8dc57
 - [`pi`](42-pi.md#frag-62b9b1f5)
 
 **Used by:**
-- [`lineBundle_pow_eq_pull`](../../../Shimura/ThetaModuli/ThetaFamilyRigidity.lean/15-lineBundle_eq_pull-and-1-more.md#frag-2c2a8091) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 - [`Variety.exists_maps_of_riemann_relation`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/18-Variety.exists_maps_of_riemann_relation.md#frag-54f03cef) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
 - [`Variety.exists_thetaFamily_of_points`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/28-Variety.exists_thetaFamily_of_points.md#frag-e0e860d3) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`lineBundle_pow_eq_pull`](../../../Shimura/ThetaModuli/ThetaFamilyRigidity.lean/15-lineBundle_eq_pull-and-1-more.md#frag-2c2a8091) · `src/Lib/Shimura/ThetaModuli/ThetaFamilyRigidity.lean`
 <!-- /frag:links -->
 
 <a id="frag-f86e4631"></a>
 ## 1 · `pull_pi` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b994ada2885 noted=1b994ada2885 -->

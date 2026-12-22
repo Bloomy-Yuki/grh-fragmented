@@ -47,7 +47,7 @@ content_hash: 59072e31c67c
 ## 1 · `_root_.New.lintegral_eq_norm_det_sq_mul_lintegral_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ddb234b7f518 noted=ddb234b7f518 -->

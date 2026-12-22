@@ -47,15 +47,15 @@ content_hash: 2fac5a26bb4a
 - [`mem_withOrders_of_le`](../ExponentLattices.lean/24-mem_withOrders_of_le.md#frag-e556f23c) · `src/New/Congruences/Lifting/ExponentLattices.lean`
 
 **Used by:**
+- [`SidePairing.isSafeMoveFst_of_orders`](../SafeMoves.lean/06-SidePairing.isSafeMoveFst_of_orders.md#frag-be2cd371) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`SidePairing.isSafeMoveSnd_of_orders`](../SafeMoves.lean/07-SidePairing.isSafeMoveSnd_of_orders.md#frag-badec398) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`SidePairing.isSafeMoveSnd_cocycle`](../SafeMoves.lean/21-SidePairing.isSafeMoveSnd_cocycle.md#frag-1c55418b) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`phi_pow_smul_mem_pointsOver`](37-phi_pow_smul_mem_pointsOver.md#frag-98162e44)
-- [`SidePairing.isSafeMoveSnd_of_orders`](../SafeMoves.lean/07-SidePairing.isSafeMoveSnd_of_orders.md#frag-badec398) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`SidePairing.isSafeMoveFst_of_orders`](../SafeMoves.lean/06-SidePairing.isSafeMoveFst_of_orders.md#frag-be2cd371) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`SidePairing.exists_stop_of_isLongGap`](../CutExponentBounds.lean/21-SidePairing.exists_stop_of_isLongGap.md#frag-d44e6818) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
 - [`isSafeMoveFst_of_negativeWindowDepth`](../FewLowJumps.lean/26-isSafeMoveFst_of_negativeWindowDepth.md#frag-9fa71649) · `src/New/Congruences/Lifting/FewLowJumps.lean`
 - [`SidePairing.exists_isSafePath_of_stop`](../SafeMoves.lean/20-SidePairing.exists_isSafePath_of_stop.md#frag-a330f065) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`SidePairing.isSafeMoveSnd_of_up`](../SafeMoves.lean/32-SidePairing.isSafeMoveSnd_of_up.md#frag-b4395b46) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`SidePairing.isSafeMoveFst_of_neg_le_jumps`](../SafeMoves.lean/31-SidePairing.isSafeMoveFst_of_neg_le_jumps.md#frag-c6cf0fbe) · `src/New/Congruences/Lifting/SafeMoves.lean`
-- [`SidePairing.exists_stop_of_isLongGap`](../CutExponentBounds.lean/21-SidePairing.exists_stop_of_isLongGap.md#frag-d44e6818) · `src/New/Congruences/Lifting/CutExponentBounds.lean`
+- [`SidePairing.isSafeMoveSnd_of_up`](../SafeMoves.lean/32-SidePairing.isSafeMoveSnd_of_up.md#frag-b4395b46) · `src/New/Congruences/Lifting/SafeMoves.lean`
 <!-- /frag:links -->
 
 <a id="frag-f4a6897a"></a>

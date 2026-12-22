@@ -42,33 +42,33 @@ content_hash: 20ca0eac6a9b
 - [`star_mem_Ô`](../../../Adelic/Adeles/Basic.lean/67-star_algebraMap_finAdele-and-9-more.md#frag-cdcc53c2) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`mem_integralU1_empty_of_snd_mem_Ô`, `val_reduceU1`, `snd_mem_Ô_of_mem_integralU1`, `reduceAt_eq_one_of_mem_integralU1`](26-mem_integralU1_empty_of_snd_mem_O-and-6-more.md#frag-0ceda2db)
 - [`mem_integralU1_iff`](11-mem_integralU1_iff-and-1-more.md#frag-0dad0ae0)
-- [`card_u1_classGroup_dvd_classNumber`](25-card_u1_classGroup_dvd_classNumber.md#frag-39b4eccc)
-- [`exists_mk_divStar_eq`](23-exists_mk_divStar_eq.md#frag-3ac2935c)
-- [`HasWeight.exists_pow_eq_prod`](43-HasWeight.exists_pow_eq_prod.md#frag-491f333c)
-- [`exists_mem_tameChars`](38-exists_mem_tameChars.md#frag-4e8b682a)
-- [`mem_integralU1_of_snd_eq_one`](13-mem_integralU1_of_snd_eq_one.md#frag-533b4f9f)
-- [`_root_.New.rationalU1_sup_integralU1_le_comap`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/02-_root_.New.rationalU1_sup_integralU1_le_comap.md#frag-56a25246) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`divStar_principalIdele_mem_sup`](20-divStar_principalIdele_mem_sup.md#frag-664361ee)
-- [`_root_.New.exists_norm_le_norm_twisted_classSum`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/03-_root_.New.exists_norm_le_norm_twisted_classSum.md#frag-67a5281f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`exists_classGroup_char_eq_of_hasWeight_zero`](39-exists_classGroup_char_eq_of_hasWeight_zero.md#frag-7400ebfb)
-- [`AdelicU1ClassGroup`](22-AdelicU1ClassGroup.md#frag-7ef324da)
 - [`isOpen_integralU1`](12-isOpen_integralU1.md#frag-851ab540)
+- [`mem_integralU1_of_snd_eq_one`](13-mem_integralU1_of_snd_eq_one.md#frag-533b4f9f)
 - [`reduceU1`](19-reduceU1.md#frag-957818fc)
+- [`divStar_principalIdele_mem_sup`](20-divStar_principalIdele_mem_sup.md#frag-664361ee)
 - [`divStar_mem_integralU1_empty`](21-divStar_mem_integralU1_empty.md#frag-9a15e74a)
-- [`eq_of_mem_integralU1`](30-eq_of_mem_integralU1.md#frag-a58eabc3)
-- [`exists_hasWeight_of_prod_eq_one`](36-exists_hasWeight_of_prod_eq_one.md#frag-b90d9a7d)
+- [`AdelicU1ClassGroup`](22-AdelicU1ClassGroup.md#frag-7ef324da)
+- [`exists_mk_divStar_eq`](23-exists_mk_divStar_eq.md#frag-3ac2935c)
 - [`finite_u1_classGroup`](24-finite_u1_classGroup.md#frag-bc635a99)
-- [`exists_tameChar_invAvatar_eq`](../../../../New/Congruences/Selmer/ClassSums.lean/15-exists_tameChar_invAvatar_eq.md#frag-deb1a793) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`card_u1_classGroup_dvd_classNumber`](25-card_u1_classGroup_dvd_classNumber.md#frag-a1345c81)
+- [`mem_integralU1_empty_of_snd_mem_Ô`, `snd_mem_Ô_of_mem_integralU1`, `reduceAt_eq_one_of_mem_integralU1`, `val_reduceU1`](26-mem_integralU1_empty_of_snd_mem_O-and-6-more.md#frag-0ceda2db)
+- [`eq_of_mem_integralU1`](30-eq_of_mem_integralU1.md#frag-a58eabc3)
 - [`exists_hasWeight`](35-exists_hasWeight.md#frag-fe8fcd18)
+- [`exists_hasWeight_of_prod_eq_one`](36-exists_hasWeight_of_prod_eq_one.md#frag-b90d9a7d)
+- [`exists_mem_tameChars`](38-exists_mem_tameChars.md#frag-4e8b682a)
+- [`exists_classGroup_char_eq_of_hasWeight_zero`](39-exists_classGroup_char_eq_of_hasWeight_zero.md#frag-7400ebfb)
+- [`HasWeight.exists_pow_eq_prod`](43-HasWeight.exists_pow_eq_prod.md#frag-491f333c)
+- [`exists_tameChar_invAvatar_eq`](../../../../New/Congruences/Selmer/ClassSums.lean/15-exists_tameChar_invAvatar_eq.md#frag-deb1a793) · `src/New/Congruences/Selmer/ClassSums.lean`
+- [`_root_.New.rationalU1_sup_integralU1_le_comap`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/02-_root_.New.rationalU1_sup_integralU1_le_comap.md#frag-56a25246) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`_root_.New.exists_norm_le_norm_twisted_classSum`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/03-_root_.New.exists_norm_le_norm_twisted_classSum.md#frag-67a5281f) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-a74fce16"></a>
 ## 1 · `integralU1` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a9d0e95ae9e2 noted=a9d0e95ae9e2 -->

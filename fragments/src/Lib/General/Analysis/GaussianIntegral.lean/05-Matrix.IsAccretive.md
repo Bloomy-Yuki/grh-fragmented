@@ -39,21 +39,21 @@ content_hash: 0e02a207a70d
 
 **Used by:**
 - [`flenstedJensen_eq_of_accretive`](../../../DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean/17-flenstedJensen_eq_of_accretive.md#frag-0f887125) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
-- [`isAccretive_of_norm_sub_one_lt`](../../LinearAlgebra/MatricesNearIdentity.lean/28-isAccretive_of_norm_sub_one_lt.md#frag-1afdaba9) · `src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`
-- [`integrable_exp_mul_realVac`](../../../Weil/Fock/Basic.lean/12-integrable_exp_mul_realVac.md#frag-272f3c37) · `src/Lib/Weil/Fock/Basic.lean`
-- [`Matrix.IsAccretive.det_ne_zero_and_inv_mul`](../../LinearAlgebra/PolarDecomposition.lean/09-Matrix.IsAccretive.det_ne_zero_and_inv_mul.md#frag-2e769a60) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
-- [`realMultiplier_mul_integral_eq_one`](../../../Weil/Fock/Basic.lean/20-realMultiplier_mul_integral_eq_one.md#frag-6fb48806) · `src/Lib/Weil/Fock/Basic.lean`
-- [`integral_beta_mul_realVac`](../../../Weil/MixedModel/RealTheta.lean/16-integral_beta_mul_realVac.md#frag-9575f1d5) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 - [`det_cayleyDenom_one_ne_zero`](../../../DiscreteSeries/Haar/CayleyChart.lean/19-volU_pos-and-4-more.md#frag-a71347bb) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
+- [`isAccretive_of_norm_sub_one_lt`](../../LinearAlgebra/MatricesNearIdentity.lean/28-isAccretive_of_norm_sub_one_lt.md#frag-1afdaba9) · `src/Lib/General/LinearAlgebra/MatricesNearIdentity.lean`
 - [`Matrix.IsAccretive.setOf_mem_nhds`](../../LinearAlgebra/PolarDecomposition.lean/06-Matrix.IsAccretive.setOf_mem_nhds.md#frag-e3d8419d) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
 - [`Matrix.IsAccretive.conjTranspose_mul_mul`](../../LinearAlgebra/PolarDecomposition.lean/08-Matrix.IsAccretive.conjTranspose_mul_mul.md#frag-e69cb993) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
+- [`Matrix.IsAccretive.det_ne_zero_and_inv_mul`](../../LinearAlgebra/PolarDecomposition.lean/09-Matrix.IsAccretive.det_ne_zero_and_inv_mul.md#frag-2e769a60) · `src/Lib/General/LinearAlgebra/PolarDecomposition.lean`
+- [`integrable_exp_mul_realVac`](../../../Weil/Fock/Basic.lean/12-integrable_exp_mul_realVac.md#frag-272f3c37) · `src/Lib/Weil/Fock/Basic.lean`
+- [`realMultiplier_mul_integral_eq_one`](../../../Weil/Fock/Basic.lean/20-realMultiplier_mul_integral_eq_one.md#frag-6fb48806) · `src/Lib/Weil/Fock/Basic.lean`
+- [`integral_beta_mul_realVac`](../../../Weil/MixedModel/RealTheta.lean/16-integral_beta_mul_realVac.md#frag-9575f1d5) · `src/Lib/Weil/MixedModel/RealTheta.lean`
 <!-- /frag:links -->
 
 <a id="frag-7979f929"></a>
 ## 1 · `Matrix.IsAccretive` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=34e1921e3186 noted=34e1921e3186 -->

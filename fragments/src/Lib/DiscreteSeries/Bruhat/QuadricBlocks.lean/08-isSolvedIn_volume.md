@@ -49,7 +49,7 @@ content_hash: 8b3f34732751
 ## 1 · `isSolvedIn_volume` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45c09ce5c1b1 noted=45c09ce5c1b1 -->

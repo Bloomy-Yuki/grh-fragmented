@@ -40,28 +40,28 @@ content_hash: 9cec5f9f3aa8
 - [`New.seriesToCp`](../../../General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 
 **Used by:**
-- [`norm_coeff_one_le_one`, `norm_constantCoeff_le_one_and_norm_coeff_one_le_one`, `norm_constantCoeff_le_one`](11-norm_constantCoeff_le_one-and-2-more.md#frag-0a232386)
 - [`isSeriesGenerator_formalParam`](../FormalParameter.lean/05-isSeriesGenerator_formalParam.md#frag-25024017) · `src/Lib/CM/FormalGroup/FormalParameter.lean`
-- [`expSubst_mem_of_pow_mem`](../../../General/Algebra/SeriesBounds.lean/20-expSubst_mem_of_pow_mem.md#frag-4f496440) · `src/Lib/General/Algebra/SeriesBounds.lean`
-- [`IsSeriesGenerator.subst_injective`](25-IsSeriesGenerator.subst_injective.md#frag-66fcf695)
-- [`subst_mem`](../../../General/Algebra/SeriesBounds.lean/18-subst_mem.md#frag-6f4f1c0a) · `src/Lib/General/Algebra/SeriesBounds.lean`
-- [`IsSeriesGenerator.isClosed`](../../Integrality/LogTheta.lean/03-IsSeriesGenerator.isClosed.md#frag-7fe5acc5) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`generator_mem`](09-generator_mem.md#frag-82e982a5)
-- [`mem_of_expSubst_smul_eq`](../../../General/Algebra/SeriesBounds.lean/19-mem_of_expSubst_smul_eq.md#frag-85ef9a85) · `src/Lib/General/Algebra/SeriesBounds.lean`
-- [`IsSeriesGenerator.norm_coeff_two_le_one`](../../Integrality/LogTheta.lean/05-IsSeriesGenerator.norm_coeff_two_le_one.md#frag-986fc551) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`smul_mem`](10-smul_mem.md#frag-a4e2ab5e)
 - [`exists_subst_inverse`](08-exists_subst_inverse.md#frag-a5237553)
-- [`rescale_mem`](14-rescale_mem.md#frag-b158646d)
-- [`isSeriesGenerator_translatedY`](16-mem_integralSeriesRing-and-1-more.md#frag-c189330b)
+- [`generator_mem`](09-generator_mem.md#frag-82e982a5)
+- [`smul_mem`](10-smul_mem.md#frag-a4e2ab5e)
+- [`norm_constantCoeff_le_one`, `norm_coeff_one_le_one`, `norm_constantCoeff_le_one_and_norm_coeff_one_le_one`](11-norm_constantCoeff_le_one-and-2-more.md#frag-57f899e6)
 - [`of_mem`](12-of_mem.md#frag-ce046d8b)
 - [`exists_mul_eq_one`](13-exists_mul_eq_one.md#frag-d4f5f258)
+- [`rescale_mem`](14-rescale_mem.md#frag-b158646d)
+- [`isSeriesGenerator_translatedY`](16-mem_integralSeriesRing-and-1-more.md#frag-c189330b)
+- [`IsSeriesGenerator.subst_injective`](25-IsSeriesGenerator.subst_injective.md#frag-66fcf695)
+- [`IsSeriesGenerator.isClosed`](../../Integrality/LogTheta.lean/03-IsSeriesGenerator.isClosed.md#frag-7fe5acc5) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`IsSeriesGenerator.norm_coeff_two_le_one`](../../Integrality/LogTheta.lean/05-IsSeriesGenerator.norm_coeff_two_le_one.md#frag-986fc551) · `src/Lib/CM/Integrality/LogTheta.lean`
+- [`subst_mem`](../../../General/Algebra/SeriesBounds.lean/18-subst_mem.md#frag-6f4f1c0a) · `src/Lib/General/Algebra/SeriesBounds.lean`
+- [`mem_of_expSubst_smul_eq`](../../../General/Algebra/SeriesBounds.lean/19-mem_of_expSubst_smul_eq.md#frag-85ef9a85) · `src/Lib/General/Algebra/SeriesBounds.lean`
+- [`expSubst_mem_of_pow_mem`](../../../General/Algebra/SeriesBounds.lean/20-expSubst_mem_of_pow_mem.md#frag-4f496440) · `src/Lib/General/Algebra/SeriesBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-a872063f"></a>
 ## 1 · `IsSeriesGenerator` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e390565cd8c noted=7e390565cd8c -->

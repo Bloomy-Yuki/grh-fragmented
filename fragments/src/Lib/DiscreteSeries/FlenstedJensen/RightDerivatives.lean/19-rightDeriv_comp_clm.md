@@ -46,9 +46,9 @@ content_hash: 7dc6ade3fc03
 - [`eq_unitaryLiePart_add_I_smul`](09-eq_unitaryLiePart_add_I_smul.md#frag-a72e2f1a)
 
 **Used by:**
-- [`bumpDeriv`](20-Bumps-and-1-more.md#frag-06c1afcd)
-- [`casimir_dsCoeffSmooth`](../CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-64b20e12) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
 - [`apply_casimirK_rightDeriv_of_lowest_weight`](../CasimirEigenfunction.lean/35-apply_casimirK_rightDeriv_of_lowest_weight.md#frag-ecc024dc) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`casimir_dsCoeffSmooth`](../CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-64b20e12) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`bumpDeriv`](20-Bumps-and-1-more.md#frag-06c1afcd)
 <!-- /frag:links -->
 
 <a id="frag-05868a9b"></a>

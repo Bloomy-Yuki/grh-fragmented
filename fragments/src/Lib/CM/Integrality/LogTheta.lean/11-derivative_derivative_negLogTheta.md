@@ -44,9 +44,9 @@ content_hash: 80cf0f06f30c
 - [`derivative_taylorVia_theta`, `constantCoeff_taylorVia_theta`](09-constantCoeff_taylorVia_theta-and-5-more.md#frag-5495c772)
 
 **Used by:**
+- [`CMLattice.norm_coeff_exponentSeries_eq_one`](../../../../New/Derivatives/FormalGroup/Exponent.lean/32-CMLattice.norm_coeff_exponentSeries_eq_one.md#frag-e816203a) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 - [`norm_piPrime_mul_coeff_negLogTheta_le_one`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/09-norm_piPrime_mul_coeff_negLogTheta_le_one.md#frag-7dde77bf) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 - [`smul_derivative_derivative_negLogTheta_mem`](../../../../New/Derivatives/Vacuum/JetIntegrality.lean/03-smul_derivative_derivative_negLogTheta_mem.md#frag-c7bf7816) · `src/New/Derivatives/Vacuum/JetIntegrality.lean`
-- [`CMLattice.norm_coeff_exponentSeries_eq_one`](../../../../New/Derivatives/FormalGroup/Exponent.lean/32-CMLattice.norm_coeff_exponentSeries_eq_one.md#frag-e816203a) · `src/New/Derivatives/FormalGroup/Exponent.lean`
 <!-- /frag:links -->
 
 <a id="frag-970b9985"></a>

@@ -48,15 +48,15 @@ content_hash: 23ee8d8ee2ce
 - [`galMonoid_smul_mem_hodgeFil`](../../../../Lib/PadicHodge/Kisin/KummerChartDeRham.lean/15-smul_phiInvToBdR-and-2-more.md#frag-01805d10) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
 
 **Used by:**
-- [`exists_isOperatorOfCost_mem_hodgeFil_succ`](../SidePoints.lean/33-exists_isOperatorOfCost_mem_hodgeFil_succ.md#frag-76677653) · `src/New/Congruences/Lifting/SidePoints.lean`
 - [`mem_invariantsMod_withOrders_iff`](57-mem_invariantsMod_withOrders_iff.md#frag-8372a3f7)
+- [`exists_isOperatorOfCost_mem_hodgeFil_succ`](../SidePoints.lean/33-exists_isOperatorOfCost_mem_hodgeFil_succ.md#frag-76677653) · `src/New/Congruences/Lifting/SidePoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-c19d3809"></a>
 ## 1 · `valueAt_smul_sub_mem_hodgeFil_of_sub_const_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=27d00410fba8 noted=27d00410fba8 -->

@@ -43,17 +43,17 @@ content_hash: c97678db9936
 - [`SchurLe`](52-InCut-and-4-more.md#frag-2451b393)
 
 **Used by:**
-- [`New.RealPlace.lintegral_gramSection_integral_le`](../SobolevBound.lean/19-New.RealPlace.lintegral_gramSection_integral_le.md#frag-63c1a26c) · `src/New/Spanning/Bessel/SobolevBound.lean`
 - [`BesselSystem`](59-BesselSystem.md#frag-8107fc94)
-- [`IsBesselFunction.hasSchurBound_of_convolve_eq`](../SchurBound.lean/10-IsBesselFunction.hasSchurBound_of_convolve_eq.md#frag-8beb78ab) · `src/New/Spanning/Bessel/SchurBound.lean`
 - [`exists_besselSystem`](../FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`IsBesselFunction.hasSchurBound_of_convolve_eq`](../SchurBound.lean/10-IsBesselFunction.hasSchurBound_of_convolve_eq.md#frag-8beb78ab) · `src/New/Spanning/Bessel/SchurBound.lean`
+- [`New.RealPlace.lintegral_gramSection_integral_le`](../SobolevBound.lean/19-New.RealPlace.lintegral_gramSection_integral_le.md#frag-bcee8353) · `src/New/Spanning/Bessel/SobolevBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-c2c54f64"></a>
 ## 1 · `RealPlace.HasSchurBound` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7e3e82e0158c noted=7e3e82e0158c -->

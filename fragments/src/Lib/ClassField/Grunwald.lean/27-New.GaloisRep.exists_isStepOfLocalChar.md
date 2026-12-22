@@ -68,8 +68,8 @@ content_hash: 7036c79ab4f5
 - [`New.nonempty_weilData_of_not_dvd_differentIdeal`](22-New.nonempty_weilData_of_not_dvd_differentIdeal.md#frag-5c227609)
 
 **Used by:**
-- [`New.GaloisRep.exists_isStepOfLocalChar_inert`](../../GaloisRep/LocalGlobal/LabelCompatibility.lean/12-New.GaloisRep.exists_isStepOfLocalChar_inert.md#frag-089e5eb7) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`New.GaloisRep.exists_step_of_local_char`](28-New.GaloisRep.exists_step_of_local_char.md#frag-0bc07a62)
+- [`New.GaloisRep.exists_isStepOfLocalChar_inert`](../../GaloisRep/LocalGlobal/LabelCompatibility.lean/12-New.GaloisRep.exists_isStepOfLocalChar_inert.md#frag-089e5eb7) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-a659ab61"></a>

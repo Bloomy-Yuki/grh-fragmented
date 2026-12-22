@@ -45,15 +45,17 @@ content_hash: e019b36cd1bb
 - [`Space.hom`](../Defs.lean/05-Space.hom.md#frag-d242545d) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`G`](../../../Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-6c2e93ba) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`U`](../../../General/Groups/CongruenceSubgroups.lean/19-U-and-1-more.md#frag-99293d36) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/README.md)
+- [`src/Lib/Weil/DualPair/FiniteAction.lean`](../FiniteAction.lean/README.md)
+- [`src/Lib/Weil/DualPair/KernelDecay.lean`](../KernelDecay.lean/README.md)
+- [`src/Lib/Weil/DualPair/MixedModel.lean`](../MixedModel.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-0b17502c"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a1fed20d859d noted=a1fed20d859d -->
@@ -67,10 +69,7 @@ import Lib.Weil.DualPair.MixedModel
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-81aa7686"></a>

@@ -35,16 +35,16 @@ content_hash: e994b22b369c
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/Hodge/DepthVanishing.lean` L2–33](../../../../../../src/Lib/Cohomology/Hodge/DepthVanishing.lean#L2-L33) · **File overview:** [DepthVanishing.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Cohomology/Hodge/Site.lean`](../Site.lean/README.md)
+- [`src/Lib/PadicComparison/Descent/AlmostDescent.lean`](../../../PadicComparison/Descent/AlmostDescent.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b8f26c1c"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fd7fa88b1b51 noted=fd7fa88b1b51 -->
@@ -56,10 +56,7 @@ import Lib.PadicComparison.Descent.AlmostDescent
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-a9c10cf1"></a>

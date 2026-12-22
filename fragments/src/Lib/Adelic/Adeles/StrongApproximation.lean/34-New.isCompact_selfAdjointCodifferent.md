@@ -45,8 +45,8 @@ content_hash: e8391412e000
 - [`forall_ψf_mul_eq_one_iff`](11-forall_-f_mul_eq_one_iff.md#frag-01e33695)
 
 **Used by:**
-- [`New.SiegelWeil.siegel_weil_fourierCoeff`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-ad87365f) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`instance : MeasureSpace (selfAdjoint (𝔸f E))`](35-instance-MeasureSpace-selfAdjoint-Af-E-and-1-more.md#frag-dbaa84d6)
+- [`New.SiegelWeil.siegel_weil_fourierCoeff`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-ad87365f) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 <!-- /frag:links -->
 
 <a id="frag-60b25e36"></a>

@@ -45,7 +45,7 @@ content_hash: c77c4af28e80
 ## 1 · `MvPolynomial.aevalTower_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a2b017f0c5a8 noted=a2b017f0c5a8 -->

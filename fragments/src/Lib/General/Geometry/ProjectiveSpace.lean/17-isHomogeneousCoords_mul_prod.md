@@ -42,15 +42,15 @@ content_hash: 4f14ca04950f
 - [`landsIn_mul_opens_iff`, `IsHomogeneousCoords.landsIn_iff_isUnit`, `IsHomogeneousCoords.transition_eq_mul_inverse`](11-IsHomogeneousCoords.landsIn_iff_isUnit-and-3-more.md#frag-79f62c33)
 
 **Used by:**
-- [`mul`](21-mul-and-2-more.md#frag-8d31035e)
 - [`IsLinearSystem.mul`](18-IsLinearSystem.mul.md#frag-acb03d8d)
+- [`mul`](21-mul-and-2-more.md#frag-8d31035e)
 <!-- /frag:links -->
 
 <a id="frag-be0d89f3"></a>
 ## 1 · `isHomogeneousCoords_mul_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2ed2bf1f7fd noted=d2ed2bf1f7fd -->

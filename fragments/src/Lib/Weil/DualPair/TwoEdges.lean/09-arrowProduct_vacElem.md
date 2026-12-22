@@ -49,7 +49,7 @@ content_hash: 6668167abc9c
 ## 1 · `arrowProduct_vacElem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3246befc8f86 noted=3246befc8f86 -->

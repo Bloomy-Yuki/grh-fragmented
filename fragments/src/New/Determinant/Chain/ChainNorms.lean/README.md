@@ -36,7 +36,7 @@
 | 24 | [`inner_lowerChainAtLevel`](24-inner_lowerChainAtLevel.md) | lemma | 801–827 | — | — | ⬜ | *not described yet* |
 | 25 | [`lowerChainAtLevel_injective`](25-lowerChainAtLevel_injective.md) | lemma | 830–847 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Moduli.lean](../Moduli.lean/README.md) · [TriangleLifts.lean](../TriangleLifts.lean/README.md) · [TriangleNorms.lean](../TriangleNorms.lean/README.md) · [OneSquare.lean](../../Exchange/OneSquare.lean/README.md)
+**Uses files:** [`src/New/Determinant/Chain/Moduli.lean`](../Moduli.lean/README.md) · [`src/New/Determinant/Chain/TriangleLifts.lean`](../TriangleLifts.lean/README.md) · [`src/New/Determinant/Chain/TriangleNorms.lean`](../TriangleNorms.lean/README.md) · [`src/New/Determinant/Exchange/OneSquare.lean`](../../Exchange/OneSquare.lean/README.md)
 
-**Used by files:** [FirstPath.lean](../../AuxiliaryForms/FirstPath.lean/README.md) · [NormOfChain.lean](../NormOfChain.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/FirstPath.lean`](../../AuxiliaryForms/FirstPath.lean/README.md) · [`src/New/Determinant/Chain/NormOfChain.lean`](../NormOfChain.lean/README.md)
 <!-- /frag:index -->

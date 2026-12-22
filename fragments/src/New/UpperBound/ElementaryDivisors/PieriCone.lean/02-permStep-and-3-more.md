@@ -38,28 +38,28 @@ content_hash: 97a31c876e42
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`FrobeniusCycle.defectWeight_dotProduct_permStep`](../DefectCount.lean/22-FrobeniusCycle.defectWeight_dotProduct_permStep.md#frag-98a57a00) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`FrobeniusCycle.exists_mem_defectCone_sum_le`](../DefectCount.lean/23-FrobeniusCycle.exists_mem_defectCone_sum_le.md#frag-4c97b42a) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
 - [`FrobeniusCycle.permStep_mem_defectCone_iff`](../DefectCount.lean/32-FrobeniusCycle.permStep_mem_defectCone_iff.md#frag-0b0817b6) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
 - [`det_permStep_ne_zero`](08-det_permStep_ne_zero.md#frag-152a0151)
-- [`volume_positiveStepSet`](10-volume_positiveStepSet.md#frag-2cdc17d0)
-- [`sum_sign_indicator_pos_eq_indicator_pieriCone`](11-sum_sign_indicator_pos_eq_indicator_pieriCone.md#frag-384aedf3)
-- [`FrobeniusCycle.exists_mem_defectCone_sum_le`](../DefectCount.lean/23-FrobeniusCycle.exists_mem_defectCone_sum_le.md#frag-4c97b42a) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
 - [`exists_det_permStep_eq`](09-exists_det_permStep_eq.md#frag-531db6a7)
-- [`prod_mul_volume_real_inter_degreeSlab`](17-prod_mul_volume_real_inter_degreeSlab.md#frag-6aa79372)
-- [`sum_indicator_positiveStepSet`](12-sum_indicator_positiveStepSet.md#frag-7031fce5)
-- [`FrobeniusCycle.defectWeight_dotProduct_permStep`](../DefectCount.lean/22-FrobeniusCycle.defectWeight_dotProduct_permStep.md#frag-98a57a00) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`volume_positiveStepSet`](10-volume_positiveStepSet.md#frag-2cdc17d0)
+- [`sum_sign_indicator_pos_eq_indicator_pieriCone`](11-sum_sign_indicator_pos_eq_indicator_pieriCone.md#frag-e943cb28)
+- [`sum_indicator_positiveStepSet`](12-sum_indicator_positiveStepSet.md#frag-73877e3d)
 - [`volume_real_inter_degreeSlab_eq_signed_sum`](14-volume_real_inter_degreeSlab_eq_signed_sum.md#frag-d55cb8ae)
-- [`FrobeniusCycle.finrank_defectConditions_mul_pow_le`](../DefectCount.lean/26-FrobeniusCycle.finrank_defectConditions_mul_pow_le.md#frag-041ff79d) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`volume_real_degreeSlab_one_pos`](15-volume_real_degreeSlab_one_pos.md#frag-1397a106)
-- [`FrobeniusCycle.exists_finrank_defectConditions_le_volume`](../DefectCount.lean/27-FrobeniusCycle.exists_finrank_defectConditions_le_volume.md#frag-1c50b830) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`volume_degreeSlab_le`](../DefectCount.lean/29-volume_degreeSlab_le.md#frag-25ea3409) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`volume_real_pieriCone_inter_degreeSlab_one`](16-volume_real_pieriCone_inter_degreeSlab_one.md#frag-28025353)
+- [`prod_mul_volume_real_inter_degreeSlab`](17-prod_mul_volume_real_inter_degreeSlab.md#frag-8542c6fe)
+- [`FrobeniusCycle.convex_defectCone_inter_degreeSlab`](../DefectCount.lean/05-FrobeniusCycle.convex_defectCone_inter_degreeSlab.md#frag-99b30c8f) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
 - [`FrobeniusCycle.smul_add_mem_defectCone_inter_degreeSlab`](../DefectCount.lean/24-FrobeniusCycle.smul_add_mem_defectCone_inter_degreeSlab.md#frag-2fa92466) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`isBounded_degreeSlab`](04-isBounded_degreeSlab.md#frag-3b2af977)
-- [`isBounded_inter_degreeSlab`](05-isBounded_inter_degreeSlab.md#frag-3d0eb1b0)
+- [`FrobeniusCycle.div_mem_defectCone_inter_degreeSlab`](../DefectCount.lean/25-FrobeniusCycle.div_mem_defectCone_inter_degreeSlab.md#frag-a60ea6e6) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`FrobeniusCycle.finrank_defectConditions_mul_pow_le`](../DefectCount.lean/26-FrobeniusCycle.finrank_defectConditions_mul_pow_le.md#frag-1832e9a5) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`FrobeniusCycle.exists_finrank_defectConditions_le_volume`](../DefectCount.lean/27-FrobeniusCycle.exists_finrank_defectConditions_le_volume.md#frag-1c50b830) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`volume_degreeSlab_le`](../DefectCount.lean/29-volume_degreeSlab_le.md#frag-348a36ec) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
 - [`FrobeniusCycle.prod_mul_volume_defectCone_inter_degreeSlab`](../DefectCount.lean/33-FrobeniusCycle.prod_mul_volume_defectCone_inter_degreeSlab.md#frag-7f839771) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
 - [`FrobeniusCycle.index_mul_finrank_defectConditions_le`](../DefectCount.lean/34-FrobeniusCycle.index_mul_finrank_defectConditions_le.md#frag-8248c1ef) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`FrobeniusCycle.convex_defectCone_inter_degreeSlab`](../DefectCount.lean/05-FrobeniusCycle.convex_defectCone_inter_degreeSlab.md#frag-99b30c8f) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`FrobeniusCycle.div_mem_defectCone_inter_degreeSlab`](../DefectCount.lean/25-FrobeniusCycle.div_mem_defectCone_inter_degreeSlab.md#frag-a60ea6e6) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`isBounded_degreeSlab`](04-isBounded_degreeSlab.md#frag-3b2af977)
+- [`isBounded_inter_degreeSlab`](05-isBounded_inter_degreeSlab.md#frag-3d0eb1b0)
+- [`volume_real_degreeSlab_one_pos`](15-volume_real_degreeSlab_one_pos.md#frag-1397a106)
+- [`volume_real_pieriCone_inter_degreeSlab_one`](16-volume_real_pieriCone_inter_degreeSlab_one.md#frag-6ae042d2)
 <!-- /frag:links -->
 
 <a id="frag-c55a94c1"></a>

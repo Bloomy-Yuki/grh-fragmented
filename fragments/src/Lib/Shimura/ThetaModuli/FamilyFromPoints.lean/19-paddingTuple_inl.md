@@ -47,7 +47,7 @@ content_hash: 0e8dd889b6c8
 ## 1 · `paddingTuple_inl` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd8573813a14 noted=dd8573813a14 -->

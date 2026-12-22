@@ -42,23 +42,23 @@ content_hash: 9fbf3748e611
 - [`matrixRep`](../../Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-98428bc9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`eq_zero_of_relation`](../TraceLimit.lean/22-eq_zero_of_relation.md#frag-0c8a4e42) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`exists_pos_mem_pow_of_norm_trace_le`](10-exists_pos_mem_pow_of_norm_trace_le.md#frag-10f15cdc)
-- [`New.GaloisRep.matrix_eq_zero_of_relation_of_limit`](../TraceLimit.lean/08-New.GaloisRep.matrix_eq_zero_of_relation_of_limit.md#frag-17be95db) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`exists_finite_groupRing_quotient`](09-exists_finite_groupRing_quotient.md#frag-24049729)
-- [`eventually_norm_trace_sub_le`](../TraceLimit.lean/15-_root_.New.Period.nonempty_adicBasis_span_natCast-and-1-more.md#frag-3b20e854) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`exists_periodTensorMap_eq_and_lift_eq`](../TraceLimit.lean/24-exists_periodTensorMap_eq_and_lift_eq.md#frag-3c4fdf39) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`IsFiniteGroupRingQuotient`](08-IsFiniteGroupRingQuotient.md#frag-47d3cc54)
-- [`baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero`](17-baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero.md#frag-585f4a0a)
-- [`tendsto_jump`](../TraceLimit.lean/20-tendsto_jump.md#frag-63a6123f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`New.GaloisRep.eventually_trace_sub_sum_mem_closedBall`](../TraceLimit.lean/07-New.GaloisRep.eventually_trace_sub_sum_mem_closedBall.md#frag-6f4b03ed) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`exists_finite_groupRing_quotient`](09-exists_finite_groupRing_quotient.md#frag-24049729)
+- [`exists_pos_mem_pow_of_norm_trace_le`](10-exists_pos_mem_pow_of_norm_trace_le.md#frag-10f15cdc)
+- [`baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero`](17-baseChange_mem_nsmulRange_and_eq_zero_of_eq_zero.md#frag-a4c871a1)
 - [`isCrystalline_of_trace_limit`](18-isCrystalline_of_trace_limit.md#frag-731acb55)
-- [`isKilledBy`](../TraceLimit.lean/25-isKilledBy.md#frag-89ffec65) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`New.GaloisRep.eventually_trace_sub_sum_mem_closedBall`](../TraceLimit.lean/07-New.GaloisRep.eventually_trace_sub_sum_mem_closedBall.md#frag-6f4b03ed) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`New.GaloisRep.matrix_eq_zero_of_relation_of_limit`](../TraceLimit.lean/08-New.GaloisRep.matrix_eq_zero_of_relation_of_limit.md#frag-30078f48) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`eventually_norm_trace_sub_le`](../TraceLimit.lean/15-_root_.New.Period.nonempty_adicBasis_span_natCast-and-1-more.md#frag-3b20e854) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`exists_isCrystallineUpTo_tateTwistHom`](../TraceLimit.lean/17-exists_isCrystallineUpTo_tateTwistHom.md#frag-e6a59c6d) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`periodTensorMap_sum_lTensor_eq`](../TraceLimit.lean/23-periodTensorMap_sum_lTensor_eq.md#frag-0570ba1e) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`isCrystalline`](../TraceLimit.lean/18-isCrystalline.md#frag-204a0c88) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`tendsto_jump`](../TraceLimit.lean/20-tendsto_jump.md#frag-63a6123f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`eq_zero_of_relation`](../TraceLimit.lean/22-eq_zero_of_relation.md#frag-0c8a4e42) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`exists_periodTensorMap_eq_and_lift_eq`](../TraceLimit.lean/24-exists_periodTensorMap_eq_and_lift_eq.md#frag-3c4fdf39) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`isKilledBy`](../TraceLimit.lean/25-isKilledBy.md#frag-89ffec65) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`viaGroupRing_tateTwistHom`](../TraceLimit.lean/11-viaGroupRing_tateTwistHom.md#frag-7d9bea9e) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`isCrystallineUpTo_tateTwistHom`](../TraceLimit.lean/13-isCrystallineUpTo_tateTwistHom.md#frag-bb97b82b) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`isCrystalline`](../TraceLimit.lean/18-isCrystalline.md#frag-204a0c88) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`periodTensorMap_sum_lTensor_eq`](../TraceLimit.lean/23-periodTensorMap_sum_lTensor_eq.md#frag-adcde6d2) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-c0454a84"></a>

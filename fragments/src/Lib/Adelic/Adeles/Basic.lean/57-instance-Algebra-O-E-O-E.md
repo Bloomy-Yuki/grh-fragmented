@@ -46,7 +46,7 @@ content_hash: 682a5b9c1e8e
 ## 1 · `instance : Algebra (𝓞 E) (Ô E)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd36fcd8391c noted=cd36fcd8391c -->

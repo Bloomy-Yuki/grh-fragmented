@@ -42,9 +42,9 @@ content_hash: 9cc54a99ba13
 
 **Used by:**
 - [`taylorAtZero_monomialSection`](04-taylorAtZero_monomialSection.md#frag-161b0f0e)
+- [`exists_conjugate_section`](08-exists_conjugate_section.md#frag-d83eb74f)
 - [`exists_conj_isogeny_sections`](09-exists_conj_isogeny_sections.md#frag-2ad64c3e)
-- [`rescale_thetaQuotient_of_conj_isogeny`](18-rescale_thetaQuotient_of_conj_isogeny.md#frag-4bf3f49b)
-- [`exists_conjugate_section`](08-exists_conjugate_section.md#frag-4d73a71b)
+- [`rescale_thetaQuotient_of_conj_isogeny`](18-rescale_thetaQuotient_of_conj_isogeny.md#frag-bfcd411c)
 - [`thetaQuotient_eq_one`](20-thetaQuotient_eq_one.md#frag-67c2fd6a)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 9cc54a99ba13
 ## 1 · `thetaQuotient` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=73afc5c2731d noted=73afc5c2731d -->

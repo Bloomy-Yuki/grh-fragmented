@@ -41,38 +41,38 @@ content_hash: 3b2a69053298
 - [`lAdelic`, `kAdelic`, `iAdelic`](17-kAdelic-and-2-more.md#frag-ddfe04c0)
 
 **Used by:**
-- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`smul_finFrameVector`](../ZeroTerm.lean/12-smul_finFrameVector.md#frag-22903614) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`weilMultiplier_conj_levi`](../ThetaInvariance.lean/09-weilMultiplier_conj_levi.md#frag-2781fa84) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/13-conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector.md#frag-29fce271) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`framePoint_eq_mulVec`](../../../SiegelWeil/Tower/TestVector.lean/06-framePoint_eq_mulVec.md#frag-4439b392) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`IsAdapted.inv_mul_mem_maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/11-IsAdapted.inv_mul_mem_maxCompact.md#frag-8ed051be) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`IsAdapted.mul_of_mem_maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/12-IsAdapted.mul_of_mem_maxCompact.md#frag-496203b6) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 - [`frameAt_lineTermSplitting`](../../../SiegelWeil/Tower/LineTerms.lean/15-frameAt_lineTermSplitting.md#frag-524c78a6) · `src/Lib/SiegelWeil/Tower/LineTerms.lean`
-- [`framePoint_apply`](../../../SiegelWeil/Tower/TestVector.lean/07-framePoint_apply.md#frag-640a4911) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`adjoint_mulVec_finFrameVector`](../ZeroTerm.lean/13-adjoint_mulVec_finFrameVector.md#frag-6413ff46) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`posProj_mulVec_framePoint`](../../../SiegelWeil/Tower/TestVector.lean/08-posProj_mulVec_framePoint.md#frag-6a9eef93) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`exists_isAdapted_and_frame_eq`](53-exists_isAdapted_and_frame_eq.md#frag-6f9de384)
-- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`exists_zeroTerm`](../ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`signMatrix_mul_frameAt_real`](../../../SiegelWeil/Tower/TestVector.lean/03-signMatrix_mul_frameAt_real.md#frag-8d6438bf) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`IsAdapted.inv_mul_mem_maxCompact`](../../../Adelic/Witt/IwasawaDecomposition.lean/11-IsAdapted.inv_mul_mem_maxCompact.md#frag-8ed051be) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
-- [`IsAdapted.finFrameVector_mem_integralBox`](../ZeroTerm.lean/16-IsAdapted.finFrameVector_mem_integralBox.md#frag-97ede009) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`frameAt_real_mul_conjTranspose`](../../../SiegelWeil/Tower/TestVector.lean/02-frameAt_real_mul_conjTranspose.md#frag-9f74a846) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`IsAdapted.omega_projReal_of_isMixedLaw`](../RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`
-- [`exists_eq_finFrameVector`](../ZeroTerm.lean/14-exists_eq_finFrameVector.md#frag-c3a56a5d) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`IsMixedLaw.apply_omega_rho_finFrameVector`](../ZeroTerm.lean/17-IsMixedLaw.apply_omega_rho_finFrameVector.md#frag-c6482ef0) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`frameAt_homTarget`](../TargetZeroTerm.lean/03-frameAt_homTarget.md#frag-c695a8fa) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`signMatrix_mul_frameAt_real`](../../../SiegelWeil/Tower/TestVector.lean/03-signMatrix_mul_frameAt_real.md#frag-8d6438bf) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`framePoint_eq_mulVec`](../../../SiegelWeil/Tower/TestVector.lean/06-framePoint_eq_mulVec.md#frag-4439b392) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`framePoint_apply`](../../../SiegelWeil/Tower/TestVector.lean/07-framePoint_apply.md#frag-640a4911) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
+- [`posProj_mulVec_framePoint`](../../../SiegelWeil/Tower/TestVector.lean/08-posProj_mulVec_framePoint.md#frag-6a9eef93) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`frameAt_homSource`](../AdaptedSplitting.lean/07-frameAt_homSource-and-1-more.md#frag-ca30e132) · `src/Lib/Weil/MixedModel/AdaptedSplitting.lean`
-- [`IsAdapted`](52-IsAdapted.md#frag-e6d632d5)
-- [`finFrameVector`](../ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-e76b5816) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
 - [`gram_frameAt`](51-gram_frameAt.md#frag-f65e4734)
+- [`IsAdapted`](52-IsAdapted.md#frag-e6d632d5)
+- [`exists_isAdapted_and_frame_eq`](53-exists_isAdapted_and_frame_eq.md#frag-d5591d9d)
+- [`IsAdapted.omega_projReal_of_isMixedLaw`](../RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`frameAt_homTarget`](../TargetZeroTerm.lean/03-frameAt_homTarget.md#frag-c695a8fa) · `src/Lib/Weil/MixedModel/TargetZeroTerm.lean`
+- [`weilMultiplier_conj_levi`](../ThetaInvariance.lean/09-weilMultiplier_conj_levi.md#frag-f1b777ca) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`exists_zeroTerm`](../ZeroTerm.lean/03-exists_zeroTerm.md#frag-870fa522) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`finFrameVector`](../ZeroTerm.lean/11-finFrameVector-and-1-more.md#frag-e76b5816) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`smul_finFrameVector`](../ZeroTerm.lean/12-smul_finFrameVector.md#frag-22903614) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`adjoint_mulVec_finFrameVector`](../ZeroTerm.lean/13-adjoint_mulVec_finFrameVector.md#frag-7b59d832) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`exists_eq_finFrameVector`](../ZeroTerm.lean/14-exists_eq_finFrameVector.md#frag-c3a56a5d) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsAdapted.finFrameVector_mem_integralBox`](../ZeroTerm.lean/16-IsAdapted.finFrameVector_mem_integralBox.md#frag-97ede009) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsMixedLaw.apply_omega_rho_finFrameVector`](../ZeroTerm.lean/17-IsMixedLaw.apply_omega_rho_finFrameVector.md#frag-c6482ef0) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](../ZeroTerm.lean/20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/13-conjTranspose_isotropicBasisFin_iFin_mulVec_finFrameVector.md#frag-29fce271) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-769a164e"></a>
 ## 1 · `frameAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52faeb6712e2 noted=52faeb6712e2 -->

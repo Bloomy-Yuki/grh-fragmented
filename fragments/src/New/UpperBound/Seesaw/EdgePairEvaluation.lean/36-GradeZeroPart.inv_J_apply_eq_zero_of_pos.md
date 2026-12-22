@@ -48,7 +48,7 @@ content_hash: effdb382b044
 ## 1 · `GradeZeroPart.inv_J_apply_eq_zero_of_pos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2614f2f585ad noted=2614f2f585ad -->

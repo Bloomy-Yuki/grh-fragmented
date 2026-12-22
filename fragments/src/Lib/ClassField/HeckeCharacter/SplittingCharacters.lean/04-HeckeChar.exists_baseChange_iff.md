@@ -51,7 +51,7 @@ content_hash: 242bf17cf774
 ## 1 · `HeckeChar.exists_baseChange_iff` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b2bfb380af2 noted=1b2bfb380af2 -->

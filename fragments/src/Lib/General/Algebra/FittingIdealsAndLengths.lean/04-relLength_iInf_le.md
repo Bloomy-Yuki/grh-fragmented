@@ -39,9 +39,9 @@ content_hash: f61e90b50155
 - [`relLength`](02-DVR-and-8-more.md#frag-dc015919)
 
 **Used by:**
-- [`IsTiedPrimes.relLength_tied_le_sum_ker`](../../../../New/Congruences/Selmer/Untied.lean/21-IsTiedPrimes.relLength_tied_le_sum_ker.md#frag-39b37745) · `src/New/Congruences/Selmer/Untied.lean`
 - [`crystallineColength_le_sum_dualDefect`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/25-crystallineColength_le_sum_dualDefect.md#frag-720bc173) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`relLength_iInf_comap_deepConstants_le`](../../../../New/Congruences/Lifting/FewLowJumps.lean/27-relLength_iInf_comap_deepConstants_le.md#frag-d0f4e726) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`IsTiedPrimes.relLength_tied_le_sum_ker`](../../../../New/Congruences/Selmer/Untied.lean/21-IsTiedPrimes.relLength_tied_le_sum_ker.md#frag-39b37745) · `src/New/Congruences/Selmer/Untied.lean`
 <!-- /frag:links -->
 
 <a id="frag-68a6d801"></a>

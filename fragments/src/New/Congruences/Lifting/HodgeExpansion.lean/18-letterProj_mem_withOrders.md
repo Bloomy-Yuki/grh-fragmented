@@ -44,10 +44,10 @@ content_hash: 14a330a69dbc
 - [`letterProj_mem_letterPart`](../../../../Lib/PadicHodge/Kisin/Modules.lean/24-letterProj_mem_letterPart.md#frag-0748b9b6) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
-- [`letterProj_mem_stdOrdersPart`](19-letterProj_mem_stdOrdersPart.md#frag-0eb1b0ac)
 - [`JumpLattice.kisinModule_eq_span_of_trivial`](../CupProductBound.lean/20-JumpLattice.kisinModule_eq_span_of_trivial.md#frag-90e51c69) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`frobEUnit_pow_smul_mem_frobKisinAinf_one`](20-frobEUnit_pow_smul_mem_frobKisinAinf_one.md#frag-f281541f)
 - [`exists_forall_z_pow_mem_liftIdeal`](../CupProductBound.lean/41-exists_forall_z_pow_mem_liftIdeal.md#frag-f7aef677) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`letterProj_mem_stdOrdersPart`](19-letterProj_mem_stdOrdersPart.md#frag-0eb1b0ac)
+- [`frobEUnit_pow_smul_mem_frobKisinAinf_one`](20-frobEUnit_pow_smul_mem_frobKisinAinf_one.md#frag-f281541f)
 <!-- /frag:links -->
 
 <a id="frag-be8b0e15"></a>

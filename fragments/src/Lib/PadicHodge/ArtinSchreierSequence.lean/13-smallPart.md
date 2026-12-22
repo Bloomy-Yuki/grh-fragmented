@@ -47,26 +47,26 @@ content_hash: 929f56681d3d
 - [`wittOfMaxIdeal`](02-wittOfMaxIdeal.md#frag-2270f8bf)
 
 **Used by:**
-- [`z_smul_map_mem_smallPart`](../../../New/Congruences/Lifting/SafeMoves.lean/04-z_smul_map_mem_smallPart.md#frag-028f4ab5) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`smul_mem_smallPart`](15-smul_mem_smallPart.md#frag-0a784878)
-- [`Pairing.IsSafe`](../../../New/Congruences/Lifting/CupProductBound.lean/07-Pairing.wittPairing-and-3-more.md#frag-0b641186) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`Pairing.nsmul_modPairing_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-2a1e59da) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`eventually_smul_sub_mem_smallPart`](../../../New/Congruences/Lifting/CupProductBound.lean/14-eventually_smul_sub_mem_smallPart.md#frag-3464d2bb) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`Pairing.phi_smul_sub_mem_smallPart`](../../../New/Congruences/Lifting/CupProductBound.lean/15-Pairing.phi_smul_sub_mem_smallPart.md#frag-3c194b9b) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`TateTwist.oneTmul_mem_smallPart_iff`](21-TateTwist.oneTmul_mem_smallPart_iff.md#frag-4c3a3fc8)
-- [`TateTwist.eq_zero_of_mk_one_mem_smallPart`](24-TateTwist.eq_zero_of_mk_one_mem_smallPart.md#frag-67ab84e5)
 - [`TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_mem`](23-TateTwist.exists_sub_mk_one_mem_smallPart_of_phi_smul_sub_me.md#frag-7ccac265)
-- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`SidePairing.isSafe_of_orders`](../../../New/Congruences/Lifting/SafeMoves.lean/05-SidePairing.isSafe_of_orders.md#frag-b2946a2f) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`TateTwist.eq_zero_of_mk_one_mem_smallPart`](24-TateTwist.eq_zero_of_mk_one_mem_smallPart.md#frag-67ab84e5)
 - [`TateTwist.eventually_map_smul_sub_mem_smallPart`](25-TateTwist.eventually_map_smul_sub_mem_smallPart.md#frag-b81b7fcf)
 - [`TateTwist.smallPart_spec`](26-TateTwist.smallPart_spec.md#frag-f3f3aab9)
+- [`Pairing.IsSafe`](../../../New/Congruences/Lifting/CupProductBound.lean/07-Pairing.wittPairing-and-3-more.md#frag-0b641186) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`eventually_smul_sub_mem_smallPart`](../../../New/Congruences/Lifting/CupProductBound.lean/14-eventually_smul_sub_mem_smallPart.md#frag-3464d2bb) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.phi_smul_sub_mem_smallPart`](../../../New/Congruences/Lifting/CupProductBound.lean/15-Pairing.phi_smul_sub_mem_smallPart.md#frag-3c194b9b) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.nsmul_modPairing_eq_coboundary`](../../../New/Congruences/Lifting/CupProductBound.lean/16-Pairing.nsmul_modPairing_eq_coboundary.md#frag-2a1e59da) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`Pairing.IsScaledCupCoboundary.of_isSafePath`](../../../New/Congruences/Lifting/CupProductBound.lean/17-Pairing.IsScaledCupCoboundary.of_isSafePath.md#frag-aa8da93c) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`z_smul_map_mem_smallPart`](../../../New/Congruences/Lifting/SafeMoves.lean/04-z_smul_map_mem_smallPart.md#frag-028f4ab5) · `src/New/Congruences/Lifting/SafeMoves.lean`
+- [`SidePairing.isSafe_of_orders`](../../../New/Congruences/Lifting/SafeMoves.lean/05-SidePairing.isSafe_of_orders.md#frag-b2946a2f) · `src/New/Congruences/Lifting/SafeMoves.lean`
 <!-- /frag:links -->
 
 <a id="frag-a2ed6434"></a>
 ## 1 · `smallPart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6635c060ea7c noted=6635c060ea7c -->

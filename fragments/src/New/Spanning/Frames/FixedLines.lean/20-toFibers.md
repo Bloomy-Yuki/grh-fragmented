@@ -47,23 +47,23 @@ content_hash: ddc1b52e62ba
 - [`map_splitGram_latticeMiddle`](../../Unfolding/BesselLevelStructure.lean/02-map_splitGram_latticeMiddle-and-2-more.md#frag-60168097) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 
 **Used by:**
-- [`mem_besselU_iff_toFibers`](25-mem_besselU_iff_toFibers.md#frag-014baf9d)
-- [`IsFillingData.massIntegral_pi_mul_le`](30-IsFillingData.massIntegral_pi_mul_le.md#frag-0db973ad)
-- [`toFibers_toPlaces`, `toFibers_apply`](21-toFibers_apply-and-1-more.md#frag-17718765)
+- [`toFibers_apply`, `toFibers_toPlaces`](21-toFibers_apply-and-1-more.md#frag-8ab8e6a6)
 - [`toFibers_surjective`](22-toFibers_surjective.md#frag-255bbef0)
-- [`measurableEmbedding_toFibers`](26-measurableEmbedding_toFibers.md#frag-2667b951)
-- [`unitaryLevel_eq_comap_toFibers`](24-unitaryLevel_eq_comap_toFibers.md#frag-3266d79b)
-- [`IsFillingData.exists_massIntegral_pi_eq`](29-IsFillingData.exists_massIntegral_pi_eq.md#frag-7d8ea7d2)
-- [`IsFillingData.exists_intermediateGroup_places`](32-IsFillingData.exists_intermediateGroup_places.md#frag-8f81ac2a)
 - [`mem_unitaryLevel_iff_toFibers`](23-mem_unitaryLevel_iff_toFibers.md#frag-adf78edc)
+- [`unitaryLevel_eq_comap_toFibers`](24-unitaryLevel_eq_comap_toFibers.md#frag-3266d79b)
+- [`mem_besselU_iff_toFibers`](25-mem_besselU_iff_toFibers.md#frag-014baf9d)
+- [`measurableEmbedding_toFibers`](26-measurableEmbedding_toFibers.md#frag-2667b951)
 - [`extendedBesselChar_eq_prod_toFibers`](27-extendedBesselChar_eq_prod_toFibers.md#frag-ca9a12bb)
+- [`IsFillingData.exists_massIntegral_pi_eq`](29-IsFillingData.exists_massIntegral_pi_eq.md#frag-7d8ea7d2)
+- [`IsFillingData.massIntegral_pi_mul_le`](30-IsFillingData.massIntegral_pi_mul_le.md#frag-9e7a3f8e)
+- [`IsFillingData.exists_intermediateGroup_places`](32-IsFillingData.exists_intermediateGroup_places.md#frag-8f81ac2a)
 <!-- /frag:links -->
 
 <a id="frag-bb827fa6"></a>
 ## 1 · `toFibers` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8ca0aef796a9 noted=8ca0aef796a9 -->

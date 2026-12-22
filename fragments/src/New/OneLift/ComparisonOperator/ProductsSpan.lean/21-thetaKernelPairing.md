@@ -53,21 +53,21 @@ content_hash: a4ea4004da5d
 - [`letterPoly`](../../../../Lib/Adelic/AutomorphicForms/PAdicGauge.lean/18-fockLetters-and-2-more.md#frag-753e9af2) · `src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`
 
 **Used by:**
-- [`inner_adjoint_glue_goodLift_eq_sum_integral`](../GluingMaps.lean/32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-0c3ce757) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`twistFactor_mul_inner_adjoint_glue`](../GluingMaps.lean/52-twistFactor_mul_inner_adjoint_glue.md#frag-24ba99e7) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`thetaKernelPairing_adjoint_glue_eq_zero`](../GluingMaps.lean/49-thetaKernelPairing_adjoint_glue_eq_zero.md#frag-3ace0800) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`integral_mul_sum_choiceFn_eq_zero`](23-integral_mul_sum_choiceFn_eq_zero.md#frag-5a322999)
-- [`inner_periodLift`](../GluingMaps.lean/54-inner_periodLift-and-1-more.md#frag-666aac7f) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-7f295330)
-- [`periodLift_injective`](../GluingMaps.lean/56-periodLift_injective.md#frag-9755b602) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`conj_normalizedDescent_glue`](../GluingMaps.lean/29-conj_normalizedDescent_glue.md#frag-dc28e439) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`inner_adjoint_glue_goodLift_eq_sum_integral`](../GluingMaps.lean/32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-a3a302dc) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`thetaKernelPairing_adjoint_glue_eq_zero`](../GluingMaps.lean/49-thetaKernelPairing_adjoint_glue_eq_zero.md#frag-3ace0800) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`twistFactor_mul_inner_adjoint_glue`](../GluingMaps.lean/52-twistFactor_mul_inner_adjoint_glue.md#frag-a15b9c10) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`inner_periodLift`](../GluingMaps.lean/54-inner_periodLift-and-1-more.md#frag-666aac7f) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`periodLift_injective`](../GluingMaps.lean/56-periodLift_injective.md#frag-9755b602) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
+- [`integral_mul_sum_choiceFn_eq_zero`](23-integral_mul_sum_choiceFn_eq_zero.md#frag-5a322999)
+- [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-7f295330)
 <!-- /frag:links -->
 
 <a id="frag-ad8d8e85"></a>
 ## 1 · `thetaKernelPairing` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a6ba512079bf noted=a6ba512079bf -->

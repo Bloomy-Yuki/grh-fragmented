@@ -39,15 +39,15 @@ content_hash: bfa662a691a7
 - [`latticeMiddle`](../Setup.lean/03-M-and-9-more.md#frag-37f8a8ba) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`sum_leadingMinor_eq_zero_le`](../MomentBounds.lean/13-sum_leadingMinor_eq_zero_le.md#frag-017153d7) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`intGL_map_reduceAboveM`](30-intGL_map_reduceAboveM.md#frag-12bd8308)
+- [`sum_leadingMinor_eq_zero_le`](../MomentBounds.lean/13-sum_leadingMinor_eq_zero_le.md#frag-017153d7) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-cb31813e"></a>
 ## 1 · `transpose_splitGram` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1bb27a89a2ce noted=1bb27a89a2ce -->

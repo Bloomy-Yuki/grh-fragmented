@@ -56,7 +56,7 @@ content_hash: ca0abadf3b5e
 ## 1 · `tsum_schurWeight_ratToInf_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6cc47c45d883 noted=6cc47c45d883 -->

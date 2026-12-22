@@ -41,11 +41,11 @@ content_hash: cbc1afd134cf
 - [`map_push`](35-map_push.md#frag-d89afde6)
 
 **Used by:**
-- [`ellAdicPull.comp`](../EllAdicCohomology.lean/03-ellAdicPull.comp.md#frag-179382cd) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
-- [`hasFlatBaseChange_freeAb_tiltPointsSum`](../../ProjectiveLine/PerfectLine.lean/17-hasFlatBaseChange_freeAb_tiltPointsSum.md#frag-278d9a95) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
-- [`HodgeH.map`](../../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-38512370) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`ellAdicPull`](../EllAdicCohomology.lean/02-ellAdicCoeff-and-1-more.md#frag-5f1b6e8a) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
+- [`ellAdicPull.comp`](../EllAdicCohomology.lean/03-ellAdicPull.comp.md#frag-179382cd) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`ellAdicCohom`](../EllAdicCohomology.lean/05-ellAdicCohom.md#frag-72dc8191) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
+- [`HodgeH.map`](../../Hodge/Site.lean/19-HodgeH-and-1-more.md#frag-38512370) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`hasFlatBaseChange_freeAb_tiltPointsSum`](../../ProjectiveLine/PerfectLine.lean/17-hasFlatBaseChange_freeAb_tiltPointsSum.md#frag-278d9a95) · `src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`
 - [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`New.Variety.exists_hasHodgeTateWeight`](../../../PadicComparison/HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 <!-- /frag:links -->
@@ -54,7 +54,7 @@ content_hash: cbc1afd134cf
 ## 1 · `mapₗ` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=912a42be5cdc noted=912a42be5cdc -->

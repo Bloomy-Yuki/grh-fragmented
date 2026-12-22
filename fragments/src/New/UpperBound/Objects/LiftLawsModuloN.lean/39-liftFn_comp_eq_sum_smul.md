@@ -48,7 +48,7 @@ content_hash: 4c18fe6c4d56
 ## 1 · `liftFn_comp_eq_sum_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f57d083f21e4 noted=f57d083f21e4 -->

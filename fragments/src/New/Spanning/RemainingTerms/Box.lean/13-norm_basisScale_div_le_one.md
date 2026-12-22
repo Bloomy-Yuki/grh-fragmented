@@ -49,7 +49,7 @@ content_hash: 58dc94b9c99a
 ## 1 · `norm_basisScale_div_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=88ca43c9f57f noted=88ca43c9f57f -->

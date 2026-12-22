@@ -53,7 +53,7 @@ content_hash: 76d706107669
 ## 1 · `mem_matrixKernel_relationMatrix` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b71a5e667315 noted=b71a5e667315 -->

@@ -38,12 +38,12 @@ content_hash: 24458fda6c83
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_detecting_points_component`](../Kolyvagin/ReciprocityComponentBounds.lean/44-exists_detecting_points_component.md#frag-270b91c0) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`New.exists_length_shaOdd_le`](../OddSha.lean/19-New.exists_length_shaOdd_le.md#frag-64727c95) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`New.OddPart.length_shaOdd_le_of_sq_lt`](../OddSha.lean/18-New.OddPart.length_shaOdd_le_of_sq_lt.md#frag-8d6a31cc) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`nsmul_component_eq_zero`](../Kolyvagin/ReciprocityComponentBounds.lean/24-nsmul_component_eq_zero.md#frag-9aa492c4) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`sum_floorDiff_dvd`](../Kolyvagin/ReciprocityComponentBounds.lean/22-sum_floorDiff_dvd.md#frag-aa21ca48) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`nsmul_component_eq_zero`](../Kolyvagin/ReciprocityComponentBounds.lean/24-nsmul_component_eq_zero.md#frag-9aa492c4) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`exists_detecting_points_component`](../Kolyvagin/ReciprocityComponentBounds.lean/44-exists_detecting_points_component.md#frag-270b91c0) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`New.OddPart.nsmul_shaOdd_eq_zero_of_isStickelbergerBound`](../OddSha.lean/15-New.OddPart.nsmul_shaOdd_eq_zero_of_isStickelbergerBound.md#frag-b5efb0d0) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.OddPart.length_shaOdd_le_of_sq_lt`](../OddSha.lean/18-New.OddPart.length_shaOdd_le_of_sq_lt.md#frag-8d6a31cc) · `src/Lib/Cyclotomic/OddSha.lean`
+- [`New.exists_length_shaOdd_le`](../OddSha.lean/19-New.exists_length_shaOdd_le.md#frag-64727c95) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`exists_isStickelbergerBound`](18-exists_isStickelbergerBound.md#frag-d7692514)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 24458fda6c83
 ## 1 · `IsStickelbergerBound` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7254374e22ab noted=7254374e22ab -->

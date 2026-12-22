@@ -45,13 +45,13 @@ content_hash: d5f06d5828f1
 
 **Used by:**
 - [`New.RealPlace.exists_real_coordinates`](06-New.RealPlace.exists_real_coordinates.md#frag-62a42828)
-- [`New.RealPlace.exists_real_coordinates_mapsTo_ball`](13-New.RealPlace.exists_real_coordinates_mapsTo_ball.md#frag-6cf49f84)
+- [`New.RealPlace.exists_real_coordinates_mapsTo_ball`](13-New.RealPlace.exists_real_coordinates_mapsTo_ball.md#frag-e42f25e1)
 - [`New.RealPlace.lintegral_gramSection_le_of_hasDerivWords`](14-New.RealPlace.lintegral_gramSection_le_of_hasDerivWords.md#frag-ab9fb01c)
-- [`New.RealPlace.lintegral_gramSection_integral_le`](19-New.RealPlace.lintegral_gramSection_integral_le.md#frag-63c1a26c)
 - [`New.RealPlace.hasDerivWords_integral`](18-New.RealPlace.hasDerivWords_integral.md#frag-e47e469e)
-- [`New.RealPlace.lintegral_lintegral_gramSection_le`](09-New.RealPlace.lintegral_lintegral_gramSection_le.md#frag-78c0acc0)
+- [`New.RealPlace.lintegral_gramSection_integral_le`](19-New.RealPlace.lintegral_gramSection_integral_le.md#frag-63c1a26c)
 - [`New.BesselSystem.isL2Contraction_gramSection`](../OpenCellBound.lean/15-New.BesselSystem.isL2Contraction_gramSection.md#frag-997d4a4f) · `src/New/Spanning/Bessel/OpenCellBound.lean`
-- [`New.Shape.measurableSet_fixerBall`, `New.Shape.mem_fixerBall`](05-New.Shape.mem_fixerBall-and-1-more.md#frag-59c9a2fe)
+- [`New.RealPlace.lintegral_lintegral_gramSection_le`](09-New.RealPlace.lintegral_lintegral_gramSection_le.md#frag-ff75ec1f)
+- [`New.Shape.mem_fixerBall`, `New.Shape.measurableSet_fixerBall`](05-New.Shape.mem_fixerBall-and-1-more.md#frag-e8356fa8)
 <!-- /frag:links -->
 
 <a id="frag-66333312"></a>

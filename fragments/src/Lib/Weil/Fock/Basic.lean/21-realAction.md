@@ -47,16 +47,16 @@ content_hash: 69000cba7e79
 - [`realMultiplier_mul_integral_eq_one`](20-realMultiplier_mul_integral_eq_one.md#frag-03a1846b)
 
 **Used by:**
-- [`realWeil`](22-fockSpace-and-4-more.md#frag-43bbac1f)
-- [`realMultiplier_ne_zero`](../OscillatorPair.lean/05-realMultiplier_ne_zero.md#frag-481dd81e) · `src/Lib/Weil/Fock/OscillatorPair.lean`
-- [`realWeil_vacVector_apply_zero`](../PolynomialVectors.lean/03-realWeil_vacVector_apply_zero.md#frag-5cb636d3) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
-- [`realWeil_piTensor`](39-realWeil_piTensor.md#frag-5cb639ae)
-- [`norm_realWeil_le`](../OscillatorPair.lean/16-norm_realWeil_le.md#frag-6f8b307b) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`realConv_holMinorsPi_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/Reproduction.lean/08-realConv_holMinorsPi_eq_zero_of_lift_eq_zero.md#frag-db9a637a) · `src/Lib/SiegelWeil/Reproduction.lean`
 - [`adelicAction`](../../Construction/AdelicRepresentation.lean/09-adelicAction.md#frag-9c3e95d9) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`omega_integrated`](../../Construction/VacuumProjections.lean/15-omega_integrated.md#frag-a081f1ce) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`Fock.realWeil_polyVector_of_mem_blockDiagAlg`](../../DualPair/WeilAction.lean/27-Fock.realWeil_polyVector_of_mem_blockDiagAlg.md#frag-c615c253) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`realConv_holMinorsPi_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/Reproduction.lean/08-realConv_holMinorsPi_eq_zero_of_lift_eq_zero.md#frag-db9a637a) · `src/Lib/SiegelWeil/Reproduction.lean`
+- [`realWeil`](22-fockSpace-and-4-more.md#frag-43bbac1f)
+- [`realWeil_piTensor`](39-realWeil_piTensor.md#frag-5cb639ae)
+- [`realMultiplier_ne_zero`](../OscillatorPair.lean/05-realMultiplier_ne_zero.md#frag-481dd81e) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`fockMatrixCoeff_one_left`](../OscillatorPair.lean/10-fockMatrixCoeff_one_left.md#frag-f377d4e1) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`norm_realWeil_le`](../OscillatorPair.lean/16-norm_realWeil_le.md#frag-6f8b307b) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`realWeil_vacVector_apply_zero`](../PolynomialVectors.lean/03-realWeil_vacVector_apply_zero.md#frag-5cb636d3) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`New.Fock.norm_fockInner_realHeisenbergOp_le`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/03-New.Fock.norm_fockInner_realHeisenbergOp_le.md#frag-f73a6a1a) · `src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`
 <!-- /frag:links -->
 
@@ -64,7 +64,7 @@ content_hash: 69000cba7e79
 ## 1 · `realAction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b03a7c4116d9 noted=b03a7c4116d9 -->

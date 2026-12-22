@@ -38,19 +38,19 @@ content_hash: c8d0745a8ecb
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.Variety.weylRep_of_scalar`](../../../Shimura/Transfer/WeightOccurs.lean/13-New.Variety.weylRep_of_scalar.md#frag-3c15f557) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`_root_.New.exists_basis_frameLength_le_two_zpow`](../../../Adelic/Reduction/MinkowskiTheorems.lean/26-_root_.New.exists_basis_frameLength_le_two_zpow.md#frag-5bd9184b) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
-- [`New.integral_circle_weightMinors_div`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-66cedfdd) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`exists_norm_offOrbitIntegral_le`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/19-exists_norm_offOrbitIntegral_le.md#frag-a956e3eb) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`eq_mul_offOrbitIntegral_of_pos`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/17-eq_mul_offOrbitIntegral_of_pos.md#frag-e1c4e559) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
 - [`ideleAbs_det_dyadicDiag`](../../../Adelic/Reduction/MinkowskiTheorems.lean/10-ideleAbs_det_dyadicDiag.md#frag-ff9ee629) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
+- [`_root_.New.exists_basis_frameLength_le_two_zpow`](../../../Adelic/Reduction/MinkowskiTheorems.lean/26-_root_.New.exists_basis_frameLength_le_two_zpow.md#frag-5bd9184b) · `src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`
+- [`eq_mul_offOrbitIntegral_of_pos`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/17-eq_mul_offOrbitIntegral_of_pos.md#frag-e1c4e559) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`exists_norm_offOrbitIntegral_le`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/19-exists_norm_offOrbitIntegral_le.md#frag-a956e3eb) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`New.integral_circle_weightMinors_div`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/14-New.integral_circle_weightMinors_div.md#frag-66cedfdd) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
+- [`New.Variety.weylRep_of_scalar`](../../../Shimura/Transfer/WeightOccurs.lean/13-New.Variety.weylRep_of_scalar.md#frag-3c15f557) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 <!-- /frag:links -->
 
 <a id="frag-88f9f6da"></a>
 ## 1 · `New.DiscreteSeries.zpow_sum_of_ne_zero` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=90c8a9667b51 noted=90c8a9667b51 -->

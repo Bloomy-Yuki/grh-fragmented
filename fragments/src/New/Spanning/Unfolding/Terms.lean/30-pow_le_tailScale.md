@@ -41,13 +41,13 @@ content_hash: 62d514088f32
 - [`tailScale`](../Setup.lean/19-mainSecondMoment-and-4-more.md#frag-fa52758e) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
+- [`sum_pairDiscriminant_inv_le_tsum`](../../RemainingTerms/Count.lean/08-sum_pairDiscriminant_inv_le_tsum.md#frag-d5017eef) · `src/New/Spanning/RemainingTerms/Count.lean`
+- [`pow_mul_discriminantBound_pow_le`](../../RemainingTerms/LatticesOfCorank.lean/27-pow_mul_discriminantBound_pow_le.md#frag-66128b61) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
+- [`pairingBoundConst_le_mul`](../../RemainingTerms/OrbitSize.lean/10-pairingBoundConst_le_mul.md#frag-71e9bc07) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
+- [`pairingBoundConst_le`](../../RemainingTerms/OrbitSize.lean/12-pairingBoundConst_le.md#frag-6a96c674) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
 - [`tsum_schurWeight_fibre_le`](../../RemainingTerms/SchurOrbit.lean/19-tsum_schurWeight_fibre_le.md#frag-2f13a687) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`prod_kernelBound_le`](../../RemainingTerms/SchurOrbit.lean/25-prod_kernelBound_le.md#frag-47f65c26) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
 - [`cube_add_one_le_tailScale`](../../RemainingTerms/Sum.lean/09-cube_add_one_le_tailScale.md#frag-4cfa8f6f) · `src/New/Spanning/RemainingTerms/Sum.lean`
-- [`pow_mul_discriminantBound_pow_le`](../../RemainingTerms/LatticesOfCorank.lean/27-pow_mul_discriminantBound_pow_le.md#frag-66128b61) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`pairingBoundConst_le`](../../RemainingTerms/OrbitSize.lean/12-pairingBoundConst_le.md#frag-6a96c674) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
-- [`pairingBoundConst_le_mul`](../../RemainingTerms/OrbitSize.lean/10-pairingBoundConst_le_mul.md#frag-71e9bc07) · `src/New/Spanning/RemainingTerms/OrbitSize.lean`
-- [`sum_pairDiscriminant_inv_le_tsum`](../../RemainingTerms/Count.lean/08-sum_pairDiscriminant_inv_le_tsum.md#frag-d5017eef) · `src/New/Spanning/RemainingTerms/Count.lean`
 - [`two_le_tailScale`](31-tailScale_pow_four-and-9-more.md#frag-ff596025)
 <!-- /frag:links -->
 

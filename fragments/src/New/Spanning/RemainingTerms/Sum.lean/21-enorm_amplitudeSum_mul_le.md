@@ -52,8 +52,8 @@ content_hash: 208076f888a9
 - [`unipotentCovolume_pos`](../../Unfolding/Setup.lean/32-unipotentCovolume_pos.md#frag-14ad27aa) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`linkSecondMoment_le_of_le_meetNorm`](24-linkSecondMoment_le_of_le_meetNorm.md#frag-257a9e08)
 - [`enorm_amplitudeSum_sq_le`](22-enorm_amplitudeSum_sq_le.md#frag-cd62482d)
+- [`linkSecondMoment_le_of_le_meetNorm`](24-linkSecondMoment_le_of_le_meetNorm.md#frag-257a9e08)
 <!-- /frag:links -->
 
 <a id="frag-df4bc5d8"></a>

@@ -45,7 +45,7 @@ content_hash: e9397b71235a
 ## 1 · `DiscreteSeries.bind₁_X_add_C_pderiv` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acca3708ece7 noted=acca3708ece7 -->

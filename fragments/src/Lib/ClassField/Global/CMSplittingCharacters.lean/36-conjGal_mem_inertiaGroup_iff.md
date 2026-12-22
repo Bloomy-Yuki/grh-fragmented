@@ -45,16 +45,16 @@ content_hash: cd1bba34cd4e
 - [`conjGal_conjGal`](32-idOrConjInv_true-and-5-more.md#frag-d445d8c1)
 
 **Used by:**
-- [`sub_one_smul_eq_of_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/Untied.lean/18-sub_one_smul_eq_of_isAuxPrimeDataAt.md#frag-46a165ec) · `src/New/Congruences/Selmer/Untied.lean`
 - [`exists_conj_side_detects`](../../GaloisCohomology/TameSelmerCocycles.lean/12-exists_conj_side_detects.md#frag-5e377751) · `src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`
 - [`exists_inertiaGroup_isInertiaSpectrum`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/08-exists_inertiaGroup_isInertiaSpectrum.md#frag-aad84368) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`sub_one_smul_eq_of_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/Untied.lean/18-sub_one_smul_eq_of_isAuxPrimeDataAt.md#frag-46a165ec) · `src/New/Congruences/Selmer/Untied.lean`
 <!-- /frag:links -->
 
 <a id="frag-10145c31"></a>
 ## 1 · `conjGal_mem_inertiaGroup_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8cd5f9ef8aa noted=d8cd5f9ef8aa -->

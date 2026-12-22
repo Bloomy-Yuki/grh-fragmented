@@ -49,7 +49,7 @@ content_hash: c5355d8009c9
 ## 1 · `differentiable_logMinorQuadratic_scaleCross` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=17e824d720d0 noted=17e824d720d0 -->

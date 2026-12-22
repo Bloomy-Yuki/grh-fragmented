@@ -35,16 +35,15 @@ content_hash: f44ff9043465
 <!-- frag:links -->
 **Source:** [`src/Lib/Cohomology/WoodsHole.lean` L2–82](../../../../../src/Lib/Cohomology/WoodsHole.lean#L2-L82) · **File overview:** [WoodsHole.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Cohomology/PointClass/LinearIndependence.lean`](../PointClass/LinearIndependence.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-f04a08b9"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3fd71c31ba70 noted=3fd71c31ba70 -->
@@ -55,10 +54,7 @@ import Lib.Cohomology.PointClass.LinearIndependence
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-0b77c1b8"></a>

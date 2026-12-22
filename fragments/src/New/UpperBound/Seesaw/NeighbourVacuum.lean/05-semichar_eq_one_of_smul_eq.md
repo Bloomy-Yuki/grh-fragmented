@@ -51,7 +51,7 @@ content_hash: "171371023370"
 ## 1 · `semichar_eq_one_of_smul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=07c565972de1 noted=07c565972de1 -->

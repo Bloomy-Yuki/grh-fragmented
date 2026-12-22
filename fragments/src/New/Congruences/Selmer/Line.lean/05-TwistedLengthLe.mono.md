@@ -50,7 +50,7 @@ content_hash: 94d2b6474797
 ## 1 · `TwistedLengthLe.mono` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d397fd6e0c0 noted=8d397fd6e0c0 -->

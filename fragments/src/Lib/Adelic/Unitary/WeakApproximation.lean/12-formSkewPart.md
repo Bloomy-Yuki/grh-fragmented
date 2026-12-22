@@ -38,16 +38,16 @@ content_hash: 0c1b34b5ee4a
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`eventually_tendsto_cayleyMap`](16-eventually_tendsto_cayleyMap.md#frag-0f2cf096)
 - [`conjTranspose_formSkewPart_mul`](13-conjTranspose_formSkewPart_mul.md#frag-576345ad)
 - [`cayleyMap`](15-cayleyMap.md#frag-84facd93)
+- [`eventually_tendsto_cayleyMap`](16-eventually_tendsto_cayleyMap.md#frag-0f2cf096)
 <!-- /frag:links -->
 
 <a id="frag-99376d2a"></a>
 ## 1 · `formSkewPart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=47f7e968aa3b noted=47f7e968aa3b -->

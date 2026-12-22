@@ -53,7 +53,7 @@
 | 41 | [`exists_short_basis_stdSpace`](41-exists_short_basis_stdSpace.md) | lemma | 954–990 | — | — | ⬜ | *not described yet* |
 | 42 | [`New.Rows.inf_le_firstMinimum_sum`](42-New.Rows.inf_le_firstMinimum_sum.md) | lemma | 993–1027 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RationalPoints.lean](../../Unitary/RationalPoints.lean/README.md) · [SUnitsAndClassNumber.lean](../../../General/NumberTheory/SUnitsAndClassNumber.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/RationalPoints.lean`](../../Unitary/RationalPoints.lean/README.md) · [`src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/README.md)
 
-**Used by files:** [DefiniteClassSums.lean](../DefiniteClassSums.lean/README.md) · [IsotropicStabiliser.lean](../../TraceFormula/IsotropicStabiliser.lean/README.md) · [Stretch.lean](../../TraceFormula/Stretch.lean/README.md) · [CuspKernel.lean](../../../DiscreteSeries/CuspKernel.lean/README.md) · [QuadraticStep.lean](../../../GaloisRep/Main/QuadraticStep.lean/README.md) · [ShortIsotropicVectors.lean](../../../Weil/DualPair/ShortIsotropicVectors.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Reduction/DefiniteClassSums.lean`](../DefiniteClassSums.lean/README.md) · [`src/Lib/Adelic/TraceFormula/IsotropicStabiliser.lean`](../../TraceFormula/IsotropicStabiliser.lean/README.md) · [`src/Lib/Adelic/TraceFormula/Stretch.lean`](../../TraceFormula/Stretch.lean/README.md) · [`src/Lib/DiscreteSeries/CuspKernel.lean`](../../../DiscreteSeries/CuspKernel.lean/README.md) · [`src/Lib/GaloisRep/Main/QuadraticStep.lean`](../../../GaloisRep/Main/QuadraticStep.lean/README.md) · [`src/Lib/Weil/DualPair/ShortIsotropicVectors.lean`](../../../Weil/DualPair/ShortIsotropicVectors.lean/README.md)
 <!-- /frag:index -->

@@ -62,7 +62,7 @@
 | 50 | [`sq_sum_globalWeight_le`](50-sq_sum_globalWeight_le.md) | lemma | 1185–1211 | — | — | ⬜ | *not described yet* |
 | 51 | [`sieve`](51-sieve.md) | theorem | 1214–1298 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Frequencies.lean](../Frequencies.lean/README.md) · [Box.lean](../../RemainingTerms/Box.lean/README.md) · [BesselLevelStructure.lean](../../Unfolding/BesselLevelStructure.lean/README.md)
+**Uses files:** [`src/New/Spanning/MainTerm/Frequencies.lean`](../Frequencies.lean/README.md) · [`src/New/Spanning/RemainingTerms/Box.lean`](../../RemainingTerms/Box.lean/README.md) · [`src/New/Spanning/Unfolding/BesselLevelStructure.lean`](../../Unfolding/BesselLevelStructure.lean/README.md)
 
-**Used by files:** [FillingLevel.lean](../FillingLevel.lean/README.md)
+**Used by files:** [`src/New/Spanning/MainTerm/FillingLevel.lean`](../FillingLevel.lean/README.md)
 <!-- /frag:index -->

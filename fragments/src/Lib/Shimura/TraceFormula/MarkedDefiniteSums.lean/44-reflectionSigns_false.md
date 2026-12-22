@@ -46,7 +46,7 @@ content_hash: f24c55b2e1a2
 ## 1 · `reflectionSigns_false` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d1c9dbc063d9 noted=d1c9dbc063d9 -->

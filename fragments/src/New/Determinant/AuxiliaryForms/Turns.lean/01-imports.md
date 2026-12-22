@@ -37,15 +37,16 @@ content_hash: 2b8dfdbd68ee
 
 **Depends on:**
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Determinant/AuxiliaryForms/PathData.lean`](../PathData.lean/README.md)
+- [`src/New/Determinant/Chain/Moduli.lean`](../../Chain/Moduli.lean/README.md)
+- [`src/New/Determinant/Exchange/OneSquare.lean`](../../Exchange/OneSquare.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-76b5a64a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=37305da9fad7 noted=37305da9fad7 -->
@@ -58,10 +59,7 @@ import New.Determinant.Exchange.OneSquare
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c0ca5e4a"></a>

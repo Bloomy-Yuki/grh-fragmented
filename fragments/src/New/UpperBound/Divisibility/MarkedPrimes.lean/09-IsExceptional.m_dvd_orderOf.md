@@ -49,10 +49,10 @@ content_hash: 03a6f99a8ffe
 - [`two_pow_dvd_right_of_dvd_mul`](08-two_pow_dvd_right_of_dvd_mul.md#frag-f89305f2)
 
 **Used by:**
-- [`IsExceptional.q_eq_pow_orderOf`](10-IsExceptional.q_eq_pow_orderOf.md#frag-05defff1)
-- [`IsExceptional.hasExceptionalOrbits`](16-IsExceptional.hasExceptionalOrbits.md#frag-422780e4)
-- [`IsExceptional.star_ne`](11-IsExceptional.star_ne.md#frag-46cbf620)
 - [`IsExceptional.card_residueField`](../MarkOperator.lean/11-IsExceptional.card_residueField.md#frag-f22ea5c4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`IsExceptional.q_eq_pow_orderOf`](10-IsExceptional.q_eq_pow_orderOf.md#frag-05defff1)
+- [`IsExceptional.star_ne`](11-IsExceptional.star_ne.md#frag-46cbf620)
+- [`IsExceptional.hasExceptionalOrbits`](16-IsExceptional.hasExceptionalOrbits.md#frag-422780e4)
 <!-- /frag:links -->
 
 <a id="frag-7ed5d163"></a>

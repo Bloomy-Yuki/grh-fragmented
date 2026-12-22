@@ -42,11 +42,11 @@ content_hash: bd3435eeef74
 - [`level_besselFrame`](../../../Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-b6d1e13e) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`normOnePairOccursFrom_zero_of_mem_besselS`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/26-normOnePairOccursFrom_zero_of_mem_besselS.md#frag-16ad297f) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`apply_besselFrame_zero_of_mem_besselS`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/15-apply_besselFrame_zero_of_mem_besselS.md#frag-3299422e) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`mem_besselS_of_frameImage_eq_one`](../../../../New/Spanning/Unfolding/Terms.lean/29-mem_besselS_of_frameImage_eq_one.md#frag-9b3ed5e8) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`exists_besselGraph_fst_eq`](../../../../New/Spanning/Bessel/LargeFunction.lean/07-exists_besselGraph_fst_eq.md#frag-9fb56867) · `src/New/Spanning/Bessel/LargeFunction.lean`
 - [`mem_besselS_of_pairOccursAt`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/08-mem_besselS_of_pairOccursAt.md#frag-e54ed7c2) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`apply_besselFrame_zero_of_mem_besselS`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/15-apply_besselFrame_zero_of_mem_besselS.md#frag-3299422e) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`normOnePairOccursFrom_zero_of_mem_besselS`](../../../../New/Spanning/Unfolding/SquareExpansion.lean/26-normOnePairOccursFrom_zero_of_mem_besselS.md#frag-16ad297f) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`mem_besselS_of_frameImage_eq_one`](../../../../New/Spanning/Unfolding/Terms.lean/29-mem_besselS_of_frameImage_eq_one.md#frag-9b3ed5e8) · `src/New/Spanning/Unfolding/Terms.lean`
 <!-- /frag:links -->
 
 <a id="frag-ddda769a"></a>

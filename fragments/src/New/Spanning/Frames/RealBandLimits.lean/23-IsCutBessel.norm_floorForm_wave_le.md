@@ -57,7 +57,7 @@ content_hash: 2b9bb99d506f
 ## 1 · `IsCutBessel.norm_floorForm_wave_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5fd094019b35 noted=5fd094019b35 -->

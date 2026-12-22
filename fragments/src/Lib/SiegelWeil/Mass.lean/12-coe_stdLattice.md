@@ -39,8 +39,8 @@ content_hash: 1cd95f934bc4
 - [`𝔸f`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-920b21c9) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.mass_eq_mass_succ_mul_normDensity`](../OneVector/SiegelClassSum.lean/19-New.mass_eq_mass_succ_mul_normDensity.md#frag-1e15e9e7) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`gauss_sum_sq_le`](17-gauss_sum_sq_le.md#frag-77e0223a)
+- [`New.mass_eq_mass_succ_mul_normDensity`](../OneVector/SiegelClassSum.lean/19-New.mass_eq_mass_succ_mul_normDensity.md#frag-1e15e9e7) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`New.norm_sub_one_le_of_normDensity_eq`](../OneVector/SiegelClassSum.lean/20-New.norm_sub_one_le_of_normDensity_eq.md#frag-d0c80e8a) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: 1cd95f934bc4
 ## 1 · `coe_stdLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e9ba8e5dfb78 noted=e9ba8e5dfb78 -->

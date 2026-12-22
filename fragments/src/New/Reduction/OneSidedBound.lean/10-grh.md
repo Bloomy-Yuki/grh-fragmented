@@ -48,7 +48,7 @@ It is deduced from the one-sided bound on a prime-sum remainder and a criterion 
 - [`New.LFunction_ne_zero_of_primeRemainder_le`](../Zeros/Criterion.lean/02-New.LFunction_ne_zero_of_primeRemainder_le.md#frag-987b1a68) · `src/New/Reduction/Zeros/Criterion.lean`
 
 **Used by:**
-- [`riemannHypothesis`, `LFunction_eq_zero_re`, `LFunction_ne_zero_of_half_lt_re`](../../../Main.lean/02-riemannHypothesis-and-4-more.md#frag-1b05d501) · `src/Main.lean`
+- [`riemannHypothesis`, `LFunction_ne_zero_of_half_lt_re`, `LFunction_eq_zero_re`](../../../Main.lean/02-riemannHypothesis-and-4-more.md#frag-1b05d501) · `src/Main.lean`
 <!-- /frag:links -->
 
 <a id="frag-4313bec0"></a>

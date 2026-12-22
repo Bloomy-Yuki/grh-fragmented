@@ -52,9 +52,9 @@ content_hash: a3827e1e77f7
 - [`classCoord_mul_isotropicFramePair`](../BorderedDeterminant.lean/16-card_eq_finrank_colSpan-and-2-more.md#frag-ee2b6069) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 
 **Used by:**
-- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003)
-- [`IsOrthogonalLift.gram_classOf_add_border`](09-IsOrthogonalLift.gram_classOf_add_border.md#frag-58d080c1)
 - [`IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq`](07-IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq.md#frag-c41947d9)
+- [`IsOrthogonalLift.gram_classOf_add_border`](09-IsOrthogonalLift.gram_classOf_add_border.md#frag-58d080c1)
+- [`IsOrthogonalLift.linkDiscSq_mul_sq_eq`](10-IsOrthogonalLift.linkDiscSq_mul_sq_eq.md#frag-449a8003)
 <!-- /frag:links -->
 
 <a id="frag-34afffd4"></a>

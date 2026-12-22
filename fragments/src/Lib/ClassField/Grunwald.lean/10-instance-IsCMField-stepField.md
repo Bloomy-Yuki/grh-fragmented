@@ -55,7 +55,7 @@ content_hash: c6e176604ec4
 ## 1 · `instance : IsCMField (stepField χ)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9559f26629e1 noted=9559f26629e1 -->

@@ -41,15 +41,15 @@ content_hash: 377ef8291b8a
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`HyperbolicBasis.floorBasis_mulVec_eq_zero`](../../../../New/Spanning/Frames/StandardLevel.lean/12-HyperbolicBasis.floorBasis_mulVec_eq_zero.md#frag-1911cc59) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`IntegralPlace.isIntMatrix_floorBasis`](../../../../New/Spanning/Frames/StandardLevel.lean/11-IntegralPlace.isIntMatrix_floorBasis.md#frag-1d24c7ce) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`HyperbolicBasis.col_floorBasis`](33-HyperbolicBasis.col_floorBasis.md#frag-2d1d4d6d)
-- [`mem_vecsOfSize_of_floorBasis_mulVec`](../../../../New/Spanning/Frames/QuadricVolumes.lean/02-mem_vecsOfSize_of_floorBasis_mulVec.md#frag-2d521b56) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`HyperbolicBasis.map_floorBasis_volume`](36-HyperbolicBasis.map_floorBasis_volume.md#frag-4400e801)
 - [`HyperbolicBasis.gram_floorBasis`](34-HyperbolicBasis.gram_floorBasis.md#frag-44abbf5e)
-- [`HyperbolicBasis.isDisintegration_floorVolume`](56-HyperbolicBasis.isDisintegration_floorVolume.md#frag-4633935b)
+- [`HyperbolicBasis.map_floorBasis_volume`](36-HyperbolicBasis.map_floorBasis_volume.md#frag-4400e801)
 - [`HyperbolicBasis.floorQuadricMeasure`](55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda)
+- [`HyperbolicBasis.isDisintegration_floorVolume`](56-HyperbolicBasis.isDisintegration_floorVolume.md#frag-4633935b)
+- [`mem_vecsOfSize_of_floorBasis_mulVec`](../../../../New/Spanning/Frames/QuadricVolumes.lean/02-mem_vecsOfSize_of_floorBasis_mulVec.md#frag-2d521b56) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`setLIntegral_orthonormalPart_le`](../../../../New/Spanning/Frames/QuadricVolumes.lean/07-setLIntegral_orthonormalPart_le.md#frag-73e6bcc6) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`IntegralPlace.isIntMatrix_floorBasis`](../../../../New/Spanning/Frames/StandardLevel.lean/11-IntegralPlace.isIntMatrix_floorBasis.md#frag-1d24c7ce) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`HyperbolicBasis.floorBasis_mulVec_eq_zero`](../../../../New/Spanning/Frames/StandardLevel.lean/12-HyperbolicBasis.floorBasis_mulVec_eq_zero.md#frag-32b54f11) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-7685be68) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: 377ef8291b8a
 ## 1 · `HyperbolicBasis.floorBasis` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=edc3c22b7ff7 noted=edc3c22b7ff7 -->

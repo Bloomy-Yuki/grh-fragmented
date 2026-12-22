@@ -59,8 +59,8 @@ content_hash: 0d538061e967
 - [`eq_zero_of_weightedChain_triangleLift_eq_zero`](07-eq_zero_of_weightedChain_triangleLift_eq_zero.md#frag-f901a338)
 
 **Used by:**
-- [`exists_isFlatRestriction`](12-exists_isFlatRestriction.md#frag-3867b39c)
 - [`exists_forall_diagonalPeriodForm_ne_zero`](10-exists_forall_diagonalPeriodForm_ne_zero.md#frag-7472beaa)
+- [`exists_isFlatRestriction`](12-exists_isFlatRestriction.md#frag-3867b39c)
 <!-- /frag:links -->
 
 <a id="frag-f7faa154"></a>

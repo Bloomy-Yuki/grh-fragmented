@@ -47,7 +47,7 @@ content_hash: 65cac3585837
 ## 1 · `mul_gram_inv_mul_of_isUnit_det` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c20f9a44ce92 noted=c20f9a44ce92 -->

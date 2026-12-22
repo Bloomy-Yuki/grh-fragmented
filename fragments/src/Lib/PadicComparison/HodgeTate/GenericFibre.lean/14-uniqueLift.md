@@ -41,16 +41,16 @@ content_hash: d01a43fa7dc1
 
 **Used by:**
 - [`PadicTest.uniqueLift_comp_eq_uniqueLift_twist`](../GaloisWeight.lean/03-PadicTest.uniqueLift_comp_eq_uniqueLift_twist.md#frag-14b41a66) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
-- [`instance : Algebra k c.Thickening`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-22e98332)
 - [`thickeningProj_uniqueLift`, `eq_uniqueLift`](15-thickeningProj_uniqueLift-and-1-more.md#frag-7856b331)
-- [`mapThickening_uniqueLift`](20-mapThickening_uniqueLift.md#frag-b8f22071)
+- [`mapThickening_uniqueLift`](20-mapThickening_uniqueLift.md#frag-d6caf0e9)
+- [`instance : Algebra k c.Thickening`](25-instance-Algebra-k-C_-p-and-3-more.md#frag-22e98332)
 <!-- /frag:links -->
 
 <a id="frag-562fb62a"></a>
 ## 1 · `uniqueLift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a95428fdd57d noted=a95428fdd57d -->

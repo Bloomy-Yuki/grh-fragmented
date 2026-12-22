@@ -47,7 +47,7 @@ content_hash: ed5c7d503e05
 ## 1 · `classSum_eq_finsum_of_rep` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ee9ff381d955 noted=ee9ff381d955 -->

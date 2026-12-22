@@ -52,8 +52,8 @@ content_hash: 3e4dc444d9e1
 - [`cartanProduct_apply`](30-cartanProduct_apply-and-1-more.md#frag-7b4a025f)
 
 **Used by:**
-- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-2552c71f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 - [`weylGauge_cartanProduct_le`](../../../New/OneLift/ComparisonOperator/GluedForms.lean/14-weylGauge_cartanProduct_le.md#frag-e23683fa) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`DividedSplitting.stdClassSum_inner_productForm_eq_zero`](../../../New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean/15-DividedSplitting.stdClassSum_inner_productForm_eq_zero.md#frag-2552c71f) · `src/New/OneLift/FalseLifts/PeriodsOfFalseLifts.lean`
 <!-- /frag:links -->
 
 <a id="frag-12d45b71"></a>

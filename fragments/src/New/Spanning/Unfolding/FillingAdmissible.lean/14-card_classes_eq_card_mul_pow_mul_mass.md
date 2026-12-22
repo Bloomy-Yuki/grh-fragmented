@@ -43,7 +43,9 @@ content_hash: 2148ccae1f5f
 - [`levelX`](../../../UpperBound/Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8) · `src/New/UpperBound/Objects/Columns.lean`
 - [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec) · `src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`
+- [`card_classes_eq_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/14-card_classes_eq_classSum-and-1-more.md#frag-7b716dec) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`classAut_levelX_zero_eq_bot`](../../../UpperBound/Objects/Columns.lean/40-isBranchingMap_branching-and-1-more.md#frag-c5b7bca8) · `src/New/UpperBound/Objects/Columns.lean`
+- [`classSum_one_of_le`](../../../../Lib/Adelic/Hecke/ClassSums.lean/19-classSum_one_of_le.md#frag-a4ad8e08) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`IsLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/21-IsLevel-and-2-more.md#frag-147362aa) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`classSum_stdRatPoints_eq_mass`](../../../../Lib/SiegelWeil/Mass.lean/03-classSum_stdRatPoints_eq_mass.md#frag-086279e1) · `src/Lib/SiegelWeil/Mass.lean`
 - [`card_X₀`](../../Bessel/FillingData.lean/02-card_X0.md#frag-78f67a16) · `src/New/Spanning/Bessel/FillingData.lean`
@@ -52,8 +54,8 @@ content_hash: 2148ccae1f5f
 
 **Used by:**
 - [`filling_mainSecondMoment_eq`](17-filling_mainSecondMoment_eq-and-1-more.md#frag-2fcf16a6)
-- [`mainSecondMoment_div_identitySecondMoment_eq`](23-mainSecondMoment_div_identitySecondMoment_eq.md#frag-ab9878ee)
 - [`card_mul_card_classes_mul_prod_le`](19-card_mul_card_classes_mul_prod_le.md#frag-cfd4e507)
+- [`mainSecondMoment_div_identitySecondMoment_eq`](23-mainSecondMoment_div_identitySecondMoment_eq.md#frag-ab9878ee)
 <!-- /frag:links -->
 
 <a id="frag-e7083a0c"></a>
@@ -110,7 +112,7 @@ TODO(agent): one line saying what this block is.
     fun x hx ↦ (D.filling.inclHFin_mem_latticeStabilizer_iff.1 hx).1, relIndex_levelX_eq_card_image]
   simp [D.relIndex_latticeStabilizer]
 ```
-<sub>`frag:7becbf62` · L410–426 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`levelX`](../../../UpperBound/Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`mass`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`classAut_levelX_zero_eq_bot`](../../../UpperBound/Objects/Columns.lean/40-isBranchingMap_branching-and-1-more.md#frag-c5b7bca8) +5 more</sub>
+<sub>`frag:7becbf62` · L410–426 · uses [`filling`](../../Bessel/FillingData.lean/17-filling.md#frag-4c42e12d), [`levelX`](../../../UpperBound/Objects/Columns.lean/32-levelX.md#frag-5a8e9ee8), [`stdLevel`](../../../../Lib/Adelic/Unitary/Defs.lean/12-stdLevel-and-6-more.md#frag-de8287b1), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`shape`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/18-fragment-and-5-more.md#frag-e406cbec), [`mass`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-0aedeaa9), [`k`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-1491f83a), [`card_classes_eq_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/14-card_classes_eq_classSum-and-1-more.md#frag-7b716dec) +7 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

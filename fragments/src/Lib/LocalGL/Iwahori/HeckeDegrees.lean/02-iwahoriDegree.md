@@ -39,17 +39,17 @@ content_hash: 533e5735bb8b
 - [`LocField`](../../../Adelic/Adeles/Basic.lean/04-LocField-and-5-more.md#frag-1be7107f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`heckeCoset_mulSingle_zero_eq`](10-heckeCoset_mulSingle_zero_eq.md#frag-2e695a05)
-- [`heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul`](08-heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul.md#frag-86ef9f53)
 - [`heckeFun_iwahoriDoubleCoset_mul`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/22-heckeFun_iwahoriDoubleCoset_mul.md#frag-b2a605ca) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`exists_baseChange_isIwahoriEigen`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/23-exists_baseChange_isIwahoriEigen.md#frag-c6963010) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul`](08-heckeFun_iwahoriDoubleCoset_eq_iwahoriDegree_smul.md#frag-86ef9f53)
+- [`heckeCoset_mulSingle_zero_eq`](10-heckeCoset_mulSingle_zero_eq.md#frag-2e695a05)
 <!-- /frag:links -->
 
 <a id="frag-ce8385b8"></a>
 ## 1 · `iwahoriDegree` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4da67416bf99 noted=4da67416bf99 -->

@@ -39,20 +39,20 @@ content_hash: 7f9e0367f756
 - [`spanOn`](02-spanOn.md#frag-45d16a39)
 
 **Used by:**
-- [`heckeAlgebra`](24-heckeAlgebra.md#frag-6b2736b9)
-- [`exists_iwahori_hecke_element`](../../TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-85156a80) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`isRegularHecke_pow_succ_of_strictlyDominantAt`](../../TraceFormula/TestFunction.lean/08-isRegularHecke_pow_succ_of_strictlyDominantAt.md#frag-8a91c509) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`Model.eventually_cosetSum_mul_prod_of_legPullback_comp`](../Model.lean/28-Model.eventually_cosetSum_mul_prod_of_legPullback_comp.md#frag-8da22098) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`New.Variety.prod_map_tauHecke_mem_spanOn`](../../Transfer/WeightOccurs.lean/04-New.Variety.prod_map_tauHecke_mem_spanOn.md#frag-a6924aaa) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 - [`lineHecke_pow_mem_spanOn`](../../../Adelic/TraceFormula/LineStabiliser.lean/44-lineHecke_pow_mem_spanOn.md#frag-da465f19) · `src/Lib/Adelic/TraceFormula/LineStabiliser.lean`
+- [`heckeAlgebra`](24-heckeAlgebra.md#frag-6b2736b9)
+- [`Model.eventually_cosetSum_mul_prod_of_legPullback_comp`](../Model.lean/28-Model.eventually_cosetSum_mul_prod_of_legPullback_comp.md#frag-8da22098) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`isRegularHecke_pow_succ_of_strictlyDominantAt`](../../TraceFormula/TestFunction.lean/08-isRegularHecke_pow_succ_of_strictlyDominantAt.md#frag-8a91c509) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
+- [`exists_iwahori_hecke_element`](../../TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-85156a80) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
 - [`exists_test_function`](../../TraceFormula/TestFunction.lean/11-exists_test_function.md#frag-f9b8779c) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
+- [`New.Variety.prod_map_tauHecke_mem_spanOn`](../../Transfer/WeightOccurs.lean/04-New.Variety.prod_map_tauHecke_mem_spanOn.md#frag-a6924aaa) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
 <!-- /frag:links -->
 
 <a id="frag-ea43f69a"></a>
 ## 1 · `spanOn.mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3ca8fcc024a8 noted=3ca8fcc024a8 -->

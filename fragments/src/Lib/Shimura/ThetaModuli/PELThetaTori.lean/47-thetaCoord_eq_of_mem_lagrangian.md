@@ -53,7 +53,7 @@ content_hash: 2d6752ca1619
 ## 1 · `thetaCoord_eq_of_mem_lagrangian` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c5209939c4f8 noted=c5209939c4f8 -->

@@ -41,6 +41,7 @@ content_hash: ce2571ceee36
 - [`torusChar`, `normAbsChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`stepTorus`](06-stepTorus.md#frag-4dbef960)
@@ -55,6 +56,7 @@ content_hash: ce2571ceee36
 - [`IsExponent.quadratic_relation_stepTorus`](11-IsExponent.quadratic_relation_stepTorus.md#frag-5dba0587)
 - [`IsExponent.apply_diagGL_unit`](../QuadraticRelation.lean/15-IsExponent.apply_diagGL_unit.md#frag-8df59d02) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
 - [`compactMean_diagGL_compactMean_diagGL`](../ParahoricStructure.lean/26-compactMean_diagGL_compactMean_diagGL.md#frag-ae55ba2b) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`compactMean_mem_levelSpace`](../../../Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-a0482dde) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`IsExponent.exists_sorted`](15-IsExponent.exists_sorted.md#frag-d8783dd4)
@@ -81,7 +83,7 @@ private lemma IsExponent.swap_compactMean_apply_diagGL_of_apply_eq_zero
       torusChar (θ ∘ Equiv.swap i j) t *
         l (ρ (permGL (Equiv.swap i j)) (compactMean ρ.ρ proIwahori z)) := by
 ```
-<sub>`frag:fe72e77d` · L235–245 · uses [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88)</sub>
+<sub>`frag:fe72e77d` · L235–245 · uses [`IsExponent`](../ParahoricStructure.lean/12-IsExponent.md#frag-06a92fb5), [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -147,7 +149,7 @@ TODO(agent): one line saying what this block is.
       _ = torusChar (θ ∘ Equiv.swap i j) (t / w) * l_mean (U w z) := ih htw hl_Uw h_gap'
       _ = torusChar (θ ∘ Equiv.swap i j) t * l_mean z := by simp [h_eig_w, field]
 ```
-<sub>`frag:0b06da3d` · L247–292 · uses [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`stepTorus`](06-stepTorus.md#frag-4dbef960), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`stepTorus_mem_dominantTorus`](07-stepTorus_mem_dominantTorus.md#frag-3ee5d61b), [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b), [`transvectionGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-543104f0) +10 more</sub>
+<sub>`frag:0b06da3d` · L247–292 · uses [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`stepTorus`](06-stepTorus.md#frag-4dbef960), [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`stepTorus_mem_dominantTorus`](07-stepTorus_mem_dominantTorus.md#frag-3ee5d61b), [`torusChar`](../ParahoricStructure.lean/14-normAbsChar-and-1-more.md#frag-1174304b) +12 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

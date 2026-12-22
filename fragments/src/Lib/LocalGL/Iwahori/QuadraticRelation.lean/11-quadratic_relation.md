@@ -36,20 +36,24 @@ content_hash: 4d3d50cad72a
 **Source:** [`src/Lib/LocalGL/Iwahori/QuadraticRelation.lean` L218–290](../../../../../../src/Lib/LocalGL/Iwahori/QuadraticRelation.lean#L218-L290) · **File overview:** [QuadraticRelation.lean](README.md)
 
 **Depends on:**
+- [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`transvectionGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-543104f0) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`permGL_mul_transvectionGL`](../ParahoricStructure.lean/03-permGL_mem_intGL-and-2-more.md#frag-0d3d0280) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`transvectionGL_mem_proIwahori`](../ParahoricStructure.lean/20-transvectionGL_mem_proIwahori-and-2-more.md#frag-647892f7) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
 - [`swap_mul_transvectionGL`](08-swap_mul_transvectionGL.md#frag-386529d6)
+- [`compactMean_apply`](../../../Adelic/Hecke/ClassSums.lean/34-map_compactMean-and-2-more.md#frag-1e12cb27) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`exists_swap_conj_mem_proIwahori`](09-exists_swap_conj_mem_proIwahori.md#frag-11f54a52)
 - [`residue_eq_zero_iff_valuation_lt_one`](../ParahoricStructure.lean/05-residue_eq_zero_iff_valuation_lt_one-and-1-more.md#frag-07e103bd) · `src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`
+- [`map_compactMean_of_const`](../../../Adelic/Hecke/ClassSums.lean/35-map_compactMean_of_const.md#frag-02f08227) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
-- [`IsExponent.apply_permGL_swap_compactMean_ne_zero`](../SortedExponents.lean/14-IsExponent.apply_permGL_swap_compactMean_ne_zero.md#frag-0d79cfba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsExponent.quadratic_relation_stepTorus`](../SortedExponents.lean/11-IsExponent.quadratic_relation_stepTorus.md#frag-65d5dad3) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`exists_iwahoriHeckeHom_injective`](13-exists_iwahoriHeckeHom_injective.md#frag-fa02cb11)
+- [`IsExponent.quadratic_relation_stepTorus`](../SortedExponents.lean/11-IsExponent.quadratic_relation_stepTorus.md#frag-65d5dad3) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`IsExponent.apply_permGL_swap_compactMean_ne_zero`](../SortedExponents.lean/14-IsExponent.apply_permGL_swap_compactMean_ne_zero.md#frag-0d79cfba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 <!-- /frag:links -->
 
 <a id="frag-479dc9b9"></a>
@@ -74,7 +78,7 @@ lemma quadratic_relation [CompactSpace 𝒪[F]] [IsSmoothRep ρ.ρ]
     Nat.card 𝓀[F] • φ (ρ (permGL (Equiv.swap a b)) (compactMean ρ.ρ proIwahori x)) =
       φ (ρ (permGL (Equiv.swap a b)) x) + (Nat.card 𝓀[F] - 1) • c := by
 ```
-<sub>`frag:479dc9b9` · L218–229 · uses [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`transvectionGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-543104f0), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed)</sub>
+<sub>`frag:479dc9b9` · L218–229 · uses [`IsSmoothRep`](../../../Adelic/Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`transvectionGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-543104f0), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->
@@ -154,7 +158,7 @@ TODO(agent): one line saying what this block is.
 
 end New
 ```
-<sub>`frag:c57fbe9b` · L231–290 · uses [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`transvectionGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-543104f0), [`permGL_mul_transvectionGL`](../ParahoricStructure.lean/03-permGL_mem_intGL-and-2-more.md#frag-0d3d0280), [`transvectionGL_mem_proIwahori`](../ParahoricStructure.lean/20-transvectionGL_mem_proIwahori-and-2-more.md#frag-647892f7), [`swap_mul_transvectionGL`](08-swap_mul_transvectionGL.md#frag-386529d6), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`exists_swap_conj_mem_proIwahori`](09-exists_swap_conj_mem_proIwahori.md#frag-11f54a52), [`residue_eq_zero_iff_valuation_lt_one`](../ParahoricStructure.lean/05-residue_eq_zero_iff_valuation_lt_one-and-1-more.md#frag-07e103bd)</sub>
+<sub>`frag:c57fbe9b` · L231–290 · uses [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`transvectionGL`](../../../General/Groups/CongruenceSubgroups.lean/11-transposeGL-and-2-more.md#frag-543104f0), [`permGL_mul_transvectionGL`](../ParahoricStructure.lean/03-permGL_mem_intGL-and-2-more.md#frag-0d3d0280), [`transvectionGL_mem_proIwahori`](../ParahoricStructure.lean/20-transvectionGL_mem_proIwahori-and-2-more.md#frag-647892f7), [`swap_mul_transvectionGL`](08-swap_mul_transvectionGL.md#frag-386529d6), [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`compactMean_apply`](../../../Adelic/Hecke/ClassSums.lean/34-map_compactMean-and-2-more.md#frag-1e12cb27) +3 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

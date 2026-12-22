@@ -47,7 +47,7 @@ content_hash: 92e2293c6b71
 ## 1 · `instance : IsClosed (Y.besselFin : Set (Gf E ι))` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d0a2c973912e noted=d0a2c973912e -->

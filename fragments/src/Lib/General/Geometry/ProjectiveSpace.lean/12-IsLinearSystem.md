@@ -41,31 +41,31 @@ content_hash: 9dc40efbdff1
 - [`IsHomogeneousCoords`](10-IsHomogeneousCoords.md#frag-2744d8b0)
 
 **Used by:**
-- [`map`](20-map.md#frag-05546405)
-- [`picClass_pull_absFrobenius`](../SerreTheorem.lean/06-picClass_pull_absFrobenius.md#frag-2fa13d3d) · `src/Lib/General/Geometry/SerreTheorem.lean`
-- [`IsThetaStructure.pull_eq_of_picClass_eq`](../../../Shimura/ThetaGroup.lean/22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-52ce546d) · `src/Lib/Shimura/ThetaGroup.lean`
-- [`Variety.exists_maps_of_riemann_relation`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/18-Variety.exists_maps_of_riemann_relation.md#frag-54f03cef) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`IsLinearSystem.isSection`](15-IsLinearSystem.isSection.md#frag-8412c71b)
-- [`HasThetaCoords`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 - [`exists_map_of_coords`](../DenseComplexPoints.lean/08-exists_map_of_coords.md#frag-935835d7) · `src/Lib/General/Geometry/DenseComplexPoints.lean`
-- [`IsSectionLift.pull_eq_of_coordSection`](../../../Shimura/ThetaGroup.lean/10-IsSectionLift.pull_eq_of_coordSection.md#frag-93afc5e9) · `src/Lib/Shimura/ThetaGroup.lean`
-- [`exists_isHomogeneousCoords`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/13-exists_isHomogeneousCoords.md#frag-95be571e) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`IsLinearSystem.mul`](18-IsLinearSystem.mul.md#frag-973de0c5)
-- [`IsThetaStructure.pull_eq_of_intertwines`](../../../Shimura/ThetaGroup.lean/21-IsThetaStructure.pull_eq_of_intertwines.md#frag-990ff0a2) · `src/Lib/Shimura/ThetaGroup.lean`
-- [`IsLinearSystem.pull`](16-IsLinearSystem.pull.md#frag-a38d80e7)
-- [`New.Variety.ThetaNull.exists_isLinearSystem`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/03-New.Variety.ThetaNull.exists_isLinearSystem.md#frag-ab1b1ea8) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf)
-- [`IsThetaStructure`](../../../Shimura/ThetaGroup.lean/20-IsThetaStructure.md#frag-d128137f) · `src/Lib/Shimura/ThetaGroup.lean`
-- [`code`](../../../Shimura/ThetaGroup.lean/01-imports.md#frag-e707aa90) · `src/Lib/Shimura/ThetaGroup.lean`
 - [`IsLinearSystem.ext_of_transition_eq_mul`](14-IsLinearSystem.ext_of_transition_eq_mul.md#frag-f7b77d19)
+- [`IsLinearSystem.isSection`](15-IsLinearSystem.isSection.md#frag-8412c71b)
+- [`IsLinearSystem.pull`](16-IsLinearSystem.pull.md#frag-a38d80e7)
+- [`IsLinearSystem.mul`](18-IsLinearSystem.mul.md#frag-973de0c5)
+- [`map`](20-map.md#frag-05546405)
+- [`IsProjEmbedding`](24-IsProjEmbedding.md#frag-c0e04fbf)
 - [`IsLinearSystem.exists_hom_projSpace`](35-IsLinearSystem.exists_hom_projSpace.md#frag-feb91241)
+- [`picClass_pull_absFrobenius`](../SerreTheorem.lean/06-picClass_pull_absFrobenius.md#frag-2fa13d3d) · `src/Lib/General/Geometry/SerreTheorem.lean`
+- [commands](../../../Shimura/ThetaGroup.lean/01-imports.md#frag-e707aa90) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`IsSectionLift.pull_eq_of_coordSection`](../../../Shimura/ThetaGroup.lean/10-IsSectionLift.pull_eq_of_coordSection.md#frag-93afc5e9) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`IsThetaStructure`](../../../Shimura/ThetaGroup.lean/20-IsThetaStructure.md#frag-d128137f) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`IsThetaStructure.pull_eq_of_intertwines`](../../../Shimura/ThetaGroup.lean/21-IsThetaStructure.pull_eq_of_intertwines.md#frag-990ff0a2) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`IsThetaStructure.pull_eq_of_picClass_eq`](../../../Shimura/ThetaGroup.lean/22-IsThetaStructure.pull_eq_of_picClass_eq.md#frag-52ce546d) · `src/Lib/Shimura/ThetaGroup.lean`
+- [`New.Variety.ThetaNull.exists_isLinearSystem`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/03-New.Variety.ThetaNull.exists_isLinearSystem.md#frag-ab1b1ea8) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`Variety.exists_maps_of_riemann_relation`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/18-Variety.exists_maps_of_riemann_relation.md#frag-54f03cef) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
+- [`HasThetaCoords`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/10-HasThetaCoords.md#frag-92d40582) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`exists_isHomogeneousCoords`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/13-exists_isHomogeneousCoords.md#frag-95be571e) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
 <!-- /frag:links -->
 
 <a id="frag-2dbe73af"></a>
 ## 1 · `IsLinearSystem` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e2639c33992e noted=e2639c33992e -->

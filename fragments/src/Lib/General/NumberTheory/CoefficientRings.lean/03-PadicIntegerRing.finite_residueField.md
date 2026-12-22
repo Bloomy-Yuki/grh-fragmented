@@ -47,7 +47,7 @@ content_hash: 80a03823cf08
 ## 1 · `PadicIntegerRing.finite_residueField` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de2a1292ec0a noted=de2a1292ec0a -->

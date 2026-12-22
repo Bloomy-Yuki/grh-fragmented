@@ -47,7 +47,7 @@ content_hash: 0d83cd2a4208
 ## 1 · `_root_.New.map_intCast_mul_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d9b1e33c7b4 noted=8d9b1e33c7b4 -->

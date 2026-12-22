@@ -50,7 +50,7 @@ content_hash: 08baf280bc3f
 ## 1 · `mem_factorialBox` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1e6f66240ea0 noted=1e6f66240ea0 -->

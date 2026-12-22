@@ -46,7 +46,7 @@ content_hash: 29021bf2e752
 ## 1 · `HasFiniteCosets.comp_inv_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e6c00aef27f6 noted=e6c00aef27f6 -->

@@ -48,9 +48,9 @@ content_hash: 6c02216ac0da
 - [`cyclotomicCharMod_eq_of_dvd`](../../../../Lib/ClassField/Places/DecompositionCyclotomic.lean/09-cyclotomicCharMod_eq_of_dvd-and-1-more.md#frag-773a8d75) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 
 **Used by:**
+- [`exists_cyclotomicChar_pow_sub_one_dvd`](../DenominatorBound.lean/04-exists_cyclotomicChar_pow_sub_one_dvd.md#frag-fd6182fc) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`exists_card_lt_finrank_kummerReductions`](../KummerMaps.lean/45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 - [`New.Selmer.exists_isPrimeTriangle`](../TrianglePrimes.lean/23-New.Selmer.exists_isPrimeTriangle.md#frag-96ff24c9) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`exists_cyclotomicChar_pow_sub_one_dvd`](../DenominatorBound.lean/04-exists_cyclotomicChar_pow_sub_one_dvd.md#frag-fd6182fc) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-7ed51cec"></a>

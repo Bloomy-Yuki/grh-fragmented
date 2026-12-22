@@ -46,7 +46,7 @@ content_hash: 3b26642e50eb
 ## 1 · `headWeight_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2fcdf18906b7 noted=2fcdf18906b7 -->

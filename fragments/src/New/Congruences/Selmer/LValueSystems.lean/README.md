@@ -27,7 +27,7 @@
 | 15 | [`ellVal_le_of_norm_eq_mul_pow`](15-ellVal_le_of_norm_eq_mul_pow.md) | lemma | 390–407 | — | — | ⬜ | *not described yet* |
 | 16 | [`exists_stickelbergerSystem_ellVal_ratio_le`](16-exists_stickelbergerSystem_ellVal_ratio_le.md) | lemma | 410–434 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ClassSums.lean](../ClassSums.lean/README.md) · [StickelbergerSystems.lean](../StickelbergerSystems.lean/README.md)
+**Uses files:** [`src/New/Congruences/Selmer/ClassSums.lean`](../ClassSums.lean/README.md) · [`src/New/Congruences/Selmer/StickelbergerSystems.lean`](../StickelbergerSystems.lean/README.md)
 
-**Used by files:** [TwistingTheorem.lean](../TwistingTheorem.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/TwistingTheorem.lean`](../TwistingTheorem.lean/README.md)
 <!-- /frag:index -->

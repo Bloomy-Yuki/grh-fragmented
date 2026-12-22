@@ -41,10 +41,10 @@ content_hash: 164e789b956d
 - [`mem_classLattice`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-a7a46de9) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
+- [`dualLattice_le_latticeOver_top`](33-dualLattice_le_latticeOver_top.md#frag-fe480d9b)
 - [`formSpan_eq_normBall`](55-formSpan_eq_normBall.md#frag-2fb028aa)
 - [`riemann_relation`](../../ThetaNormality/RiemannRelation.lean/08-riemann_relation.md#frag-36896159) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 - [`exists_matrix_of_hom`](../../Uniformisation/TorusModel.lean/15-exists_matrix_of_hom.md#frag-d5c0d4d5) · `src/Lib/Shimura/Uniformisation/TorusModel.lean`
-- [`dualLattice_le_latticeOver_top`](33-dualLattice_le_latticeOver_top.md#frag-fe480d9b)
 <!-- /frag:links -->
 
 <a id="frag-ebb557fb"></a>

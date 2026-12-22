@@ -51,7 +51,7 @@ content_hash: 60ad17ecc61b
 ## 1 · `submoduleIndex_smul_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b3a3a8a9b5e noted=4b3a3a8a9b5e -->

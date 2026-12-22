@@ -44,9 +44,9 @@ content_hash: 26db3c85fbd0
 - [`ideleAt_locIdele_of_ne`](03-locIdele_apply_self-and-9-more.md#frag-f1bdb0bc)
 
 **Used by:**
+- [`index_re_le_sum_of_hasPrimeDensity`](../../Global/AlbertBrauerHasseNoether.lean/12-index_re_le_sum_of_hasPrimeDensity.md#frag-609e66dc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`QZChar.apply_eq_zero_of_artinMap_eq_one`](../../Global/ExistenceTheorem.lean/27-QZChar.apply_eq_zero_of_artinMap_eq_one.md#frag-1db86d3d) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`_root_.New.AlgHeckeChar.eventually_avatar_frob`](../../../PadicHodge/Characters.lean/48-_root_.New.AlgHeckeChar.eventually_avatar_frob.md#frag-4a4066e9) · `src/Lib/PadicHodge/Characters.lean`
-- [`index_re_le_sum_of_hasPrimeDensity`](../../Global/AlbertBrauerHasseNoether.lean/12-index_re_le_sum_of_hasPrimeDensity.md#frag-609e66dc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 <!-- /frag:links -->
 
 <a id="frag-d9a88f5e"></a>

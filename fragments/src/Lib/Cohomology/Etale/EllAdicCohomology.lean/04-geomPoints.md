@@ -41,26 +41,26 @@ content_hash: bf3feb6ba2d8
 - [`pointsToBase`](../Basic.lean/15-pointsToBase.md#frag-ca81f928) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`algToBaseChange`](../../SmoothBaseChange.lean/02-algToBaseChange.md#frag-09180cd4) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints`](../ProperFunctors.lean/28-New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints.md#frag-262a3bfb) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`New.Variety.ellAdicCohom.transfer`](../ProperFunctors.lean/30-New.Variety.ellAdicCohom.transfer.md#frag-296ac510) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`finite_and_primitive_comparison`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-29b3fccd) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`New.Variety.IsGaloisCovering.isCohomDense_permutedPairs`](../ProperFunctors.lean/29-New.Variety.IsGaloisCovering.isCohomDense_permutedPairs.md#frag-32d03ced) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`isBijective_algToBaseChange`](../../SmoothBaseChange.lean/03-isBijective_algToBaseChange.md#frag-37a8498e) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
-- [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-66779847) · `src/Lib/Cohomology/SmoothBaseChange.lean`
 - [`ellAdicCohom`](05-ellAdicCohom.md#frag-72dc8191)
-- [`finite_padic_cohomology`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/10-finite_padic_cohomology.md#frag-a87a7461) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints`](../ProperFunctors.lean/28-New.Variety.IsGaloisCovering.hasCohomDenseImage_geomPoints.md#frag-262a3bfb) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`New.Variety.IsGaloisCovering.isCohomDense_permutedPairs`](../ProperFunctors.lean/29-New.Variety.IsGaloisCovering.isCohomDense_permutedPairs.md#frag-ada1b900) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`New.Variety.ellAdicCohom.transfer`](../ProperFunctors.lean/30-New.Variety.ellAdicCohom.transfer.md#frag-296ac510) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`algToBaseChange`](../../SmoothBaseChange.lean/02-algToBaseChange.md#frag-09180cd4) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`isBijective_algToBaseChange`](../../SmoothBaseChange.lean/03-isBijective_algToBaseChange.md#frag-37a8498e) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-66779847) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
 - [`hasFlatBaseChange_geomPoints`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/06-hasFlatBaseChange_geomPoints.md#frag-b615482c) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`finite_and_primitive_comparison`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-29b3fccd) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`finite_padic_cohomology`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/10-finite_padic_cohomology.md#frag-a87a7461) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`ellAdicCohom.continuous_galoisAction`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/12-ellAdicCohom.continuous_galoisAction.md#frag-dda74c4c) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 <!-- /frag:links -->
 
 <a id="frag-40e2ced2"></a>
 ## 1 · `geomPoints` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2bfbe26ed61e noted=2bfbe26ed61e -->

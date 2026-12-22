@@ -44,15 +44,15 @@ content_hash: eea94e43ba7c
 - [`𝒮`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
-- [`arrowTensor_doubleLiftGluing`](13-arrowTensor_doubleLiftGluing.md#frag-86d8c775)
 - [`finHeisenbergOp_vacElem_eq_smul_arrowTensor`](12-finHeisenbergOp_vacElem_eq_smul_arrowTensor.md#frag-8f007a96)
+- [`arrowTensor_doubleLiftGluing`](13-arrowTensor_doubleLiftGluing.md#frag-86d8c775)
 <!-- /frag:links -->
 
 <a id="frag-f6a11d78"></a>
 ## 1 · `arrowTensor_tmul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5c174357ca8d noted=5c174357ca8d -->

@@ -46,7 +46,7 @@ content_hash: 7d008e8e01e9
 ## 1 · `instance : w.asIdeal.LiesOver (w.below K).asIdeal` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acd06494c607 noted=acd06494c607 -->

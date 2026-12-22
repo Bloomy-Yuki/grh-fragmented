@@ -55,7 +55,7 @@ content_hash: a900d58e3e2b
 ## 1 · `abelianLift_artinAt_eq_one_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1a2a01c02d91 noted=1a2a01c02d91 -->

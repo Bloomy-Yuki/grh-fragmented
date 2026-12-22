@@ -47,7 +47,7 @@ content_hash: 7f4a3fd51dbe
 ## 1 · `toAddSubgroup_colLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4645257e07b2 noted=4645257e07b2 -->

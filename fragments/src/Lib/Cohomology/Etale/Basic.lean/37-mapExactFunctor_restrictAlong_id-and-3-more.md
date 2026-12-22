@@ -46,26 +46,26 @@ content_hash: dd1f8ebd0221
 
 **Used by:**
 - [`map_id`](../../Hodge/CupProduct.lean/20-map_pullbackAlong-and-9-more.md#frag-cf772063) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
-- [`HasFlatBaseChange.isBijective_of_isReductionMod`](../../../PadicComparison/Completion.lean/21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-204097de) · `src/Lib/PadicComparison/Completion.lean`
-- [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`finite_and_primitive_comparison`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`hasLineFormula_of_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-702d7822) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`compatibleRootsAreLines_crysTest`](../../../PadicComparison/Crystalline/ComparisonMap.lean/21-compatibleRootsAreLines_crysTest.md#frag-7a83fcef) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`isCohomEquiv_iff_range`](../DenseSubfunctors.lean/04-isCohomEquiv_iff_range.md#frag-931f616f) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
-- [`isCohomEquiv_pushout_desc`](../../ProjectiveLine/TiltedLineFormula.lean/15-isCohomEquiv_pushout_desc.md#frag-a16ed213) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84) · `src/Lib/Cohomology/TorsionTheories.lean`
 - [`IsCohomEquiv.of_bijective`](../BijectiveComparisons.lean/26-IsCohomEquiv.of_bijective.md#frag-aabc37ca) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`exists_basis_forms_lerayHirsch`](../../Hodge/Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-c3d80c53) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`isCohomEquiv_iff_range`](../DenseSubfunctors.lean/04-isCohomEquiv_iff_range.md#frag-931f616f) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
 - [`of_top_le`](../DenseSubfunctors.lean/06-preimage-and-1-more.md#frag-caf7a797) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`exists_basis_forms_lerayHirsch`](../../Hodge/Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-c3d80c53) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
 - [`kunneth`](../../Hodge/Kunneth.lean/07-kunneth.md#frag-f5f3b829) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
-- [`Comparison.pullₗ`](../../../General/Algebra/CohomologyBaseChange.lean/03-Comparison.pulll.md#frag-1d11f307) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero`](../../PointClass/ProjectiveNonvanishing.lean/27-New.Variety.projSpace.hodgeTateMap_pointClass_ne_zero.md#frag-574eca1c) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`isCohomEquiv_pushout_desc`](../../ProjectiveLine/TiltedLineFormula.lean/15-isCohomEquiv_pushout_desc.md#frag-a16ed213) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`hasLineFormula_of_isTodaCancellation`](../../ProjectiveLine/TiltedLineFormula.lean/20-hasLineFormula_of_isTodaCancellation.md#frag-702d7822) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`Theory.locallyConstant`](../../TorsionTheories.lean/31-Theory.locallyConstant.md#frag-2195e6c8) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`HasFlatBaseChange.isBijective_of_isReductionMod`](../../../PadicComparison/Completion.lean/21-HasFlatBaseChange.isBijective_of_isReductionMod.md#frag-204097de) · `src/Lib/PadicComparison/Completion.lean`
+- [`compatibleRootsAreLines_crysTest`](../../../PadicComparison/Crystalline/ComparisonMap.lean/21-compatibleRootsAreLines_crysTest.md#frag-7a83fcef) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`finite_and_primitive_comparison`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`isBijective_iff_of_coeff_iso`](../BijectiveComparisons.lean/36-IsBijective.trans_iff-and-3-more.md#frag-2f2e9be5) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`Comparison.pullₗ`](../../../General/Algebra/CohomologyBaseChange.lean/03-Comparison.pulll.md#frag-1d11f307) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`baseChangeMap_pull`](../../../General/Algebra/CohomologyBaseChange.lean/05-baseChangeMap_pull.md#frag-6c9f432d) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
+- [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`ContinuousUpTo.of_cech`](../FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-71b258cb) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 - [`symbolClass_succ`](../../Hodge/GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`New.Variety.H.sigma_bijective`](../../../General/Algebra/LongExactSequences.lean/26-New.Variety.H.sigma_bijective.md#frag-65fea554) · `src/Lib/General/Algebra/LongExactSequences.lean`
-- [`ContinuousUpTo.of_cech`](../FilteredLimits.lean/04-ContinuousUpTo.of_cech.md#frag-71b258cb) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
 <!-- /frag:links -->
 
 <a id="frag-04bc1c0d"></a>

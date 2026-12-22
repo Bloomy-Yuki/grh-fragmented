@@ -40,21 +40,21 @@ content_hash: 987a0aeac472
 - [`invTransposeGL`](../IntegralLattices.lean/15-invTransposeGL.md#frag-19edd59d) · `src/Lib/General/LinearAlgebra/IntegralLattices.lean`
 
 **Used by:**
-- [`index_rangeParabolic_inl_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/20-index_rangeParabolic_inl_eq.md#frag-09ffd794) · `src/New/Determinant/Chain/ChainNorms.lean`
-- [`index_rangeParabolic`](14-index_rangeParabolic.md#frag-1bc6234f)
+- [`mem_rangeParabolic_iff`](12-mem_rangeParabolic_iff.md#frag-c9fb4d00)
 - [`submatrix_mul_of_mem_rangeParabolic`](13-submatrix_mul_of_mem_rangeParabolic.md#frag-51f149fc)
+- [`index_rangeParabolic`](14-index_rangeParabolic.md#frag-1bc6234f)
 - [`index_rangeParabolic_mul_card_GL`](15-index_rangeParabolic_mul_card_GL.md#frag-60f24935)
-- [`mem_rangeParabolic_iff`](12-mem_rangeParabolic_iff.md#frag-79206b73)
+- [`index_rangeParabolic_inl_eq`](../../../../New/Determinant/Chain/ChainNorms.lean/20-index_rangeParabolic_inl_eq.md#frag-09ffd794) · `src/New/Determinant/Chain/ChainNorms.lean`
 - [`LValueData.index_rangeParabolic_incl`](../../../../New/OneLift/HeckeValues/CharacterLiftNorm.lean/10-LValueData.index_rangeParabolic_incl.md#frag-99c9f313) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
-- [`mem_descentResidueLevel_iff`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/06-mem_descentResidueLevel_iff.md#frag-ecb40e63) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`descentResidueLevel`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/05-descentResidueLevel.md#frag-f1337d75) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`mem_descentResidueLevel_iff`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/06-mem_descentResidueLevel_iff.md#frag-ecb40e63) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-54f65ab6"></a>
 ## 1 · `rangeParabolic` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0979496df8ad noted=0979496df8ad -->

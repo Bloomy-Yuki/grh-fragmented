@@ -40,18 +40,18 @@ content_hash: 8057835eb1f8
 - [`indexSign`](10-varSign-and-4-more.md#frag-f46f7a7c)
 
 **Used by:**
-- [`swap_oscRows_E`](24-swap_oscRows_E.md#frag-115e765e)
-- [`oscRowsUnit_commutator`](16-oscRowsUnit_commutator.md#frag-6a666d59)
 - [`oscRows_E_sub_centre`](../CasimirComparison.lean/20-oscRows_E_sub_centre.md#frag-9d45326d) · `src/Lib/DiscreteSeries/Theta/CasimirComparison.lean`
-- [`oscRows_apply`, `oscRows_E`](19-oscRows_apply-and-1-more.md#frag-a0d3a3d6)
+- [`oscRowsUnit_commutator`](16-oscRowsUnit_commutator.md#frag-8f2ff4be)
 - [`oscRows`](18-oscRows.md#frag-c3940438)
+- [`oscRows_apply`, `oscRows_E`](19-oscRows_apply-and-1-more.md#frag-a0d3a3d6)
+- [`swap_oscRows_E`](24-swap_oscRows_E.md#frag-115e765e)
 <!-- /frag:links -->
 
 <a id="frag-41c6c5e3"></a>
 ## 1 · `oscRowsUnit` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0050c422497e noted=0050c422497e -->

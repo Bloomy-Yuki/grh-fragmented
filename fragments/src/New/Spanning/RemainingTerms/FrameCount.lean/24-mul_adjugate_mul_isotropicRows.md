@@ -50,7 +50,7 @@ content_hash: b512bbc760ee
 ## 1 · `mul_adjugate_mul_isotropicRows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=febb765c0430 noted=febb765c0430 -->

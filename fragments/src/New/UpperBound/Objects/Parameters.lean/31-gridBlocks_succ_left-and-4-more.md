@@ -49,11 +49,11 @@ content_hash: 70a27d4a9282
 - [`paramsCorrespond_grid_succ_left`](44-paramsCorrespond_grid_succ_left.md#frag-53f8d096)
 - [`paramsCorrespond_grid_succ_right`](46-paramsCorrespond_grid_succ_right.md#frag-5b003d31)
 - [`paramsCorrespond_neg_gridParam_insert_first`](48-paramsCorrespond_neg_gridParam_insert_first.md#frag-16657d43)
-- [`isParam_paramV`](../Rows.lean/41-isParam_paramV.md#frag-3f9b03df) · `src/New/UpperBound/Objects/Rows.lean`
-- [`gridParam_add_lowering`](34-gridParam_add_lowering.md#frag-75c286d6)
-- [`isParam_paramW`](../Rows.lean/39-isParam_paramW.md#frag-c9c28273) · `src/New/UpperBound/Objects/Rows.lean`
 - [`isSeparated_gridCentres`](32-isSeparated_gridCentres.md#frag-cf2f4c05)
+- [`gridParam_add_lowering`](34-gridParam_add_lowering.md#frag-75c286d6)
 - [`isParam_gridParam`](42-isParam_gridParam.md#frag-d8420130)
+- [`isParam_paramW`](../Rows.lean/39-isParam_paramW.md#frag-c9c28273) · `src/New/UpperBound/Objects/Rows.lean`
+- [`isParam_paramV`](../Rows.lean/41-isParam_paramV.md#frag-3f9b03df) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-558bacf2"></a>

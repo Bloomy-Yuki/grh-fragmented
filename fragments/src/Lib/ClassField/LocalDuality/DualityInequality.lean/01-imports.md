@@ -38,15 +38,15 @@ content_hash: c1e434c7ee88
 **Depends on:**
 - [`IsLocalGalois`](../../Places/GaloisDefs.lean/04-IsLocalGalois.md#frag-993a6542) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 - [`New.DiscreteModule`](../../GaloisCohomology/ContinuousCocycles.lean/28-New.DiscreteModule.md#frag-67c35618) · `src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/ClassField/Local/InvariantMap.lean`](../../Local/InvariantMap.lean/README.md)
+- [`src/Lib/General/Algebra/CartanMap.lean`](../../../General/Algebra/CartanMap.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-06248b15"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22e65433443b noted=22e65433443b -->
@@ -58,10 +58,7 @@ import Lib.General.Algebra.CartanMap
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-170f3cf9"></a>

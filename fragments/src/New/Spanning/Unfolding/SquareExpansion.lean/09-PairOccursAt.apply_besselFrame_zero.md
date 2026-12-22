@@ -48,7 +48,7 @@ content_hash: 35908ae55291
 ## 1 · `PairOccursAt.apply_besselFrame_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3ce56c6d3a64 noted=3ce56c6d3a64 -->

@@ -40,15 +40,15 @@ content_hash: 1878b323942f
 - [`nabla`, `GL.alternant`](../Basic.lean/02-borelMul-and-9-more.md#frag-0cf4fad0) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`exists_isStdMinorFamily`](27-exists_isStdMinorFamily.md#frag-2e894ff5)
 - [`exists_isStdMinorFamily_of_isEmpty`](26-exists_isStdMinorFamily_of_isEmpty.md#frag-ffd40ffd)
+- [`exists_isStdMinorFamily`](27-exists_isStdMinorFamily.md#frag-411a8f4e)
 <!-- /frag:links -->
 
 <a id="frag-1dfaef66"></a>
 ## 1 · `IsStdMinorFamily` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e91a6feb8f47 noted=e91a6feb8f47 -->

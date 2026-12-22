@@ -41,15 +41,15 @@ content_hash: 585beb75f89d
 - [`card_sub_rank_eq_finrank_ker`](11-card_sub_rank_eq_finrank_ker.md#frag-01b3918d)
 
 **Used by:**
-- [`IsMarked.exists_eq_mul_neighborDiagonal_mul`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/10-IsMarked.exists_eq_mul_neighborDiagonal_mul.md#frag-1ef9741a) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`heckeSplit_mem_of_heckePolyOp`](../SplitHecke.lean/23-heckeSplit_mem_of_heckePolyOp.md#frag-e25cb21e) · `src/Lib/Weil/Unramified/SplitHecke.lean`
+- [`IsMarked.exists_eq_mul_neighborDiagonal_mul`](../../../../New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean/10-IsMarked.exists_eq_mul_neighborDiagonal_mul.md#frag-1ef9741a) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 <!-- /frag:links -->
 
 <a id="frag-cdb9ba2c"></a>
 ## 1 · `le_card_of_mem_basicDoubleCoset` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acbf9fa602b4 noted=acbf9fa602b4 -->

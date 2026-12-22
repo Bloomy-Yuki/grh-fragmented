@@ -43,8 +43,8 @@ content_hash: 437c87f2595d
 - [`jump`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`New.Selmer.normLength_dualDefect_le_of_crystallineSizes`](19-New.Selmer.normLength_dualDefect_le_of_crystallineSizes.md#frag-0dfe9a6d)
 - [`New.Selmer.normLength_dualDefect_le_of_noMultipleNear`](18-New.Selmer.normLength_dualDefect_le_of_noMultipleNear.md#frag-9e6cd1b7)
+- [`New.Selmer.normLength_dualDefect_le_of_crystallineSizes`](19-New.Selmer.normLength_dualDefect_le_of_crystallineSizes.md#frag-0dfe9a6d)
 - [`New.Selmer.hasFewLowJumps_tateDual_of_isMainSummandWeights`](../CrystallineDefect.lean/16-New.Selmer.hasFewLowJumps_tateDual_of_isMainSummandWeights.md#frag-f1312ee9) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 437c87f2595d
 ## 1 · `New.Selmer.HasFewLowJumps` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0cc5f9ea1c41 noted=0cc5f9ea1c41 -->

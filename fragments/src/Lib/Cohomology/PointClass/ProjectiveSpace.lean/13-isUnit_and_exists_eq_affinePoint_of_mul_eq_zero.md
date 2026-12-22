@@ -51,7 +51,7 @@ content_hash: 1e47bde557b3
 ## 1 · `isUnit_and_exists_eq_affinePoint_of_mul_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d2364d016f1 noted=0d2364d016f1 -->

@@ -42,11 +42,11 @@ content_hash: 614eb84abffb
 - [`piPrimeInt`](../../../../Lib/CM/FormalGroup/PrimeNotation.lean/20-piPrimeInt.md#frag-fdc0cb97) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
 
 **Used by:**
-- [`map_reducePiPrime_eq_iff`](28-map_reducePiPrime_eq_iff.md#frag-127c2580)
-- [`instance : CharP (valRingCp p ⧸ Ideal.span {(piPrimeInt d :…`](27-instance-Nontrivial-valRingCp-p-Ideal.span-piPrime-and-1-more.md#frag-16112e6c)
-- [`isUnit_of_piPrimeInt_dvd_sub`](33-isUnit_of_piPrimeInt_dvd_sub.md#frag-325e2f9f)
 - [`reducePiPrime_eq_iff`](26-reducePiPrime_eq_iff.md#frag-522c8798)
+- [`instance : CharP (valRingCp p ⧸ Ideal.span {(piPrimeInt d :…`](27-instance-Nontrivial-valRingCp-p-Ideal.span-piPrime-and-1-more.md#frag-16112e6c)
+- [`map_reducePiPrime_eq_iff`](28-map_reducePiPrime_eq_iff.md#frag-127c2580)
 - [`map_reducePiPrime_eq_primePowerSeries`](29-map_reducePiPrime_eq_primePowerSeries.md#frag-c1ad4f95)
+- [`isUnit_of_piPrimeInt_dvd_sub`](33-isUnit_of_piPrimeInt_dvd_sub.md#frag-325e2f9f)
 - [`norm_pow_sub_conj_partner_le`](../ThetaProducts.lean/07-norm_pow_sub_conj_partner_le.md#frag-c30514cc) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: 614eb84abffb
 ## 1 · `reducePiPrime` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=caea1d36a7b2 noted=caea1d36a7b2 -->

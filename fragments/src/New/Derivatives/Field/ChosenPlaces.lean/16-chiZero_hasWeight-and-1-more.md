@@ -43,12 +43,12 @@ content_hash: e6587d944074
 - [`chiMLocal`](09-chiMLocal.md#frag-04eedf07)
 
 **Used by:**
-- [`untwistedLiftChar_hasWeight`](../../../Reduction/Data/LevelAndTwists.lean/20-untwistedLiftChar_hasWeight.md#frag-215e7ae0) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`carrierChar_hasWeight`](../../../OneLift/ComparisonOperator/ExchangeData.lean/10-carrierChar_hasWeight.md#frag-560bf0d0) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`exchangePair`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-3705544e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
+- [`untwistedLiftChar_hasWeight`](../../../Reduction/Data/LevelAndTwists.lean/20-untwistedLiftChar_hasWeight.md#frag-215e7ae0) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`quotientPair`](../../../Determinant/Chain/Moduli.lean/16-quotientPair.md#frag-432aade4) · `src/New/Determinant/Chain/Moduli.lean`
 - [`twistedChiMPow_hasWeight`](../../../OneLift/ComparisonOperator/ExchangeData.lean/08-twistedChiMPow_hasWeight.md#frag-e4939fea) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
+- [`exchangePair`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`heightLe_inv_ratio`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/20-heightLe_inv_ratio.md#frag-3705544e) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 <!-- /frag:links -->
 
 <a id="frag-9f33ccb2"></a>

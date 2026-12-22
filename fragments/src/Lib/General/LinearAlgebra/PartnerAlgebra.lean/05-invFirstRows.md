@@ -38,20 +38,20 @@ content_hash: 841db8768516
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`apply_invLastRows_eq_of_isPrimitiveMatrix`](../../../../New/Determinant/Exchange/MatchingPartners.lean/23-apply_invLastRows_eq_of_isPrimitiveMatrix.md#frag-0d3d1fc3) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`invFirstRows_mul_firstCols`](06-invFirstRows_mul_firstCols-and-3-more.md#frag-bb867c06)
 - [`isPrimitiveMatrix_firstCols`](08-isPrimitiveMatrix_iff_mem_intGL-and-1-more.md#frag-64e08c12)
 - [`firstCols_mul_invFirstRows_mul`](12-firstCols_mul_invFirstRows_mul.md#frag-a14ea66b)
-- [`invFirstRows_mul_firstCols`](06-invFirstRows_mul_firstCols-and-3-more.md#frag-bb867c06)
-- [`exists_linearMap_eq_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/20-exists_linearMap_eq_integral_modKernel.md#frag-c1fa40b6) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`mem_sameSectionPairs`](../../../../New/Determinant/Exchange/MatchingPartners.lean/26-mem_sameSectionPairs.md#frag-d3348442) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 - [`exists_firstCols_eq_mul_of_invLastRows_eq`](../../../../New/Determinant/Chain/SquareLaw.lean/13-exists_firstCols_eq_mul_of_invLastRows_eq.md#frag-f88378d1) · `src/New/Determinant/Chain/SquareLaw.lean`
+- [`exists_linearMap_eq_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/20-exists_linearMap_eq_integral_modKernel.md#frag-c1fa40b6) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`apply_invLastRows_eq_of_isPrimitiveMatrix`](../../../../New/Determinant/Exchange/MatchingPartners.lean/23-apply_invLastRows_eq_of_isPrimitiveMatrix.md#frag-0d3d1fc3) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`mem_sameSectionPairs`](../../../../New/Determinant/Exchange/MatchingPartners.lean/26-mem_sameSectionPairs.md#frag-d3348442) · `src/New/Determinant/Exchange/MatchingPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-e3624e8c"></a>
 ## 1 · `invFirstRows` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d837ba598a35 noted=d837ba598a35 -->

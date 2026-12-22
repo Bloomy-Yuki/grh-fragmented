@@ -31,7 +31,7 @@
 | 19 | [`exists_norm_offOrbitIntegral_le`](19-exists_norm_offOrbitIntegral_le.md) | lemma | 547–598 | — | — | ⬜ | *not described yet* |
 | 20 | [`coeff_eq_zero_of_low_level`](20-coeff_eq_zero_of_low_level.md) | lemma | 601–668 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [WeylCharacterFormula.lean](../WeylCharacterFormula.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`](../WeylCharacterFormula.lean/README.md)
 
-**Used by files:** [FormalDegree.lean](../FormalDegree.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Character/FormalDegree.lean`](../FormalDegree.lean/README.md)
 <!-- /frag:index -->

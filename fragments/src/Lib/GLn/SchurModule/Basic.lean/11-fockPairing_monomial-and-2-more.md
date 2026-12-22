@@ -39,15 +39,15 @@ content_hash: dde3ff8f18e8
 - [`fockPairing`](02-borelMul-and-9-more.md#frag-1f234702)
 
 **Used by:**
+- [`hookNumber_one_row`](../GramMatrix.lean/11-hookNumber_one_row.md#frag-df8f886e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`exists_toPoly_eq_sum_multinomialMonomial`](../GramMatrix.lean/12-exists_toPoly_eq_sum_multinomialMonomial.md#frag-815e3259) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`fockPairing_monomial_monomial_le`](../WeylKernel.lean/04-fockPairing_monomial_monomial_le.md#frag-0dd796b9) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 - [`fockInner_polyVector_monomial`](../../../Weil/Fock/PolynomialVectors.lean/11-fockInner_polyVector_monomial.md#frag-527168be) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
-- [`exists_toPoly_eq_sum_multinomialMonomial`](../GramMatrix.lean/12-exists_toPoly_eq_sum_multinomialMonomial.md#frag-815e3259) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`New.schur_mulVec_coeff_nablaBasis`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/35-New.schur_mulVec_coeff_nablaBasis.md#frag-88fc0e5f) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`New.toPoly_coeff_nablaBasis`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/34-New.toPoly_coeff_nablaBasis.md#frag-cf5ed071) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
-- [`hookNumber_one_row`](../GramMatrix.lean/11-hookNumber_one_row.md#frag-df8f886e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`New.schur_mulVec_coeff_nablaBasis`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/35-New.schur_mulVec_coeff_nablaBasis.md#frag-88fc0e5f) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`prod_factorial_mul_coeff_linSubst`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/05-prod_factorial_mul_coeff_linSubst.md#frag-edbcfc71) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
-- [`fockPairing_rowSubst`](30-fockPairing_rowSubst.md#frag-39725ab0)
 - [`fockPairing_linSubst`](18-fockPairing_linSubst.md#frag-41b28ad2)
+- [`fockPairing_rowSubst`](30-fockPairing_rowSubst.md#frag-39725ab0)
 - [`fockInner_polyVector`](../../../Weil/Fock/PolynomialVectors.lean/10-fockInner_polyVector.md#frag-67545171) · `src/Lib/Weil/Fock/PolynomialVectors.lean`
 - [`inner_X_mul`](../../../DiscreteSeries/Theta/FockDualPair.lean/34-inner_X_mul.md#frag-7f657b55) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 <!-- /frag:links -->

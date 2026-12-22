@@ -56,8 +56,8 @@ content_hash: 5a03bca2e1d6
 - [`IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine`](20-IsTiedPrimes.frob_sub_one_smul_tie_eq_zero_of_selmerOnLine.md#frag-abadc5b7)
 
 **Used by:**
-- [`IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det`](23-IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det.md#frag-bd97457c)
 - [`IsTiedPrimes.relLength_tied_le`](22-IsTiedPrimes.relLength_tied_le.md#frag-ea3da1b6)
+- [`IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det`](23-IsTiedPrimes.relLength_tieRelations_le_sum_addVal_det.md#frag-bd97457c)
 <!-- /frag:links -->
 
 <a id="frag-0f25e88c"></a>

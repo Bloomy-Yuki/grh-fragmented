@@ -46,33 +46,33 @@ content_hash: 64ce6ea444f0
 
 **Used by:**
 - [`continuous_lintegral_of_compact_support`](../../Measure/QuadricDisintegration.lean/06-continuous_lintegral_of_compact_support.md#frag-2dadc203) · `src/Lib/General/Measure/QuadricDisintegration.lean`
+- [`toAlgFormFun_mem_algForm`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/07-toAlgFormFun_mem_algForm.md#frag-d67a35d5) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`realConv_typeKernel`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/08-realConv_typeKernel.md#frag-0756237b) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
-- [`integral_mul_conj_kTypeChar`](../../../DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean/02-integral_mul_conj_kTypeChar.md#frag-090978a2) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`one_le_pow_mul_kTypeNormSq`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/02-one_le_pow_mul_kTypeNormSq.md#frag-0d774fe7) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`exists_intertwining_mean`](../../../GLn/SchurModule/SchurOrthogonality.lean/12-exists_intertwining_mean.md#frag-149477fd) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
-- [`New.Exchange.apply_eq_zero_of_forall_fixed_eq_zero`](../../../../New/Determinant/Exchange/NegativeIndices.lean/08-New.Exchange.apply_eq_zero_of_forall_fixed_eq_zero.md#frag-16a43e7e) · `src/New/Determinant/Exchange/NegativeIndices.lean`
-- [`integral_haarK_eq_integral_signBlocksHom`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/34-measurePreserving_signBlocksHom-and-1-more.md#frag-22e6f180) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero`](../../../../New/Determinant/Exchange/NegativeIndices.lean/13-New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero.md#frag-39509f56) · `src/New/Determinant/Exchange/NegativeIndices.lean`
-- [`exists_integrable_fockMoment_coneIntegrand_le`](../../../SiegelWeil/Tower/RealConeIntegral.lean/09-exists_integrable_fockMoment_coneIntegrand_le.md#frag-445aa353) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
-- [`sign_mul_orbital_eq_integral_weightMinors_div`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/10-sign_mul_orbital_eq_integral_weightMinors_div.md#frag-48065dd3) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
 - [`toAlgFormFun_ofAlgForm`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/09-toAlgFormFun_ofAlgForm.md#frag-537a61e5) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
 - [`toAlgForm`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/11-toAlgForm.md#frag-54106751) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
-- [`isThetaLift_thetaKernel`](../../../Weil/CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
-- [`flenstedJensen_div_exp_sub`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/14-flenstedJensen_div_exp_sub.md#frag-65d80efc) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
 - [`integral_mul_eq_classIntegral_toAlgFormFun`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/17-integral_mul_eq_classIntegral_toAlgFormFun.md#frag-6c5f02ef) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
-- [`integral_haarK_mul_left_of_density`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/36-integral_haarK_mul_left_of_density.md#frag-780c2836) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`integral_mul_left_eq_setIntegral_openOrbit`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/19-integral_mul_left_eq_setIntegral_openOrbit.md#frag-78e8b4f2) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`New.eventually_integral_conj_weightMinors_mul_dsCoeff`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/17-New.eventually_integral_conj_weightMinors_mul_dsCoeff.md#frag-78ea3ce5) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
-- [`integrable_mul_left_of_isFlagDensity`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/18-integrable_mul_left_of_isFlagDensity.md#frag-9c9a71d3) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
-- [`integral_mul_dsCoeff_translate`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/16-integral_mul_dsCoeff_translate.md#frag-a5b3f1ae) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`kTypeNormSq_mul_kTypeChar_eq_integral`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/12-kTypeNormSq_mul_kTypeChar_eq_integral.md#frag-b6313843) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`exists_norm_dsCoeff_div_cexp_sub_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/16-exists_norm_dsCoeff_div_cexp_sub_le.md#frag-bd480bb1) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
-- [`integratedRep_eq_zero_of_notMem_rootCone`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/13-integratedRep_eq_zero_of_notMem_rootCone.md#frag-bdc17fa1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
-- [`IsHolOfWeight.integral_mul_conj_weightMinors`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/30-IsHolOfWeight.integral_mul_conj_weightMinors.md#frag-d1aad90a) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`integral_mul_conj_kTypeChar`](../../../DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean/02-integral_mul_conj_kTypeChar.md#frag-090978a2) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`mean_coefficient_eq_sum_norm_sq`](../../../DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean/06-mean_coefficient_eq_sum_norm_sq.md#frag-d29e1e73) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`toAlgFormFun_mem_algForm`](../../../Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean/07-toAlgFormFun_mem_algForm.md#frag-d67a35d5) · `src/Lib/Adelic/AutomorphicForms/AutomorphicAsAlgebraic.lean`
+- [`sign_mul_orbital_eq_integral_weightMinors_div`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/10-sign_mul_orbital_eq_integral_weightMinors_div.md#frag-48065dd3) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`kTypeNormSq_mul_kTypeChar_eq_integral`](../../../DiscreteSeries/Character/OpenOrbitIntegral.lean/12-kTypeNormSq_mul_kTypeChar_eq_integral.md#frag-b6313843) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`integrable_mul_left_of_isFlagDensity`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/18-integrable_mul_left_of_isFlagDensity.md#frag-9c9a71d3) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`integral_mul_left_eq_setIntegral_openOrbit`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/19-integral_mul_left_eq_setIntegral_openOrbit.md#frag-78e8b4f2) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`integral_haarK_eq_integral_signBlocksHom`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/34-measurePreserving_signBlocksHom-and-1-more.md#frag-22e6f180) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`integral_haarK_mul_left_of_density`](../../../DiscreteSeries/FlenstedJensen/FlagDensities.lean/36-integral_haarK_mul_left_of_density.md#frag-780c2836) · `src/Lib/DiscreteSeries/FlenstedJensen/FlagDensities.lean`
+- [`New.eventually_integral_conj_weightMinors_mul_dsCoeff`](../../../DiscreteSeries/FlenstedJensen/PsiKTypes.lean/17-New.eventually_integral_conj_weightMinors_mul_dsCoeff.md#frag-78ea3ce5) · `src/Lib/DiscreteSeries/FlenstedJensen/PsiKTypes.lean`
 - [`norm_dsCoeff_sq_mul_det_pow_le_one`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/10-norm_dsCoeff_sq_mul_det_pow_le_one.md#frag-eeb44754) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`integral_mul_dsCoeff_translate`](../../../DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/16-integral_mul_dsCoeff_translate.md#frag-a5b3f1ae) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
+- [`IsHolOfWeight.integral_mul_conj_weightMinors`](../../../DiscreteSeries/Holomorphic/HighestVectorExtension.lean/30-IsHolOfWeight.integral_mul_conj_weightMinors.md#frag-d1aad90a) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`integratedRep_eq_zero_of_notMem_rootCone`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/13-integratedRep_eq_zero_of_notMem_rootCone.md#frag-bdc17fa1) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
 - [`re_integratedRep_dsKernel_pos`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/14-re_integratedRep_dsKernel_pos.md#frag-f163ee5c) · `src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`
+- [`exists_intertwining_mean`](../../../GLn/SchurModule/SchurOrthogonality.lean/12-exists_intertwining_mean.md#frag-149477fd) · `src/Lib/GLn/SchurModule/SchurOrthogonality.lean`
+- [`exists_integrable_fockMoment_coneIntegrand_le`](../../../SiegelWeil/Tower/RealConeIntegral.lean/09-exists_integrable_fockMoment_coneIntegrand_le.md#frag-445aa353) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
+- [`isThetaLift_thetaKernel`](../../../Weil/CompactLift/DefiniteThetaLift.lean/07-isThetaLift_thetaKernel.md#frag-614e688c) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`one_le_pow_mul_kTypeNormSq`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/02-one_le_pow_mul_kTypeNormSq.md#frag-0d774fe7) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`flenstedJensen_div_exp_sub`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/14-flenstedJensen_div_exp_sub.md#frag-65d80efc) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`exists_norm_dsCoeff_div_cexp_sub_le`](../../../../New/Appendix/DiscreteSeries/GaussianShape.lean/16-exists_norm_dsCoeff_div_cexp_sub_le.md#frag-bd480bb1) · `src/New/Appendix/DiscreteSeries/GaussianShape.lean`
+- [`New.Exchange.apply_eq_zero_of_forall_fixed_eq_zero`](../../../../New/Determinant/Exchange/NegativeIndices.lean/08-New.Exchange.apply_eq_zero_of_forall_fixed_eq_zero.md#frag-16a43e7e) · `src/New/Determinant/Exchange/NegativeIndices.lean`
+- [`New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero`](../../../../New/Determinant/Exchange/NegativeIndices.lean/13-New.Exchange.integral_theta_pairWeil_stabilizer_eq_zero.md#frag-39509f56) · `src/New/Determinant/Exchange/NegativeIndices.lean`
 <!-- /frag:links -->
 
 <a id="frag-68df7512"></a>

@@ -42,8 +42,8 @@ content_hash: d3415d481ef5
 - [`negLogTheta`](../../../../Lib/CM/Integrality/LogTheta.lean/08-negLogTheta.md#frag-39b5834e) · `src/Lib/CM/Integrality/LogTheta.lean`
 
 **Used by:**
-- [`norm_constantCoeff_le_of_mem_jetRing`](06-norm_constantCoeff_le_of_mem_jetRing.md#frag-574ac476)
-- [`mem_jetRing_of_mem_multiSeriesRing`, `theta_mem_jetRing`, `thetaProd_mem_jetRing`, `smul_mem_jetRing`, `derivative_negLogTheta_mem_jetRing`](05-mem_jetRing_of_mem_multiSeriesRing-and-4-more.md#frag-69e3ecff)
+- [`mem_jetRing_of_mem_multiSeriesRing`, `theta_mem_jetRing`, `derivative_negLogTheta_mem_jetRing`, `smul_mem_jetRing`, `thetaProd_mem_jetRing`](05-mem_jetRing_of_mem_multiSeriesRing-and-4-more.md#frag-69e3ecff)
+- [`norm_constantCoeff_le_of_mem_jetRing`](06-norm_constantCoeff_le_of_mem_jetRing.md#frag-ede801cd)
 - [`pderiv_mem_jetRing`](07-pderiv_mem_jetRing.md#frag-fb9f0974)
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: d3415d481ef5
 ## 1 · `jetRing` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d92624bd5622 noted=d92624bd5622 -->

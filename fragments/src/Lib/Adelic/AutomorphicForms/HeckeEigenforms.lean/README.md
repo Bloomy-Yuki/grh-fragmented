@@ -42,7 +42,7 @@
 | 30 | [`offPartComap`](30-offPartComap.md) | def | 500–508 | — | — | ⬜ | *not described yet* |
 | 31 | [`le_span_isSphericalOff`](31-le_span_isSphericalOff.md) | lemma | 511–548 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SchurNorm.lean](../../../GLn/SchurModule/SchurNorm.lean/README.md)
+**Uses files:** [`src/Lib/GLn/SchurModule/SchurNorm.lean`](../../../GLn/SchurModule/SchurNorm.lean/README.md)
 
-**Used by files:** [PAdicGauge.lean](../PAdicGauge.lean/README.md) · [CuspidalComparison.lean](../../TraceFormula/CuspidalComparison.lean/README.md) · [CongruenceLevelMatching.lean](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/README.md) · [TwistedTraceIdentity.lean](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/README.md) · [LocalFormTypes.lean](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/AutomorphicForms/PAdicGauge.lean`](../PAdicGauge.lean/README.md) · [`src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`](../../TraceFormula/CuspidalComparison.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`](../../../GaloisRep/BaseChange/TwistedTraceIdentity.lean/README.md) · [`src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/README.md)
 <!-- /frag:index -->

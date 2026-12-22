@@ -50,7 +50,7 @@ content_hash: 5caa99aaa510
 ## 1 · `IsLatticeIn.det_one_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c10d65a0cd0a noted=c10d65a0cd0a -->

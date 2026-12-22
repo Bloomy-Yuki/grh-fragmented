@@ -49,7 +49,7 @@ content_hash: d86b669b049a
 ## 1 · `principalIdelesToRange` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=653d80f743c2 noted=653d80f743c2 -->

@@ -39,20 +39,20 @@ content_hash: 192087adcfef
 - [`ellVal`](../../../GaloisRep/Main/SelmerModules.lean/02-CMFieldWithRoot5040-and-2-more.md#frag-32eec476) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`gaussVal_zero_comp_C_mul_X`, `gaussVal_le_eval`](../GaussValuation.lean/11-gaussVal_le_coeff-and-5-more.md#frag-0244f6fb) · `src/Lib/General/NumberTheory/GaussValuation.lean`
-- [`sum_min_ellVal_sub_le`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/15-sum_min_ellVal_sub_le.md#frag-19875238) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
 - [`exists_ellVal_eq`](../GaussValuation.lean/08-exists_ellVal_eq.md#frag-21514765) · `src/Lib/General/NumberTheory/GaussValuation.lean`
-- [`normLength_natCast_of_irreducible`](22-normLength_natCast_of_irreducible-and-3-more.md#frag-38997c75)
-- [`ellVal_le_of_norm_eq_mul_pow`](../../../../New/Congruences/Selmer/LValueSystems.lean/15-ellVal_le_of_norm_eq_mul_pow.md#frag-4dc0875a) · `src/New/Congruences/Selmer/LValueSystems.lean`
-- [`exists_isCommonRibetElement_ellVal_le`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/16-exists_isCommonRibetElement_ellVal_le.md#frag-78e1791e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`gaussVal_le_eval`, `gaussVal_zero_comp_C_mul_X`](../GaussValuation.lean/11-gaussVal_le_coeff-and-5-more.md#frag-410fe8f1) · `src/Lib/General/NumberTheory/GaussValuation.lean`
 - [`ellVal_sub_one_of_isPrimitiveRoot`](../GaussValuation.lean/25-ellVal_sub_one_of_isPrimitiveRoot.md#frag-de978723) · `src/Lib/General/NumberTheory/GaussValuation.lean`
+- [`normLength_natCast_of_irreducible`](22-normLength_natCast_of_irreducible-and-3-more.md#frag-38997c75)
+- [`exists_isCommonRibetElement_ellVal_le`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/16-exists_isCommonRibetElement_ellVal_le.md#frag-78e1791e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`ellVal_le_of_norm_eq_mul_pow`](../../../../New/Congruences/Selmer/LValueSystems.lean/15-ellVal_le_of_norm_eq_mul_pow.md#frag-4dc0875a) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`sum_min_ellVal_sub_le`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/15-sum_min_ellVal_sub_le.md#frag-19875238) · `src/New/Congruences/Selmer/RootsOfUnity.lean`
 <!-- /frag:links -->
 
 <a id="frag-abddf946"></a>
 ## 1 · `ellVal_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=279302c17070 noted=279302c17070 -->

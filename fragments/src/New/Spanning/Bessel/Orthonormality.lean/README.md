@@ -18,7 +18,7 @@
 | 6 | [`New.IsCutPair.exists_integral_cut_mul_conj_eq`](06-New.IsCutPair.exists_integral_cut_mul_conj_eq.md) | theorem | 165–186 | — | — | ⬜ | *not described yet* |
 | 7 | [`New.IsCutPair.lintegral_sq_inner_cut_le`](07-New.IsCutPair.lintegral_sq_inner_cut_le.md) | theorem | 189–230 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SchurBound.lean](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/README.md) · [UnipotentHaarMeasure.lean](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/README.md) · [Basic.lean](../Basic.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bessel/SchurBound.lean`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/README.md) · [`src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/README.md) · [`src/New/Spanning/Bessel/Basic.lean`](../Basic.lean/README.md)
 
-**Used by files:** [RealShells.lean](../../Frames/RealShells.lean/README.md) · [AmplitudeSums.lean](../../Unfolding/AmplitudeSums.lean/README.md)
+**Used by files:** [`src/New/Spanning/Frames/RealShells.lean`](../../Frames/RealShells.lean/README.md) · [`src/New/Spanning/Unfolding/AmplitudeSums.lean`](../../Unfolding/AmplitudeSums.lean/README.md)
 <!-- /frag:index -->

@@ -42,27 +42,27 @@ content_hash: 90b67bd7d412
 - [`map_mulVec_addHaar_eq_smul`](../../../General/Analysis/GaussianIntegral.lean/08-map_mulVec_addHaar_eq_smul.md#frag-e6e17073) · `src/Lib/General/Analysis/GaussianIntegral.lean`
 
 **Used by:**
-- [`norm_floorForm_le`](../../../../New/Spanning/Frames/RealShells.lean/25-norm_floorForm_le.md#frag-0fd883e5) · `src/New/Spanning/Frames/RealShells.lean`
-- [`leFibreMeasure_heisenbergMeasure`](../FloorFibre.lean/21-leFibreMeasure_heisenbergMeasure.md#frag-26b20147) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`ascConv_heisenbergMeasure_eq_besselHaar`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/10-ascConv_heisenbergMeasure_eq_besselHaar.md#frag-39de6212) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`lintegral_map_dualPoint`](../FloorFibre.lean/20-lintegral_map_dualPoint.md#frag-44103a2b) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`lintegral_heisenbergMeasure_complex`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/06-lintegral_heisenbergMeasure_complex.md#frag-67e87fef) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`RealPlaceSizes.leGramFibre_partialGroupMeasure`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/17-RealPlaceSizes.leGramFibre_partialGroupMeasure.md#frag-94409deb) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`exists_isDisintegration_le_sphereDensity`](../SphereFibres.lean/04-exists_isDisintegration_le_sphereDensity.md#frag-9c6369d3) · `src/Lib/DiscreteSeries/Bruhat/SphereFibres.lean`
+- [`lintegral_eq_polar`](04-lintegral_eq_polar.md#frag-ddd6163d)
 - [`isDisintegration_hyperboloidMeasure`](15-isDisintegration_hyperboloidMeasure.md#frag-ab6c7bfb)
 - [`measurePreserving_skewOfLevel`](../FloorFibre.lean/08-measurePreserving_skewOfLevel.md#frag-ae2cd41c) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`lintegral_dualColumnGaussian_ascConv`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/07-lintegral_dualColumnGaussian_ascConv.md#frag-cbea1a09) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`leFibreMeasure_dualVector`](../FloorFibre.lean/22-leFibreMeasure_dualVector.md#frag-db7b4c0f) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`lintegral_eq_polar`](04-lintegral_eq_polar.md#frag-ddd6163d)
-- [`measurePreserving_normSq_prod_compl`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/26-measurePreserving_normSq_prod_compl.md#frag-f1983533) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`measurePreserving_half_add`](../FloorFibre.lean/10-measurePreserving_half_add.md#frag-f3acd5a1) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`lintegral_map_dualPoint`](../FloorFibre.lean/20-lintegral_map_dualPoint.md#frag-e6f0ac86) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`leFibreMeasure_heisenbergMeasure`](../FloorFibre.lean/21-leFibreMeasure_heisenbergMeasure.md#frag-26b20147) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`leFibreMeasure_dualVector`](../FloorFibre.lean/22-leFibreMeasure_dualVector.md#frag-db7b4c0f) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
+- [`exists_isDisintegration_le_sphereDensity`](../SphereFibres.lean/04-exists_isDisintegration_le_sphereDensity.md#frag-9c6369d3) · `src/Lib/DiscreteSeries/Bruhat/SphereFibres.lean`
+- [`lintegral_heisenbergMeasure_complex`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/06-lintegral_heisenbergMeasure_complex.md#frag-67e87fef) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`lintegral_dualColumnGaussian_ascConv`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/07-lintegral_dualColumnGaussian_ascConv.md#frag-cbea1a09) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`ascConv_heisenbergMeasure_eq_besselHaar`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/10-ascConv_heisenbergMeasure_eq_besselHaar.md#frag-39de6212) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`RealPlaceSizes.leGramFibre_partialGroupMeasure`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/17-RealPlaceSizes.leGramFibre_partialGroupMeasure.md#frag-94409deb) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`measurePreserving_normSq_prod_compl`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/26-measurePreserving_normSq_prod_compl.md#frag-f1983533) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`norm_floorForm_le`](../../../../New/Spanning/Frames/RealShells.lean/25-norm_floorForm_le.md#frag-0fd883e5) · `src/New/Spanning/Frames/RealShells.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b0e72b3"></a>
 ## 1 · `complexPlace` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=77612f3ce2c3 noted=77612f3ce2c3 -->

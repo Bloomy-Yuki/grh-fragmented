@@ -35,16 +35,16 @@ content_hash: 00c1f5988907
 <!-- frag:links -->
 **Source:** [`src/Lib/Shimura/AbelianScheme/Basic.lean` L2–47](../../../../../../src/Lib/Shimura/AbelianScheme/Basic.lean#L2-L47) · **File overview:** [Basic.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Geometry/LineBundles.lean`](../../../General/Geometry/LineBundles.lean/README.md)
+- [`src/Lib/General/Groups/CongruenceSubgroups.lean`](../../../General/Groups/CongruenceSubgroups.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-16d98164"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=27189314371d noted=27189314371d -->
@@ -56,10 +56,7 @@ import Lib.General.Groups.CongruenceSubgroups
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-eb26ce3c"></a>

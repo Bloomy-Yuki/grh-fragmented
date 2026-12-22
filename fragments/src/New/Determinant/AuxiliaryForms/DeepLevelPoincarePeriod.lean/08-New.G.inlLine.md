@@ -41,25 +41,25 @@ content_hash: f430ec0edd5b
 - [`G.sum`](../../../../Lib/Adelic/Unitary/ComponentsAndBlockSums.lean/25-G.sum.md#frag-856457d5) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`New.Exchange.integral_norm_poincareKernel_le`](23-New.Exchange.integral_norm_poincareKernel_le.md#frag-05bdd9e0)
-- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-0ba23b37) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
-- [`New.Space.IsLastColumn.norm_archCoords_one_le`](14-New.Space.IsLastColumn.norm_archCoords_one_le.md#frag-1775d1b5)
-- [`New.Exchange.norm_poincare_period_sub_le`](25-New.Exchange.norm_poincare_period_sub_le.md#frag-275719b0)
+- [`New.G.inlLine_snd_mem_principalLevel_iff`](09-New.G.inlLine_snd_mem_principalLevel_iff.md#frag-b6a984b6)
+- [`New.Space.IsLastColumn`](10-New.Space.IsLastColumn.md#frag-bb7ff28b)
 - [`New.Space.exists_isLastColumn`](11-New.Space.exists_isLastColumn.md#frag-4c69d4ac)
 - [`New.Space.IsLastColumn.inv_mul_mem_range`](12-New.Space.IsLastColumn.inv_mul_mem_range.md#frag-5344098f)
 - [`New.Space.IsLastColumn.le_norm_archCoords_sub`](13-New.Space.IsLastColumn.le_norm_archCoords_sub.md#frag-6c9e67dd)
-- [`New.Space.IsLastColumn.norm_archCoords_le`](15-New.Space.IsLastColumn.norm_archCoords_le.md#frag-8c8e28ee)
+- [`New.Space.IsLastColumn.norm_archCoords_one_le`](14-New.Space.IsLastColumn.norm_archCoords_one_le.md#frag-1775d1b5)
+- [`New.Space.IsLastColumn.norm_archCoords_le`](15-New.Space.IsLastColumn.norm_archCoords_le.md#frag-bae72d74)
 - [`New.Space.tsum_eq_tsum_cosets`](16-New.Space.tsum_eq_tsum_cosets.md#frag-a9151f4c)
-- [`New.G.inlLine_snd_mem_principalLevel_iff`](09-New.G.inlLine_snd_mem_principalLevel_iff.md#frag-b6a984b6)
-- [`New.Space.IsLastColumn`](10-New.Space.IsLastColumn.md#frag-bb7ff28b)
 - [`New.Exchange.poincareKernel_mul_inlLine`](22-New.Exchange.poincareKernel_mul_inlLine.md#frag-d4705947)
+- [`New.Exchange.integral_norm_poincareKernel_le`](23-New.Exchange.integral_norm_poincareKernel_le.md#frag-05bdd9e0)
+- [`New.Exchange.norm_poincare_period_sub_le`](25-New.Exchange.norm_poincare_period_sub_le.md#frag-275719b0)
+- [`New.Exchange.poincare_period_translatedCoeff_eq_zero`](../DeepLevelVanishing.lean/11-New.Exchange.poincare_period_translatedCoeff_eq_zero.md#frag-38afca8b) · `src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`
 <!-- /frag:links -->
 
 <a id="frag-40b9ca3e"></a>
 ## 1 · `New.G.inlLine` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e071b698b801 noted=e071b698b801 -->

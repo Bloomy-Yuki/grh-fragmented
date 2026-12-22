@@ -46,7 +46,7 @@ content_hash: 712e0528bed0
 ## 1 · `_root_.Polynomial.separable_mul_prod_X_sub_C_of_squarefree` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=620c222e2507 noted=620c222e2507 -->

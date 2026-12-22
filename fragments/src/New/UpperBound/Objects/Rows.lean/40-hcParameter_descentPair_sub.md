@@ -59,7 +59,7 @@ content_hash: d4db725e6056
 ## 1 · `hcParameter_descentPair_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=338e304224dd noted=338e304224dd -->

@@ -38,29 +38,29 @@ content_hash: 2e3fcc3396f0
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`weylKernel_eq_sum_fillingPoly`](../WeylKernel.lean/21-weylKernel_eq_sum_fillingPoly.md#frag-11a4e800) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`columnComplement_injective`, `range_columnComplement`](../../Dual.lean/07-range_columnComplement-and-1-more.md#frag-21e8d8d7) · `src/Lib/GLn/Dual.lean`
-- [`GL.exists_sign_minor_columnComplement`](../../Dual.lean/08-GL.exists_sign_minor_columnComplement.md#frag-28cdf714) · `src/Lib/GLn/Dual.lean`
 - [`extendedTensor_dotProduct`](../../Branching/NormBound.lean/24-extendedTensor_dotProduct.md#frag-418e027b) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`le_val_of_increasingMap`](../LeadingRows.lean/03-le_val_of_increasingMap.md#frag-4d84b0a0) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
-- [`det_sum_smul_X`](04-det_sum_smul_X.md#frag-662b7723)
-- [`val_eq_of_forall_exists_val_eq`](../LeadingRows.lean/04-val_eq_of_forall_exists_val_eq.md#frag-7387bf22) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
-- [`mem_range_leadingWedge`](../LeadingRows.lean/10-mem_range_leadingWedge.md#frag-7a634f02) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
 - [`columnComplement`](../../Dual.lean/06-columnComplement.md#frag-82efeb28) · `src/Lib/GLn/Dual.lean`
-- [`det_mul_eq_sum_increasing`](03-det_mul_eq_sum_increasing.md#frag-9c183773)
-- [`rowSubst_minor_comp_sigmaMk`](08-rowSubst_minor_comp_sigmaMk.md#frag-a49e2ff7)
+- [`range_columnComplement`, `columnComplement_injective`](../../Dual.lean/07-range_columnComplement-and-1-more.md#frag-9ea4daeb) · `src/Lib/GLn/Dual.lean`
+- [`GL.exists_sign_minor_columnComplement`](../../Dual.lean/08-GL.exists_sign_minor_columnComplement.md#frag-28cdf714) · `src/Lib/GLn/Dual.lean`
 - [`GL.exists_star_matrix`](../../Dual.lean/12-GL.exists_star_matrix.md#frag-a921ec42) · `src/Lib/GLn/Dual.lean`
-- [`strictMono_append_natAdd`](../LeadingRows.lean/02-strictMono_append_natAdd.md#frag-abcae7a9) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
 - [`card_columnFilling_le`](../GramMatrix.lean/21-card_columnFilling_le.md#frag-b0e3c6b5) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`ColumnFilling`](05-ColumnFilling-and-2-more.md#frag-b4725972)
+- [`strictMono_append_natAdd`](../LeadingRows.lean/02-strictMono_append_natAdd.md#frag-abcae7a9) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`le_val_of_increasingMap`](../LeadingRows.lean/03-le_val_of_increasingMap.md#frag-4d84b0a0) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`val_eq_of_forall_exists_val_eq`](../LeadingRows.lean/04-val_eq_of_forall_exists_val_eq.md#frag-7387bf22) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
 - [`leadingWedge`](../LeadingRows.lean/06-leadingWedge.md#frag-e3c1d6b5) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`mem_range_leadingWedge`](../LeadingRows.lean/10-mem_range_leadingWedge.md#frag-7a634f02) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`det_mul_eq_sum_increasing`](03-det_mul_eq_sum_increasing.md#frag-9c183773)
+- [`det_sum_smul_X`](04-det_sum_smul_X.md#frag-662b7723)
+- [`ColumnFilling`](05-ColumnFilling-and-2-more.md#frag-b4725972)
+- [`rowSubst_minor_comp_sigmaMk`](08-rowSubst_minor_comp_sigmaMk.md#frag-a49e2ff7)
+- [`weylKernel_eq_sum_fillingPoly`](../WeylKernel.lean/21-weylKernel_eq_sum_fillingPoly.md#frag-11a4e800) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 <!-- /frag:links -->
 
 <a id="frag-d039c490"></a>
 ## 1 · `IncreasingMap` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c977226a2ae0 noted=c977226a2ae0 -->

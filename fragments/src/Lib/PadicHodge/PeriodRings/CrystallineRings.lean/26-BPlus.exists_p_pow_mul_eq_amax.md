@@ -40,19 +40,19 @@ content_hash: c722065c781b
 - [`Amax`, `BPlus`](02-Amax-and-3-more.md#frag-b456e51d)
 
 **Used by:**
-- [`BPlus.exists_Ainf_approx`](33-BPlus.exists_Ainf_approx.md#frag-24a62f0c)
 - [`Bmax.exists_padic_eq_of_frobEnd_fixed`](../../Crystalline/FixedRatios.lean/03-Bmax.exists_padic_eq_of_frobEnd_fixed.md#frag-767ddb96) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
-- [`dvd_of_algebraMap_BPlus_dvd`](31-dvd_of_algebraMap_BPlus_dvd.md#frag-7a3fe29e)
-- [`BPlus.eq_zero_of_forall_pow_dvd`](37-BPlus.eq_zero_of_forall_pow_dvd.md#frag-929f375a)
 - [`eventually_exists_pow_mul_eq_add_z_mul`](../../Kisin/Bicommutant.lean/27-eventually_exists_pow_mul_eq_add_z_mul.md#frag-9aa8634d) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
+- [`dvd_of_algebraMap_BPlus_dvd`](31-dvd_of_algebraMap_BPlus_dvd.md#frag-7a3fe29e)
 - [`amaxImage.p_pow_mul_mem_of_dvd_mu`](32-amaxImage.p_pow_mul_mem_of_dvd_mu.md#frag-b4b168b7)
+- [`BPlus.exists_Ainf_approx`](33-BPlus.exists_Ainf_approx.md#frag-24a62f0c)
+- [`BPlus.eq_zero_of_forall_pow_dvd`](37-BPlus.eq_zero_of_forall_pow_dvd.md#frag-929f375a)
 <!-- /frag:links -->
 
 <a id="frag-e0b4cfe8"></a>
 ## 1 · `BPlus.exists_p_pow_mul_eq_amax` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0303e5ef9434 noted=0303e5ef9434 -->

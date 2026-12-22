@@ -47,25 +47,25 @@ $$k+t+1\le r^{8}.$$
 - [`r_add_six_le_t`](33-r_add_six_le_t.md#frag-10eab6fc)
 
 **Used by:**
-- [`two_mul_gap_le_abs_gridParam_sub`](../../../UpperBound/Objects/Parameters.lean/39-two_mul_gap_le_abs_gridParam_sub.md#frag-08fd38de) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`gridParam_injective`](../../../UpperBound/Objects/Parameters.lean/37-gridParam_injective.md#frag-1eefeb24) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`cast_columnCount_n_succ`](../../../UpperBound/Objects/Weights.lean/14-cast_columnCount_n_succ.md#frag-3198907a) · `src/New/UpperBound/Objects/Weights.lean`
 - [`New.Selmer.prod_Ioc_natB_le_pow`](../../../Congruences/FitTwistsExist.lean/05-New.Selmer.prod_Ioc_natB_le_pow.md#frag-40a46d67) · `src/New/Congruences/FitTwistsExist.lean`
-- [`keptColumns_le_columnCount`](../../../UpperBound/Objects/Weights.lean/27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-4327c566) · `src/New/UpperBound/Objects/Weights.lean`
-- [`three_mul_halfGap_le_abs_targetParameter_add_liftWeight`](../../../UpperBound/Objects/Parameters.lean/36-three_mul_halfGap_le_abs_targetParameter_add_liftWeight.md#frag-6a641974) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`sum_ite_targetParameter_sub_sum_ite_mem_Icc`](../../../UpperBound/Objects/Parameters.lean/21-sum_ite_targetParameter_sub_sum_ite_mem_Icc.md#frag-6cc0e63b) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`halfGap_le_targetParameter_add_liftWeight`](../../../UpperBound/Objects/Parameters.lean/27-halfGap_le_targetParameter_add_liftWeight.md#frag-893d032f) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`hcParameter_descentPair`](../../../UpperBound/Objects/Rows.lean/36-hcParameter_descentPair.md#frag-8b403a57) · `src/New/UpperBound/Objects/Rows.lean`
-- [`cast_columnCount_k`](../../../UpperBound/Objects/Weights.lean/13-liftDiagram_zero-and-4-more.md#frag-93360966) · `src/New/UpperBound/Objects/Weights.lean`
-- [`gridParam_interlace`](../../../UpperBound/Objects/Parameters.lean/22-gridParam_interlace.md#frag-9e5c1f99) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`CriticalPair.IsMainPair.negWeight_sub_z_mem_Icc`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/13-CriticalPair.IsMainPair.negWeight_sub_z_mem_Icc.md#frag-a08532d1) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`sortedParamY_sub_paramX`](../../../UpperBound/Objects/Weights.lean/26-sortedParamY_sub_paramX.md#frag-c5cec054) · `src/New/UpperBound/Objects/Weights.lean`
-- [`isSeparated_gridCentres`](../../../UpperBound/Objects/Parameters.lean/32-isSeparated_gridCentres.md#frag-cf2f4c05) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`gap_le_abs_targetParameter_sub`](../../../UpperBound/Objects/Parameters.lean/35-gap_le_abs_targetParameter_sub.md#frag-d2aeebd2) · `src/New/UpperBound/Objects/Parameters.lean`
-- [`k_add_t_add_one_le_liftWeight`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/03-k_add_six_le_t-and-6-more.md#frag-d4bcefd6) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`le_natAbs_descentPair_jump_and_le`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/04-le_natAbs_descentPair_jump_and_le.md#frag-de3932f3) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 - [`card_gridIndex_le_quotientPair_negWeight`](../../../Determinant/Chain/ChainNorms.lean/05-card_gridIndex_le_quotientPair_negWeight.md#frag-ef23e517) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`k_add_t_add_one_le_liftWeight`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/03-k_add_six_le_t-and-6-more.md#frag-d4bcefd6) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`CriticalPair.IsMainPair.negWeight_sub_z_mem_Icc`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/13-CriticalPair.IsMainPair.negWeight_sub_z_mem_Icc.md#frag-a08532d1) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`sum_ite_targetParameter_sub_sum_ite_mem_Icc`](../../../UpperBound/Objects/Parameters.lean/21-sum_ite_targetParameter_sub_sum_ite_mem_Icc.md#frag-6cc0e63b) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`gridParam_interlace`](../../../UpperBound/Objects/Parameters.lean/22-gridParam_interlace.md#frag-9e5c1f99) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`halfGap_le_targetParameter_add_liftWeight`](../../../UpperBound/Objects/Parameters.lean/27-halfGap_le_targetParameter_add_liftWeight.md#frag-893d032f) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`isSeparated_gridCentres`](../../../UpperBound/Objects/Parameters.lean/32-isSeparated_gridCentres.md#frag-cf2f4c05) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`gap_le_abs_targetParameter_sub`](../../../UpperBound/Objects/Parameters.lean/35-gap_le_abs_targetParameter_sub.md#frag-d2aeebd2) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`three_mul_halfGap_le_abs_targetParameter_add_liftWeight`](../../../UpperBound/Objects/Parameters.lean/36-three_mul_halfGap_le_abs_targetParameter_add_liftWeight.md#frag-6a641974) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`gridParam_injective`](../../../UpperBound/Objects/Parameters.lean/37-gridParam_injective.md#frag-1eefeb24) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`two_mul_gap_le_abs_gridParam_sub`](../../../UpperBound/Objects/Parameters.lean/39-two_mul_gap_le_abs_gridParam_sub.md#frag-08fd38de) · `src/New/UpperBound/Objects/Parameters.lean`
 - [`gridSigns_eq_mul_sign`](../../../UpperBound/Objects/Parameters.lean/41-gridSigns_eq_mul_sign.md#frag-f7fe1177) · `src/New/UpperBound/Objects/Parameters.lean`
+- [`hcParameter_descentPair`](../../../UpperBound/Objects/Rows.lean/36-hcParameter_descentPair.md#frag-8b403a57) · `src/New/UpperBound/Objects/Rows.lean`
+- [`cast_columnCount_k`](../../../UpperBound/Objects/Weights.lean/13-liftDiagram_zero-and-4-more.md#frag-93360966) · `src/New/UpperBound/Objects/Weights.lean`
+- [`cast_columnCount_n_succ`](../../../UpperBound/Objects/Weights.lean/14-cast_columnCount_n_succ.md#frag-3198907a) · `src/New/UpperBound/Objects/Weights.lean`
+- [`sortedParamY_sub_paramX`](../../../UpperBound/Objects/Weights.lean/26-sortedParamY_sub_paramX.md#frag-c5cec054) · `src/New/UpperBound/Objects/Weights.lean`
+- [`keptColumns_le_columnCount`](../../../UpperBound/Objects/Weights.lean/27-twiceBlockEntry_n_sub_one-and-4-more.md#frag-4327c566) · `src/New/UpperBound/Objects/Weights.lean`
 <!-- /frag:links -->
 
 <a id="frag-89b74f03"></a>

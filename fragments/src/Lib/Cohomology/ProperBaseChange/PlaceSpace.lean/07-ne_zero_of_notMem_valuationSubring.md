@@ -40,15 +40,15 @@ content_hash: 41028f5326be
 - [`PlaceField`](06-prodValuationRing-and-3-more.md#frag-049d3479)
 
 **Used by:**
-- [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-2b8dc928)
 - [`numerator`](08-denominator-and-1-more.md#frag-c691d6ed)
+- [`isCoprime_denominator_numerator`](09-isCoprime_denominator_numerator.md#frag-2b8dc928)
 <!-- /frag:links -->
 
 <a id="frag-bd37b031"></a>
 ## 1 · `ne_zero_of_notMem_valuationSubring` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e39b6fac6227 noted=e39b6fac6227 -->

@@ -49,7 +49,7 @@ content_hash: 91c74b03b4df
 ## 1 · `existsUnique_prod_of_mem_besselU` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3a8b79be09a2 noted=3a8b79be09a2 -->

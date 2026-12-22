@@ -44,8 +44,8 @@ content_hash: b5ce633b06e2
 - [`frameGram_weylElem_mul`](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/03-frameGram_weylElem_mul.md#frag-50faa351) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 
 **Used by:**
-- [`exists_amplitudeSum_eq_sum_cosetAmplitude`](../../MainTerm/GlobalToLocal.lean/16-exists_amplitudeSum_eq_sum_cosetAmplitude.md#frag-f17ceeb3) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`mem_termsOfLink_bigCell`](../../MainTerm/GlobalToLocal.lean/15-mem_termsOfLink_bigCell.md#frag-f35ee860) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
+- [`exists_amplitudeSum_eq_sum_cosetAmplitude`](../../MainTerm/GlobalToLocal.lean/16-exists_amplitudeSum_eq_sum_cosetAmplitude.md#frag-f17ceeb3) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 <!-- /frag:links -->
 
 <a id="frag-2af20734"></a>

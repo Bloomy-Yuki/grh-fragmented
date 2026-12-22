@@ -43,19 +43,19 @@ content_hash: b867cf999f15
 - [`chosenGroupOrder`](../../../UpperBound/Objects/LiftChains.lean/21-chosenGroupOrder.md#frag-32a0cd4b) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`eventually_exists_inClass_sum_dualDefect_le`](28-eventually_exists_inClass_sum_dualDefect_le.md#frag-11dd2813)
-- [`exists_length_le_loss_add_crystallineSelmerLength`](../RibetElement.lean/09-exists_length_le_loss_add_crystallineSelmerLength.md#frag-2036c938) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`sum_index_mul_defectBound_le`](27-sum_index_mul_defectBound_le.md#frag-3e784149)
-- [`add_denominatorError_le_mul_clearingBound`](08-add_denominatorError_le_mul_clearingBound.md#frag-5d3781d3)
 - [`liftValuationBound`](../DenominatorBound.lean/08-liftValuationBound.md#frag-6536072e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`clearingBound`](07-clearingBound.md#frag-98440859)
+- [`exists_length_le_loss_add_crystallineSelmerLength`](../RibetElement.lean/09-exists_length_le_loss_add_crystallineSelmerLength.md#frag-2036c938) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`ribet_columns`](../RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`mul_padicValNat_add_le_add_denominatorError`](09-mul_padicValNat_add_le_add_denominatorError.md#frag-0302abe9)
+- [`clearingBound`](07-clearingBound.md#frag-98440859)
+- [`add_denominatorError_le_mul_clearingBound`](08-add_denominatorError_le_mul_clearingBound.md#frag-9e5248ff)
+- [`sum_index_mul_defectBound_le`](27-sum_index_mul_defectBound_le.md#frag-3e784149)
+- [`eventually_exists_inClass_sum_dualDefect_le`](28-eventually_exists_inClass_sum_dualDefect_le.md#frag-11dd2813)
 - [`ellVal_add_le_of_addVal_le`](../RibetElement.lean/06-ellVal_add_le_of_addVal_le.md#frag-18a20dcf) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`New.Selmer.isNegligible_denominatorError`](../../FitTwistsExist.lean/10-New.Selmer.isNegligible_denominatorError.md#frag-31e334ec) · `src/New/Congruences/FitTwistsExist.lean`
 - [`denominatorError_eq_natCast`](05-denominatorError_eq_natCast.md#frag-5aa30049)
-- [`New.Selmer.sum_clearingBound_add_padicValNat_le`](../../FitTwistsExist.lean/12-New.Selmer.sum_clearingBound_add_padicValNat_le.md#frag-7e295cb0) · `src/New/Congruences/FitTwistsExist.lean`
 - [`denominatorError_ne_top`](06-denominatorError_ne_top.md#frag-e6ebe138)
+- [`mul_padicValNat_add_le_add_denominatorError`](09-mul_padicValNat_add_le_add_denominatorError.md#frag-0302abe9)
+- [`New.Selmer.isNegligible_denominatorError`](../../FitTwistsExist.lean/10-New.Selmer.isNegligible_denominatorError.md#frag-31e334ec) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.sum_clearingBound_add_padicValNat_le`](../../FitTwistsExist.lean/12-New.Selmer.sum_clearingBound_add_padicValNat_le.md#frag-7e295cb0) · `src/New/Congruences/FitTwistsExist.lean`
 <!-- /frag:links -->
 
 <a id="frag-ef50ac43"></a>

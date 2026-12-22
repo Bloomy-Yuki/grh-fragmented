@@ -43,25 +43,25 @@ content_hash: d04a3d59606e
 - [`ofSplitPlace_mem_supportedOn`](../../Unitary/ComponentsAndBlockSums.lean/15-atPlace_ofSplitPlace_of_ne-and-3-more.md#frag-22391ddb) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`offPlace_apply`, `atPlace_offPlace`](03-offPlace_apply-and-1-more.md#frag-28338bc6)
-- [`coe_offAction_pow_mul_raiseAt_pow_apply`](../LevelCut.lean/19-coe_offAction_pow_mul_raiseAt_pow_apply.md#frag-41ede5b6) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`coe_offAction_mul_localAction_apply`](../LevelCut.lean/14-coe_offAction_mul_localAction_apply.md#frag-66a249af) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`convIndicator_mapDomain_offPlace`](04-convIndicator_mapDomain_offPlace.md#frag-7078c6fa)
-- [`exists_atPlace_eq_of_convIndicator_ne_zero`](06-exists_atPlace_eq_of_convIndicator_ne_zero.md#frag-791dca52)
 - [`commute_offPlace_ofSplitPlace`](../LevelCut.lean/03-commute_offPlace_ofSplitPlace-and-1-more.md#frag-8ebf8260) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`offRep`](../LevelCut.lean/04-offRep-and-1-more.md#frag-dabfe93c) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`mem_levelSpace_cutLevel_iff`](../LevelCut.lean/08-mem_levelSpace_cutLevel_iff.md#frag-d8c97494) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`offAction`](../LevelCut.lean/10-offAction.md#frag-9de24d9e) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`coe_offAction_apply`](../LevelCut.lean/12-coe_offAction_apply-and-1-more.md#frag-b169b6da) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`mem_levelSpace_cutLevel_iff`](../LevelCut.lean/08-mem_levelSpace_cutLevel_iff.md#frag-d8c97494) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`offRep`](../LevelCut.lean/04-offRep-and-1-more.md#frag-dabfe93c) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
-- [`IsCuspidalAt.convIndicator_offPlace`](05-IsCuspidalAt.convIndicator_offPlace.md#frag-df2e7d40)
+- [`coe_offAction_mul_localAction_apply`](../LevelCut.lean/14-coe_offAction_mul_localAction_apply.md#frag-66a249af) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`coe_offAction_pow_mul_raiseAt_pow_apply`](../LevelCut.lean/19-coe_offAction_pow_mul_raiseAt_pow_apply.md#frag-41ede5b6) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
 - [`trace_eq_of_trace_cutLevel_eq`](../LevelCut.lean/21-trace_eq_of_trace_cutLevel_eq.md#frag-e848ddc3) · `src/Lib/Adelic/TraceFormula/LevelCut.lean`
+- [`offPlace_apply`, `atPlace_offPlace`](03-offPlace_apply-and-1-more.md#frag-28338bc6)
+- [`convIndicator_mapDomain_offPlace`](04-convIndicator_mapDomain_offPlace.md#frag-7078c6fa)
+- [`IsCuspidalAt.convIndicator_offPlace`](05-IsCuspidalAt.convIndicator_offPlace.md#frag-df2e7d40)
+- [`exists_atPlace_eq_of_convIndicator_ne_zero`](06-exists_atPlace_eq_of_convIndicator_ne_zero.md#frag-791dca52)
 <!-- /frag:links -->
 
 <a id="frag-cf0b7606"></a>
 ## 1 · `offPlace` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d4bfe1bc967 noted=8d4bfe1bc967 -->

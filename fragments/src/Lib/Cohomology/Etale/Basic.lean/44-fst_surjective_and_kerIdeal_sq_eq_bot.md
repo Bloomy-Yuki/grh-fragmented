@@ -40,10 +40,10 @@ content_hash: 127ab8a683f6
 - [`CommAlg`](43-moduleCoeff-and-7-more.md#frag-4678dfc8)
 
 **Used by:**
-- [`EtaleChart.bijective_pointMap_univPoint`](../../Hodge/Site.lean/28-EtaleChart.bijective_pointMap_univPoint.md#frag-ac5d3265) · `src/Lib/Cohomology/Hodge/Site.lean`
-- [`EtaleChart.existsUnique_univPoint`](../../Hodge/Site.lean/25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`EtaleChart.tangent_mem_range_of_jet`](../../Hodge/FixedPointFormula.lean/06-EtaleChart.tangent_mem_range_of_jet.md#frag-d48e6b75) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
 - [`preimage_lift_le_preimage_scaledGraph`](../../Hodge/FixedPointFormula.lean/13-preimage_lift_le_preimage_scaledGraph.md#frag-dc8f4d2b) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.existsUnique_univPoint`](../../Hodge/Site.lean/25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da) · `src/Lib/Cohomology/Hodge/Site.lean`
+- [`EtaleChart.bijective_pointMap_univPoint`](../../Hodge/Site.lean/28-EtaleChart.bijective_pointMap_univPoint.md#frag-ac5d3265) · `src/Lib/Cohomology/Hodge/Site.lean`
 - [`New.Variety.exists_map_separating_class`](../../PointClass/LinearIndependence.lean/19-New.Variety.exists_map_separating_class.md#frag-f5030ddd) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
 <!-- /frag:links -->
 
@@ -51,7 +51,7 @@ content_hash: 127ab8a683f6
 ## 1 · `fst_surjective_and_kerIdeal_sq_eq_bot` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5f1670fd623c noted=5f1670fd623c -->

@@ -35,16 +35,15 @@ content_hash: 15facd037243
 <!-- frag:links -->
 **Source:** [`src/Lib/GLn/Branching/IntegralMap.lean` L2–57](../../../../../../src/Lib/GLn/Branching/IntegralMap.lean#L2-L57) · **File overview:** [IntegralMap.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GLn/Branching/NormBound.lean`](../NormBound.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-86087d2f"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=31c4be4c4c74 noted=31c4be4c4c74 -->
@@ -55,10 +54,7 @@ import Lib.GLn.Branching.NormBound
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-487517bd"></a>

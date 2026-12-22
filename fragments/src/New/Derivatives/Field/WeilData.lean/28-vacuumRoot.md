@@ -43,21 +43,21 @@ content_hash: 2361f9235843
 - [`E`](../../../Reduction/Data/FieldsAndPlaces.lean/15-E-and-3-more.md#frag-0b2fd2c5) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 
 **Used by:**
-- [`norm_iota_vacuumRoot`](../../Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`norm_iota_periodFactor_eq_one`](../../Vacuum/TightFrames.lean/16-norm_iota_periodFactor_eq_one.md#frag-10fbe522) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`span_vacuumRoot_eq`](../../Vacuum/TightFrames.lean/14-span_vacuumRoot_eq.md#frag-188254fd) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`norm_gal_periodFactor_div_mul_areaScale_sq`](../../Vacuum/IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-20ab6eb8) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`jetScale_ne_zero`](../../Vacuum/IntegralVacuum.lean/25-jetScale_ne_zero.md#frag-312dc3b1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`vacuumRoot_pow_numInfPlaces`, `exists_vacuumRoot_pow_mem`](29-vacuumRoot_pow_numInfPlaces-and-2-more.md#frag-52cd1983)
 - [`norm_gal_vacuumRoot`](31-norm_gal_vacuumRoot.md#frag-6e5d8e7a)
+- [`jetScale_ne_zero`](../../Vacuum/IntegralVacuum.lean/25-jetScale_ne_zero.md#frag-312dc3b1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`norm_gal_periodFactor_div_mul_areaScale_sq`](../../Vacuum/IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-20ab6eb8) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`periodFactor`](../../Vacuum/TightFrames.lean/06-areaScale-and-2-more.md#frag-78421937) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`norm_iota_vacuumRoot`](../../Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-5fb1a4ec) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`span_vacuumRoot_eq`](../../Vacuum/TightFrames.lean/14-span_vacuumRoot_eq.md#frag-188254fd) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`norm_iota_periodFactor_eq_one`](../../Vacuum/TightFrames.lean/16-norm_iota_periodFactor_eq_one.md#frag-10fbe522) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 <!-- /frag:links -->
 
 <a id="frag-f28019c9"></a>
 ## 1 · `vacuumRoot` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=21483ff30d7b noted=21483ff30d7b -->

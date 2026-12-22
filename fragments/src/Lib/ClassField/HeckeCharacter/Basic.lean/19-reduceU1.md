@@ -42,20 +42,20 @@ content_hash: 3493516a9c45
 - [`reduceAt`](../../../Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`apply_det_eq_prod`](../TameModulus.lean/02-apply_det_eq_prod.md#frag-20e14f05) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 - [`val_reduceU1`](26-mem_integralU1_empty_of_snd_mem_O-and-6-more.md#frag-36b7f804)
 - [`finprod_tame_eq_prod_reduceU1`](28-finprod_tame_eq_prod_reduceU1.md#frag-8b1a1a93)
-- [`exists_hasWeight_of_prod_eq_one`](36-exists_hasWeight_of_prod_eq_one.md#frag-b90d9a7d)
 - [`HasWeight.mul`](32-HasWeight.mul.md#frag-c54d31bb)
+- [`exists_hasWeight_of_prod_eq_one`](36-exists_hasWeight_of_prod_eq_one.md#frag-b90d9a7d)
 - [`exists_mem_tameChars`](38-exists_mem_tameChars.md#frag-f2a4f57e)
 - [`character_apply_of_integral`](../SplitTameCharacters.lean/18-character_apply_of_integral.md#frag-f4582b40) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`apply_det_eq_prod`](../TameModulus.lean/02-apply_det_eq_prod.md#frag-20e14f05) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
 <!-- /frag:links -->
 
 <a id="frag-957818fc"></a>
 ## 1 · `reduceU1` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=98dace1dbde0 noted=98dace1dbde0 -->

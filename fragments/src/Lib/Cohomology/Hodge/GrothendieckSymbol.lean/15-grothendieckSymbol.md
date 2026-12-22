@@ -46,17 +46,17 @@ content_hash: 3acf21f360b3
 - [`pointMap`](../../Etale/Basic.lean/05-fibreProd.snd-and-5-more.md#frag-17afb6a9) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`IsInducedByCoords.map_symbolClass`](21-IsInducedByCoords.map_symbolClass.md#frag-077bc558)
 - [`smul_grothendieckSymbol_eq_fractionClass`](18-smul_grothendieckSymbol_eq_fractionClass.md#frag-4e962b62)
 - [`fractionClass_smul_eq_zero`](19-fractionClass_smul_eq_zero.md#frag-addfe09b)
-- [`grothendieckSymbol_transformation`](20-grothendieckSymbol_transformation.md#frag-ce40f59a)
+- [`grothendieckSymbol_transformation`](20-grothendieckSymbol_transformation.md#frag-f3f06fcc)
+- [`IsInducedByCoords.map_symbolClass`](21-IsInducedByCoords.map_symbolClass.md#frag-077bc558)
 <!-- /frag:links -->
 
 <a id="frag-e5444f64"></a>
 ## 1 · `grothendieckSymbol` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d4a91b7dd867 noted=d4a91b7dd867 -->

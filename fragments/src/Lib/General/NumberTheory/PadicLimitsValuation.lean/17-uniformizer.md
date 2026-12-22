@@ -38,17 +38,17 @@ content_hash: adca1b134e8b
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`normLength_addVal`](21-normLength_addVal.md#frag-119717a9)
+- [`irreducible_uniformizer`](18-irreducible_uniformizer.md#frag-e312a135)
 - [`normLength`](19-normLength.md#frag-7c24ea4a)
 - [`normLength_natCast`](20-normLength_top-and-1-more.md#frag-8a10f2ab)
-- [`irreducible_uniformizer`](18-irreducible_uniformizer.md#frag-e312a135)
+- [`normLength_addVal`](21-normLength_addVal.md#frag-119717a9)
 <!-- /frag:links -->
 
 <a id="frag-2a8c661c"></a>
 ## 1 · `uniformizer` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c9dacd19d239 noted=c9dacd19d239 -->

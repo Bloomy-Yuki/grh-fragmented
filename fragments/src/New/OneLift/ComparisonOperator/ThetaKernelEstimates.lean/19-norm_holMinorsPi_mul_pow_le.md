@@ -50,8 +50,8 @@ content_hash: 2d2f1bdd82e0
 - [`DiscreteSeries.norm_dsCoeff_le_pow`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/11-DiscreteSeries.norm_dsCoeff_le_pow.md#frag-5af1def7) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 
 **Used by:**
-- [`integral_norm_holMinorsPi_mul_pow_le`](23-integral_norm_holMinorsPi_mul_pow_le.md#frag-51ec09b5)
 - [`integrable_norm_holMinorsPi_mul_pow`](20-integrable_norm_holMinorsPi_mul_pow.md#frag-c729cd3a)
+- [`integral_norm_holMinorsPi_mul_pow_le`](23-integral_norm_holMinorsPi_mul_pow_le.md#frag-51ec09b5)
 <!-- /frag:links -->
 
 <a id="frag-dfa71791"></a>

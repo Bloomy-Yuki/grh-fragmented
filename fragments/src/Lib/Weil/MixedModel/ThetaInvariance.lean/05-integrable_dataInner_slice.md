@@ -46,15 +46,15 @@ content_hash: 51b5ac9bca5b
 - [`lAdelic`](../IsotropicSplitting.lean/17-kAdelic-and-2-more.md#frag-ddfe04c0) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
-- [`zeroTerm_omega_levi`](12-zeroTerm_omega_levi.md#frag-892892df)
 - [`integral_dataInner_slice`](06-integral_dataInner_slice.md#frag-b3d3e816)
+- [`zeroTerm_omega_levi`](12-zeroTerm_omega_levi.md#frag-892892df)
 <!-- /frag:links -->
 
 <a id="frag-829efa33"></a>
 ## 1 · `integrable_dataInner_slice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=227e0dc427a4 noted=227e0dc427a4 -->

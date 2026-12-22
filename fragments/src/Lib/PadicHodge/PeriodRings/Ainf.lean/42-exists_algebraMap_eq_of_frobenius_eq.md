@@ -40,8 +40,8 @@ content_hash: 0f2328550222
 
 **Used by:**
 - [`exists_const_of_frobenius_sub`](../../ArtinSchreierSequence.lean/16-exists_const_of_frobenius_sub.md#frag-5fb82d82) · `src/Lib/PadicHodge/ArtinSchreierSequence.lean`
-- [`Bmax.exists_padic_eq_of_frobEnd_fixed`](../../Crystalline/FixedRatios.lean/03-Bmax.exists_padic_eq_of_frobEnd_fixed.md#frag-767ddb96) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 - [`exists_one_tmul_eq_of_frobenius_smul_eq`](../../Characters.lean/22-exists_one_tmul_eq_of_frobenius_smul_eq.md#frag-e1786a87) · `src/Lib/PadicHodge/Characters.lean`
+- [`Bmax.exists_padic_eq_of_frobEnd_fixed`](../../Crystalline/FixedRatios.lean/03-Bmax.exists_padic_eq_of_frobEnd_fixed.md#frag-767ddb96) · `src/Lib/PadicHodge/Crystalline/FixedRatios.lean`
 <!-- /frag:links -->
 
 <a id="frag-805338b5"></a>

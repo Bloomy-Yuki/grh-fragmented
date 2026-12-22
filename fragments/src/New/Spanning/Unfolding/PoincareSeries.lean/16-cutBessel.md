@@ -46,28 +46,28 @@ content_hash: a80f9a0020b7
 - [`besselFn`](../Setup.lean/17-besselFn-and-3-more.md#frag-74a11c68) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`integrable_and_integral_mul_poincareSeries`, `integrable_mul_cutBessel`, `integral_mul_tsum_cutBessel`, `integrable_mul_tsum_cutBessel`, `mul_poincareSeries_eq_sum` …](25-integrable_mul_cutBessel-and-6-more.md#frag-0013b38c)
-- [`coe_poincareMap`](30-coe_poincareMap.md#frag-0aff0c6f)
+- [`cutBessel_ratEquiv_mul`](17-cutBessel_ratEquiv_mul.md#frag-e828b8c5)
 - [`enorm_cutBessel_ratEquiv_mul_le`](18-enorm_cutBessel_ratEquiv_mul_le.md#frag-2382aeed)
-- [`exists_tsum_enorm_cutBessel_le`](22-exists_tsum_enorm_cutBessel_le.md#frag-4022ae43)
+- [`poincareSeries`](19-poincareSeries.md#frag-f7338c9d)
 - [`measurable_cutBessel`](20-measurable_cutBessel.md#frag-43220e66)
-- [`petersson_poincare`](38-petersson_poincare.md#frag-80095667)
 - [`tsum_cutBessel_classUnipotent`](21-tsum_cutBessel_classUnipotent.md#frag-85fdfe1a)
-- [`cutBessel_ratEquiv_mul`](17-cutBessel_ratEquiv_mul.md#frag-99fe47d8)
-- [`realConv_tsum_cutBessel_classUnipotent`](27-realConv_tsum_cutBessel_classUnipotent.md#frag-afbe1268)
+- [`exists_tsum_enorm_cutBessel_le`](22-exists_tsum_enorm_cutBessel_le.md#frag-f55b0830)
+- [`integrable_cutBessel`](23-integrable_cutBessel.md#frag-ecad7fce)
 - [`mul_tsum_cutBessel`](24-mul_tsum_cutBessel.md#frag-bcf16f33)
-- [`integrable_cutBessel`](23-integrable_cutBessel.md#frag-bd341596)
+- [`integrable_mul_cutBessel`, `integrable_mul_tsum_cutBessel`, `integral_mul_tsum_cutBessel`, `mul_poincareSeries_eq_sum`, `integral_mul_poincareSeries` …](25-integrable_mul_cutBessel-and-6-more.md#frag-2c65e793)
+- [`realConv_tsum_cutBessel_classUnipotent`](27-realConv_tsum_cutBessel_classUnipotent.md#frag-afbe1268)
 - [`exists_levelSpace_tsum_cutBessel_eq`](28-exists_levelSpace_tsum_cutBessel_eq.md#frag-d665aca6)
+- [`coe_poincareMap`](30-coe_poincareMap.md#frag-0aff0c6f)
 - [`cutBessel_eq_mul_indicator`](33-cutBessel_eq_mul_indicator.md#frag-e71824b9)
 - [`integral_mul_poincareSeries_eq_sum_classes`](34-integral_mul_poincareSeries_eq_sum_classes.md#frag-f1799a64)
-- [`poincareSeries`](19-poincareSeries.md#frag-f7338c9d)
+- [`petersson_poincare`](38-petersson_poincare.md#frag-80095667)
 <!-- /frag:links -->
 
 <a id="frag-0d25475c"></a>
 ## 1 · `cutBessel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1848605d921c noted=1848605d921c -->

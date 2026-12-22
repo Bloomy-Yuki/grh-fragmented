@@ -44,26 +44,26 @@ content_hash: 3de2a0443f0e
 - [`isOpen_localIntGL`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/02-map_evalAt_cutGL-and-3-more.md#frag-696754f0) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`heckeGL_dual`](33-heckeGL_dual.md#frag-16d50bea)
-- [`New.Patching.isRoot_chain_of_norm`](../../../LocalGL/SphericalChainLemma.lean/19-New.Patching.isRoot_chain_of_norm.md#frag-1f234edf) · `src/Lib/LocalGL/SphericalChainLemma.lean`
-- [`heckeGL_eq_sum`](31-heckeGL_eq_sum.md#frag-290281da)
-- [`hasFiniteCosets_partialCosets`](../../../LocalGL/Iwahori/HeckeDegrees.lean/13-hasFiniteCosets_partialCosets-and-1-more.md#frag-3d28d1c0) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
 - [`exists_isHeckeFunctionRelation`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/22-exists_isHeckeFunctionRelation.md#frag-958cca0b) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
-- [`New.GaloisRep.asAlgebraHom_heckeSum_eq_smul`](../../../GaloisRep/Main/SeedRepresentation.lean/20-New.GaloisRep.asAlgebraHom_heckeSum_eq_smul.md#frag-a08dcb54) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`heckeSplit_adjoint`](../SplitHecke.lean/12-heckeSplit_adjoint.md#frag-a7a8f12f) · `src/Lib/Weil/Unramified/SplitHecke.lean`
-- [`heckeSplit_comm`](../SplitHecke.lean/15-heckeSplit_comm.md#frag-afdcf7fd) · `src/Lib/Weil/Unramified/SplitHecke.lean`
-- [`heckeSum_mem_heckeAlgebra`](../../../Shimura/HeckeTower/Model.lean/22-heckeSum_mem_heckeAlgebra.md#frag-b8bd6bf6) · `src/Lib/Shimura/HeckeTower/Model.lean`
-- [`isHeckeFunction_basicDoubleCoset_inv`](../SplitHecke.lean/14-isHeckeFunction_basicDoubleCoset_inv.md#frag-bbd80649) · `src/Lib/Weil/Unramified/SplitHecke.lean`
-- [`heckeSplit_comm_of_atPlace_mem`](../SplitHecke.lean/11-heckeSplit_comm_of_atPlace_mem.md#frag-c06d6b67) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 - [`IsIwahoriEigen.exists_hasHeckePolyAt`](../../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/05-IsIwahoriEigen.exists_hasHeckePolyAt.md#frag-c1fb0bae) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`hasHeckePolyAt_iff_localFormRep`](../../../GaloisRep/LocalGlobal/LocalFormTypes.lean/08-hasHeckePolyAt_iff_localFormRep.md#frag-eeaae258) · `src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`
+- [`New.GaloisRep.asAlgebraHom_heckeSum_eq_smul`](../../../GaloisRep/Main/SeedRepresentation.lean/20-New.GaloisRep.asAlgebraHom_heckeSum_eq_smul.md#frag-a08dcb54) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
+- [`hasFiniteCosets_partialCosets`](../../../LocalGL/Iwahori/HeckeDegrees.lean/13-hasFiniteCosets_partialCosets-and-1-more.md#frag-3d28d1c0) · `src/Lib/LocalGL/Iwahori/HeckeDegrees.lean`
+- [`New.Patching.isRoot_chain_of_norm`](../../../LocalGL/SphericalChainLemma.lean/19-New.Patching.isRoot_chain_of_norm.md#frag-1f234edf) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`heckeSum_mem_heckeAlgebra`](../../../Shimura/HeckeTower/Model.lean/22-heckeSum_mem_heckeAlgebra.md#frag-b8bd6bf6) · `src/Lib/Shimura/HeckeTower/Model.lean`
+- [`heckeGL_eq_sum`](31-heckeGL_eq_sum.md#frag-290281da)
+- [`heckeGL_dual`](33-heckeGL_dual.md#frag-16d50bea)
+- [`heckeSplit_comm_of_atPlace_mem`](../SplitHecke.lean/11-heckeSplit_comm_of_atPlace_mem.md#frag-c06d6b67) · `src/Lib/Weil/Unramified/SplitHecke.lean`
+- [`heckeSplit_adjoint`](../SplitHecke.lean/12-heckeSplit_adjoint.md#frag-a7a8f12f) · `src/Lib/Weil/Unramified/SplitHecke.lean`
+- [`isHeckeFunction_basicDoubleCoset_inv`](../SplitHecke.lean/14-isHeckeFunction_basicDoubleCoset_inv.md#frag-bbd80649) · `src/Lib/Weil/Unramified/SplitHecke.lean`
+- [`heckeSplit_comm`](../SplitHecke.lean/15-heckeSplit_comm.md#frag-afdcf7fd) · `src/Lib/Weil/Unramified/SplitHecke.lean`
 <!-- /frag:links -->
 
 <a id="frag-0d4dcf45"></a>
 ## 1 · `isHeckeFunction_basicDoubleCoset` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=17b04a6fe2b9 noted=17b04a6fe2b9 -->

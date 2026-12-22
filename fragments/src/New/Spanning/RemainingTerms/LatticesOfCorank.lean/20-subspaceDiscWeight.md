@@ -41,7 +41,7 @@ content_hash: 031dd70e7668
 - [`sublatticeDiscriminant`](../SiegelLemma.lean/09-sublatticeDiscriminant-and-1-more.md#frag-49316d17) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 
 **Used by:**
-- [`exists_sum_discWeightIfRowVanishes_le`](22-exists_sum_discWeightIfRowVanishes_le.md#frag-27002228)
+- [`exists_sum_discWeightIfRowVanishes_le`](22-exists_sum_discWeightIfRowVanishes_le.md#frag-9cd809fe)
 - [`sum_tsum_discWeightIfRowVanishes_le`](24-sum_tsum_discWeightIfRowVanishes_le.md#frag-2eb2be56)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 031dd70e7668
 ## 1 · `subspaceDiscWeight` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cdc1ef16fa8c noted=cdc1ef16fa8c -->

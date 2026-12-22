@@ -44,8 +44,8 @@ content_hash: 69ce18086a03
 - [`monomial_mem_gaussFiltration`](../RootLemma.lean/06-mem_gaussFiltration_iff-and-3-more.md#frag-061f320e) · `src/New/UpperBound/ElementaryDivisors/RootLemma.lean`
 
 **Used by:**
-- [`abs_defect_sub_copyWeight_le`](30-abs_defect_sub_copyWeight_le.md#frag-466632cc)
 - [`conjFrobGenericMatrix_mem_gaussFiltration`](23-conjFrobGenericMatrix_mem_gaussFiltration.md#frag-593ec722)
+- [`abs_defect_sub_copyWeight_le`](30-abs_defect_sub_copyWeight_le.md#frag-466632cc)
 - [`degree_le_of_coeff_substitutionOperator`](31-degree_le_of_coeff_substitutionOperator.md#frag-0f18fbf3)
 <!-- /frag:links -->
 

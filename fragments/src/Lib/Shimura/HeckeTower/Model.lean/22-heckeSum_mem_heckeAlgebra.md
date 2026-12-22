@@ -57,8 +57,8 @@ content_hash: 80e0e138a847
 - [`conjAtSplit_mem_intGL_iff`](07-conjAtSplit_mem_intGL_iff.md#frag-c061b126)
 
 **Used by:**
-- [`asAlgebraHom_tauHecke_mem_levelSpace`](24-asAlgebraHom_tauHecke_mem_levelSpace.md#frag-33ea4691)
 - [`tauHecke`](23-tauHecke.md#frag-400edc6f)
+- [`asAlgebraHom_tauHecke_mem_levelSpace`](24-asAlgebraHom_tauHecke_mem_levelSpace.md#frag-33ea4691)
 - [`Model.eventually_cosetSum_mul_prod_of_legPullback_comp`](28-Model.eventually_cosetSum_mul_prod_of_legPullback_comp.md#frag-8da22098)
 <!-- /frag:links -->
 

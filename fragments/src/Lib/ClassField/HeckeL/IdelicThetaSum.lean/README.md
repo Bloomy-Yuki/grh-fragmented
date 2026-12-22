@@ -34,7 +34,7 @@
 | 22 | [`exists_abs_sub_thetaSum_le_mul_rpow`](22-exists_abs_sub_thetaSum_le_mul_rpow.md) | lemma | 379–456 | — | — | ⬜ | *not described yet* |
 | 23 | [`exists_abs_sub_thetaSum_le`](23-exists_abs_sub_thetaSum_le.md) | lemma | 459–485 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IdeleModulus.lean](../../../Adelic/Adeles/IdeleModulus.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/IdeleModulus.lean`](../../../Adelic/Adeles/IdeleModulus.lean/README.md)
 
-**Used by files:** [ContinuationAtOne.lean](../ContinuationAtOne.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/HeckeL/ContinuationAtOne.lean`](../ContinuationAtOne.lean/README.md)
 <!-- /frag:index -->

@@ -50,7 +50,7 @@ content_hash: 053a3c00823c
 ## 1 · `finite_tiedSelmer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7624422d1194 noted=7624422d1194 -->

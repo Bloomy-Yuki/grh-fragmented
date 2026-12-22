@@ -39,16 +39,16 @@ content_hash: 36b8d08aeb43
 - [`WeilData`](../../../../Lib/Weil/Construction/WeilData.lean/03-WeilData.md#frag-4059d551) · `src/Lib/Weil/Construction/WeilData.lean`
 
 **Used by:**
-- [`descentsVanish_of_hyperplaneSumsAnnihilate`](81-descentsVanish_of_hyperplaneSumsAnnihilate.md#frag-1e49737f)
-- [`exists_pairWeil_blockDatum_eq_smul`](69-exists_pairWeil_blockDatum_eq_smul.md#frag-d8ac912d)
 - [`descentPairing_translate`](66-descentPairing_translate.md#frag-ec352c43)
+- [`exists_pairWeil_blockDatum_eq_smul`](69-exists_pairWeil_blockDatum_eq_smul.md#frag-d8ac912d)
+- [`descentsVanish_of_hyperplaneSumsAnnihilate`](81-descentsVanish_of_hyperplaneSumsAnnihilate.md#frag-1e49737f)
 <!-- /frag:links -->
 
 <a id="frag-e6dc4162"></a>
 ## 1 · `isConjDisjoint_places` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=074bcca2e820 noted=074bcca2e820 -->

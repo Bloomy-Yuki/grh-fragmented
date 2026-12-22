@@ -52,10 +52,10 @@ content_hash: 37a42ea708a3
 
 **Used by:**
 - [`Core.two_pow_sq_le_encard_profileBases`](../FiniteVolume.lean/18-Core.two_pow_sq_le_encard_profileBases.md#frag-2dc314de) · `src/Lib/Adelic/Reduction/FiniteVolume.lean`
-- [`norm_mixedValue_normalisedTorus`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/22-normalisedTorus_zero-and-1-more.md#frag-aac60202) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`encard_le_of_dyadic_box`](29-encard_le_of_dyadic_box.md#frag-b9a7aa5d)
-- [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](../../../SiegelWeil/Formula/WeilRange.lean/12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-e96b43e4) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`norm_mixedValue_normalisedTorus`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/22-normalisedTorus_zero-and-1-more.md#frag-aac60202) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`exists_zeroTerm_normalisedTorus_le`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/28-exists_zeroTerm_normalisedTorus_le.md#frag-fdc354bc) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
+- [`New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm`](../../../SiegelWeil/Formula/WeilRange.lean/12-New.SiegelWeil.bddAbove_norm_sub_tsum_norm_zeroTerm.md#frag-e96b43e4) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`theta_normalisedTorus_le`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/23-theta_normalisedTorus_le.md#frag-b916fb3d) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`dyadicDiag_toNat_inv_mulVec_add_mem`](28-dyadicDiag_toNat_inv_mulVec_add_mem.md#frag-7d74761f)
 <!-- /frag:links -->

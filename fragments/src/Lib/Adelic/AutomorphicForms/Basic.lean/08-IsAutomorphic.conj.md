@@ -47,7 +47,7 @@ content_hash: 081b97897c0b
 ## 1 · `IsAutomorphic.conj` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2514685c818e noted=2514685c818e -->

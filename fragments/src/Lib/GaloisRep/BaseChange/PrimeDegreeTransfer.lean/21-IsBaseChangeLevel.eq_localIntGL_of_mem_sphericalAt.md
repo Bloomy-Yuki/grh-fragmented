@@ -56,7 +56,7 @@ content_hash: 9fdab84ac015
 ## 1 · `IsBaseChangeLevel.eq_localIntGL_of_mem_sphericalAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d0f4e83fde4 noted=8d0f4e83fde4 -->

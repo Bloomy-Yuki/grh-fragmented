@@ -48,7 +48,7 @@ content_hash: 6513f543f3e3
 ## 1 · `picClass_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=21cc0f30ba30 noted=21cc0f30ba30 -->

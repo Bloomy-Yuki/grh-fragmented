@@ -51,7 +51,7 @@ content_hash: 163fa61bcaa6
 ## 1 · `mem_spanStabilizer_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cdc4ce398ec8 noted=cdc4ce398ec8 -->

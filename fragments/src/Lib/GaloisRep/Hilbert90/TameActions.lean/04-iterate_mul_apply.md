@@ -38,8 +38,8 @@ content_hash: 73b88cf543f3
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`hilbert90_finite_idele`](../UnitaryGroups.lean/16-hilbert90_finite_idele.md#frag-02f0ffdf) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 - [`New.IsStep.exists_isSelfAdjoint_principalIdele_of_dvd_pow`](../../BaseChange/GlobalRoot.lean/29-New.IsStep.exists_isSelfAdjoint_principalIdele_of_dvd_pow.md#frag-a425174c) · `src/Lib/GaloisRep/BaseChange/GlobalRoot.lean`
+- [`hilbert90_finite_idele`](../UnitaryGroups.lean/16-hilbert90_finite_idele.md#frag-02f0ffdf) · `src/Lib/GaloisRep/Hilbert90/UnitaryGroups.lean`
 <!-- /frag:links -->
 
 <a id="frag-a4e429a4"></a>

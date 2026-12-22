@@ -43,15 +43,15 @@ content_hash: 04c2a2be0062
 - [`continuous_ideleAt`](03-locIdele_apply_self-and-9-more.md#frag-2a89343f)
 
 **Used by:**
-- [`eventually_unramified`](08-eventually_unramified.md#frag-1ae8b114)
 - [`mem_of_locIdele_mem`](06-mem_of_locIdele_mem.md#frag-b5d798df)
+- [`eventually_unramified`](08-eventually_unramified.md#frag-1ae8b114)
 <!-- /frag:links -->
 
 <a id="frag-eaf25530"></a>
 ## 1 · `exists_finset_cover_mulSupport_ideleAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=592cce4e76f4 noted=592cce4e76f4 -->

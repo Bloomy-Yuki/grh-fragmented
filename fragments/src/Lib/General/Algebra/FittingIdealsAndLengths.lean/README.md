@@ -41,7 +41,7 @@
 | 29 | [`map_mkQ_formsMod_lt`](29-map_mkQ_formsMod_lt.md) | lemma | 707–735 | — | — | ⬜ | *not described yet* |
 | 30 | [`fittingIdeal.exists_addVal_le_relLength`](30-fittingIdeal.exists_addVal_le_relLength.md) | lemma | 738–788 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HermiteForm.lean](../../LinearAlgebra/HermiteForm.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/HermiteForm.lean`](../../LinearAlgebra/HermiteForm.lean/README.md)
 
-**Used by files:** [SelmerModules.lean](../../../GaloisRep/Main/SelmerModules.lean/README.md) · [BlockFittingBound.lean](../BlockFittingBound.lean/README.md) · [SharpMinors.lean](../SharpMinors.lean/README.md) · [CoefficientRings.lean](../../NumberTheory/CoefficientRings.lean/README.md) · [Colength.lean](../../../../New/Reduction/Lattices/Colength.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/SelmerModules.lean`](../../../GaloisRep/Main/SelmerModules.lean/README.md) · [`src/Lib/General/Algebra/BlockFittingBound.lean`](../BlockFittingBound.lean/README.md) · [`src/Lib/General/Algebra/SharpMinors.lean`](../SharpMinors.lean/README.md) · [`src/Lib/General/NumberTheory/CoefficientRings.lean`](../../NumberTheory/CoefficientRings.lean/README.md) · [`src/New/Reduction/Lattices/Colength.lean`](../../../../New/Reduction/Lattices/Colength.lean/README.md)
 <!-- /frag:index -->

@@ -41,17 +41,17 @@ content_hash: 0bcbb45acdd2
 - [`jump_twist_of_period`](17-jump_twist_of_period.md#frag-8bdee6c2)
 
 **Used by:**
-- [`tendsto_jump`](../../Limit/TraceLimit.lean/20-tendsto_jump.md#frag-63a6123f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`hasJumpsAt_scalarRep_cyclotomicCharIn_pow_mul`](../../../ClassField/Avatar/HeckeBaseChange.lean/18-hasJumpsAt_scalarRep_cyclotomicCharIn_pow_mul.md#frag-aa444a5e) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
-- [`isCrystallineUpTo_tateTwistHom`](../../Limit/TraceLimit.lean/13-isCrystallineUpTo_tateTwistHom.md#frag-bb97b82b) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`Period.IsPotentiallyCrystalline.exists_twist_jump_pos`](../../../ClassField/LocalDuality/CrystallineDuality.lean/28-Period.IsPotentiallyCrystalline.exists_twist_jump_pos.md#frag-edc0b860) · `src/Lib/ClassField/LocalDuality/CrystallineDuality.lean`
+- [`isCrystallineUpTo_tateTwistHom`](../../Limit/TraceLimit.lean/13-isCrystallineUpTo_tateTwistHom.md#frag-bb97b82b) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`tendsto_jump`](../../Limit/TraceLimit.lean/20-tendsto_jump.md#frag-63a6123f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-06dbef43"></a>
 ## 1 · `jump_twist_cyclotomicGp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0436da30c2ab noted=0436da30c2ab -->

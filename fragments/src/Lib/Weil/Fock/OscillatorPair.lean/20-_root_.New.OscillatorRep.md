@@ -46,8 +46,8 @@ content_hash: cb806cb141d9
 - [`IsTermwiseHarmonic`](../../../DiscreteSeries/Theta/FockDualPair.lean/20-fockLaplacian-and-4-more.md#frag-076d19cd) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
 **Used by:**
-- [`_root_.New.OscillatorPair`](21-_root_.New.OscillatorPair.md#frag-277684b2)
 - [`prod_mem_holomorphicData`](../../DualPair/HolomorphicData.lean/03-prod_mem_holomorphicData.md#frag-64ea4518) · `src/Lib/Weil/DualPair/HolomorphicData.lean`
+- [`_root_.New.OscillatorPair`](21-_root_.New.OscillatorPair.md#frag-277684b2)
 - [`oscillatorRep_detTwist_inr`](23-oscillatorRep_detTwist_inr.md#frag-d3b22a99)
 - [`oscillatorRep_detTwist_inl`](24-oscillatorRep_detTwist_inl.md#frag-fe2173c4)
 <!-- /frag:links -->
@@ -56,7 +56,7 @@ content_hash: cb806cb141d9
 ## 1 · `_root_.New.OscillatorRep` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ea89d50ae93e noted=ea89d50ae93e -->

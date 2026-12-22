@@ -47,14 +47,14 @@ content_hash: 5b08226e6e16
 - [`toRealVectors_injective`](../../Uniformisation/AdelicFrames.lean/21-ker_frameTorsionClass_one-and-6-more.md#frag-cb59777e) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
-- [`intAction_mem_periodLattice`](26-intAction_mem_periodLattice.md#frag-5f1e9a64)
 - [`dualLattice_inf_latticeOver_top`](25-dualLattice_inf_latticeOver_top.md#frag-b9a88681)
-- [`thetaCoord_mem_thetaSpace`](45-thetaCoord_mem_thetaSpace.md#frag-2cd7f86d)
-- [`formSpan_eq_normBall`](55-formSpan_eq_normBall.md#frag-2fb028aa)
-- [`discreteTopology_latticeOver_lagrangian`](35-discreteTopology_latticeOver_lagrangian.md#frag-4103a4fa)
+- [`intAction_mem_periodLattice`](26-intAction_mem_periodLattice.md#frag-5f1e9a64)
 - [`intAction_rescaledBeta_mem_latticeOver`](29-intAction_rescaledBeta_mem_latticeOver.md#frag-819aac04)
 - [`isAppellHumbert_periodLattice`](32-isAppellHumbert_periodLattice-and-1-more.md#frag-964eec76)
 - [`dualLattice_le_latticeOver_top`](33-dualLattice_le_latticeOver_top.md#frag-fe480d9b)
+- [`discreteTopology_latticeOver_lagrangian`](35-discreteTopology_latticeOver_lagrangian.md#frag-4103a4fa)
+- [`thetaCoord_mem_thetaSpace`](45-thetaCoord_mem_thetaSpace.md#frag-2cd7f86d)
+- [`formSpan_eq_normBall`](55-formSpan_eq_normBall.md#frag-2fb028aa)
 <!-- /frag:links -->
 
 <a id="frag-641d29e7"></a>

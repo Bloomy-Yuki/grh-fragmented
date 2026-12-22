@@ -39,8 +39,8 @@ content_hash: 801c269d2348
 - [`_root_.New.paddingTuple`](../../ThetaNormality/RiemannRelation.lean/18-_root_.New.paddingTuple.md#frag-88058127) · `src/Lib/Shimura/ThetaNormality/RiemannRelation.lean`
 
 **Used by:**
-- [`Variety.exists_add_and_intAction`](20-Variety.exists_add_and_intAction.md#frag-9548c720)
 - [`isRiemannTuple_paddingTuple_one_zero`](14-isRiemannTuple_paddingTuple_one_zero.md#frag-c28aa702)
+- [`Variety.exists_add_and_intAction`](20-Variety.exists_add_and_intAction.md#frag-9548c720)
 - [`Variety.hasClassLaws_picClass`](21-Variety.hasClassLaws_picClass.md#frag-fdd7598a)
 <!-- /frag:links -->
 
@@ -48,7 +48,7 @@ content_hash: 801c269d2348
 ## 1 · `isRiemannTuple_paddingTuple` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7187b1222adb noted=7187b1222adb -->

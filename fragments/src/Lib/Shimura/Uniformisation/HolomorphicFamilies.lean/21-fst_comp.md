@@ -50,7 +50,7 @@ content_hash: f88d01830184
 ## 1 · `fst_comp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3c811c421734 noted=3c811c421734 -->

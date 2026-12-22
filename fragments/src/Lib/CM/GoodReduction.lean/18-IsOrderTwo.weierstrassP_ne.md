@@ -46,7 +46,7 @@ content_hash: b36732425753
 ## 1 · `IsOrderTwo.weierstrassP_ne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b1b6618cc85c noted=b1b6618cc85c -->

@@ -44,25 +44,25 @@ content_hash: 30f0b4cd4c09
 - [`t`](../../../Reduction/Data/AdmissibleData.lean/05-t-and-9-more.md#frag-167ad2dc) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
+- [`exists_transfersPeriods_diagonal`](../DiagonalTurns.lean/27-exists_transfersPeriods_diagonal.md#frag-96f4b73b) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
 - [`exists_transfersPeriods_of_turn`](../DiagonalTurns.lean/28-exists_transfersPeriods_of_turn.md#frag-04589cb7) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`exists_squareLaw_grid_hasAbsUpToNormPower`](28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-2502717f)
-- [`isRamifiedRatio_turnRatio`, `isRamifiedRatio_turnRatio_of_mem`](24-isRamified_squarePair-and-4-more.md#frag-39bb692a)
-- [`exists_integral_lowerChainUpTo_eq_lastPathPeriod`](../SpanningForms.lean/12-exists_integral_lowerChainUpTo_eq_lastPathPeriod.md#frag-4019f8c5) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`exists_transfersPeriods_first_last`](../DiagonalTurns.lean/29-exists_transfersPeriods_first_last.md#frag-a54ac854) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
+- [`exists_integral_lowerChainUpTo_eq_lastPathPeriod`](../SpanningForms.lean/12-exists_integral_lowerChainUpTo_eq_lastPathPeriod.md#frag-7a9b83cb) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`exists_dualPairing_eq_mul_lastPathPeriod`](../SpanningForms.lean/25-exists_dualPairing_eq_mul_lastPathPeriod.md#frag-f53e87a6) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`exists_lowerChain_integral_and_weylNormSq_le`](../SpanningForms.lean/26-exists_lowerChain_integral_and_weylNormSq_le.md#frag-496907cf) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
 - [`exists_span_short_lifts_eq_top`](../SpanningForms.lean/28-exists_span_short_lifts_eq_top.md#frag-71d38b2a) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
-- [`HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio`](../../Twist/LongForms.lean/04-HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio.md#frag-929f3f20) · `src/New/Determinant/Twist/LongForms.lean`
-- [`exists_transfersPeriods_diagonal`](../DiagonalTurns.lean/27-exists_transfersPeriods_diagonal.md#frag-96f4b73b) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`exists_transfersPeriods_first_last`](../DiagonalTurns.lean/29-exists_transfersPeriods_first_last.md#frag-a54ac854) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`exists_span_isAuxiliaryForm_eq_top`](../../Twist/LongForms.lean/03-exists_span_isAuxiliaryForm_eq_top.md#frag-d8c5f710) · `src/New/Determinant/Twist/LongForms.lean`
+- [`isRamifiedRatio_turnRatio`, `isRamifiedRatio_turnRatio_of_mem`](24-isRamified_squarePair-and-4-more.md#frag-39bb692a)
+- [`exists_squareLaw_grid_hasAbsUpToNormPower`](28-exists_squareLaw_grid_hasAbsUpToNormPower.md#frag-27b4f146)
 - [`exists_transfersPeriods_off_diagonal`](36-exists_transfersPeriods_off_diagonal.md#frag-e7a86eb4)
-- [`exists_dualPairing_eq_mul_lastPathPeriod`](../SpanningForms.lean/25-exists_dualPairing_eq_mul_lastPathPeriod.md#frag-f53e87a6) · `src/New/Determinant/AuxiliaryForms/SpanningForms.lean`
+- [`exists_span_isAuxiliaryForm_eq_top`](../../Twist/LongForms.lean/03-exists_span_isAuxiliaryForm_eq_top.md#frag-f6e7d452) · `src/New/Determinant/Twist/LongForms.lean`
+- [`HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio`](../../Twist/LongForms.lean/04-HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio.md#frag-929f3f20) · `src/New/Determinant/Twist/LongForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-9fca7f7c"></a>
 ## 1 · `turnRatio` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=326557d84bba noted=326557d84bba -->

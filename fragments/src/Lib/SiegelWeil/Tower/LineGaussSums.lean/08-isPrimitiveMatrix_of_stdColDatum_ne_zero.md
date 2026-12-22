@@ -52,7 +52,7 @@ content_hash: e976caac66b3
 ## 1 · `isPrimitiveMatrix_of_stdColDatum_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=89410247a3a9 noted=89410247a3a9 -->

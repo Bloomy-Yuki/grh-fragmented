@@ -14,10 +14,10 @@ Its header page is the best short account of the strategy, with a list of what c
 
 | # | Fragment | Kind | Lines | Health | Risk | Reviewed | Summary |
 |---|---|---|---|---|---|---|---|
-| 1 | [Imports and module setup](01-imports.md) | imports | 2–82 | 9/10 | low | ⬜ | Header of the main inequality: Theorems A and B bound a covolume from above, Theorem C fr… |
-| 2 | [`star_inequality`](02-star_inequality.md) | theorem | 85–162 | 8/10 | high | ⬜ | Main inequality (⋆): for every datum D, m·rem ≤ f·a·(log b)⁵, an upper bound for weighted… |
+| 1 | [Imports and module setup](01-imports.md) | imports | 2–82 | 9/10 | low | ⬜ | Header of the main inequality: Theorems A and B bound a covolume from above, Theorem C from below, and the main terms c… |
+| 2 | [`star_inequality`](02-star_inequality.md) | theorem | 85–162 | 8/10 | high | ⬜ | Main inequality (⋆): for every datum D, m·rem ≤ f·a·(log b)⁵, an upper bound for weighted prime sums less their expecte… |
 
-**Uses files:** [LongForms.lean](../../Determinant/Twist/LongForms.lean/README.md) · [ShortAndEnough.lean](../ShortAndEnough.lean/README.md)
+**Uses files:** [`src/New/Determinant/Twist/LongForms.lean`](../../Determinant/Twist/LongForms.lean/README.md) · [`src/New/Reduction/ShortAndEnough.lean`](../ShortAndEnough.lean/README.md)
 
-**Used by files:** [OneSidedBound.lean](../OneSidedBound.lean/README.md)
+**Used by files:** [`src/New/Reduction/OneSidedBound.lean`](../OneSidedBound.lean/README.md)
 <!-- /frag:index -->

@@ -43,10 +43,10 @@ content_hash: 79448f404139
 - [`New.Variety.extendedEmbedding`](16-New.Variety.extendedEmbedding.md#frag-d2abae02)
 
 **Used by:**
-- [`New.Variety.exists_twistedWeylRep_scalar`](19-New.Variety.exists_twistedWeylRep_scalar.md#frag-02135556)
 - [`New.Variety.weightRep_entryConj_eq_twistedWeylRep`](18-New.Variety.weightRep_entryConj_eq_twistedWeylRep.md#frag-b569be18)
-- [`New.Variety.exists_isCoefficientSystem`](22-New.Variety.exists_isCoefficientSystem.md#frag-bb998e00)
+- [`New.Variety.exists_twistedWeylRep_scalar`](19-New.Variety.exists_twistedWeylRep_scalar.md#frag-02135556)
 - [`New.Variety.trace_twistedWeylRep_inv`](21-New.Variety.trace_twistedWeylRep_inv.md#frag-d9a1c849)
+- [`New.Variety.exists_isCoefficientSystem`](22-New.Variety.exists_isCoefficientSystem.md#frag-bb998e00)
 <!-- /frag:links -->
 
 <a id="frag-3c8d604a"></a>

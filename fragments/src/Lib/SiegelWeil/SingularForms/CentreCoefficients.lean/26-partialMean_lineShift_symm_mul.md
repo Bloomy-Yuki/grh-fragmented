@@ -55,7 +55,7 @@ content_hash: c3eb2840d989
 ## 1 · `partialMean_lineShift_symm_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=be1a7e90a6ea noted=be1a7e90a6ea -->

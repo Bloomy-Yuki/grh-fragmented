@@ -55,23 +55,23 @@ content_hash: 88063f6c4273
 - [`blockScalar`](../../../../Lib/GLn/SchurModule/WeylKernel.lean/14-blockScalar.md#frag-5a9ca92b) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 
 **Used by:**
-- [`restrictToFormY`](../../Seesaw/SeesawIdentity.lean/02-restrictToFormY.md#frag-020b01a4) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`GaugeLe.restrictToY`](../../Divisibility/ChainValuation.lean/12-GaugeLe.restrictToY.md#frag-0a67f5ec) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`GaugeLe.restrictToY_of_diag`](../../Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-26927144) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`gaugeLe_compositeLift_at_N`](../../Divisibility/ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-282f78b6) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`GaugeLe.restrictToY`](../../Divisibility/ChainValuation.lean/12-GaugeLe.restrictToY.md#frag-0a67f5ec) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 - [`weylNormSq_restrictToY_le`](../../Divisibility/ChainValuation.lean/13-weylNormSq_restrictToY_le.md#frag-3277813e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`restrictToYOfEq`](50-restrictToYOfEq.md#frag-a0801c35)
-- [`exists_integral_eq_mul_inner_restrictToFormY`](../../Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`gaugeLe_compositeLift_at_N`](../../Divisibility/ValuationAtLevel.lean/18-gaugeLe_compositeLift_at_N.md#frag-282f78b6) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow`](../../Divisibility/ValuationAtNonSplitPrimes.lean/34-IsWeakChainDatum.gaugeLe_scaledHeckeOperator_pow.md#frag-c9edef1e) · `src/New/UpperBound/Divisibility/ValuationAtNonSplitPrimes.lean`
 - [`restrictedChain`](46-Translations-and-3-more.md#frag-e57b764e)
+- [`restrictToYOfEq`](50-restrictToYOfEq.md#frag-a0801c35)
 - [`restrictToYOfEq_apply`](51-restrictToYOfEq_apply.md#frag-ffb7a74d)
+- [`restrictToFormY`](../../Seesaw/SeesawIdentity.lean/02-restrictToFormY.md#frag-020b01a4) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_integral_eq_mul_inner_restrictToFormY`](../../Seesaw/SeesawIdentity.lean/04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-a798de57) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-7b0d9475"></a>
 ## 1 · `restrictToY` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1efd3515716f noted=1efd3515716f -->

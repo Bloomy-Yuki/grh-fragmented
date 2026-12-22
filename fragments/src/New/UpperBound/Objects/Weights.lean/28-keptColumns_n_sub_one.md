@@ -44,8 +44,8 @@ content_hash: 8da76bec5303
 - [`not_dvd_sub_k`](15-columnCount_eq_zero_of_lt_k-and-3-more.md#frag-118178bc)
 
 **Used by:**
-- [`weightY_eq`](30-weightY_eq.md#frag-169180fa)
 - [`exists_isBranchingMap`](../Columns.lean/38-exists_isBranchingMap.md#frag-b307d413) · `src/New/UpperBound/Objects/Columns.lean`
+- [`weightY_eq`](30-weightY_eq.md#frag-169180fa)
 <!-- /frag:links -->
 
 <a id="frag-0443bc21"></a>

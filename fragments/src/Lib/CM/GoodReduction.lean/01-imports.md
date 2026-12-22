@@ -35,16 +35,15 @@ content_hash: 491549acf046
 <!-- frag:links -->
 **Source:** [`src/Lib/CM/GoodReduction.lean` L2–66](../../../../../src/Lib/CM/GoodReduction.lean#L2-L66) · **File overview:** [GoodReduction.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/CM/Sigma/ThetaSections.lean`](../Sigma/ThetaSections.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b13d46ca"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=57cb4f6f3dfe noted=57cb4f6f3dfe -->
@@ -55,10 +54,7 @@ import Lib.CM.Sigma.ThetaSections
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-8549a825"></a>

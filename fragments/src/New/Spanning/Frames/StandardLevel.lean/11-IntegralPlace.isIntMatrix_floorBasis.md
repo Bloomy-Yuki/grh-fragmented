@@ -54,7 +54,7 @@ content_hash: e217a66153c7
 ## 1 · `IntegralPlace.isIntMatrix_floorBasis` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ea92fb39022 noted=4ea92fb39022 -->

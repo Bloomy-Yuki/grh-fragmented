@@ -45,23 +45,23 @@ content_hash: 0414ef57b0a8
 - [`matrixLattice`](../CrystallineCocycles.lean/02-matrixLattice.md#frag-4ebcf6ab) · `src/New/Congruences/LocalLoss/CrystallineCocycles.lean`
 
 **Used by:**
+- [`exists_length_le_loss_add_crystallineSelmerLength`](../../FirstOrder/RibetElement.lean/09-exists_length_le_loss_add_crystallineSelmerLength.md#frag-2036c938) · `src/New/Congruences/FirstOrder/RibetElement.lean`
+- [`crystallineColength_le_sum_dualDefect`](../../FirstOrder/TraceRelations.lean/25-crystallineColength_le_sum_dualDefect.md#frag-720bc173) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`hasJumps_localLattice_summandRep`](../../FirstOrder/TraceRelations.lean/26-hasJumps_localLattice_summandRep.md#frag-04d7c165) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`eventually_exists_inClass_sum_dualDefect_le`](../../FirstOrder/TraceRelations.lean/28-eventually_exists_inClass_sum_dualDefect_le.md#frag-11dd2813) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`IsMainSummandLike.sum_finrank_crysCocyclesAt_le`](../../Selmer/MainSummands.lean/08-IsMainSummandLike.sum_finrank_crysCocyclesAt_le.md#frag-15086610) · `src/New/Congruences/Selmer/MainSummands.lean`
-- [`IsConjSelfDualOfLevel.hasJumps_localLattice`](09-IsConjSelfDualOfLevel.hasJumps_localLattice.md#frag-1fe75d4f)
-- [`exists_length_le_loss_add_crystallineSelmerLength`](../../FirstOrder/RibetElement.lean/09-exists_length_le_loss_add_crystallineSelmerLength.md#frag-2036c938) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`IsConjSelfDualOfLevel.inClass_localLattice`](10-IsConjSelfDualOfLevel.inClass_localLattice.md#frag-2c796895)
-- [`hasJumps_and_inClass_localLattice`](11-hasJumps_and_inClass_localLattice.md#frag-5cc497f7)
-- [`crystallineColength_le_sum_dualDefect`](../../FirstOrder/TraceRelations.lean/25-crystallineColength_le_sum_dualDefect.md#frag-720bc173) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
 - [`IsLatticeIn.isAdmissible_localLattice`](05-IsLatticeIn.isAdmissible_localLattice.md#frag-aa99d3d5)
 - [`IsLatticeIn.isKilledBy_localLattice`](06-IsLatticeIn.isKilledBy_localLattice.md#frag-cb2da5d5)
+- [`IsConjSelfDualOfLevel.hasJumps_localLattice`](09-IsConjSelfDualOfLevel.hasJumps_localLattice.md#frag-2c6e3319)
+- [`IsConjSelfDualOfLevel.inClass_localLattice`](10-IsConjSelfDualOfLevel.inClass_localLattice.md#frag-4b8718d2)
+- [`hasJumps_and_inClass_localLattice`](11-hasJumps_and_inClass_localLattice.md#frag-5cc497f7)
+- [`IsMainSummandLike.sum_finrank_crysCocyclesAt_le`](../../Selmer/MainSummands.lean/08-IsMainSummandLike.sum_finrank_crysCocyclesAt_le.md#frag-15086610) · `src/New/Congruences/Selmer/MainSummands.lean`
 <!-- /frag:links -->
 
 <a id="frag-b7b9b228"></a>
 ## 1 · `localLattice` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=78f0af2db303 noted=78f0af2db303 -->

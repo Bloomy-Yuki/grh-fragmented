@@ -57,7 +57,7 @@ content_hash: 42a529c57270
 ## 1 · `omega_finHeisenbergOp_intVacuum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0e134298dcf noted=c0e134298dcf -->

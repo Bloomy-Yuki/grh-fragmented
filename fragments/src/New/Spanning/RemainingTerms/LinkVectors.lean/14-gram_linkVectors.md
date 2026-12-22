@@ -44,8 +44,8 @@ content_hash: e4e116529975
 - [`linkVectors_mulVec`](03-linkVectors_mulVec.md#frag-506ee334)
 
 **Used by:**
-- [`HasCellRank.det_gram_linkVectors_mul`](15-HasCellRank.det_gram_linkVectors_mul.md#frag-698f3538)
 - [`HasCellRank.abs_norm_minor_gram_linkVectors_mul_le`](../Cut.lean/07-HasCellRank.abs_norm_minor_gram_linkVectors_mul_le.md#frag-98e5bfd7) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`HasCellRank.det_gram_linkVectors_mul`](15-HasCellRank.det_gram_linkVectors_mul.md#frag-698f3538)
 <!-- /frag:links -->
 
 <a id="frag-7c9f0650"></a>

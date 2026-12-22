@@ -37,15 +37,15 @@ content_hash: 3010c02fc37a
 
 **Depends on:**
 - [`ClosurePlace`](../../ClassField/Places/GaloisDefs.lean/02-fragment-and-9-more.md#frag-78aab87b) · `src/Lib/ClassField/Places/GaloisDefs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/GaloisRep/Main/SelmerModules.lean`](../../GaloisRep/Main/SelmerModules.lean/README.md)
+- [`src/Lib/General/NumberTheory/FrobeniusOrbits.lean`](../../General/NumberTheory/FrobeniusOrbits.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-14b4f8d7"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f1dba2da8861 noted=f1dba2da8861 -->
@@ -57,10 +57,7 @@ import Lib.General.NumberTheory.FrobeniusOrbits
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-b6c61220"></a>

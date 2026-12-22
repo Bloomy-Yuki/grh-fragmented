@@ -51,18 +51,18 @@ content_hash: de70c98f6378
 - [`f`, `b`](../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-a768b568) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`IsComparisonOperator.norm_padic_det_liftCompression_le`](26-IsComparisonOperator.norm_padic_det_liftCompression_le.md#frag-043b5acd)
-- [`IsComparisonOperator.exists_normDet_sq_mul_det_eq`](25-IsComparisonOperator.exists_normDet_sq_mul_det_eq.md#frag-6c7f9239)
 - [`isComparisonOperator_comparisonOp`](20-isComparisonOperator_comparisonOp.md#frag-8b08a217)
-- [`heightLe_liftDeterminant_ratio`](29-heightLe_liftDeterminant_ratio.md#frag-938cb516)
+- [`IsComparisonOperator.exists_normDet_sq_mul_det_eq`](25-IsComparisonOperator.exists_normDet_sq_mul_det_eq.md#frag-6c7f9239)
+- [`IsComparisonOperator.norm_padic_det_liftCompression_le`](26-IsComparisonOperator.norm_padic_det_liftCompression_le.md#frag-043b5acd)
 - [`IsComparisonOperator.norm_map_det_liftCompression_le`](27-IsComparisonOperator.norm_map_det_liftCompression_le.md#frag-d85b9b1a)
+- [`heightLe_liftDeterminant_ratio`](29-heightLe_liftDeterminant_ratio.md#frag-938cb516)
 <!-- /frag:links -->
 
 <a id="frag-db1f5f3b"></a>
 ## 1 · `IsComparisonOperator` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=38807115bbb6 noted=38807115bbb6 -->

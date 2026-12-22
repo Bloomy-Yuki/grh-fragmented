@@ -51,7 +51,7 @@ content_hash: 92e3273ecc65
 ## 1 · `IsEdgePairing.dotProduct_letterRep_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9d86382a9d36 noted=9d86382a9d36 -->

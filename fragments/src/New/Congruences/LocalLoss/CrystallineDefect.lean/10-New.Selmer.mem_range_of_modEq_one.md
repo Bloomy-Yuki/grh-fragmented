@@ -55,7 +55,7 @@ content_hash: feab04693d73
 ## 1 · `New.Selmer.mem_range_of_modEq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c38b0f109a4 noted=9c38b0f109a4 -->

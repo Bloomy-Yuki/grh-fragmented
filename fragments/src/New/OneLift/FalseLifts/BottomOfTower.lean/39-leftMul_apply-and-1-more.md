@@ -44,12 +44,12 @@ content_hash: 159e02026b92
 - [`Gf.atPlace`](../../../../Lib/Adelic/Unitary/Defs.lean/15-Gf.atPlace.md#frag-dea28a66) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`finite_range_levelTranslate`](57-finite_range_levelTranslate.md#frag-391b74c5)
 - [`leftMul_mem_integralBox_iff`](40-leftMul_mem_integralBox_iff.md#frag-41b7c0ec)
+- [`finite_range_levelTranslate`](57-finite_range_levelTranslate.md#frag-391b74c5)
 - [`descentPairing_translate`](66-descentPairing_translate.md#frag-ec352c43)
-- [`exists_leftMul_eq_and_blockAction_eq`](79-exists_leftMul_eq_and_blockAction_eq.md#frag-640e647b)
 - [`translatedBlockFn_leftMul`](53-translatedBlockFn_leftMul.md#frag-8a74f4c3)
 - [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-d48a33dc)
+- [`exists_leftMul_eq_and_blockAction_eq`](79-exists_leftMul_eq_and_blockAction_eq.md#frag-640e647b)
 <!-- /frag:links -->
 
 <a id="frag-a6e2c9b0"></a>

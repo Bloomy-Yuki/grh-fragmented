@@ -48,7 +48,7 @@ content_hash: c2d4280af349
 ## 1 · `QuadField.exists_mk_eq_and_prod_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b35c71354f02 noted=b35c71354f02 -->

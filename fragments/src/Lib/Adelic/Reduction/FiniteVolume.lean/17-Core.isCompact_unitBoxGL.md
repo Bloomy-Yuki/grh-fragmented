@@ -48,7 +48,7 @@ content_hash: 5a476e2e2b8f
 ## 1 · `Core.isCompact_unitBoxGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c57b05f28826 noted=c57b05f28826 -->

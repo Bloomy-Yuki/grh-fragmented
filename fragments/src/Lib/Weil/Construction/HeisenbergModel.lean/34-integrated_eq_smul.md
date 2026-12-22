@@ -45,9 +45,9 @@ content_hash: bffc74fdb574
 - [`Rep`](03-Rep.md#frag-1119c5ba)
 
 **Used by:**
+- [`eq_smul_one_of_commute`](35-eq_smul_one_of_commute.md#frag-8ed90631)
 - [`integrated_moveBy_vacElem_eq_smul`](../WeilOperators.lean/05-integrated_moveBy_vacElem_eq_smul.md#frag-27b78588) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`weilOp_inv_mul_weilOp_mul_weilOp`](../WeilOperators.lean/06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-622e0045) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`eq_smul_one_of_commute`](35-eq_smul_one_of_commute.md#frag-8ed90631)
 <!-- /frag:links -->
 
 <a id="frag-0033baa3"></a>

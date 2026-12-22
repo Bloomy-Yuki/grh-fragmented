@@ -45,8 +45,8 @@ content_hash: 4943135cdbf4
 
 **Used by:**
 - [`LValueData.normalizedCentralOp_inv_mem_integralForms`](../CentralAction.lean/11-LValueData.normalizedCentralOp_inv_mem_integralForms.md#frag-64b7c5ec) · `src/New/OneLift/HeckeValues/CentralAction.lean`
-- [`kernelForm_invariant`](14-kernelForm_invariant.md#frag-5a855414)
 - [`kernelForm`](12-kernelForm.md#frag-ade70b39)
+- [`kernelForm_invariant`](14-kernelForm_invariant.md#frag-5a855414)
 <!-- /frag:links -->
 
 <a id="frag-18887782"></a>

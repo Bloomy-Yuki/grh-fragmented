@@ -49,7 +49,7 @@ content_hash: 3f2cbee2f051
 ## 1 · `isVacuumScale_vacuumScale` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8e05e92979ab noted=8e05e92979ab -->

@@ -46,10 +46,10 @@ content_hash: 7afb3d12ebe0
 - [`mem_floorGroup`](../../../DiscreteSeries/Bruhat/FloorGroups.lean/13-mem_floorGroup.md#frag-065e3ac3) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`IntegralPlace.topEichler_mem_unitaryLevel_one`](../../../../New/Spanning/Frames/StandardLevel.lean/16-IntegralPlace.topEichler_mem_unitaryLevel_one.md#frag-39bd0604) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`continuousAt_topEichler`](22-continuousAt_topEichler.md#frag-92124f13)
-- [`measurable_topEichler`](21-topEichler_single-and-1-more.md#frag-cd2e1bbc)
 - [`orbitPoint_topEichler`](20-orbitPoint_topEichler.md#frag-dfcdf1f7)
+- [`measurable_topEichler`](21-topEichler_single-and-1-more.md#frag-cd2e1bbc)
+- [`continuousAt_topEichler`](22-continuousAt_topEichler.md#frag-92124f13)
+- [`IntegralPlace.topEichler_mem_unitaryLevel_one`](../../../../New/Spanning/Frames/StandardLevel.lean/16-IntegralPlace.topEichler_mem_unitaryLevel_one.md#frag-39bd0604) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-7685be68) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`exists_section_orbitPoint`](../../../../New/Spanning/Frames/TopFloor.lean/18-exists_section_orbitPoint.md#frag-9f421b50) · `src/New/Spanning/Frames/TopFloor.lean`
 <!-- /frag:links -->

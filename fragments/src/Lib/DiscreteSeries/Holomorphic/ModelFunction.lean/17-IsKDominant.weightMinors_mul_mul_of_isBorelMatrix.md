@@ -50,7 +50,7 @@ content_hash: ae3ac000afd7
 ## 1 · `IsKDominant.weightMinors_mul_mul_of_isBorelMatrix` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c3cbfc03bf59 noted=c3cbfc03bf59 -->

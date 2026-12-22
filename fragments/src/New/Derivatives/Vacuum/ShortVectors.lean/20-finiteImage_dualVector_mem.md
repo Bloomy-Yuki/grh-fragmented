@@ -50,8 +50,8 @@ content_hash: 8fbe738d3693
 - [`q₁_dvd_pow_ceilLogQ₁`](19-q1_dvd_pow_ceilLogQ1.md#frag-4e4134ae)
 
 **Used by:**
-- [`exists_isTightFrame_coprime`](26-exists_isTightFrame_coprime.md#frag-910213fe)
 - [`isTightFrame_sumElim_inv_pow_orbit`](24-isTightFrame_sumElim_inv_pow_orbit.md#frag-cbf7c47c)
+- [`exists_isTightFrame_coprime`](26-exists_isTightFrame_coprime.md#frag-910213fe)
 <!-- /frag:links -->
 
 <a id="frag-d3467699"></a>

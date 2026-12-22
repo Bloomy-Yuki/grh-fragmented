@@ -51,7 +51,7 @@ content_hash: 5c27bd49ae67
 ## 1 · `mem_letterPart_of_inclKer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=456402624835 noted=456402624835 -->

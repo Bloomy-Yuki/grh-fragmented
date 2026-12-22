@@ -52,7 +52,7 @@ content_hash: c69db27714a1
 ## 1 · `LValueData.index_stabilizer_inclMatrix_col` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=234ad3f8cb12 noted=234ad3f8cb12 -->

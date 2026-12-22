@@ -41,8 +41,8 @@ content_hash: 7893c76ed874
 - [`characterKernel`](13-characterKernel.md#frag-75133028)
 
 **Used by:**
-- [`gauss_sum_sq_le`](17-gauss_sum_sq_le.md#frag-27dc7a56)
 - [`cardQuot_conductorIdeal_ne_zero`](16-cardQuot_conductorIdeal_ne_zero.md#frag-9eafe383)
+- [`gauss_sum_sq_le`](17-gauss_sum_sq_le.md#frag-27dc7a56)
 - [`lintegral_gauss_sum_le_idealZeta`](18-lintegral_gauss_sum_le_idealZeta.md#frag-ed7217ef)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 7893c76ed874
 ## 1 · `conductorIdeal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=65d996a0e094 noted=65d996a0e094 -->

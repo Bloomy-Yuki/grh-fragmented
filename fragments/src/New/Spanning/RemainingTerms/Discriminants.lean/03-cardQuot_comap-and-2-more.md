@@ -42,8 +42,8 @@ content_hash: ac10d062b924
 - [`submoduleZeta`](02-submoduleZeta.md#frag-02121501)
 
 **Used by:**
-- [`cardQuot_eq_cardQuot_map_fst_mul_comap_inr`](06-cardQuot_eq_cardQuot_map_fst_mul_comap_inr.md#frag-79ae9945)
 - [`tsum_relIndex_range_le_submoduleZeta`](04-tsum_relIndex_range_le_submoduleZeta.md#frag-f821ab6d)
+- [`cardQuot_eq_cardQuot_map_fst_mul_comap_inr`](06-cardQuot_eq_cardQuot_map_fst_mul_comap_inr.md#frag-79ae9945)
 - [`submoduleZeta_le_of_surjective`](05-submoduleZeta_le_of_surjective.md#frag-55166aff)
 - [`submoduleZeta_pi_le`](10-submoduleZeta_pi_le.md#frag-48b492fb)
 <!-- /frag:links -->

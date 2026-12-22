@@ -46,21 +46,21 @@ content_hash: 9f8f678bfa7a
 - [`selfDualAddChar_star`](04-selfDualAddChar_apply-and-3-more.md#frag-b4bf7adf)
 
 **Used by:**
-- [`isLocallyConstant_selfDualAddChar`](../../MixedModel/SchwartzBruhat.lean/11-integralBox_compl_inter-and-1-more.md#frag-08f0a755) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`shiftedMean_add_of_isIntMatrix`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/37-shiftedMean_add_of_isIntMatrix.md#frag-0d51e570) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`_root_.New.Space.mem_range_schrodingerCombination`](../../MixedModel/SchwartzBruhat.lean/26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-325198f3) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
-- [`mem_stdLattice_iff_selfDualAddChar`](20-mem_stdLattice_iff_selfDualAddChar.md#frag-4add5f0f)
 - [`finVac_add`](18-finVac_add.md#frag-5debbf4c)
-- [`finHeisenbergOp_add`](../VacuumProjections.lean/19-finHeisenbergOp_add.md#frag-7f816c70) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`mem_stdLattice_iff_selfDualAddChar`](20-mem_stdLattice_iff_selfDualAddChar.md#frag-4add5f0f)
 - [`semichar_finiteImage_add`](../ThetaDictionary.lean/20-semichar_finiteImage_add.md#frag-8f367ce4) · `src/Lib/Weil/Construction/ThetaDictionary.lean`
+- [`finHeisenbergOp_add`](../VacuumProjections.lean/19-finHeisenbergOp_add.md#frag-7f816c70) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`isLocallyConstant_selfDualAddChar`](../../MixedModel/SchwartzBruhat.lean/11-integralBox_compl_inter-and-1-more.md#frag-08f0a755) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`schrodingerAct_boxIndicator`](../../MixedModel/SchwartzBruhat.lean/22-schrodingerAct_boxIndicator.md#frag-c71f975a) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
-- [`schrodingerAct_schrodingerAct`](../../MixedModel/SchwartzBruhat.lean/20-schrodingerAct_schrodingerAct.md#frag-088505a4) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
-- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
-- [`finHeisenberg`](13-finHeisenberg.md#frag-16b28c25)
-- [`sum_translate_eq_gluedDatum`](../../../../New/UpperBound/Objects/Columns.lean/25-sum_translate_eq_gluedDatum.md#frag-3ffc7020) · `src/New/UpperBound/Objects/Columns.lean`
+- [`_root_.New.Space.mem_range_schrodingerCombination`](../../MixedModel/SchwartzBruhat.lean/26-_root_.New.Space.mem_range_schrodingerCombination.md#frag-325198f3) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`selfDualAddChar_traceOne_dot_congr`](../FiniteCocycle.lean/04-selfDualAddChar_traceOne_dot_congr.md#frag-44f71a72) · `src/Lib/Weil/Construction/FiniteCocycle.lean`
+- [`finHeisenberg`](13-finHeisenberg.md#frag-16b28c25)
 - [`semichar_add`](17-semichar_add.md#frag-bcd6d825)
+- [`schrodingerAct_schrodingerAct`](../../MixedModel/SchwartzBruhat.lean/20-schrodingerAct_schrodingerAct.md#frag-088505a4) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
 - [`semichar_smul_schrodingerAct`](../../MixedModel/SchwartzBruhat.lean/21-semichar_smul_schrodingerAct.md#frag-c03068f8) · `src/Lib/Weil/MixedModel/SchwartzBruhat.lean`
+- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](../../MixedModel/ZeroTerm.lean/21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a) · `src/Lib/Weil/MixedModel/ZeroTerm.lean`
+- [`sum_translate_eq_gluedDatum`](../../../../New/UpperBound/Objects/Columns.lean/25-sum_translate_eq_gluedDatum.md#frag-3ffc7020) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-4257707d"></a>

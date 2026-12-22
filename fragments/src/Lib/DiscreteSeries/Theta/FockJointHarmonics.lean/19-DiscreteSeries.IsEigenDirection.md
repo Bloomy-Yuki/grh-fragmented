@@ -38,8 +38,8 @@ content_hash: 93bac8ec8629
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsMatch.isEigenDirection_of_polarisation`](24-IsMatch.isEigenDirection_of_polarisation.md#frag-2cea8c3e)
 - [`DiscreteSeries.exists_not_isEigenDirection`](22-DiscreteSeries.exists_not_isEigenDirection.md#frag-57034ea1)
+- [`IsMatch.isEigenDirection_of_polarisation`](24-IsMatch.isEigenDirection_of_polarisation.md#frag-2cea8c3e)
 - [`IsMatch.isEigenDirection_of_swap_polarisation`](25-IsMatch.isEigenDirection_of_swap_polarisation.md#frag-d0b3effb)
 <!-- /frag:links -->
 
@@ -47,7 +47,7 @@ content_hash: 93bac8ec8629
 ## 1 · `DiscreteSeries.IsEigenDirection` — inductive
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f7253849983 noted=6f7253849983 -->

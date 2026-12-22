@@ -40,15 +40,15 @@ content_hash: 87ed52d94f85
 
 **Used by:**
 - [`poincareScale_pos`](08-poincareScale_pos.md#frag-222e5d7e)
-- [`comap_scaledPoincare_eq_comap_goodPoincare`](20-comap_scaledPoincare_eq_comap_goodPoincare.md#frag-3afd18b6)
 - [`scaledPoincare`](09-scaledPoincare.md#frag-6d78be8c)
+- [`comap_scaledPoincare_eq_comap_goodPoincare`](20-comap_scaledPoincare_eq_comap_goodPoincare.md#frag-3afd18b6)
 <!-- /frag:links -->
 
 <a id="frag-f319b87e"></a>
 ## 1 · `poincareScale` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4f3a5473102 noted=f4f3a5473102 -->

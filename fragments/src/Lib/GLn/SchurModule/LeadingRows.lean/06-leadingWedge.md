@@ -43,27 +43,27 @@ content_hash: c6e09784c187
 - [`strictMono_append_natAdd`](02-strictMono_append_natAdd.md#frag-abcae7a9)
 
 **Used by:**
+- [`leadingWedge_extremalFilling`](../../Branching/NormBound.lean/13-leadingWedge_extremalFilling.md#frag-f7d71cd4) · `src/Lib/GLn/Branching/NormBound.lean`
 - [`exists_smul_rowSubst_extremalFilling`](../../Branching/NormBound.lean/15-exists_smul_rowSubst_extremalFilling.md#frag-00c49b1c) · `src/Lib/GLn/Branching/NormBound.lean`
-- [`mem_range_leadingWedge_of_aeval_blockArray_ne_zero`](20-mem_range_leadingWedge_of_aeval_blockArray_ne_zero.md#frag-092aa823)
-- [`mem_range_leadingWedge`](10-mem_range_leadingWedge.md#frag-191b1755)
-- [`leadingWedge_natAdd`](08-leadingWedge_natAdd.md#frag-4ef9e008)
-- [`leadingWedgeMatrix`](21-leadingWedgeMatrix.md#frag-707d63df)
-- [`aeval_fillingPoly_leadingWedge`](17-aeval_fillingPoly_leadingWedge.md#frag-841d7967)
-- [`leadingWedge_injective`](09-leadingWedge_injective.md#frag-8750efc3)
-- [`leadingWedgeMatrix_mulVec_weylEval`](24-leadingWedgeMatrix_mulVec_weylEval.md#frag-8967c241)
-- [`exists_toPoly_eq_hookNumber_smul_leadingWedge`](26-exists_toPoly_eq_hookNumber_smul_leadingWedge.md#frag-8a57f042)
-- [`aeval_fillingPoly_blockArray`](18-aeval_fillingPoly_blockArray.md#frag-b7752065)
-- [`sum_leadingWedgeMatrix_mulVec_smul`](22-sum_leadingWedgeMatrix_mulVec_smul.md#frag-bfca021f)
 - [`exists_smul_weylKernel_mul_eq_toPoly`](../../Branching/NormBound.lean/16-exists_smul_weylKernel_mul_eq_toPoly.md#frag-cd0fdf29) · `src/Lib/GLn/Branching/NormBound.lean`
 - [`leadingWedge_castAdd`](07-leadingWedge_castAdd.md#frag-d578d3ac)
-- [`leadingWedge_extremalFilling`](../../Branching/NormBound.lean/13-leadingWedge_extremalFilling.md#frag-f7d71cd4) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`leadingWedge_natAdd`](08-leadingWedge_natAdd.md#frag-4ef9e008)
+- [`leadingWedge_injective`](09-leadingWedge_injective.md#frag-8750efc3)
+- [`mem_range_leadingWedge`](10-mem_range_leadingWedge.md#frag-191b1755)
+- [`aeval_fillingPoly_leadingWedge`](17-aeval_fillingPoly_leadingWedge.md#frag-841d7967)
+- [`aeval_fillingPoly_blockArray`](18-aeval_fillingPoly_blockArray.md#frag-b7752065)
+- [`mem_range_leadingWedge_of_aeval_blockArray_ne_zero`](20-mem_range_leadingWedge_of_aeval_blockArray_ne_zero.md#frag-092aa823)
+- [`leadingWedgeMatrix`](21-leadingWedgeMatrix.md#frag-707d63df)
+- [`sum_leadingWedgeMatrix_mulVec_smul`](22-sum_leadingWedgeMatrix_mulVec_smul.md#frag-bfca021f)
+- [`leadingWedgeMatrix_mulVec_weylEval`](24-leadingWedgeMatrix_mulVec_weylEval.md#frag-8967c241)
+- [`exists_toPoly_eq_hookNumber_smul_leadingWedge`](26-exists_toPoly_eq_hookNumber_smul_leadingWedge.md#frag-c6452f75)
 <!-- /frag:links -->
 
 <a id="frag-e3c1d6b5"></a>
 ## 1 · `leadingWedge` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2597d738ea0d noted=2597d738ea0d -->

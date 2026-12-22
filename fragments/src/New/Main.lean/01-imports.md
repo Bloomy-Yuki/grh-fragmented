@@ -37,8 +37,7 @@ Introduces the file that turns half-plane non-vanishing into critical-line state
 
 **Depends on:**
 - [`DirichletLNonvanishingRightOfHalf`](../../Statements.lean/02-RiemannZetaZerosOnLine-and-3-more.md#frag-13c0dc01) · `src/Statements.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Reduction/OneSidedBound.lean`](../Reduction/OneSidedBound.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-7158a144"></a>

@@ -46,7 +46,7 @@ content_hash: 8c5538911c68
 ## 1 · `modulus_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4b04fa31b0e noted=f4b04fa31b0e -->

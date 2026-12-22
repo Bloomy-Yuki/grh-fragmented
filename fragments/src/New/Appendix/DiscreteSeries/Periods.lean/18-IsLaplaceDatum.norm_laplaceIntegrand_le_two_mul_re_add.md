@@ -54,7 +54,7 @@ content_hash: 0d1a9ceb9dca
 ## 1 · `IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e1035ecc742 noted=0e1035ecc742 -->

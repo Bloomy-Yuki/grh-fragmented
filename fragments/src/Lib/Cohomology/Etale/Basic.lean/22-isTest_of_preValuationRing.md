@@ -41,15 +41,15 @@ content_hash: 75f7b19628d1
 
 **Used by:**
 - [`TestOver.structurePt`](../../ProjectiveLine/ConstantLineFormula.lean/08-TestOver.restrictScalars-and-1-more.md#frag-04838300) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-0962a7cb) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 - [`TestOver.ofSelf`](../../ProjectiveLine/ConstantLineFormula.lean/10-TestOver.ofSelf.md#frag-15f409bd) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`exists_cell_over`](../../../PadicComparison/Descent/TestCovers.lean/19-exists_cell_over.md#frag-4dde2827) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
-- [`isTest`](../../../PadicComparison/Descent/TestCovers.lean/03-isTest.md#frag-4e69a022) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`exists_isLerayHirschBasis_of_isCohomDense`](../../ProjectiveLine/TiltedLineFormula.lean/08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-8bd2abf3) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`exists_isLocalHom_eq_projHom_comp`](../../ProperBaseChange/PlaceSpace.lean/27-exists_isLocalHom_eq_projHom_comp.md#frag-594e7945) · `src/Lib/Cohomology/ProperBaseChange/PlaceSpace.lean`
 - [`New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem`](../../ProperBaseChange/Theorem.lean/08-New.Variety.ResiduePlace.isAcyclicOver_of_mem_or_inv_mem.md#frag-69d0c1ad) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`exists_isLerayHirschBasis_of_isCohomDense`](../../ProjectiveLine/TiltedLineFormula.lean/08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-8bd2abf3) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`isCell_of_isSolutionClosed`](../../../PadicComparison/Descent/TestCovers.lean/20-isCell_of_isSolutionClosed.md#frag-9c7d918b) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`residueTest`](../../ProperBaseChange/Theorem.lean/27-residueTest.md#frag-ad36d21c) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-0962a7cb) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`isTest`](../../../PadicComparison/Descent/TestCovers.lean/03-isTest.md#frag-4e69a022) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`exists_cell_over`](../../../PadicComparison/Descent/TestCovers.lean/19-exists_cell_over.md#frag-4dde2827) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`isCell_of_isSolutionClosed`](../../../PadicComparison/Descent/TestCovers.lean/20-isCell_of_isSolutionClosed.md#frag-9c7d918b) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 <!-- /frag:links -->
 
 <a id="frag-13209773"></a>

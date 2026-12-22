@@ -40,24 +40,24 @@ content_hash: fc81745c26f7
 - [`invOnUnits`](18-IsIntegralUnit-and-1-more.md#frag-09d709a7)
 
 **Used by:**
-- [`mem_sameSectionPairs`](../../../../New/Determinant/Exchange/MatchingPartners.lean/26-mem_sameSectionPairs.md#frag-26551937) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`code`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/01-imports.md#frag-27211957) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`code`](../../../Weil/TameGaussSum.lean/01-imports.md#frag-2964c88b) · `src/Lib/Weil/TameGaussSum.lean`
-- [`IntegralFrame.stdColDatum_shear_of_isIntMatrix`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/06-IntegralFrame.stdColDatum_shear_of_isIntMatrix.md#frag-75a9a79b) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`isLocallyConstant_comp_transpose`](../../../../New/Determinant/Exchange/MatchingPartners.lean/25-isLocallyConstant_comp_transpose.md#frag-772953f4) · `src/New/Determinant/Exchange/MatchingPartners.lean`
-- [`exists_local_gauss_sum`](../../../Weil/TameGaussSum.lean/08-exists_local_gauss_sum.md#frag-887e8aa2) · `src/Lib/Weil/TameGaussSum.lean`
-- [`exists_lineTerm_localDatum`](../../../SiegelWeil/Tower/LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-98552bc2) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [commands](20-isIntegralUnit_iff_isUnit.md#frag-ed98a48f)
 - [`tameLocalChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/19-tameLocalChar.md#frag-b31147da) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`exists_lineValue_eq`](../../../SiegelWeil/Tower/LargeSideConstantTerm.lean/16-exists_lineValue_eq.md#frag-ec0781cb) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`code`](20-isIntegralUnit_iff_isUnit.md#frag-ed98a48f)
 - [`stdColDatum_mem_schwartzBruhat`](../../../SiegelWeil/Tower/LineGaussSums.lean/10-stdColDatum_mem_schwartzBruhat.md#frag-f16eb05b) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`exists_lineTerm_localDatum`](../../../SiegelWeil/Tower/LineGaussSums.lean/20-exists_lineTerm_localDatum.md#frag-98552bc2) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [commands](../../../Weil/TameGaussSum.lean/01-imports.md#frag-2964c88b) · `src/Lib/Weil/TameGaussSum.lean`
+- [`exists_local_gauss_sum`](../../../Weil/TameGaussSum.lean/08-exists_local_gauss_sum.md#frag-887e8aa2) · `src/Lib/Weil/TameGaussSum.lean`
+- [`isLocallyConstant_comp_transpose`](../../../../New/Determinant/Exchange/MatchingPartners.lean/25-isLocallyConstant_comp_transpose.md#frag-772953f4) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [`mem_sameSectionPairs`](../../../../New/Determinant/Exchange/MatchingPartners.lean/26-mem_sameSectionPairs.md#frag-26551937) · `src/New/Determinant/Exchange/MatchingPartners.lean`
+- [commands](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/01-imports.md#frag-27211957) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`IntegralFrame.stdColDatum_shear_of_isIntMatrix`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/06-IntegralFrame.stdColDatum_shear_of_isIntMatrix.md#frag-75a9a79b) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-1c59e55b"></a>
 ## 1 · `TameLocalChar` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=251997676fb7 noted=251997676fb7 -->

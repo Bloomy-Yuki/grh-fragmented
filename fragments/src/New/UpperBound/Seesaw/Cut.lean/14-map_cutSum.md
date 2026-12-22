@@ -43,15 +43,15 @@ content_hash: a1ba3771f367
 - [`cutSum`, `cutSumAt`](13-cutSumAt-and-1-more.md#frag-9eda6e43)
 
 **Used by:**
-- [`exists_lowerChainUpTo_poincareAt_eq`](../SeesawIdentity.lean/21-exists_lowerChainUpTo_poincareAt_eq.md#frag-7ff744f0) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`isInvariant_seesawDatum`](../SeesawIdentity.lean/20-isInvariant_seesawDatum.md#frag-be19b1b9) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`exists_lowerChainUpTo_poincareAt_eq`](../SeesawIdentity.lean/21-exists_lowerChainUpTo_poincareAt_eq.md#frag-7ff744f0) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-409559c4"></a>
 ## 1 · `map_cutSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=160e0b2ba969 noted=160e0b2ba969 -->

@@ -42,14 +42,14 @@ content_hash: 0f4ece6e3b14
 - [`theta_mu`, `theta_tau_ne_zero`](43-frobEnd_bijective-and-6-more.md#frag-db8a6c88)
 
 **Used by:**
-- [`thetaBPlus_eq_zero_iff`](../CrystallineRings.lean/36-thetaBPlus_eq_zero_iff.md#frag-1e6580cd) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
-- [`isPeriodRingPair_OC`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/05-isPeriodRingPair_OC.md#frag-43b32d9a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`OFlat.exists_pow_coeff_eq_zero`](52-OFlat.exists_pow_coeff_eq_zero.md#frag-670a4ed0)
-- [`smul_xi_mem_span`](64-smul_xi_mem_span.md#frag-8a7f750b)
-- [`theta_eq_zero_iff_xi_dvd`](50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba)
-- [`Ainf.prime_xi`](63-Ainf.prime_xi-and-1-more.md#frag-b7475a11)
 - [`ker_theta`](../../../PadicComparison/Descent/TestCovers.lean/09-ker_theta.md#frag-c4a79530) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
 - [`thetaIso`](../../../PadicComparison/Descent/TestCovers.lean/11-thetaIso.md#frag-cc56d3ba) · `src/Lib/PadicComparison/Descent/TestCovers.lean`
+- [`isPeriodRingPair_OC`](../../../PadicComparison/Primitive/PeriodCoefficients.lean/05-isPeriodRingPair_OC.md#frag-43b32d9a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`theta_eq_zero_iff_xi_dvd`](50-not_p_dvd_tau-and-4-more.md#frag-b09f81ba)
+- [`OFlat.exists_pow_coeff_eq_zero`](52-OFlat.exists_pow_coeff_eq_zero.md#frag-670a4ed0)
+- [`Ainf.prime_xi`](63-Ainf.prime_xi-and-1-more.md#frag-b7475a11)
+- [`smul_xi_mem_span`](64-smul_xi_mem_span.md#frag-8a7f750b)
+- [`thetaBPlus_eq_zero_iff`](../CrystallineRings.lean/36-thetaBPlus_eq_zero_iff.md#frag-1e6580cd) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 - [`thetaBdR_eq_zero_iff`](../CrystallineRings.lean/43-thetaBdR_eq_zero_iff.md#frag-f61f720f) · `src/Lib/PadicHodge/PeriodRings/CrystallineRings.lean`
 <!-- /frag:links -->
 
@@ -57,7 +57,7 @@ content_hash: 0f4ece6e3b14
 ## 1 · `theta_xi` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7518940f1dcd noted=7518940f1dcd -->

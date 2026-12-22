@@ -46,7 +46,7 @@ content_hash: 705d65199dcc
 ## 1 · `IsExpansionFamily` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad831d558ffc noted=ad831d558ffc -->

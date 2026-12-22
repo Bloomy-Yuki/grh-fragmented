@@ -46,7 +46,7 @@ content_hash: 15c7ac6baf95
 ## 1 · `New.IsSampleTotal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=84df84d69ed0 noted=84df84d69ed0 -->

@@ -40,29 +40,29 @@ content_hash: cd1832e151bc
 - [`CMType`](../../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`New.nonempty_splittingChar_of_cmTypeOver`](../../../ClassField/Grunwald.lean/18-New.nonempty_splittingChar_of_cmTypeOver.md#frag-0d35a6d9) · `src/Lib/ClassField/Grunwald.lean`
-- [`New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq`](../TwistedTraceIdentity.lean/10-New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq.md#frag-191e43d4) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`New.exists_isRootQuotient_of_isNormRoot`](../TwistedTraceIdentity.lean/13-New.exists_isRootQuotient_of_isNormRoot.md#frag-39ecf9b8) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`iterate_adeleMap_apply`](../IwahoriEigenforms.lean/13-iterate_adeleMap_apply.md#frag-3ede781c) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`New.twistedNorm_inv_mul_mul_galoisGf`](../TwistedTraceIdentity.lean/11-New.twistedNorm_inv_mul_mul_galoisGf.md#frag-4a788fb1) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`New.twisted_trace_identity`](../TwistedTraceIdentity.lean/24-New.twisted_trace_identity.md#frag-4bcdda4f) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`instance [CMType E] (χ : QZChar Gal(Ω/E)) : CMTypeOver E (s…`](../../../ClassField/Grunwald.lean/11-instance-CMType-E-QZChar-Gal-E-CMTypeOver-E-s.md#frag-513eefc8) · `src/Lib/ClassField/Grunwald.lean`
-- [`New.exists_isUnit_aeval_and_isRootQuotient_le`](../TwistedTraceIdentity.lean/12-New.exists_isUnit_aeval_and_isRootQuotient_le.md#frag-560b962a) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`New.nonempty_weilData_of_not_dvd_differentIdeal`](../../../ClassField/Grunwald.lean/22-New.nonempty_weilData_of_not_dvd_differentIdeal.md#frag-5c227609) · `src/Lib/ClassField/Grunwald.lean`
-- [`New.IsBaseChangeMaps`](../TwistedTraceIdentity.lean/14-New.IsBaseChangeMaps.md#frag-69fb6527) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`code`](../PrimeDegreeTransfer.lean/01-imports.md#frag-7198423c) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`IsWeakBaseChange.descendsAt`](../../Main/OddRank.lean/10-IsWeakBaseChange.descendsAt.md#frag-768a6322) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`New.Φ_algebraMap_eq_Φ_comap`](../../../ClassField/Grunwald.lean/16-New.-_algebraMap_eq_-_comap.md#frag-858f9155) · `src/Lib/ClassField/Grunwald.lean`
-- [`New.GaloisRep.exists_weak_baseChange`](../../Main/OddRank.lean/12-New.GaloisRep.exists_weak_baseChange.md#frag-98933299) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`New.prod_Φ_eq_Φ_norm`](../../../ClassField/Grunwald.lean/17-New.prod_-_eq_-_norm.md#frag-c7eb6731) · `src/Lib/ClassField/Grunwald.lean`
+- [`New.nonempty_splittingChar_of_cmTypeOver`](../../../ClassField/Grunwald.lean/18-New.nonempty_splittingChar_of_cmTypeOver.md#frag-0d35a6d9) · `src/Lib/ClassField/Grunwald.lean`
+- [`New.nonempty_weilData_of_not_dvd_differentIdeal`](../../../ClassField/Grunwald.lean/22-New.nonempty_weilData_of_not_dvd_differentIdeal.md#frag-5c227609) · `src/Lib/ClassField/Grunwald.lean`
+- [`iterate_adeleMap_apply`](../IwahoriEigenforms.lean/13-iterate_adeleMap_apply.md#frag-3ede781c) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [commands](../PrimeDegreeTransfer.lean/01-imports.md#frag-7198423c) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 - [`galActionGL_apply`](../ShintaniLift.lean/05-galActionGL_apply.md#frag-cba65988) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq`](../TwistedTraceIdentity.lean/10-New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq.md#frag-191e43d4) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.twistedNorm_inv_mul_mul_galoisGf`](../TwistedTraceIdentity.lean/11-New.twistedNorm_inv_mul_mul_galoisGf.md#frag-4a788fb1) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.exists_isUnit_aeval_and_isRootQuotient_le`](../TwistedTraceIdentity.lean/12-New.exists_isUnit_aeval_and_isRootQuotient_le.md#frag-560b962a) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.exists_isRootQuotient_of_isNormRoot`](../TwistedTraceIdentity.lean/13-New.exists_isRootQuotient_of_isNormRoot.md#frag-39ecf9b8) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.IsBaseChangeMaps`](../TwistedTraceIdentity.lean/14-New.IsBaseChangeMaps.md#frag-69fb6527) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`New.twisted_trace_identity`](../TwistedTraceIdentity.lean/24-New.twisted_trace_identity.md#frag-4bcdda4f) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
+- [`IsWeakBaseChange.descendsAt`](../../Main/OddRank.lean/10-IsWeakBaseChange.descendsAt.md#frag-768a6322) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`New.GaloisRep.exists_weak_baseChange`](../../Main/OddRank.lean/12-New.GaloisRep.exists_weak_baseChange.md#frag-98933299) · `src/Lib/GaloisRep/Main/OddRank.lean`
 <!-- /frag:links -->
 
 <a id="frag-3c216c64"></a>
 ## 1 · `CMTypeOver` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9eb0a47c2a70 noted=9eb0a47c2a70 -->

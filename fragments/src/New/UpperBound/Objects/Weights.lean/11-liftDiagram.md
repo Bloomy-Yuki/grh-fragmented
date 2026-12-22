@@ -42,19 +42,19 @@ content_hash: fb9bc8a0279c
 - [`liftWeight`](../../../Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md#frag-9838a89e) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`liftDiagram_succ`, `liftDiagram_zero`](13-liftDiagram_zero-and-4-more.md#frag-018710fd)
-- [`weightX_succ`](12-weightX_succ.md#frag-074bcdba)
+- [`cast_diagramWeight_columnCount`](../Columns.lean/35-card_X-and-2-more.md#frag-c132995a) · `src/New/UpperBound/Objects/Columns.lean`
+- [`weightX_succ`](12-weightX_succ.md#frag-46ac3191)
+- [`liftDiagram_zero`, `liftDiagram_succ`](13-liftDiagram_zero-and-4-more.md#frag-685f8175)
+- [`liftDiagram_eq_sum_columnCount`](17-liftDiagram_eq_sum_columnCount.md#frag-9fd51820)
 - [`liftDiagram_le`](18-liftDiagram_le.md#frag-513fec3a)
 - [`lastEntry_eq`](20-lastEntry_eq.md#frag-6e17a86c)
-- [`liftDiagram_eq_sum_columnCount`](17-liftDiagram_eq_sum_columnCount.md#frag-9fd51820)
-- [`cast_diagramWeight_columnCount`](../Columns.lean/35-card_X-and-2-more.md#frag-c132995a) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->
 
 <a id="frag-f88fc49a"></a>
 ## 1 · `liftDiagram` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d7860fe4bb3 noted=8d7860fe4bb3 -->

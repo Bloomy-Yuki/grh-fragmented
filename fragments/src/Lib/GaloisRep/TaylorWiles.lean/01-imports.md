@@ -39,15 +39,15 @@ content_hash: 41e0009f10a6
 - [`CMType`](../../Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space`](../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Weight`](../Main/Defs.lean/02-Weight-and-5-more.md#frag-7dd1322a) · `src/Lib/GaloisRep/Main/Defs.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/GaloisRep/LocalGlobal/LocalFormTypes.lean`](../LocalGlobal/LocalFormTypes.lean/README.md)
+- [`src/Lib/GaloisRep/Main/AllRanks.lean`](../Main/AllRanks.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-528ef6cb"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=380e7163f912 noted=380e7163f912 -->
@@ -59,10 +59,7 @@ import Lib.GaloisRep.Main.AllRanks
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-014f54fb"></a>

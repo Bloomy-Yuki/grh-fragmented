@@ -49,7 +49,7 @@ content_hash: d85441177ff7
 ## 1 · `map_tangentCoords_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b452b8bb9a4f noted=b452b8bb9a4f -->

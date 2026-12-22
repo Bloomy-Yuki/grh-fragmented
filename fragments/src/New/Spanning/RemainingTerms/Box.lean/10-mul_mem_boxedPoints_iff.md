@@ -45,15 +45,15 @@ content_hash: 79d60853915f
 - [`mem_besselFixer_of_mem_besselU0`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/46-frameMatrix_mul_besselH-and-3-more.md#frag-19517dcb) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`IsNear.mul_of_mem_besselU0`](../../Unfolding/Terms.lean/28-IsNear.mul_of_mem_besselU0.md#frag-ae09a3b8) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`lintegral_boxCutoff_le_of_average`](../SchurTest.lean/11-lintegral_boxCutoff_le_of_average.md#frag-b1972480) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
+- [`IsNear.mul_of_mem_besselU0`](../../Unfolding/Terms.lean/28-IsNear.mul_of_mem_besselU0.md#frag-ae09a3b8) · `src/New/Spanning/Unfolding/Terms.lean`
 <!-- /frag:links -->
 
 <a id="frag-a3205fdb"></a>
 ## 1 · `mul_mem_boxedPoints_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=26c7c17235b9 noted=26c7c17235b9 -->

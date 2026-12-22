@@ -52,7 +52,7 @@ content_hash: 0dc3c4294002
 ## 1 · `IsTameGeneratorFamily.dvd_eval_cyclotomicInv_sub_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9c30468925ec noted=9c30468925ec -->

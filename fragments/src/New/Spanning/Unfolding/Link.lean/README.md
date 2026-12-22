@@ -65,7 +65,7 @@
 | 53 | [`frameImage_mulVec_eq_zero_iff`](53-frameImage_mulVec_eq_zero_iff.md) | lemma | 1011–1019 | — | — | ⬜ | *not described yet* |
 | 54 | [`termDisc_eq_zero_iff`](54-termDisc_eq_zero_iff.md) | theorem | 1022–1040 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BigCell.lean](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/README.md) · [Terms.lean](../Terms.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/Bruhat/BigCell.lean`](../../../../Lib/DiscreteSeries/Bruhat/BigCell.lean/README.md) · [`src/New/Spanning/Unfolding/Terms.lean`](../Terms.lean/README.md)
 
-**Used by files:** [OpenCellBound.lean](../../Bessel/OpenCellBound.lean/README.md) · [BorderedDeterminant.lean](../../RemainingTerms/BorderedDeterminant.lean/README.md)
+**Used by files:** [`src/New/Spanning/Bessel/OpenCellBound.lean`](../../Bessel/OpenCellBound.lean/README.md) · [`src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`](../../RemainingTerms/BorderedDeterminant.lean/README.md)
 <!-- /frag:index -->

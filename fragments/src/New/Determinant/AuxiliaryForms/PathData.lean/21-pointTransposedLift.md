@@ -44,19 +44,19 @@ content_hash: 6bdb19eb6a81
 - [`triangleModulus`](04-triangleTwist-and-3-more.md#frag-0410643f)
 
 **Used by:**
-- [`transposedChain`](22-transposedChain.md#frag-3664d12a)
 - [`formRep_transposedChain_eq_self`](../FirstPath.lean/04-formRep_transposedChain_eq_self.md#frag-3d17f0e8) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
-- [`transposedChain_one_true_eq_transposedChain`](../GridFirstColumns.lean/20-transposedChain_one_true_eq_transposedChain.md#frag-c6c2f639) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`pointTransposedLift_eq_sum`](../GridFirstColumns.lean/18-pointTransposedLift_eq_sum.md#frag-c9bd6b17) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
-- [`transposedChain_of_lt`](23-transposedChain_of_lt-and-1-more.md#frag-ebb28dfe)
 - [`integral_transposedChain_mul_weightedChain`](../FirstPath.lean/06-integral_transposedChain_mul_weightedChain.md#frag-ed05dd8f) · `src/New/Determinant/AuxiliaryForms/FirstPath.lean`
+- [`pointTransposedLift_eq_sum`](../GridFirstColumns.lean/18-pointTransposedLift_eq_sum.md#frag-c9bd6b17) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`transposedChain_one_true_eq_transposedChain`](../GridFirstColumns.lean/20-transposedChain_one_true_eq_transposedChain.md#frag-c6c2f639) · `src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean`
+- [`transposedChain`](22-transposedChain.md#frag-3664d12a)
+- [`transposedChain_of_lt`](23-transposedChain_of_lt-and-1-more.md#frag-ebb28dfe)
 <!-- /frag:links -->
 
 <a id="frag-6a81d46d"></a>
 ## 1 · `pointTransposedLift` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3179833bbd5d noted=3179833bbd5d -->

@@ -46,8 +46,8 @@ content_hash: f20608a477fb
 
 **Used by:**
 - [`SquareLaw.card_mul_apply_fromRows_eq`](../../Chain/SquareLaw.lean/08-SquareLaw.card_mul_apply_fromRows_eq.md#frag-4b5ee3ac) · `src/New/Determinant/Chain/SquareLaw.lean`
-- [`areMatched_det_mul`](../../../OneLift/ComparisonOperator/OneExchange.lean/08-areMatched_det_mul.md#frag-86c6523c) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
 - [`areMatched_det_one`](../ExplicitMatching.lean/25-areMatched_det_one.md#frag-d4fc11f0) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`areMatched_det_mul`](../../../OneLift/ComparisonOperator/OneExchange.lean/08-areMatched_det_mul.md#frag-86c6523c) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
 <!-- /frag:links -->
 
 <a id="frag-afd44c3b"></a>

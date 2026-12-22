@@ -43,8 +43,8 @@ content_hash: dfe27205caa3
 
 **Used by:**
 - [`IsTraceNondeg.of_span_piMatrix`](09-IsTraceNondeg.of_span_piMatrix.md#frag-1a218513)
-- [`New.IsTraceNondeg.exists_cancel_chars`](22-New.IsTraceNondeg.exists_cancel_chars.md#frag-8896b72e)
 - [`New.exists_retract_of_trace_map_piMatrixUnit_eq_one`](../../Main/CuspidalTypes.lean/07-New.exists_retract_of_trace_map_piMatrixUnit_eq_one.md#frag-d332cff2) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
+- [`New.IsTraceNondeg.exists_cancel_chars`](22-New.IsTraceNondeg.exists_cancel_chars.md#frag-8896b72e)
 <!-- /frag:links -->
 
 <a id="frag-77d703f3"></a>

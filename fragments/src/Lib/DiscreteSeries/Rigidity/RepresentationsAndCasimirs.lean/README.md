@@ -34,7 +34,7 @@
 | 22 | [`IsUnitaryCasimirGe.inner_casimir`](22-IsUnitaryCasimirGe.inner_casimir.md) | theorem | 447–452 | — | — | ⬜ | *not described yet* |
 | 23 | [`HCParam.IsKHighest.sum_card_sq_add_mul_nonneg`](23-HCParam.IsKHighest.sum_card_sq_add_mul_nonneg.md) | theorem | 455–507 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Defs.lean](../../FlenstedJensen/Defs.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`](../../FlenstedJensen/Defs.lean/README.md)
 
-**Used by files:** [RightDerivatives.lean](../../FlenstedJensen/RightDerivatives.lean/README.md) · [FockDualPair.lean](../../Theta/FockDualPair.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`](../../FlenstedJensen/RightDerivatives.lean/README.md) · [`src/Lib/DiscreteSeries/Theta/FockDualPair.lean`](../../Theta/FockDualPair.lean/README.md)
 <!-- /frag:index -->

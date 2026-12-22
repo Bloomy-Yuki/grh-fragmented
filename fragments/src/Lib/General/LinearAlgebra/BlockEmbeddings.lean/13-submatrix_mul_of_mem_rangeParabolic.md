@@ -41,15 +41,15 @@ content_hash: 5c197c915dc1
 
 **Used by:**
 - [`residueBlockDatum_mul`](../../../../New/OneLift/FalseLifts/BottomOfTower.lean/49-residueBlockDatum_mul.md#frag-2f31f8a3) · `src/New/OneLift/FalseLifts/BottomOfTower.lean`
-- [`DescentPair.residueBlockDatum_inv_mul_mul`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/34-DescentPair.residueBlockDatum_inv_mul_mul.md#frag-d20d333c) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 - [`residueLevelChar`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/13-residueLevelChar.md#frag-d7cd78e8) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
+- [`DescentPair.residueBlockDatum_inv_mul_mul`](../../../../New/UpperBound/Objects/AuxiliaryPair.lean/34-DescentPair.residueBlockDatum_inv_mul_mul.md#frag-d20d333c) · `src/New/UpperBound/Objects/AuxiliaryPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-51f149fc"></a>
 ## 1 · `submatrix_mul_of_mem_rangeParabolic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe8afcf77125 noted=fe8afcf77125 -->

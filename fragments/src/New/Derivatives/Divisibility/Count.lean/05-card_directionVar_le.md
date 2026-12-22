@@ -46,7 +46,7 @@ content_hash: e979a0abbb3d
 ## 1 · `card_directionVar_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=898f4df22404 noted=898f4df22404 -->

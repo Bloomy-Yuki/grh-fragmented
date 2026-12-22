@@ -54,8 +54,8 @@ content_hash: e06a809f5e2c
 - [`prod_deltaE_eq_rootDiscr_pow`](../PrimeDecomposition.lean/24-prod_deltaE_eq_rootDiscr_pow.md#frag-74301870) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 
 **Used by:**
-- [`norm_gal_periodFactor_div_mul_areaScale_sq`](../../Vacuum/IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-20ab6eb8) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`jetScale_ne_zero`](../../Vacuum/IntegralVacuum.lean/25-jetScale_ne_zero.md#frag-312dc3b1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`norm_gal_periodFactor_div_mul_areaScale_sq`](../../Vacuum/IntegralVacuum.lean/26-norm_gal_periodFactor_div_mul_areaScale_sq.md#frag-20ab6eb8) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 <!-- /frag:links -->
 
 <a id="frag-6e5d8e7a"></a>

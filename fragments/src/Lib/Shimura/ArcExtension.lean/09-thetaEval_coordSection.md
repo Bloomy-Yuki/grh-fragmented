@@ -44,15 +44,15 @@ content_hash: 0aadde90bd35
 
 **Used by:**
 - [`exists_theta_evaluation`](12-exists_theta_evaluation.md#frag-060360c3)
-- [`exists_sections_of_translation_stable`](14-exists_sections_of_translation_stable.md#frag-23459141)
 - [`lift_commutator_iff_weil_pairing`](13-lift_commutator_iff_weil_pairing.md#frag-4ae61a55)
+- [`exists_sections_of_translation_stable`](14-exists_sections_of_translation_stable.md#frag-23459141)
 <!-- /frag:links -->
 
 <a id="frag-2100faf3"></a>
 ## 1 · `thetaEval_coordSection` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1b259ad21016 noted=1b259ad21016 -->

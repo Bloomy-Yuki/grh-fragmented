@@ -56,8 +56,8 @@ content_hash: eaa1c4b7e4ed
 
 **Used by:**
 - [`doubleDatum_apply_fromCols`](09-doubleDatum_apply_fromCols.md#frag-0bed7925)
-- [`theta_splitWeil_doubleDatum`](17-theta_splitWeil_doubleDatum.md#frag-a07f600a)
 - [`rho_fromCols_zero_doubleDatum`](10-rho_fromCols_zero_doubleDatum.md#frag-f7d5ae5a)
+- [`theta_splitWeil_doubleDatum`](17-theta_splitWeil_doubleDatum.md#frag-a07f600a)
 <!-- /frag:links -->
 
 <a id="frag-85c811aa"></a>

@@ -52,15 +52,15 @@ content_hash: "820e62981208"
 - [`IsChosen`](../../../Derivatives/Field/ChosenPlaces.lean/02-piM-and-2-more.md#frag-9ca29f13) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 
 **Used by:**
-- [`IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxCompactAt`](27-IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxC.md#frag-15835f9f)
 - [`IsWeakChainDatum.exists_heckePolyOp_lift`](20-IsWeakChainDatum.exists_heckePolyOp_lift.md#frag-95826191)
+- [`IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxCompactAt`](27-IsWeakChainDatum.liftKernel_omega_translateDatum_of_mem_maxC.md#frag-15835f9f)
 <!-- /frag:links -->
 
 <a id="frag-0d2054f0"></a>
 ## 1 · `IsWeakChainDatum.projOn_translateDatum_eq_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2bbf6be690f2 noted=2bbf6be690f2 -->

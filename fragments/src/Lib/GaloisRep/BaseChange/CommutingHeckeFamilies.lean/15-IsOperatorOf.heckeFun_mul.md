@@ -49,7 +49,7 @@ content_hash: a60f9d07447f
 ## 1 · `IsOperatorOf.heckeFun_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22679e669640 noted=22679e669640 -->

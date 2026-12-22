@@ -47,7 +47,7 @@ content_hash: 6fac375be054
 ## 1 · `one_lt_norm_quadGen` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e86bf65e52a3 noted=e86bf65e52a3 -->

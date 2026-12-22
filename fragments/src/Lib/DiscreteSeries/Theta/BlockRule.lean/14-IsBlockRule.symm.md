@@ -45,7 +45,7 @@ content_hash: 7c0fe404e9a3
 ## 1 · `IsBlockRule.symm` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bf7e1f92d1d0 noted=bf7e1f92d1d0 -->

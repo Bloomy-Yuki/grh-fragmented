@@ -44,14 +44,14 @@ content_hash: ed2c64495547
 - [`Hall.mul_simClassOf`](../HallAlgebra.lean/18-Hall.mul_simClassOf.md#frag-3cbbfef6) · `src/Lib/LocalGL/Green/HallAlgebra.lean`
 
 **Used by:**
-- [`moebius_and_greenCuspidal_lsmul`](16-moebius_and_greenCuspidal_lsmul.md#frag-05202b4f)
-- [`greenCuspidal_mul_constOne`](08-greenCuspidal_mul_constOne.md#frag-2101da51)
-- [`rankInner_greenTau`](../TauFunctions.lean/26-rankInner_greenTau.md#frag-317d3907) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`moebius_eq_one_of_dim_eq_zero`](05-moebius_eq_one_of_dim_eq_zero.md#frag-756c8baf)
+- [`greenCuspidal_mul_constOne`](08-greenCuspidal_mul_constOne.md#frag-2101da51)
 - [`sum_moebius_endOnQuot_eq_zero_of_ne_top`](15-sum_moebius_endOnQuot_eq_zero_of_ne_top.md#frag-e7715a05)
-- [`conj_moebius`](07-conj_moebius.md#frag-00e88b36)
-- [`blockAverage_mulMoebius`](06-blockAverage_mulMoebius.md#frag-0a2f4a82)
+- [`moebius_and_greenCuspidal_lsmul`](16-moebius_and_greenCuspidal_lsmul.md#frag-05202b4f)
+- [`rankInner_greenTau`](../TauFunctions.lean/26-rankInner_greenTau.md#frag-317d3907) · `src/Lib/LocalGL/Green/TauFunctions.lean`
 - [`isSemisimple_of_moebius_ne_zero`](04-isSemisimple_of_moebius_ne_zero.md#frag-41a235d6)
+- [`blockAverage_mulMoebius`](06-blockAverage_mulMoebius.md#frag-0a2f4a82)
+- [`conj_moebius`](07-conj_moebius.md#frag-00e88b36)
 - [`isCuspidal_greenCuspidal`](10-isCuspidal_greenCuspidal.md#frag-cd55245f)
 <!-- /frag:links -->
 

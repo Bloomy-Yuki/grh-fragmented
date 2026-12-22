@@ -52,7 +52,7 @@ content_hash: 02f4ec6875db
 ## 1 · `biInvariantPairs` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0e001c9c9898 noted=0e001c9c9898 -->

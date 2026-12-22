@@ -47,10 +47,10 @@ content_hash: afcb1f7c8ad9
 - [`IsCuspKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/04-IsCuspKernel.md#frag-cf8af27a) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 
 **Used by:**
-- [`one_square_identity_of_isEdgeFamily`](../../../New/Determinant/Exchange/OneSquare.lean/30-one_square_identity_of_isEdgeFamily.md#frag-01bdf0c0) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`IsEdgeFamily.isArrow_lift`](14-IsConjKernelPair.form_mem_rapidFunctions-and-1-more.md#frag-e02ae4be)
 - [`IsEdgeFamily.isArrow_swap`](15-IsEdgeFamily.isArrow_swap.md#frag-0e46bb00)
 - [`IsEdgeFamily.exists_lift_eq_realConv`](17-IsEdgeFamily.exists_lift_eq_realConv.md#frag-a5649000)
-- [`IsEdgeFamily.isArrow_lift`](14-IsConjKernelPair.form_mem_rapidFunctions-and-1-more.md#frag-e02ae4be)
+- [`one_square_identity_of_isEdgeFamily`](../../../New/Determinant/Exchange/OneSquare.lean/30-one_square_identity_of_isEdgeFamily.md#frag-01bdf0c0) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`exists_integral_upIntegrand_eq_mul_integral_lift`](../../../New/Determinant/Exchange/OneSquare.lean/21-exists_integral_upIntegrand_eq_mul_integral_lift.md#frag-8b10c658) · `src/New/Determinant/Exchange/OneSquare.lean`
 <!-- /frag:links -->
 

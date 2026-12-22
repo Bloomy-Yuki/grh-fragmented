@@ -50,26 +50,26 @@ content_hash: dc9466216084
 - [`rankTwist`](../../../Weil/DualPair/Defs.lean/08-AutChar.spaceChar-and-2-more.md#frag-c65ed6a2) · `src/Lib/Weil/DualPair/Defs.lean`
 
 **Used by:**
-- [`New.Parameters.norm_multiplierRatio`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/05-New.Parameters.norm_multiplierRatio.md#frag-2767f017) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`upsilonU1_detFin_eq_one_of_mem_stdLevel`](../TameModulus.lean/05-upsilonU1_detFin_eq_one_of_mem_stdLevel.md#frag-fd6db520) · `src/Lib/ClassField/HeckeCharacter/TameModulus.lean`
-- [`exists_mul_stdClassSum_eq_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-107902ee) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
-- [`untwistedLiftChar_hasWeight`](../../../../New/Reduction/Data/LevelAndTwists.lean/20-untwistedLiftChar_hasWeight.md#frag-215e7ae0) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`New.Parameters.norm_multiplierRatio`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/05-New.Parameters.norm_multiplierRatio.md#frag-2767f017) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`quotientPair`](../../../../New/Determinant/Chain/Moduli.lean/16-quotientPair.md#frag-432aade4) · `src/New/Determinant/Chain/Moduli.lean`
+- [`exists_mul_stdClassSum_eq_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-107902ee) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
 - [`carrierChar_hasWeight`](../../../../New/OneLift/ComparisonOperator/ExchangeData.lean/10-carrierChar_hasWeight.md#frag-560bf0d0) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 - [`mul_mul_thetaKernelPairing_mem_rapidFunctions`](../../../../New/OneLift/ComparisonOperator/GluingMaps.lean/31-mul_mul_thetaKernelPairing_mem_rapidFunctions.md#frag-6f6136d4) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
 - [`integral_mul_sum_choiceFn_eq_zero`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/23-integral_mul_sum_choiceFn_eq_zero.md#frag-b1a9ee5b) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`exchangePair`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`charW_hasWeight`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/10-charW_hasWeight-and-2-more.md#frag-18887782) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
-- [`exists_hasEmptyRow`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/11-exists_hasEmptyRow.md#frag-357cc894) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`exists_mul_stdClassSum_eq_carrierForm`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-71767cbb) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`IsTameFor.exists_inv_rankTwist_inv`](../../../../New/Determinant/Exchange/OneSquare.lean/06-IsTameFor.exists_inv_rankTwist_inv.md#frag-7335a3f5) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`exists_sum_choiceFn_eq_integral`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/15-exists_sum_choiceFn_eq_integral.md#frag-800893f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`untwistedLiftChar_hasWeight`](../../../../New/Reduction/Data/LevelAndTwists.lean/20-untwistedLiftChar_hasWeight.md#frag-215e7ae0) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum`](../../../SiegelWeil/Formula/LagrangianZeroTerms.lean/31-New.SiegelWeil.norm_qPochhammer_mul_norm_eq_norm_sum.md#frag-a7efe6e1) · `src/Lib/SiegelWeil/Formula/LagrangianZeroTerms.lean`
 - [`exists_stdClassSum_eq_mul_integral_modKernel`](../../../../New/Determinant/Exchange/ExplicitMatching.lean/23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-c44eaca9) · `src/New/Determinant/Exchange/ExplicitMatching.lean`
+- [`IsTameFor.exists_inv_rankTwist_inv`](../../../../New/Determinant/Exchange/OneSquare.lean/06-IsTameFor.exists_inv_rankTwist_inv.md#frag-7335a3f5) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`exists_sum_choiceFn_eq_integral`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/15-exists_sum_choiceFn_eq_integral.md#frag-800893f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`exists_choiceFn_approx`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/20-exists_choiceFn_approx.md#frag-c690dd47) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
-- [`vacuumSum_eq_L_div_eulerProd`](../../../SiegelWeil/RallisInner/SharpData.lean/34-vacuumSum_eq_L_div_eulerProd.md#frag-3f11784a) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`exchangePair`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/04-exchangePair.md#frag-0a7d3e1b) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`exists_mul_stdClassSum_eq_carrierForm`](../../../../New/OneLift/ComparisonOperator/ThreeExchanges.lean/08-exists_mul_stdClassSum_eq_carrierForm.md#frag-71767cbb) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
+- [`exists_hasEmptyRow`](../../../../New/OneLift/HeckeValues/AlgebraicPartSize.lean/11-exists_hasEmptyRow.md#frag-357cc894) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`charW_hasWeight`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/10-charW_hasWeight-and-2-more.md#frag-18887782) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 - [`vacuumCoeff_ofSplitPlace_uniformizer_zpow`](../../../SiegelWeil/RallisInner/SharpData.lean/31-vacuumCoeff_ofSplitPlace_uniformizer_zpow.md#frag-517f9bb3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`vacuumSum_pair`](../../../SiegelWeil/RallisInner/SharpData.lean/33-vacuumSum_pair.md#frag-cc9718e3) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
+- [`vacuumSum_eq_L_div_eulerProd`](../../../SiegelWeil/RallisInner/SharpData.lean/34-vacuumSum_eq_L_div_eulerProd.md#frag-3f11784a) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 <!-- /frag:links -->
 
 <a id="frag-33041dc6"></a>

@@ -48,11 +48,11 @@ content_hash: 3416bafb5805
 - [`ratCoordMatrix_eq`](../Grading.lean/41-ratCoordMatrix_eq-and-1-more.md#frag-04a12f21) · `src/Lib/Weil/Periods/Grading.lean`
 
 **Used by:**
-- [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-49b7d948) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`constTerm_eq_theta_zeroTerm`](16-constTerm_eq_theta_zeroTerm.md#frag-6f40e80a)
-- [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-832ba33f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`exists_equiv_constTerm_eq_theta_slice`](22-exists_equiv_constTerm_eq_theta_slice.md#frag-841024fe)
 - [`constTerm_eq_homBicharacter_mul`](21-constTerm_eq_homBicharacter_mul.md#frag-940dfe04)
+- [`exists_equiv_constTerm_eq_theta_slice`](22-exists_equiv_constTerm_eq_theta_slice.md#frag-841024fe)
+- [`DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/05-DoubleLiftData.constTerm_mul_constTerm_eq_inv_mul_zeroTerm.md#frag-832ba33f) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap`](../../../../New/UpperBound/Seesaw/UnfoldingStages.lean/07-DoubleLiftData.exists_add_eq_homAtPoint_stackedStringMap.md#frag-49b7d948) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`hasDegreeGe_ratCoordMatrix_onHom_sub_one`](30-hasDegreeGe_ratCoordMatrix_onHom_sub_one.md#frag-036bfdbf)
 <!-- /frag:links -->
 

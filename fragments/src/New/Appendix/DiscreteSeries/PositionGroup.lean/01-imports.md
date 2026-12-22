@@ -35,16 +35,16 @@ content_hash: 43935563ff07
 <!-- frag:links -->
 **Source:** [`src/New/Appendix/DiscreteSeries/PositionGroup.lean` L2–42](../../../../../../src/New/Appendix/DiscreteSeries/PositionGroup.lean#L2-L42) · **File overview:** [PositionGroup.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Appendix/DiscreteSeries/Periods.lean`](../Periods.lean/README.md)
+- [`src/New/Appendix/DiscreteSeries/StationaryPosition.lean`](../StationaryPosition.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-bdc0d80d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=84261195f193 noted=84261195f193 -->
@@ -56,10 +56,7 @@ import New.Appendix.DiscreteSeries.StationaryPosition
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-b05c2ae2"></a>

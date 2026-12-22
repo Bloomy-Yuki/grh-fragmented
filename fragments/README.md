@@ -19,7 +19,7 @@ $$\operatorname{Re}s\gt\tfrac12\implies L(s,\chi)\neq 0 .$$
 
 | Fragments | Reviewed by a human | Stale | Not described yet | High risk | Avg code health |
 |---|---|---|---|---|---|
-| 19622 | 0 (0%) | 0 | 19311 | 18 | 8.9/10 |
+| 19659 | 0 (0%) | 0 | 19348 | 18 | 8.9/10 |
 
 ## Start here: needs attention
 
@@ -27,29 +27,31 @@ Unreviewed fragments with the lowest code health or the highest risk come first.
 
 | Fragment | File | Health | Risk | Summary |
 |---|---|---|---|---|
-| [Short definitions: `New.Parameters.constantBound`, `New.Parameters.IsSparse`, `New.Parameters.logLevelMin`](src/New/Reduction/Data/AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md) | `src/New/Reduction/Data/AdmissibleData.lean` | 7/10 | medium | Defines the constant depending on q₀ and d, the sparseness of a set of places, and log N₋… |
-| [`New.Data`](src/New/Reduction/Data/AdmissibleData.lean/03-New.Data.md) | `src/New/Reduction/Data/AdmissibleData.lean` | 7/10 | medium | The structure of admissible data: scales x ≪ x₁ ≪ b, ranks m and r, the field E, sparse b… |
-| [`targetLattice`](src/New/Reduction/IntegralTargetForms.lean/03-targetLattice.md) | `src/New/Reduction/IntegralTargetForms.lean` | 7/10 | medium | Definition of the twisted lattice of target forms: maps are the chains of lifts Θ_ϑ, inte… |
-| [`divisibilityError`](src/New/Reduction/ShortAndEnough.lean/02-divisibilityError.md) | `src/New/Reduction/ShortAndEnough.lean` | 7/10 | medium | Fixes numbers err_l, one for each l, allowed as errors in the divisibility of the composi… |
-| [`TwistedLattice`](src/New/Reduction/Lattices/TwistedLattice.lean/07-TwistedLattice.md) | `src/New/Reduction/Lattices/TwistedLattice.lean` | 8/10 | high | Defines a twisted lattice on V: maps Θ_ξ to inner product spaces, integral vectors at eac… |
-| [Short definitions: `conjCoord`, `normSqAt`, `CovolumeLe`](src/New/Reduction/Lattices/TwistedLattice.lean/17-conjCoord-and-2-more.md) | `src/New/Reduction/Lattices/TwistedLattice.lean` | 8/10 | high | Defines, for automorphisms σ of ℂ, conjugate coordinates and norms of Θ₁y, and "covolume… |
-| [`star_inequality`](src/New/Reduction/MainInequality.lean/02-star_inequality.md) | `src/New/Reduction/MainInequality.lean` | 8/10 | high | Main inequality (⋆): for every datum D, m·rem ≤ f·a·(log b)⁵, an upper bound for weighted… |
-| [Short definitions: `seesawConst`, `scaledInclusion`, `projectedPoincare`, `normalizedPoincare`](src/New/Reduction/ShortAndEnough.lean/11-seesawConst-and-3-more.md) | `src/New/Reduction/ShortAndEnough.lean` | 8/10 | high | Defines the seesaw constant c_ss and the translates s𝔭 = c_B·c_ss⁻¹·#Ḡ·e₀ s 𝒫 of the norm… |
-| [`span_short_integralRamified_eq_top`](src/New/Reduction/ShortAndEnough.lean/16-span_short_integralRamified_eq_top.md) | `src/New/Reduction/ShortAndEnough.lean` | 8/10 | high | Theorem A (a): the source is spanned by integral forms φ with ‖Θ₁(s𝔭φ)‖²_σ ≤ exp(main − m… |
-| [`exists_le_finrank_iSup_range_normalizedPoincare`](src/New/Reduction/ShortAndEnough.lean/24-exists_le_finrank_iSup_range_normalizedPoincare.md) | `src/New/Reduction/ShortAndEnough.lean` | 8/10 | high | Few translates suffice: some t with #t·dim(source) ≤ 5·d_T·log(1+2b²) has images s𝔭 spann… |
-| [`New.LFunction_ne_zero_of_primeRemainder_le`](src/New/Reduction/Zeros/Criterion.lean/02-New.LFunction_ne_zero_of_primeRemainder_le.md) | `src/New/Reduction/Zeros/Criterion.lean` | 8/10 | high | One-sided criterion: if R_{q₀}(x) ≤ x^(β−1) for large x and all primes d ≡ d₀ mod q₀, the… |
-| [Short definitions: `M`, `aPlaces`, `shiftedWeight`, `liftWeight`, `primeSum`, `errorUnit`, `jetSize`, `directionAmount`](src/New/Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md) | `src/New/Reduction/Data/AdmissibleData.lean` | 8/10 | medium | Level M = p₀p₁, a-places, lift weights κⱼ = κ + (j+½)Δ, the prime sum, jet size and the d… |
-| [`Parameters.exists_large_isSparse`](src/New/Reduction/Data/Existence.lean/07-Parameters.exists_large_isSparse.md) | `src/New/Reduction/Data/Existence.lean` | 8/10 | medium | Constructs at least H^n/(nH²) places ≡ -1 mod q₀ that are sparse for all primes ℓ ≤ L, fr… |
-| [`Parameters.exists_isSparse_of_ranks`](src/New/Reduction/Data/Existence.lean/22-Parameters.exists_isSparse_of_ranks.md) | `src/New/Reduction/Data/Existence.lean` | 8/10 | medium | The large sparse set of places exists for the ranks m, r at x = exp y, sparse for all pri… |
-| [`Parameters.IsAdmissibleData.exists_hasFields`](src/New/Reduction/Data/Existence.lean/31-Parameters.IsAdmissibleData.exists_hasFields.md) | `src/New/Reduction/Data/Existence.lean` | 8/10 | medium | At a large scale W, any admissible data at x and W are the fields of a data term D, with… |
+| [Short definitions: `New.Parameters.constantBound`, `New.Parameters.IsSparse`, `New.Parameters.logLevelMin`](src/New/Reduction/Data/AdmissibleData.lean/02-New.Parameters.constantBound-and-2-more.md) | `src/New/Reduction/Data/AdmissibleData.lean` | 7/10 | medium | Defines the constant depending on q₀ and d, the sparseness of a set of places, and log N₋, the lower end of the level r… |
+| [`New.Data`](src/New/Reduction/Data/AdmissibleData.lean/03-New.Data.md) | `src/New/Reduction/Data/AdmissibleData.lean` | 7/10 | medium | The structure of admissible data: scales x ≪ x₁ ≪ b, ranks m and r, the field E, sparse b-places, weights, primes p₀, p… |
+| [`targetLattice`](src/New/Reduction/IntegralTargetForms.lean/03-targetLattice.md) | `src/New/Reduction/IntegralTargetForms.lean` | 7/10 | medium | Definition of the twisted lattice of target forms: maps are the chains of lifts Θ_ϑ, integrality is that of lifted form… |
+| [`divisibilityError`](src/New/Reduction/ShortAndEnough.lean/02-divisibilityError.md) | `src/New/Reduction/ShortAndEnough.lean` | 7/10 | medium | Fixes numbers err_l, one for each l, allowed as errors in the divisibility of the composite lift. |
+| [`TwistedLattice`](src/New/Reduction/Lattices/TwistedLattice.lean/07-TwistedLattice.md) | `src/New/Reduction/Lattices/TwistedLattice.lean` | 8/10 | high | Defines a twisted lattice on V: maps Θ_ξ to inner product spaces, integral vectors at each ι, and rational Gram coordin… |
+| [Short definitions: `conjCoord`, `normSqAt`, `CovolumeLe`](src/New/Reduction/Lattices/TwistedLattice.lean/17-conjCoord-and-2-more.md) | `src/New/Reduction/Lattices/TwistedLattice.lean` | 8/10 | high | Defines, for automorphisms σ of ℂ, conjugate coordinates and norms of Θ₁y, and "covolume at most c" for a family. |
+| [`star_inequality`](src/New/Reduction/MainInequality.lean/02-star_inequality.md) | `src/New/Reduction/MainInequality.lean` | 8/10 | high | Main inequality (⋆): for every datum D, m·rem ≤ f·a·(log b)⁵, an upper bound for weighted prime sums less their expecte… |
+| [Short definitions: `seesawConst`, `scaledInclusion`, `projectedPoincare`, `normalizedPoincare`](src/New/Reduction/ShortAndEnough.lean/11-seesawConst-and-3-more.md) | `src/New/Reduction/ShortAndEnough.lean` | 8/10 | high | Defines the seesaw constant c_ss and the translates s𝔭 = c_B·c_ss⁻¹·#Ḡ·e₀ s 𝒫 of the normalised map from source to targ… |
+| [`span_short_integralRamified_eq_top`](src/New/Reduction/ShortAndEnough.lean/16-span_short_integralRamified_eq_top.md) | `src/New/Reduction/ShortAndEnough.lean` | 8/10 | high | Theorem A (a): the source is spanned by integral forms φ with ‖Θ₁(s𝔭φ)‖²_σ ≤ exp(main − m·rem + f·a·log⁴b) for all s an… |
+| [`exists_le_finrank_iSup_range_normalizedPoincare`](src/New/Reduction/ShortAndEnough.lean/24-exists_le_finrank_iSup_range_normalizedPoincare.md) | `src/New/Reduction/ShortAndEnough.lean` | 8/10 | high | Few translates suffice: some t with #t·dim(source) ≤ 5·d_T·log(1+2b²) has images s𝔭 spanning ≥ (1 − 4/b²)·d_T dimension… |
+| [`New.LFunction_ne_zero_of_primeRemainder_le`](src/New/Reduction/Zeros/Criterion.lean/02-New.LFunction_ne_zero_of_primeRemainder_le.md) | `src/New/Reduction/Zeros/Criterion.lean` | 8/10 | high | One-sided criterion: if R_{q₀}(x) ≤ x^(β−1) for large x and all primes d ≡ d₀ mod q₀, then L(ρ, ψ) ≠ 0 for Re ρ > β, ρ… |
+| [Short definitions: `M`, `aPlaces`, `shiftedWeight`, `liftWeight`, `primeSum`, `errorUnit`, `jetSize`, `directionAmount`](src/New/Reduction/Data/AdmissibleData.lean/06-M-and-7-more.md) | `src/New/Reduction/Data/AdmissibleData.lean` | 8/10 | medium | Level M = p₀p₁, a-places, lift weights κⱼ = κ + (j+½)Δ, the prime sum, jet size and the direction amount Σ(s∞ − s_fin). |
+| [`Parameters.exists_large_isSparse`](src/New/Reduction/Data/Existence.lean/07-Parameters.exists_large_isSparse.md) | `src/New/Reduction/Data/Existence.lean` | 8/10 | medium | Constructs at least H^n/(nH²) places ≡ -1 mod q₀ that are sparse for all primes ℓ ≤ L, from Behrend's set of exponents. |
+| [`Parameters.exists_isSparse_of_ranks`](src/New/Reduction/Data/Existence.lean/22-Parameters.exists_isSparse_of_ranks.md) | `src/New/Reduction/Data/Existence.lean` | 8/10 | medium | The large sparse set of places exists for the ranks m, r at x = exp y, sparse for all primes ℓ ≤ kt. |
+| [`Parameters.IsAdmissibleData.exists_hasFields`](src/New/Reduction/Data/Existence.lean/31-Parameters.IsAdmissibleData.exists_hasFields.md) | `src/New/Reduction/Data/Existence.lean` | 8/10 | medium | At a large scale W, any admissible data at x and W are the fields of a data term D, with log b in [W⁶, W⁶+1]. |
+
+These are the first 15 of 113. The rest move up as you review.
 
 ## Map
 
-- [`scripts/`](scripts/README.md) · 1 fragments, 0 reviewed
-  - [`PrintAxioms.lean`](scripts/PrintAxioms.lean/README.md) · 1 fragments, 0 reviewed
-- [`src/`](src/README.md) · 19619 fragments, 0 reviewed
-  - [`Lib/`](src/Lib/README.md) · 11920 fragments, 0 reviewed
-    - [`Adelic/`](src/Lib/Adelic/README.md) · 1322 fragments, 0 reviewed
+- [`scripts/`](scripts/README.md) · 1 fragment, 0 reviewed
+  - [`PrintAxioms.lean`](scripts/PrintAxioms.lean/README.md) · 1 fragment, 0 reviewed
+- [`src/`](src/README.md) · 19656 fragments, 0 reviewed
+  - [`Lib/`](src/Lib/README.md) · 11957 fragments, 0 reviewed
+    - [`Adelic/`](src/Lib/Adelic/README.md) · 1359 fragments, 0 reviewed
       - [`Adeles/`](src/Lib/Adelic/Adeles/README.md) · 231 fragments, 0 reviewed
         - [`AdditiveCharacter.lean`](src/Lib/Adelic/Adeles/AdditiveCharacter.lean/README.md) · 26 fragments, 0 reviewed
         - [`Basic.lean`](src/Lib/Adelic/Adeles/Basic.lean/README.md) · 91 fragments, 0 reviewed
@@ -67,9 +69,9 @@ Unreviewed fragments with the lowest code health or the highest risk come first.
         - [`RealConvolution.lean`](src/Lib/Adelic/AutomorphicForms/RealConvolution.lean/README.md) · 30 fragments, 0 reviewed
         - [`SmoothAlgebraicForms.lean`](src/Lib/Adelic/AutomorphicForms/SmoothAlgebraicForms.lean/README.md) · 25 fragments, 0 reviewed
         - [`UnipotentRadical.lean`](src/Lib/Adelic/AutomorphicForms/UnipotentRadical.lean/README.md) · 24 fragments, 0 reviewed
-      - [`Hecke/`](src/Lib/Adelic/Hecke/README.md) · 29 fragments, 0 reviewed
+      - [`Hecke/`](src/Lib/Adelic/Hecke/README.md) · 66 fragments, 0 reviewed
         - [`Basic.lean`](src/Lib/Adelic/Hecke/Basic.lean/README.md) · 23 fragments, 0 reviewed
-        - [`ClassSums.lean`](src/Lib/Adelic/Hecke/ClassSums.lean/README.md) · 6 fragments, 0 reviewed
+        - [`ClassSums.lean`](src/Lib/Adelic/Hecke/ClassSums.lean/README.md) · 43 fragments, 0 reviewed
       - [`QuotientMeasure/`](src/Lib/Adelic/QuotientMeasure/README.md) · 82 fragments, 0 reviewed
         - [`Basic.lean`](src/Lib/Adelic/QuotientMeasure/Basic.lean/README.md) · 42 fragments, 0 reviewed
         - [`IwasawaUnfolding.lean`](src/Lib/Adelic/QuotientMeasure/IwasawaUnfolding.lean/README.md) · 24 fragments, 0 reviewed

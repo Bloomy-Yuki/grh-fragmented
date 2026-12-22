@@ -35,16 +35,17 @@ content_hash: 68a325ee0107
 <!-- frag:links -->
 **Source:** [`src/New/Spanning/Bessel/Orthonormality.lean` L2–39](../../../../../../src/New/Spanning/Bessel/Orthonormality.lean#L2-L39) · **File overview:** [Orthonormality.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/Bessel/SchurBound.lean`](../../../../Lib/DiscreteSeries/Bessel/SchurBound.lean/README.md)
+- [`src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`](../../../../Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean/README.md)
+- [`src/New/Spanning/Bessel/Basic.lean`](../Basic.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-045a932f"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9dc633fbf1f4 noted=9dc633fbf1f4 -->
@@ -57,10 +58,7 @@ import New.Spanning.Bessel.Basic
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-f1d06ed1"></a>

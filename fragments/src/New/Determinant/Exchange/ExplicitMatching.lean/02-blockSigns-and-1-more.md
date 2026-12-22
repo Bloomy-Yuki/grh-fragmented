@@ -43,18 +43,18 @@ content_hash: 1de00222770c
 
 **Used by:**
 - [`coe_inv_posBlockEmb`, `posBlockEmb_mem_blockDiagAlg`](03-coe_inv_posBlockEmb-and-1-more.md#frag-0a832a72)
-- [`exists_mul_apply_eq_apply_matchedPoly`](18-exists_mul_apply_eq_apply_matchedPoly.md#frag-0b05af58)
-- [`exists_mul_stdClassSum_eq_integral_modKernel`](24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-107902ee)
-- [`signs_eq_blockSigns_signOrder`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/16-signs_eq_blockSigns_signOrder.md#frag-3c75c8f8) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
-- [`integral_modKernel_stackedDetProd`](21-integral_modKernel_stackedDetProd.md#frag-5c32ed51)
-- [`exists_stdClassSum_eq_of_exchange`](22-exists_stdClassSum_eq_of_exchange.md#frag-64fc6e66)
-- [`card_neg_blockSigns`, `principalMinor_posBlockEmb_eq_one`, `continuous_posBlockEmb`](05-principalMinor_posBlockEmb_eq_one-and-2-more.md#frag-7435108a)
-- [`exists_stdClassSum_eq_mul_integral_modKernel`](23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-7c0599da)
-- [`realPairWeil_matchedPoly`](11-realPairWeil_matchedPoly.md#frag-99a813a1)
-- [`exists_mul_eq_circle_mean`](15-exists_mul_eq_circle_mean.md#frag-c865c617)
-- [`integral_modKernel_matchedPoly_of_isEmpty`](29-integral_modKernel_matchedPoly_of_isEmpty.md#frag-d108d6e3)
 - [`principalMinor_posBlockEmb_eq_det`](04-principalMinor_posBlockEmb_eq_det.md#frag-de707717)
+- [`principalMinor_posBlockEmb_eq_one`, `card_neg_blockSigns`, `continuous_posBlockEmb`](05-principalMinor_posBlockEmb_eq_one-and-2-more.md#frag-7a057d8d)
 - [`posFockVector`](08-posFockVector.md#frag-fd785be7)
+- [`realPairWeil_matchedPoly`](11-realPairWeil_matchedPoly.md#frag-99a813a1)
+- [`exists_mul_eq_circle_mean`](15-exists_mul_eq_circle_mean.md#frag-de2fc676)
+- [`exists_mul_apply_eq_apply_matchedPoly`](18-exists_mul_apply_eq_apply_matchedPoly.md#frag-5036c127)
+- [`integral_modKernel_stackedDetProd`](21-integral_modKernel_stackedDetProd.md#frag-5c32ed51)
+- [`exists_stdClassSum_eq_of_exchange`](22-exists_stdClassSum_eq_of_exchange.md#frag-fed9e059)
+- [`exists_stdClassSum_eq_mul_integral_modKernel`](23-exists_stdClassSum_eq_mul_integral_modKernel.md#frag-7c0599da)
+- [`exists_mul_stdClassSum_eq_integral_modKernel`](24-exists_mul_stdClassSum_eq_integral_modKernel.md#frag-69db6b27)
+- [`integral_modKernel_matchedPoly_of_isEmpty`](29-integral_modKernel_matchedPoly_of_isEmpty.md#frag-d108d6e3)
+- [`signs_eq_blockSigns_signOrder`](../../../OneLift/ComparisonOperator/ThreeExchanges.lean/16-signs_eq_blockSigns_signOrder.md#frag-3c75c8f8) · `src/New/OneLift/ComparisonOperator/ThreeExchanges.lean`
 - [`realPairWeil_stackedDetProd`](10-realPairWeil_stackedDetProd.md#frag-902e5f90)
 <!-- /frag:links -->
 

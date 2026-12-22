@@ -41,8 +41,8 @@ content_hash: 65458c4d619b
 
 **Used by:**
 - [`IsTameExponent.pow_apply_charName`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/06-IsTameExponent.pow_apply_charName.md#frag-27a937e5) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
-- [`thetaChar_eq_apply_norm_pow`](13-thetaChar_eq_apply_norm_pow.md#frag-6f5e0531)
 - [`thetaChar_mul`](12-thetaChar_mul.md#frag-7ab0a61c)
+- [`thetaChar_eq_apply_norm_pow`](13-thetaChar_eq_apply_norm_pow.md#frag-6f5e0531)
 <!-- /frag:links -->
 
 <a id="frag-996b8b9a"></a>

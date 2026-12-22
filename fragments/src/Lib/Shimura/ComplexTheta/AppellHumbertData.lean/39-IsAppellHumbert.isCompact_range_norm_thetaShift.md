@@ -42,8 +42,8 @@ content_hash: b86dd886d917
 - [`IsAppellHumbert.thetaShift_add_eq_smul_of_mem`](27-IsAppellHumbert.thetaShift_add_eq_smul_of_mem.md#frag-70b8a521)
 
 **Used by:**
-- [`IsAppellHumbert.apply_smul_of_nonpos`](40-IsAppellHumbert.apply_smul_of_nonpos.md#frag-86ef8900)
 - [`exists_norm_twistedTranslate_theta_le`](../../../CM/FiniteLattices.lean/10-exists_norm_twistedTranslate_theta_le.md#frag-fa8e8b75) · `src/Lib/CM/FiniteLattices.lean`
+- [`IsAppellHumbert.apply_smul_of_nonpos`](40-IsAppellHumbert.apply_smul_of_nonpos.md#frag-86ef8900)
 <!-- /frag:links -->
 
 <a id="frag-0db61a22"></a>

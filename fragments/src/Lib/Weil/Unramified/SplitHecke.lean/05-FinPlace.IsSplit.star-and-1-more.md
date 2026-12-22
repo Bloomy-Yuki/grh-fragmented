@@ -40,16 +40,16 @@ content_hash: 6c0ead71b38a
 - [`Gf.supportedOn`](../../../Adelic/Unitary/Defs.lean/19-stdLevel.map-and-4-more.md#frag-a4294a34) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`hecke_transfer_of_equivariant`](../HeckeTransfer.lean/21-hecke_transfer_of_equivariant.md#frag-027e0420) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`heckePolyOp_adjoint`](21-HasHeckePolynomial.smul-and-2-more.md#frag-1463e42c)
-- [`heckeSplit_star`](09-heckeSplit_star.md#frag-19f8a56a)
-- [`heckePolyOp_pairWeilTarget`](../HeckeTransfer.lean/20-heckePolyOp_pairWeilTarget.md#frag-35c34830) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`hecke_transfer_of_pairing`](../HeckeTransfer.lean/22-hecke_transfer_of_pairing.md#frag-5f0c4f68) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
-- [`heckeSplit_dual`](10-heckeSplit_dual.md#frag-6349892d)
-- [`heckePolyOp_eq_sum`](../HeckeTransfer.lean/06-heckePolyOp_eq_sum.md#frag-68a77985) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`New.HasHeckePolyAt.rightRegular_ofSplitPlace_scalar`](../../../GaloisRep/Main/AttachedRepresentations.lean/18-New.HasHeckePolyAt.rightRegular_ofSplitPlace_scalar.md#frag-90909d7b) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
-- [`heckeSplit_adjoint`](12-heckeSplit_adjoint.md#frag-d03c7425)
+- [`heckePolyOp_eq_sum`](../HeckeTransfer.lean/06-heckePolyOp_eq_sum.md#frag-68a77985) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`heckePolyOp_pairWeilTarget`](../HeckeTransfer.lean/20-heckePolyOp_pairWeilTarget.md#frag-dee2eca7) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`hecke_transfer_of_equivariant`](../HeckeTransfer.lean/21-hecke_transfer_of_equivariant.md#frag-c34affc7) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`hecke_transfer_of_pairing`](../HeckeTransfer.lean/22-hecke_transfer_of_pairing.md#frag-5f0c4f68) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
 - [`lift_swap_heckePolyOp`](../HeckeTransfer.lean/23-lift_swap_heckePolyOp.md#frag-e3d2c6dc) · `src/Lib/Weil/Unramified/HeckeTransfer.lean`
+- [`heckeSplit_star`](09-heckeSplit_star.md#frag-19f8a56a)
+- [`heckeSplit_dual`](10-heckeSplit_dual.md#frag-6349892d)
+- [`heckeSplit_adjoint`](12-heckeSplit_adjoint.md#frag-d03c7425)
+- [`heckePolyOp_adjoint`](21-HasHeckePolynomial.smul-and-2-more.md#frag-1463e42c)
 <!-- /frag:links -->
 
 <a id="frag-5ed99afc"></a>

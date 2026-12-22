@@ -52,7 +52,7 @@ content_hash: b6095a77046d
 ## 1 · `kAdelic_mulVec_mem_ratVectors` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=47ef6bd50dc2 noted=47ef6bd50dc2 -->

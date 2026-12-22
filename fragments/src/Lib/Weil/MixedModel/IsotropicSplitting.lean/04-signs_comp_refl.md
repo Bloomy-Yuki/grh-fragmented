@@ -38,27 +38,27 @@ content_hash: c13e568f6de6
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/28-IsPeriodIdentity.md#frag-0db7f948) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`arrowProduct_apply`](../../DualPair/TwoEdges.lean/03-arrowProduct_apply.md#frag-1e7ab1ea) · `src/Lib/Weil/DualPair/TwoEdges.lean`
-- [`realPairWeil_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/21-realPairWeil_exchangeSection.md#frag-29dc693e) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`exists_theta_boxProd_eq_mul`](../ThetaInvariance.lean/20-exists_theta_boxProd_eq_mul.md#frag-3670de3a) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`thetaOnRealData_boxProd_eq_mul`](../../../../New/Determinant/Exchange/LargeTriple.lean/10-thetaOnRealData_boxProd_eq_mul.md#frag-49c72eed) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`exists_isSchwartzVector_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/15-exchangeSection.md#frag-76123cd3) · `src/New/Determinant/Exchange/RealVectors.lean`
-- [`realVec_realCoordSum`](../RealTheta.lean/11-realVec_realCoordSum.md#frag-7fe80271) · `src/Lib/Weil/MixedModel/RealTheta.lean`
-- [`exists_theta_boxProd_ne_zero`](../ThetaInvariance.lean/21-exists_theta_boxProd_ne_zero.md#frag-85ebbbd9) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`theta_omega_ratEmbed`](../ThetaInvariance.lean/22-theta_omega_ratEmbed.md#frag-a01d3355) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`IsAdapted.omega_projReal_of_isMixedLaw`](../RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`
-- [`namedVector_det_fromCols_eq_boxProd`](../../../../New/Determinant/Exchange/LargeTriple.lean/17-namedVector_det_fromCols_eq_boxProd.md#frag-d6ebdf70) · `src/New/Determinant/Exchange/LargeTriple.lean`
-- [`arrowProduct`](../../DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`modKernel_sum_right`](../../DualPair/KernelLaws.lean/15-modKernel_sum_right.md#frag-fd14761c) · `src/Lib/Weil/DualPair/KernelLaws.lean`
+- [`arrowProduct`](../../DualPair/TwoEdges.lean/02-flipSum-and-4-more.md#frag-f41d76aa) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`arrowProduct_apply`](../../DualPair/TwoEdges.lean/03-arrowProduct_apply.md#frag-1e7ab1ea) · `src/Lib/Weil/DualPair/TwoEdges.lean`
+- [`realVec_realCoordSum`](../RealTheta.lean/11-realVec_realCoordSum.md#frag-7fe80271) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`IsAdapted.omega_projReal_of_isMixedLaw`](../RealTheta.lean/17-IsAdapted.omega_projReal_of_isMixedLaw.md#frag-bb37be17) · `src/Lib/Weil/MixedModel/RealTheta.lean`
+- [`exists_theta_boxProd_eq_mul`](../ThetaInvariance.lean/20-exists_theta_boxProd_eq_mul.md#frag-3670de3a) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`exists_theta_boxProd_ne_zero`](../ThetaInvariance.lean/21-exists_theta_boxProd_ne_zero.md#frag-f6397d23) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`theta_omega_ratEmbed`](../ThetaInvariance.lean/22-theta_omega_ratEmbed.md#frag-a01d3355) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`thetaOnRealData_boxProd_eq_mul`](../../../../New/Determinant/Exchange/LargeTriple.lean/10-thetaOnRealData_boxProd_eq_mul.md#frag-95944ad3) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`namedVector_det_fromCols_eq_boxProd`](../../../../New/Determinant/Exchange/LargeTriple.lean/17-namedVector_det_fromCols_eq_boxProd.md#frag-d6ebdf70) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`IsPeriodIdentity`](../../../../New/Determinant/Exchange/LargeTriple.lean/28-IsPeriodIdentity.md#frag-0db7f948) · `src/New/Determinant/Exchange/LargeTriple.lean`
+- [`exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/15-exchangeSection.md#frag-76123cd3) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`exists_isSchwartzVector_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`realPairWeil_exchangeSection`](../../../../New/Determinant/Exchange/RealVectors.lean/21-realPairWeil_exchangeSection.md#frag-29dc693e) · `src/New/Determinant/Exchange/RealVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-a8ba0634"></a>
 ## 1 · `signs_comp_refl` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=116f88fa2a11 noted=116f88fa2a11 -->

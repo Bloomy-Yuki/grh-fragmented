@@ -51,8 +51,8 @@ content_hash: fca050e6e3d9
 - [`card_residueRing_twistModulus`](../../Chain/Moduli.lean/02-card_residueRing_twistModulus.md#frag-be7e678e) · `src/New/Determinant/Chain/Moduli.lean`
 
 **Used by:**
-- [`isProportional_lastPathPeriod`](../LastPath.lean/37-isProportional_lastPathPeriod.md#frag-55abd114) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 - [`exists_diagonalPeriodForm_transposedChain_eq`](30-exists_diagonalPeriodForm_transposedChain_eq.md#frag-6490664b)
+- [`isProportional_lastPathPeriod`](../LastPath.lean/37-isProportional_lastPathPeriod.md#frag-55abd114) · `src/New/Determinant/AuxiliaryForms/LastPath.lean`
 <!-- /frag:links -->
 
 <a id="frag-9ceed219"></a>

@@ -60,9 +60,9 @@ content_hash: 0042e1703dee
 - [`mem_stdLattice_iff_selfDualAddChar`](../../Construction/FiniteMultiplier.lean/20-mem_stdLattice_iff_selfDualAddChar.md#frag-fabaefb5) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a)
-- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e)
 - [`IsAdapted.omega_projOn_adelic_of_isMixedLaw`](19-IsAdapted.omega_projOn_adelic_of_isMixedLaw.md#frag-863bd7a3)
+- [`IsAdapted.exists_omega_vacElem_of_isMixedLaw`](20-IsAdapted.exists_omega_vacElem_of_isMixedLaw.md#frag-73f28e9e)
+- [`IsAdapted.omega_schrodingerOp_of_isMixedLaw`](21-IsAdapted.omega_schrodingerOp_of_isMixedLaw.md#frag-1255ab3a)
 <!-- /frag:links -->
 
 <a id="frag-a6a0ed05"></a>

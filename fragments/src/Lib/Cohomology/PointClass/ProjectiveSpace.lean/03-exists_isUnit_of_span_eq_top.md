@@ -40,16 +40,16 @@ content_hash: 193f7c93e08d
 - [`CommAlg`](../../Etale/Basic.lean/43-moduleCoeff-and-7-more.md#frag-4678dfc8) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`hasAtlas`](15-hasAtlas.md#frag-a3ed1368)
-- [`exists_isUnit_coord_of_mul_eq_zero`](10-exists_isUnit_coord_of_mul_eq_zero.md#frag-bdd9bf1d)
 - [`New.Variety.isChartCovered_graph_projection`](../LinearIndependence.lean/11-New.Variety.isChartCovered_graph_projection.md#frag-cdbd5dec) · `src/Lib/Cohomology/PointClass/LinearIndependence.lean`
+- [`exists_isUnit_coord_of_mul_eq_zero`](10-exists_isUnit_coord_of_mul_eq_zero.md#frag-bdd9bf1d)
+- [`hasAtlas`](15-hasAtlas.md#frag-a3ed1368)
 <!-- /frag:links -->
 
 <a id="frag-99d619cb"></a>
 ## 1 · `exists_isUnit_of_span_eq_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=536e3581679a noted=536e3581679a -->

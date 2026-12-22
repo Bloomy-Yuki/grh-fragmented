@@ -38,31 +38,31 @@ content_hash: 747bf2709044
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`slice_omega_radicalElement_zero`](../../MixedModel/ThetaInvariance.lean/15-slice_omega_radicalElement_zero.md#frag-02f95a8c) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
-- [`vacuumFn_eq_exp_mul_ite`](07-vacuumFn_eq_exp_mul_ite.md#frag-07979012)
-- [`New.SiegelWeil.siegel_weil_one_vector`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/05-New.SiegelWeil.siegel_weil_one_vector.md#frag-0bc9744e) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`adeleMatrix_radicalCentre`](../../../Adelic/Witt/IwasawaDecomposition.lean/14-adeleMatrix_radicalCentre.md#frag-2b7e38e4) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
-- [`New.nonempty_weilData_of_not_dvd_differentIdeal`](../../../ClassField/Grunwald.lean/22-New.nonempty_weilData_of_not_dvd_differentIdeal.md#frag-345e0abf) · `src/Lib/ClassField/Grunwald.lean`
-- [`gradingY`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`New.SiegelWeil.zeroTerm_shearSplitting`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/04-New.SiegelWeil.zeroTerm_shearSplitting.md#frag-55807b8b) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`exists_skew_isUnit_add_smul`](../../MixedModel/IsotropicSplitting.lean/59-exists_skew_isUnit_add_smul.md#frag-61b3cfe7) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
-- [`isDualFamily_beta_sq`](../AdelicRepresentation.lean/27-isDualFamily_beta_sq.md#frag-657f1da3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`New.WeilData.log_valuation_j_of_star_eq`](../../../ClassField/Grunwald.lean/21-New.WeilData.log_valuation_j_of_star_eq.md#frag-8ad22ed1) · `src/Lib/ClassField/Grunwald.lean`
-- [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](../../Periods/BesselIntegral.lean/14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-9c05684a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`centreCoeff_integral_eq_tsum`](../../Periods/DescentVanishing.lean/15-centreCoeff_integral_eq_tsum.md#frag-a88a7a68) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`New.nonempty_weilData_of_not_dvd_differentIdeal`](../../../ClassField/Grunwald.lean/22-New.nonempty_weilData_of_not_dvd_differentIdeal.md#frag-345e0abf) · `src/Lib/ClassField/Grunwald.lean`
 - [`HeckeChar.exists_baseChange_eq`](../../../ClassField/HeckeCharacter/SplittingCharacters.lean/03-HeckeChar.exists_baseChange_eq.md#frag-ab743a89) · `src/Lib/ClassField/HeckeCharacter/SplittingCharacters.lean`
-- [`tsum_constTerm_agreesWithStringMap`](../../Periods/ConstantTerm.lean/27-tsum_constTerm_agreesWithStringMap.md#frag-ade08f18) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 - [`New.SiegelWeil.eq_lagrangian_of_notMem_range_shear`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/03-New.SiegelWeil.eq_lagrangian_of_notMem_range_shear.md#frag-b7f63324) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
-- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`New.SiegelWeil.zeroTerm_shearSplitting`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/04-New.SiegelWeil.zeroTerm_shearSplitting.md#frag-55807b8b) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`New.SiegelWeil.siegel_weil_one_vector`](../../../SiegelWeil/OneVector/SiegelClassSum.lean/05-New.SiegelWeil.siegel_weil_one_vector.md#frag-0bc9744e) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`borderedCentreCoeff_radicalElement_mul`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/40-borderedCentreCoeff_radicalElement_mul.md#frag-f4b23d02) · `src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`
 - [`invDifferentIdele`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/08-invDifferentIdele.md#frag-fa6af458) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`isDualFamily_beta_sq`](../AdelicRepresentation.lean/27-isDualFamily_beta_sq.md#frag-657f1da3) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
+- [`vacuumFn_eq_exp_mul_ite`](07-vacuumFn_eq_exp_mul_ite.md#frag-07979012)
+- [`exists_skew_isUnit_add_smul`](../../MixedModel/IsotropicSplitting.lean/59-exists_skew_isUnit_add_smul.md#frag-61b3cfe7) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
+- [`slice_omega_radicalElement_zero`](../../MixedModel/ThetaInvariance.lean/15-slice_omega_radicalElement_zero.md#frag-02f95a8c) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](../../Periods/BesselIntegral.lean/14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-9c05684a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`tsum_constTerm_agreesWithStringMap`](../../Periods/ConstantTerm.lean/27-tsum_constTerm_agreesWithStringMap.md#frag-ade08f18) · `src/Lib/Weil/Periods/ConstantTerm.lean`
+- [`centreCoeff_integral_eq_tsum`](../../Periods/DescentVanishing.lean/15-centreCoeff_integral_eq_tsum.md#frag-a88a7a68) · `src/Lib/Weil/Periods/DescentVanishing.lean`
+- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/19-New.Exchange.IsEquivariantLift.apply_eq_zero_of_areMatched.md#frag-dc068af8) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`gradingY`](../../../../New/UpperBound/Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 <!-- /frag:links -->
 
 <a id="frag-d541df32"></a>
 ## 1 · `j_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=292e47888e7e noted=292e47888e7e -->

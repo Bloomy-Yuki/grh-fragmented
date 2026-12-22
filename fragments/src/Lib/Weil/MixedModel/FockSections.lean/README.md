@@ -21,7 +21,7 @@
 | 9 | [`realHeisenberg_β_eq_fourierChar`](09-realHeisenberg_-_eq_fourierChar.md) | lemma | 337–345 | — | — | ⬜ | *not described yet* |
 | 10 | [`MixedModel.exists_isSchwartzVector_slice_eq`](10-MixedModel.exists_isSchwartzVector_slice_eq.md) | lemma | 348–428 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MeanValueAndTaylor.lean](../../../General/Analysis/MeanValueAndTaylor.lean/README.md) · [WeightedNorms.lean](../../Fock/WeightedNorms.lean/README.md)
+**Uses files:** [`src/Lib/General/Analysis/MeanValueAndTaylor.lean`](../../../General/Analysis/MeanValueAndTaylor.lean/README.md) · [`src/Lib/Weil/Fock/WeightedNorms.lean`](../../Fock/WeightedNorms.lean/README.md)
 
-**Used by files:** [Slices.lean](../Slices.lean/README.md)
+**Used by files:** [`src/Lib/Weil/MixedModel/Slices.lean`](../Slices.lean/README.md)
 <!-- /frag:index -->

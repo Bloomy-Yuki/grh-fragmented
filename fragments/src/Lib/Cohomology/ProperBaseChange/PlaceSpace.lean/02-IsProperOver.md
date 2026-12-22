@@ -40,36 +40,36 @@ content_hash: d4723ae02168
 - [`baseRingMap`](../../Etale/Basic.lean/16-baseRingMap.md#frag-fa28cf00) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`IdealFamily.isDetectedAtPoints_of_proper`](../Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-0701ea30) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.IsProperOver.isCohomDense_of_coincidences`](../../Etale/ProperFunctors.lean/27-New.Variety.IsProperOver.isCohomDense_of_coincidences.md#frag-1241008a) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`IsProperOver.isTestCohomEquiv_field_extension`](../Theorem.lean/20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-178fb277) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`exists_valuativeLift_hasCohomDenseImage`](../../Etale/ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-241f3761) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-29f89807) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
-- [`baseChange`](../../Etale/ProperFunctors.lean/23-baseChange.md#frag-3ba3fe52) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
-- [`IsProperOver.ext_of_jointly_injective`](03-IsProperOver.ext_of_jointly_injective.md#frag-41fb5df9)
-- [`IsProperOver.isOpen_zero_set_and_eq_zero`](../Theorem.lean/25-IsProperOver.isOpen_zero_set_and_eq_zero.md#frag-590df3ed) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`isProperOver_botLocusBaseChange`](../Theorem.lean/31-isProperOver_botLocusBaseChange.md#frag-5a9feb30) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.IsProperOver.proper_base_change`](../Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-617e4824) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](../Theorem.lean/16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-726f0be1) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`hasCohomDenseImage_of_surjective`](../../Etale/ProperFunctors.lean/24-hasCohomDenseImage_of_surjective.md#frag-736518dd) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`IsProperOver.injective_map_residue`](../Theorem.lean/19-IsProperOver.injective_map_residue.md#frag-8d1e024f) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`isRelAffine_pointMap`](../../Etale/ProperFunctors.lean/20-isRelAffine_pointMap.md#frag-8e713605) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`IsProperOver.injective_map_valuationSubring`](04-IsProperOver.injective_map_valuationSubring.md#frag-bc0b9e0b)
-- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-c4bfad3b) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
 - [`of_isPullback`](../../Etale/ProperFunctors.lean/21-of_isPullback.md#frag-c4f6868a) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`_root_.New.Variety.isProperOver_id_reprBy`](../../Etale/ProperFunctors.lean/22-_root_.New.Variety.isProperOver_id_reprBy.md#frag-cbbaf957) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
-- [`isProperOver_projLinePow`](../Theorem.lean/26-isProperOver_projLinePow.md#frag-cee607fd) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`isProperOver_placeSpace`](28-isProperOver_placeSpace.md#frag-e9e8ee08)
+- [`baseChange`](../../Etale/ProperFunctors.lean/23-baseChange.md#frag-3ba3fe52) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`hasCohomDenseImage_of_surjective`](../../Etale/ProperFunctors.lean/24-hasCohomDenseImage_of_surjective.md#frag-736518dd) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`exists_valuativeLift_hasCohomDenseImage`](../../Etale/ProperFunctors.lean/25-exists_valuativeLift_hasCohomDenseImage.md#frag-241f3761) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`isCohomContinuous`](../../Etale/ProperFunctors.lean/26-isCohomContinuous.md#frag-ece3a949) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
+- [`New.Variety.IsProperOver.isCohomDense_of_coincidences`](../../Etale/ProperFunctors.lean/27-New.Variety.IsProperOver.isCohomDense_of_coincidences.md#frag-1241008a) · `src/Lib/Cohomology/Etale/ProperFunctors.lean`
 - [`isDetectedAtPoints_projLine`](../../ProjectiveLine/TiltedLineFormula.lean/11-isDetectedAtPoints_projLine.md#frag-f43fb0e8) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`IsProperOver.ext_of_jointly_injective`](03-IsProperOver.ext_of_jointly_injective.md#frag-41fb5df9)
+- [`IsProperOver.injective_map_valuationSubring`](04-IsProperOver.injective_map_valuationSubring.md#frag-bc0b9e0b)
+- [`ValuativeLift`](11-ValuativeLift.md#frag-3fe2df04)
+- [`isProperOver_placeSpace`](28-isProperOver_placeSpace.md#frag-e9e8ee08)
+- [`New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre`](../Theorem.lean/16-New.Variety.ResiduePlace.isTestCohomEquiv_closedFibre.md#frag-726f0be1) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.IsProperOver.proper_base_change`](../Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-9d2d7930) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`IsProperOver.injective_map_residue`](../Theorem.lean/19-IsProperOver.injective_map_residue.md#frag-8d1e024f) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`IsProperOver.isTestCohomEquiv_field_extension`](../Theorem.lean/20-IsProperOver.isTestCohomEquiv_field_extension.md#frag-178fb277) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`exists_notMem_map_unitPoints_ι_eq_zero_of_map_residue_eq_zero`](../Theorem.lean/24-exists_notMem_map_unitPoints_-_eq_zero_of_map_residue_eq_zer.md#frag-c4bfad3b) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`IsProperOver.isOpen_zero_set_and_eq_zero`](../Theorem.lean/25-IsProperOver.isOpen_zero_set_and_eq_zero.md#frag-590df3ed) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`isProperOver_projLinePow`](../Theorem.lean/26-isProperOver_projLinePow.md#frag-cee607fd) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`isProperOver_botLocusBaseChange`](../Theorem.lean/31-isProperOver_botLocusBaseChange.md#frag-5a9feb30) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`IdealFamily.isDetectedAtPoints_of_proper`](../Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-0701ea30) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`New.Variety.isProperOver_pointsToBase`](../../../General/Geometry/PointsOfProperSchemes.lean/08-New.Variety.isProperOver_pointsToBase.md#frag-29f89807) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
 <!-- /frag:links -->
 
 <a id="frag-db11591f"></a>
 ## 1 · `IsProperOver` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac94029ed014 noted=ac94029ed014 -->

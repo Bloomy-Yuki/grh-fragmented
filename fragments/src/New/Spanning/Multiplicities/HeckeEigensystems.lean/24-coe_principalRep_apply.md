@@ -44,15 +44,15 @@ content_hash: f523bc688095
 - [`liftResidue`](../../../../Lib/Adelic/Unitary/CongruenceLevels.lean/39-liftResidue.md#frag-5c7cc126) · `src/Lib/Adelic/Unitary/CongruenceLevels.lean`
 
 **Used by:**
-- [`commute_heckeAlgebra_principalRep`](30-commute_heckeAlgebra_principalRep.md#frag-748f5230)
 - [`coe_principalRep_asAlgebraHom_apply`](27-coe_principalRep_asAlgebraHom_apply.md#frag-fac5ac96)
+- [`commute_heckeAlgebra_principalRep`](30-commute_heckeAlgebra_principalRep.md#frag-748f5230)
 <!-- /frag:links -->
 
 <a id="frag-6d739c7d"></a>
 ## 1 · `coe_principalRep_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bfc683ea6ce7 noted=bfc683ea6ce7 -->

@@ -21,7 +21,7 @@
 | 9 | [`New.v_matrix_mul_le`](09-New.v_matrix_mul_le.md) | lemma | 232–250 | — | — | ⬜ | *not described yet* |
 | 10 | [`New.mem_intGL_iff_det`](10-New.mem_intGL_iff_det.md) | lemma | 253–268 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [WittTheorem.lean](../../../Adelic/Witt/WittTheorem.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Witt/WittTheorem.lean`](../../../Adelic/Witt/WittTheorem.lean/README.md)
 
-**Used by files:** [FittingIdealsAndLengths.lean](../../Algebra/FittingIdealsAndLengths.lean/README.md) · [PartnerAlgebra.lean](../PartnerAlgebra.lean/README.md) · [ParahoricStructure.lean](../../../LocalGL/Iwahori/ParahoricStructure.lean/README.md) · [Edges.lean](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/README.md)
+**Used by files:** [`src/Lib/General/Algebra/FittingIdealsAndLengths.lean`](../../Algebra/FittingIdealsAndLengths.lean/README.md) · [`src/Lib/General/LinearAlgebra/PartnerAlgebra.lean`](../PartnerAlgebra.lean/README.md) · [`src/Lib/LocalGL/Iwahori/ParahoricStructure.lean`](../../../LocalGL/Iwahori/ParahoricStructure.lean/README.md) · [`src/New/UpperBound/ElementaryDivisors/Edges.lean`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/README.md)
 <!-- /frag:index -->

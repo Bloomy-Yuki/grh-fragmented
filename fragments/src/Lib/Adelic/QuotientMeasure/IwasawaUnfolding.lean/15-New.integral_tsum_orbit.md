@@ -47,7 +47,7 @@ content_hash: 4d7fb13ad1a0
 ## 1 · `New.integral_tsum_orbit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=729042d4b38c noted=729042d4b38c -->

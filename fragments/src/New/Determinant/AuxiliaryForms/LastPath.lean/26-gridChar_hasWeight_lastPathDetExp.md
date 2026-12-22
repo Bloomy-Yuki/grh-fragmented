@@ -45,15 +45,15 @@ content_hash: 0cc777591886
 - [`gridChar_hasWeight`](../PathData.lean/16-gridChar_hasWeight.md#frag-1ded8c49) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 
 **Used by:**
-- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0)
 - [`lastPathKernel`](27-lastPathKernel-and-4-more.md#frag-b43f6e87)
+- [`exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain`](36-exists_gridPathMap_eq_ofAlgForm_smul_lastPathChain.md#frag-25f1e4a0)
 <!-- /frag:links -->
 
 <a id="frag-083e0905"></a>
 ## 1 · `gridChar_hasWeight_lastPathDetExp` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=07b577e0cc76 noted=07b577e0cc76 -->

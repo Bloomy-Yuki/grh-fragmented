@@ -24,7 +24,7 @@
 | 12 | [`Exchange.matrixFourier_eq_and_star_mul_eq`](12-Exchange.matrixFourier_eq_and_star_mul_eq.md) | lemma | 231–244 | — | — | ⬜ | *not described yet* |
 | 13 | [`Exchange.exists_matrixFourier_eq_mul_inv_det`](13-Exchange.exists_matrixFourier_eq_mul_inv_det.md) | lemma | 247–280 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../../Base.lean/README.md)
 
-**Used by files:** [LocalFactors.lean](../../../Adelic/Adeles/LocalFactors.lean/README.md) · [PositiveType.lean](../../../../New/Spanning/SecondMoment/PositiveType.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Adeles/LocalFactors.lean`](../../../Adelic/Adeles/LocalFactors.lean/README.md) · [`src/New/Spanning/SecondMoment/PositiveType.lean`](../../../../New/Spanning/SecondMoment/PositiveType.lean/README.md)
 <!-- /frag:index -->

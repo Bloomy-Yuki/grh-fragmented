@@ -39,19 +39,19 @@ content_hash: 7e338d7c5c51
 - [`inclMatrix`](../../Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`sum_leadingMinor_eq_zero_le`](../../../../New/Spanning/Unfolding/MomentBounds.lean/13-sum_leadingMinor_eq_zero_le.md#frag-017153d7) · `src/New/Spanning/Unfolding/MomentBounds.lean`
-- [`index_comap_vectorFixer`](../../../../New/Spanning/Frames/FixedLines.lean/13-index_comap_vectorFixer.md#frag-703fcb8c) · `src/New/Spanning/Frames/FixedLines.lean`
-- [`testColumn_injective`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/12-testColumn_injective.md#frag-70cafab8) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
-- [`orbit_col_inclMatrix`](16-orbit_col_inclMatrix.md#frag-affe205e)
 - [`exists_GL_mul_inclMatrix`](03-exists_GL_mul_inclMatrix.md#frag-bed9ddc9)
+- [`orbit_col_inclMatrix`](16-orbit_col_inclMatrix.md#frag-affe205e)
+- [`testColumn_injective`](../../../../New/OneLift/HeckeValues/TwistedValueHeights.lean/12-testColumn_injective.md#frag-70cafab8) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`exists_isPointLift`](../../../../New/OneLift/TestedForms.lean/03-exists_isPointLift.md#frag-e3031a54) · `src/New/OneLift/TestedForms.lean`
+- [`index_comap_vectorFixer`](../../../../New/Spanning/Frames/FixedLines.lean/13-index_comap_vectorFixer.md#frag-703fcb8c) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`sum_leadingMinor_eq_zero_le`](../../../../New/Spanning/Unfolding/MomentBounds.lean/13-sum_leadingMinor_eq_zero_le.md#frag-017153d7) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 <!-- /frag:links -->
 
 <a id="frag-925ce455"></a>
 ## 1 · `inclMatrix_mulVecLin_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=102f2ab4d082 noted=102f2ab4d082 -->

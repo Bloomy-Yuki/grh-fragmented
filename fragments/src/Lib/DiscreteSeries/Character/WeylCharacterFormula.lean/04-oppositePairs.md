@@ -38,23 +38,23 @@ content_hash: "26478152e826"
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`prod_noncompact_neg`](../FormalDegree.lean/07-prod_noncompact_neg.md#frag-1c94bfdd) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`harish_chandra_degree_and_orbital`](../FormalDegree.lean/25-harish_chandra_degree_and_orbital.md#frag-21832b82) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
-- [`New.Orbital.integrable_mul_dsCoeff_conj`](../MultiplicityOrbitalIntegral.lean/10-New.Orbital.integrable_mul_dsCoeff_conj.md#frag-339b9584) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`neg_one_pow_mul_sum_integral_dsKernel`](../FormalDegree.lean/24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-3527dbc6) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`sum_prod_integral_dsKernel`](../../../Adelic/TraceFormula/TraceComparison.lean/19-sum_prod_integral_dsKernel.md#frag-668ac55c) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`torusEval_rootProd_noncompact`](22-torusEval_rootProd_noncompact.md#frag-745cf844)
-- [`New.Orbital.sq_norm_mul_norm_prod_sub_le`](../MultiplicityOrbitalIntegral.lean/09-New.Orbital.sq_norm_mul_norm_prod_sub_le.md#frag-7e50fd0e) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`torusEval_rootProd_noncompact_comp`](23-torusEval_rootProd_noncompact_comp.md#frag-a0600855)
-- [`mem_oppositePairs`](05-mem_oppositePairs.md#frag-f56b53b0)
+- [`prod_noncompact_neg`](../FormalDegree.lean/07-prod_noncompact_neg.md#frag-823a441b) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent`](../FormalDegree.lean/21-formalDegree_mul_kTypeNormSq_and_isOrbitalLaurent.md#frag-f78c6e52) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`neg_one_pow_mul_sum_integral_dsKernel`](../FormalDegree.lean/24-neg_one_pow_mul_sum_integral_dsKernel.md#frag-8f179434) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`harish_chandra_degree_and_orbital`](../FormalDegree.lean/25-harish_chandra_degree_and_orbital.md#frag-21832b82) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`New.Orbital.sq_norm_mul_norm_prod_sub_le`](../MultiplicityOrbitalIntegral.lean/09-New.Orbital.sq_norm_mul_norm_prod_sub_le.md#frag-7e50fd0e) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`New.Orbital.integrable_mul_dsCoeff_conj`](../MultiplicityOrbitalIntegral.lean/10-New.Orbital.integrable_mul_dsCoeff_conj.md#frag-339b9584) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
+- [`mem_oppositePairs`](05-mem_oppositePairs.md#frag-f56b53b0)
+- [`torusEval_rootProd_noncompact`](22-torusEval_rootProd_noncompact.md#frag-745cf844)
+- [`torusEval_rootProd_noncompact_comp`](23-torusEval_rootProd_noncompact_comp.md#frag-a0600855)
 <!-- /frag:links -->
 
 <a id="frag-9105f3ff"></a>
 ## 1 · `oppositePairs` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ed32feb5be43 noted=ed32feb5be43 -->

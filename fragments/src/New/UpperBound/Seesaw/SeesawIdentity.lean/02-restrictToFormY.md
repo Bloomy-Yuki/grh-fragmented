@@ -43,16 +43,16 @@ content_hash: 0ef326d8c1f3
 - [`restrictToY`](../../Objects/Columns.lean/42-restrictToY.md#frag-7b0d9475) · `src/New/UpperBound/Objects/Columns.lean`
 
 **Used by:**
-- [`exists_lowerChainUpTo_poincareAt_eq`](21-exists_lowerChainUpTo_poincareAt_eq.md#frag-2da4408b)
 - [`lowerChain_eq_of_lowerChainUpTo_eq`](03-lowerChain_eq_of_lowerChainUpTo_eq.md#frag-756a4ed5)
 - [`exists_integral_eq_mul_inner_restrictToFormY`](04-exists_integral_eq_mul_inner_restrictToFormY.md#frag-918fb73c)
+- [`exists_lowerChainUpTo_poincareAt_eq`](21-exists_lowerChainUpTo_poincareAt_eq.md#frag-2da4408b)
 <!-- /frag:links -->
 
 <a id="frag-020b01a4"></a>
 ## 1 · `restrictToFormY` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b32f78f6ec69 noted=b32f78f6ec69 -->

@@ -40,24 +40,24 @@ content_hash: 07c132c89618
 - [`P`](../TwistingData.lean/05-P-and-9-more.md#frag-5dc3fdac) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 
 **Used by:**
-- [`IsLargeDegree.exists_basis_det_dvd`](../ElementaryDivisorTheorem.lean/41-IsLargeDegree.exists_basis_det_dvd.md#frag-122295cc) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](../ElementaryDivisorTheorem.lean/45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-3b06e852) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`three_mul_divisorConstant_le`](../../Divisibility/MarkOperator.lean/03-three_mul_divisorConstant_le.md#frag-4c8e9790) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
-- [`New.FrobeniusCycle.sum_finrank_deepForms_le`](33-New.FrobeniusCycle.sum_finrank_deepForms_le.md#frag-6ac0b90f)
-- [`elementary_divisors`](../ElementaryDivisorTheorem.lean/47-elementary_divisors.md#frag-6efa2d7e) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`mul_multinomialExponent_le_divisorConstant`](../ElementaryDivisorTheorem.lean/29-mul_multinomialExponent_le_divisorConstant.md#frag-72e60c9d) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`divisorConstant_nonneg`](../ElementaryDivisorTheorem.lean/40-divisorConstant_nonneg.md#frag-8c7e82c5) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`New.FrobeniusCycle.divisorConstant_map`](29-New.FrobeniusCycle.divisorConstant_map.md#frag-acc7c832)
-- [`elementary_divisors_length`](../ElementaryDivisorTheorem.lean/48-elementary_divisors_length.md#frag-b345a07e) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](../../Divisibility/MarkOperator.lean/13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md#frag-bf4ca9f4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
 - [`isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle`](../../Divisibility/HeckeEdges.lean/36-isOntoUpToColength_scaledHeckeOperator_of_frobeniusCycle.md#frag-f8a6b7f2) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`three_mul_divisorConstant_le`](../../Divisibility/MarkOperator.lean/03-three_mul_divisorConstant_le.md#frag-4c8e9790) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](../../Divisibility/MarkOperator.lean/13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md#frag-bf4ca9f4) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`New.FrobeniusCycle.divisorConstant_map`](29-New.FrobeniusCycle.divisorConstant_map.md#frag-acc7c832)
+- [`New.FrobeniusCycle.sum_finrank_deepForms_le`](33-New.FrobeniusCycle.sum_finrank_deepForms_le.md#frag-cb6472ca)
+- [`mul_multinomialExponent_le_divisorConstant`](../ElementaryDivisorTheorem.lean/29-mul_multinomialExponent_le_divisorConstant.md#frag-85d9a66e) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`divisorConstant_nonneg`](../ElementaryDivisorTheorem.lean/40-divisorConstant_nonneg.md#frag-8c7e82c5) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`IsLargeDegree.exists_basis_det_dvd`](../ElementaryDivisorTheorem.lean/41-IsLargeDegree.exists_basis_det_dvd.md#frag-122295cc) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`exists_colengthDvd_range_pairingMap_mul_edgeRestriction`](../ElementaryDivisorTheorem.lean/45-exists_colengthDvd_range_pairingMap_mul_edgeRestriction.md#frag-71937a64) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`elementary_divisors`](../ElementaryDivisorTheorem.lean/47-elementary_divisors.md#frag-6efa2d7e) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`elementary_divisors_length`](../ElementaryDivisorTheorem.lean/48-elementary_divisors_length.md#frag-b345a07e) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-56556e82"></a>
 ## 1 · `New.FrobeniusCycle.divisorConstant` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b086d1fc636f noted=b086d1fc636f -->

@@ -40,22 +40,22 @@ content_hash: 9166b6f355e4
 - [`deltaE`](../../../Derivatives/Field/PrimeDecomposition.lean/22-deltaE.md#frag-d2b0ae4d) · `src/New/Derivatives/Field/PrimeDecomposition.lean`
 
 **Used by:**
-- [`inv_unitSphereMass_le_pow`](10-inv_unitSphereMass_le_pow.md#frag-10180f65)
-- [`abs_log_prod_unitSphereMass_sub_le`](14-abs_log_prod_unitSphereMass_sub_le.md#frag-151f6c7e)
-- [`inv_pow_le_frameMass`](12-inv_pow_le_frameMass.md#frag-3fcafa72)
-- [`one_le_inv_unitSphereMass`](09-one_le_inv_unitSphereMass.md#frag-4253c882)
-- [`prod_unitSphereMass_pos`, `prod_frameMass_eq_mul_prod`, `prod_prod_unitSphereMass_pos`](15-prod_unitSphereMass_pos-and-2-more.md#frag-4c8a641f)
-- [`log_prod_unitSphereMass`](13-log_prod_unitSphereMass.md#frag-550ede55)
 - [`prod_unitSphereMass_mul_div_eq`](../FillingAdmissible.lean/16-prod_unitSphereMass_mul_div_eq.md#frag-65a103ee) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`card_mul_prod_frameMass_le`](../FillingAdmissible.lean/20-card_mul_prod_frameMass_le.md#frag-87ec173f) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`card_sq_mul_mass_mul_prod_le`](../FillingAdmissible.lean/18-card_sq_mul_mass_mul_prod_le.md#frag-8eae3428) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`prod_frameMass_mul_le`](16-prod_frameMass_mul_le.md#frag-f08ded0a)
+- [`card_mul_prod_frameMass_le`](../FillingAdmissible.lean/20-card_mul_prod_frameMass_le.md#frag-87ec173f) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`unitSphereMass_pos`, `frameMass_pos`](08-unitSphereMass_pos-and-1-more.md#frag-f4578391)
-- [`prod_frameMass_mul_openCellConst_eq`](20-prod_frameMass_mul_openCellConst_eq.md#frag-49f0aa4c)
+- [`one_le_inv_unitSphereMass`](09-one_le_inv_unitSphereMass.md#frag-4253c882)
+- [`inv_unitSphereMass_le_pow`](10-inv_unitSphereMass_le_pow.md#frag-10180f65)
+- [`inv_pow_le_frameMass`](12-inv_pow_le_frameMass.md#frag-3fcafa72)
+- [`log_prod_unitSphereMass`](13-log_prod_unitSphereMass.md#frag-550ede55)
+- [`abs_log_prod_unitSphereMass_sub_le`](14-abs_log_prod_unitSphereMass_sub_le.md#frag-151f6c7e)
+- [`prod_unitSphereMass_pos`, `prod_prod_unitSphereMass_pos`, `prod_frameMass_eq_mul_prod`](15-prod_unitSphereMass_pos-and-2-more.md#frag-4c8a641f)
+- [`prod_frameMass_mul_le`](16-prod_frameMass_mul_le.md#frag-f08ded0a)
 - [`prod_frameMass_mul_div_eq`](../FillingAdmissible.lean/15-prod_frameMass_mul_div_eq.md#frag-4d9478c0) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`card_mul_card_classes_mul_prod_le`](../FillingAdmissible.lean/19-card_mul_card_classes_mul_prod_le.md#frag-eece59bf) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`scaledSiegelConst_le`](../FillingAdmissible.lean/21-scaledSiegelConst_le.md#frag-b270c61d) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`log_prod_frameMass`](18-log_prod_frameMass.md#frag-c044e49c)
-- [`card_mul_card_classes_mul_prod_le`](../FillingAdmissible.lean/19-card_mul_card_classes_mul_prod_le.md#frag-cfd4e507) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
+- [`prod_frameMass_mul_openCellConst_eq`](20-prod_frameMass_mul_openCellConst_eq.md#frag-49f0aa4c)
 <!-- /frag:links -->
 
 <a id="frag-99ba4539"></a>

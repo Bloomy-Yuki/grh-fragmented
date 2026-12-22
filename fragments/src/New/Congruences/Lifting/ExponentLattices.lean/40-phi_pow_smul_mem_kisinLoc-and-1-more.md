@@ -47,9 +47,9 @@ content_hash: 4534a96ea5ec
 - [`frame_theorem`](../../../../Lib/PadicHodge/Kisin/FrameTheorem.lean/34-frame_theorem.md#frag-36234c5b) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 
 **Used by:**
+- [`valueAt_mem_valueField`](43-valueAt_mem_valueField.md#frag-b49e0d97)
 - [`phi_pow_smul_mem_withOrders`](../HodgeExpansion.lean/11-phi_pow_smul_mem_withOrders.md#frag-5bc04a25) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`phi_pow_smul_mem_pointsOver`](../SidePoints.lean/37-phi_pow_smul_mem_pointsOver.md#frag-98162e44) · `src/New/Congruences/Lifting/SidePoints.lean`
-- [`valueAt_mem_valueField`](43-valueAt_mem_valueField.md#frag-b49e0d97)
 - [`span_kisinLoc`](41-span_kisinLoc.md#frag-d0e32e72)
 <!-- /frag:links -->
 

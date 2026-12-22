@@ -42,8 +42,8 @@ content_hash: 170dc61b0105
 - [`residueOrZero_coe`, `residueOrZero_eq_zero`](../../../../Lib/Weil/Unramified/HeckeGL.lean/09-residueOrZero_coe-and-2-more.md#frag-a0ed9592) · `src/Lib/Weil/Unramified/HeckeGL.lean`
 
 **Used by:**
-- [`exists_isAnnihilatingRow_of_one_le`](21-exists_isAnnihilatingRow_of_one_le.md#frag-6e3b9bf6)
 - [`exists_isAnnihilatingRow_of_det_eq_zero`](20-exists_isAnnihilatingRow_of_det_eq_zero.md#frag-a2f0f2de)
+- [`exists_isAnnihilatingRow_of_one_le`](21-exists_isAnnihilatingRow_of_one_le.md#frag-6e3b9bf6)
 <!-- /frag:links -->
 
 <a id="frag-18b626e0"></a>

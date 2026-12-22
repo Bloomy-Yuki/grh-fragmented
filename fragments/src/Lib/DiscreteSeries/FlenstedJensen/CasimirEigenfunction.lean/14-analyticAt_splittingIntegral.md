@@ -43,8 +43,8 @@ content_hash: 7d2461385a70
 - [`DiscreteSeries.IsAnalyticFamily.of_analyticAt`](../../../General/Analysis/HolomorphicIntegrals.lean/12-DiscreteSeries.IsAnalyticFamily.of_analyticAt.md#frag-c47089f2) · `src/Lib/General/Analysis/HolomorphicIntegrals.lean`
 
 **Used by:**
-- [`flenstedJensen_eq_of_accretive`](17-flenstedJensen_eq_of_accretive.md#frag-0f887125)
 - [`fderiv_splittingIntegral_eq_zero`](16-fderiv_splittingIntegral_eq_zero.md#frag-3b687a14)
+- [`flenstedJensen_eq_of_accretive`](17-flenstedJensen_eq_of_accretive.md#frag-0f887125)
 <!-- /frag:links -->
 
 <a id="frag-7b4340c7"></a>

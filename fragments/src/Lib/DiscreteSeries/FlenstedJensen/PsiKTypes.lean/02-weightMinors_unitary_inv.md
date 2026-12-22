@@ -45,15 +45,15 @@ content_hash: 72d6b6280fd8
 - [`conj_weightMinors`](../../../General/LinearAlgebra/MinorProducts.lean/02-DiscreteSeries.neg_sum_abs_le_and_le_sum_abs-and-2-more.md#frag-cd359fcb) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 
 **Used by:**
-- [`weightMinors_unitary_neg`](03-weightMinors_unitary_neg.md#frag-0b67f2f0)
-- [`integral_weightMinors_inv_mul_mul_weightMinors`](../../Character/OpenOrbitIntegral.lean/11-integral_weightMinors_inv_mul_mul_weightMinors.md#frag-2ed8518b) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
-- [`New.integral_circle_weightMinors_div`](14-New.integral_circle_weightMinors_div.md#frag-66cedfdd)
-- [`norm_det_blockDiagPart_pow_le`](../SquareIntegrability.lean/09-norm_det_blockDiagPart_pow_le.md#frag-6f38fb8b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`New.eventually_integral_conj_weightMinors_mul_dsCoeff`](17-New.eventually_integral_conj_weightMinors_mul_dsCoeff.md#frag-78ea3ce5)
 - [`mean_coefficient_lowering`](../../Character/MultiplicityOrbitalIntegral.lean/04-mean_coefficient_lowering.md#frag-7a378e5b) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`dsCoeff_inv`](07-dsCoeff_inv.md#frag-90988ca1)
-- [`kTypeChar_diagTorusK_eq_trace_schur`](../../Character/WeylCharacterFormula.lean/32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-a6012c8a) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`integral_weightMinors_inv_mul_mul_weightMinors`](../../Character/OpenOrbitIntegral.lean/11-integral_weightMinors_inv_mul_mul_weightMinors.md#frag-2ed8518b) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
 - [`kTypeNormSq_mul_kTypeChar_eq_integral`](../../Character/OpenOrbitIntegral.lean/12-kTypeNormSq_mul_kTypeChar_eq_integral.md#frag-b6313843) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`kTypeChar_diagTorusK_eq_trace_schur`](../../Character/WeylCharacterFormula.lean/32-kTypeChar_diagTorusK_eq_trace_schur.md#frag-a6012c8a) · `src/Lib/DiscreteSeries/Character/WeylCharacterFormula.lean`
+- [`weightMinors_unitary_neg`](03-weightMinors_unitary_neg.md#frag-0b67f2f0)
+- [`dsCoeff_inv`](07-dsCoeff_inv.md#frag-90988ca1)
+- [`New.integral_circle_weightMinors_div`](14-New.integral_circle_weightMinors_div.md#frag-66cedfdd)
+- [`New.eventually_integral_conj_weightMinors_mul_dsCoeff`](17-New.eventually_integral_conj_weightMinors_mul_dsCoeff.md#frag-78ea3ce5)
+- [`norm_det_blockDiagPart_pow_le`](../SquareIntegrability.lean/09-norm_det_blockDiagPart_pow_le.md#frag-6f38fb8b) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 <!-- /frag:links -->
 
 <a id="frag-3bd33fb4"></a>

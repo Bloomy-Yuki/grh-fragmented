@@ -67,9 +67,9 @@ content_hash: 998710d3b161
 **Used by:**
 - [`JumpLattice.tau_pow_smul_mem_ainfLattice_of_eq_chi_pow_smul`](../CupProductBound.lean/19-JumpLattice.tau_pow_smul_mem_ainfLattice_of_eq_chi_pow_smul.md#frag-66888d96) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`phi_pow_smul_mem_liftIdeal_iff`](../CupProductBound.lean/28-phi_pow_smul_mem_liftIdeal_iff.md#frag-766458ee) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`letterProj_mem_withOrders`](18-letterProj_mem_withOrders.md#frag-7ece034e)
 - [`mem_stdOrdersPart_iff`](15-mem_stdOrdersPart_iff.md#frag-94508d0d)
 - [`prod_frobEUnit_zpow_smul_mem_withOrders_stdOrders_add_iff`](16-prod_frobEUnit_zpow_smul_mem_withOrders_stdOrders_add_iff.md#frag-dc1be0fe)
+- [`letterProj_mem_withOrders`](18-letterProj_mem_withOrders.md#frag-7ece034e)
 - [`frobEUnit_pow_smul_mem_frobKisinAinf_one`](20-frobEUnit_pow_smul_mem_frobKisinAinf_one.md#frag-f281541f)
 <!-- /frag:links -->
 

@@ -52,7 +52,7 @@ content_hash: 21a37aac4e8e
 ## 1 · `valuation_galOfPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a3bd4ef5ac0e noted=a3bd4ef5ac0e -->

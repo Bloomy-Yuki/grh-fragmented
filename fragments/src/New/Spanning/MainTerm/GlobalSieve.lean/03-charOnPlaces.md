@@ -45,29 +45,29 @@ content_hash: f3ac6b2b9fed
 - [`adeleOfLocal`](../../../../Lib/Adelic/Adeles/SemilocalProducts.lean/04-adeleOfLocal.md#frag-d5624d68) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
 
 **Used by:**
-- [`exists_integralPlace`](../FillingLevel.lean/18-exists_integralPlace.md#frag-069e9d81) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`charOnPlaces_evalPlaces`, `continuous_charOnPlaces`](04-charOnPlaces_evalPlaces-and-1-more.md#frag-0967a623)
-- [`stdAddChar_div_deltaE`](13-stdAddChar_div_deltaE.md#frag-0ed8a0e5)
-- [`sieve`](51-sieve.md#frag-1be5e5c9)
-- [`normDensity_indicator_eq_mul`](../SiegelTopBound.lean/08-normDensity_indicator_eq_mul.md#frag-2622ea96) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`charOnPlaces_eq_prod_fibers`](../../Frames/FixedLines.lean/19-charOnPlaces_eq_prod_fibers.md#frag-37ec230a) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`charOnPlaces_eq_prod_fibers`](../../Frames/FixedLines.lean/19-charOnPlaces_eq_prod_fibers.md#frag-8ad258b5) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`extendedBesselChar_eq_prod_toFibers`](../../Frames/FixedLines.lean/27-extendedBesselChar_eq_prod_toFibers.md#frag-ca9a12bb) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`IsFillingData`](../FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`forall_charOnPlaces_mul_eq_one_iff`](../FillingLevel.lean/15-forall_charOnPlaces_mul_eq_one_iff.md#frag-77f26ba8) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`exists_integralPlace`](../FillingLevel.lean/18-exists_integralPlace.md#frag-369655e1) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`charOnPlaces_apply_eq_ψf`](../FillingLevel.lean/20-star_neg_inv_deltaE-and-1-more.md#frag-38db4334) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`charOnPlaces_add_star`](../FillingLevel.lean/21-charOnPlaces_add_star.md#frag-405bc65b) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`IsFillingData`](../FillingLevel.lean/05-IsFillingData.md#frag-5a8c8e4c) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`IsFillingData.psi_simpleRootSum_eq_unipotentChar`](../GlobalToLocal.lean/21-IsFillingData.psi_simpleRootSum_eq_unipotentChar.md#frag-6f220753) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`forall_charOnPlaces_mul_eq_one_iff`](../FillingLevel.lean/15-forall_charOnPlaces_mul_eq_one_iff.md#frag-77f26ba8) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`globalChar`](05-globalChar.md#frag-8a68dbdf)
 - [`IsFillingData.exists_intermediateGroup_sieveSystem`](../FiniteSieveSystem.lean/10-IsFillingData.exists_intermediateGroup_sieveSystem.md#frag-ad6b4b09) · `src/New/Spanning/MainTerm/FiniteSieveSystem.lean`
-- [`extendedBesselChar_eq_prod_toFibers`](../../Frames/FixedLines.lean/27-extendedBesselChar_eq_prod_toFibers.md#frag-ca9a12bb) · `src/New/Spanning/Frames/FixedLines.lean`
+- [`charOnPlaces_evalPlaces`, `continuous_charOnPlaces`](04-charOnPlaces_evalPlaces-and-1-more.md#frag-0967a623)
+- [`globalChar`](05-globalChar.md#frag-8a68dbdf)
+- [`stdAddChar_div_deltaE`](13-stdAddChar_div_deltaE.md#frag-0fae78c6)
+- [`sieve`](51-sieve.md#frag-1be5e5c9)
+- [`IsFillingData.psi_simpleRootSum_eq_unipotentChar`](../GlobalToLocal.lean/21-IsFillingData.psi_simpleRootSum_eq_unipotentChar.md#frag-6f220753) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 - [`ψf_adelicFrequency_mul`](../SiegelTopBound.lean/06-f_adelicFrequency_mul.md#frag-db9d65df) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`ψf_quadric_eq_mul`](../SiegelTopBound.lean/07-f_quadric_eq_mul.md#frag-faf722f6) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`normDensity_indicator_eq_mul`](../SiegelTopBound.lean/08-normDensity_indicator_eq_mul.md#frag-2622ea96) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-ec140176"></a>
 ## 1 · `charOnPlaces` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b76152b9a43e noted=b76152b9a43e -->

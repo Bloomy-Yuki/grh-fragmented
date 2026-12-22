@@ -46,7 +46,7 @@ content_hash: 4647388bb9d3
 ## 1 · `norm_sub_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cadaa50421b4 noted=cadaa50421b4 -->

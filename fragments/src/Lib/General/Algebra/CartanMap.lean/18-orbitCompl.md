@@ -47,7 +47,7 @@ content_hash: "098e60300845"
 ## 1 · `orbitCompl` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d2c28f063fc5 noted=d2c28f063fc5 -->

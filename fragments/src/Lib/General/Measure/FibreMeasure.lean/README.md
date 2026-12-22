@@ -23,7 +23,7 @@
 | 11 | [`map_prod`](11-map_prod.md) | theorem | 215–238 | — | — | ⬜ | *not described yet* |
 | 12 | [`map`](12-map.md) | theorem | 241–254 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../../Base.lean/README.md)
 
-**Used by files:** [FloorFibre.lean](../../../DiscreteSeries/Bruhat/FloorFibre.lean/README.md) · [GramFibre.lean](../../../DiscreteSeries/Haar/GramFibre.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`](../../../DiscreteSeries/Bruhat/FloorFibre.lean/README.md) · [`src/Lib/DiscreteSeries/Haar/GramFibre.lean`](../../../DiscreteSeries/Haar/GramFibre.lean/README.md)
 <!-- /frag:index -->

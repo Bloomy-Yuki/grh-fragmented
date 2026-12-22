@@ -47,7 +47,7 @@ content_hash: 65daf76f10ec
 ## 1 · `_root_.New.chiK_eq_neg_one_of_ne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b090861b5a86 noted=b090861b5a86 -->

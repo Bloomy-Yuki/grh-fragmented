@@ -43,15 +43,15 @@ content_hash: 5529a4c31b2b
 
 **Used by:**
 - [`stepWeight`](27-stepWeight.md#frag-571159d0)
+- [`exists_steps_q_mul_norm_finMultiplier_le`](37-exists_steps_q_mul_norm_finMultiplier_le.md#frag-c460de10)
 - [`tsum_ofReal_norm_vacuumCoeff_le`](39-tsum_ofReal_norm_vacuumCoeff_le.md#frag-66f5c60a)
-- [`exists_steps_q_mul_norm_finMultiplier_le`](37-exists_steps_q_mul_norm_finMultiplier_le.md#frag-7deea2dd)
 <!-- /frag:links -->
 
 <a id="frag-464b9390"></a>
 ## 1 · `NeighbourStep` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0ae4b24cefd2 noted=0ae4b24cefd2 -->

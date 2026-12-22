@@ -44,16 +44,20 @@ content_hash: 8ec1471a26f7
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 - [`mem_proIwahori_iff_blockParahoric`](02-mem_blockParahoric-and-1-more.md#frag-ba2b07e8)
 - [`conj_monomial_mem_blockParahoric`](05-conj_monomial_mem_blockParahoric.md#frag-0230fb96)
+- [`compactMean`](../../../Adelic/Hecke/ClassSums.lean/33-compactMean.md#frag-2e072274) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`map_compactMean_of_factor`](../../../Adelic/Hecke/ClassSums.lean/36-map_compactMean_of_factor.md#frag-249a9496) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`compactMean_apply`](../../../Adelic/Hecke/ClassSums.lean/34-map_compactMean-and-2-more.md#frag-1e12cb27) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`diagGL_conj_mem_proIwahori_of_v_eq_one`](12-diagGL_conj_mem_proIwahori_of_v_eq_one.md#frag-a72201d8)
 - [`quadratic_relation`](11-quadratic_relation.md#frag-479dc9b9)
 - [`transvectionGL_apply_permGL_inv`](06-transvectionGL_apply_permGL_inv.md#frag-ea7b6f8c)
 - [`v_mulSingle_neg_inv_mul_mulSingle_eq_one`](10-v_mulSingle_neg_inv_mul_mulSingle_eq_one.md#frag-95a04d97)
 - [`New.exists_antitone_of_swap`](../../../General/LinearAlgebra/Eigenvalues.lean/06-New.exists_antitone_of_swap.md#frag-f388557e) · `src/Lib/General/LinearAlgebra/Eigenvalues.lean`
+- [`compactMean_eq_self`](../../../Adelic/Hecke/ClassSums.lean/37-compactMean_mem_levelSpace-and-1-more.md#frag-3c0d57f8) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
+- [`exists_baseChange_isIwahoriEigen`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/23-exists_baseChange_isIwahoriEigen.md#frag-c6963010) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`exists_sorted_isIwahoriEigen_of_diagGL_smul`](../SortedExponents.lean/19-exists_sorted_isIwahoriEigen_of_diagGL_smul.md#frag-1df567ba) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`exists_iwahori_hecke_element`](../../../Shimura/TraceFormula/TestFunction.lean/09-exists_iwahori_hecke_element.md#frag-85156a80) · `src/Lib/Shimura/TraceFormula/TestFunction.lean`
-- [`exists_baseChange_isIwahoriEigen`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/23-exists_baseChange_isIwahoriEigen.md#frag-c6963010) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 <!-- /frag:links -->
 
 <a id="frag-b70ddfab"></a>
@@ -159,7 +163,7 @@ TODO(agent): one line saying what this block is.
   have hy_zero : y = 0 := by simpa [P, φ, hσ_one, compactMean_eq_self _ hy] using hP
   exact Subtype.ext ((map_eq_zero_iff (ρ.ρ n) (ρ.ρ.apply_bijective n).injective).mp hy_zero)
 ```
-<sub>`frag:fa02cb11` · L330–393 · uses [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`iwahoriHeckeHom`](../ParahoricStructure.lean/27-iwahoriHeckeHom.md#frag-18ff1570), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`mem_proIwahori_iff_blockParahoric`](02-mem_blockParahoric-and-1-more.md#frag-ba2b07e8), [`conj_monomial_mem_blockParahoric`](05-conj_monomial_mem_blockParahoric.md#frag-0230fb96) +5 more</sub>
+<sub>`frag:fa02cb11` · L330–393 · uses [`dominantTorus`](../ParahoricStructure.lean/08-blockParahoric-and-1-more.md#frag-2a01c98a), [`levelSpace`](../../../Adelic/Hecke/Basic.lean/02-instance-CoeFun-Rep-A-G-G-Module.End-A-and-6-more.md#frag-b50cf959), [`proIwahori`](../ParahoricStructure.lean/10-instance-N-N-b-N-N-CompactSpace-blockParahoric-and-2-more.md#frag-affe79df), [`iwahoriHeckeHom`](../ParahoricStructure.lean/27-iwahoriHeckeHom.md#frag-18ff1570), [`permGL`](../ParahoricStructure.lean/02-permGL.md#frag-5cbabbed), [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88), [`mem_proIwahori_iff_blockParahoric`](02-mem_blockParahoric-and-1-more.md#frag-ba2b07e8), [`conj_monomial_mem_blockParahoric`](05-conj_monomial_mem_blockParahoric.md#frag-0230fb96) +9 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

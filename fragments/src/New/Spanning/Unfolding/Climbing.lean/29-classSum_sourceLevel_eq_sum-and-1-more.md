@@ -44,16 +44,16 @@ content_hash: a47a38ad6e0b
 - [`card_ResField`](../../../../Lib/Adelic/Adeles/Basic.lean/43-algebraMap_ResField_surjective-and-1-more.md#frag-969d7793) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`sum_classes_le_of_sum_translates_le`](../../RemainingTerms/LatticesOfCorank.lean/02-sum_classes_le_of_sum_translates_le.md#frag-1972720b) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
-- [`IsFillingData.siegel_sum_le_lintegral_sphere`](../../MainTerm/SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-261cd823) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
 - [`siegel_constant_eq`](../../MainTerm/SiegelTopBound.lean/12-siegel_constant_eq.md#frag-f5da41ec) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`sum_leadingMinor_eq_zero_le`](../MomentBounds.lean/13-sum_leadingMinor_eq_zero_le.md#frag-017153d7) · `src/New/Spanning/Unfolding/MomentBounds.lean`
-- [`card_inScalarCoset_le`](../MomentBounds.lean/04-card_inScalarCoset_le.md#frag-3eff6e9c) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`IsFillingData.siegel_sum_le_lintegral_sphere`](../../MainTerm/SiegelTopBound.lean/22-IsFillingData.siegel_sum_le_lintegral_sphere.md#frag-261cd823) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
+- [`sum_classes_le_of_sum_translates_le`](../../RemainingTerms/LatticesOfCorank.lean/02-sum_classes_le_of_sum_translates_le.md#frag-1972720b) · `src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`
 - [`index_comap_vectorFixer`](../../Frames/FixedLines.lean/13-index_comap_vectorFixer.md#frag-703fcb8c) · `src/New/Spanning/Frames/FixedLines.lean`
 - [`card_residueGL_mul_b_pow_le`](../../RemainingTerms/Size.lean/08-card_residueGL_mul_b_pow_le.md#frag-8712c49c) · `src/New/Spanning/RemainingTerms/Size.lean`
-- [`card_reducedImage_besselU`](../ReducedGroups.lean/19-card_reducedImage_besselU.md#frag-946f51ca) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 - [`re_coeff_one_sub_goodIdempotentAbove_le`](../../SecondMoment/SpanningTheorem.lean/14-re_coeff_one_sub_goodIdempotentAbove_le.md#frag-ce0d26cc) · `src/New/Spanning/SecondMoment/SpanningTheorem.lean`
 - [`meetNorm_le_genIndex_star`](53-meetNorm_le_genIndex_star.md#frag-e8e115d0)
+- [`card_inScalarCoset_le`](../MomentBounds.lean/04-card_inScalarCoset_le.md#frag-3eff6e9c) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`sum_leadingMinor_eq_zero_le`](../MomentBounds.lean/13-sum_leadingMinor_eq_zero_le.md#frag-017153d7) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`card_reducedImage_besselU`](../ReducedGroups.lean/19-card_reducedImage_besselU.md#frag-946f51ca) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 <!-- /frag:links -->
 
 <a id="frag-8a90be7b"></a>

@@ -37,7 +37,7 @@
 | 25 | [`oscillatorPair_detTwist`](25-oscillatorPair_detTwist.md) | lemma | 623–637 | — | — | ⬜ | *not described yet* |
 | 26 | [`principalMinor_kronecker_one`](26-principalMinor_kronecker_one.md) | lemma | 640–649 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RightDerivatives.lean](../../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/README.md) · [PolynomialVectors.lean](../PolynomialVectors.lean/README.md)
+**Uses files:** [`src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`](../../../DiscreteSeries/FlenstedJensen/RightDerivatives.lean/README.md) · [`src/Lib/Weil/Fock/PolynomialVectors.lean`](../PolynomialVectors.lean/README.md)
 
-**Used by files:** [LocalCorrespondence.lean](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/README.md) · [WeilAction.lean](../../DualPair/WeilAction.lean/README.md)
+**Used by files:** [`src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`](../../../DiscreteSeries/Theta/LocalCorrespondence.lean/README.md) · [`src/Lib/Weil/DualPair/WeilAction.lean`](../../DualPair/WeilAction.lean/README.md)
 <!-- /frag:index -->

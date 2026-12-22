@@ -43,12 +43,12 @@ content_hash: 95215c5b88f0
 - [`measure_ball_ne_top_of_isProperMap`](19-measure_ball_ne_top_of_isProperMap.md#frag-4a6bd180)
 
 **Used by:**
+- [`integrable_majorant`](../../../Adelic/TraceFormula/KernelBound.lean/15-integrable_majorant.md#frag-5d881c71) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
 - [`New.Orbital.integrable_mul_dsCoeff_conj`](../../Character/MultiplicityOrbitalIntegral.lean/10-New.Orbital.integrable_mul_dsCoeff_conj.md#frag-339b9584) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
 - [`_root_.New.integrable_two_div_norm_pow`](../../FlenstedJensen/SquareIntegrability.lean/19-_root_.New.integrable_two_div_norm_pow.md#frag-3fd8b8e0) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`integrable_majorant`](../../../Adelic/TraceFormula/KernelBound.lean/15-integrable_majorant.md#frag-5d881c71) · `src/Lib/Adelic/TraceFormula/KernelBound.lean`
-- [`New.Exchange.integrable_translatedCoeff_and_integral_norm_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/07-New.Exchange.integrable_translatedCoeff_and_integral_norm_le.md#frag-9d68b319) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 - [`lintegral_decay_le`](21-lintegral_decay_le.md#frag-b647d735)
 - [`IsLaplaceDatum.laplace_method`](../../../../New/Appendix/DiscreteSeries/Periods.lean/22-IsLaplaceDatum.laplace_method.md#frag-c4051a09) · `src/New/Appendix/DiscreteSeries/Periods.lean`
+- [`New.Exchange.integrable_translatedCoeff_and_integral_norm_le`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/07-New.Exchange.integrable_translatedCoeff_and_integral_norm_le.md#frag-9d68b319) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 <!-- /frag:links -->
 
 <a id="frag-e807d2fe"></a>

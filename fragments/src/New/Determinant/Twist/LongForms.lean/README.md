@@ -20,7 +20,7 @@
 | 8 | [`heightLe_chainDeterminant_one_div`](08-heightLe_chainDeterminant_one_div.md) | lemma | 186–217 | — | — | ⬜ | *not described yet* |
 | 9 | [`integral_forms_long`](09-integral_forms_long.md) | theorem | 220–265 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FitTwistsExist.lean](../../../Congruences/FitTwistsExist.lean/README.md) · [SpanningForms.lean](../../AuxiliaryForms/SpanningForms.lean/README.md) · [LiftVolumeHeight.lean](../../../OneLift/LiftVolumeHeight.lean/README.md) · [IntegralTargetForms.lean](../../../Reduction/IntegralTargetForms.lean/README.md) · [ArchimedeanSize.lean](../../../UpperBound/Size/ArchimedeanSize.lean/README.md)
+**Uses files:** [`src/New/Congruences/FitTwistsExist.lean`](../../../Congruences/FitTwistsExist.lean/README.md) · [`src/New/Determinant/AuxiliaryForms/SpanningForms.lean`](../../AuxiliaryForms/SpanningForms.lean/README.md) · [`src/New/OneLift/LiftVolumeHeight.lean`](../../../OneLift/LiftVolumeHeight.lean/README.md) · [`src/New/Reduction/IntegralTargetForms.lean`](../../../Reduction/IntegralTargetForms.lean/README.md) · [`src/New/UpperBound/Size/ArchimedeanSize.lean`](../../../UpperBound/Size/ArchimedeanSize.lean/README.md)
 
-**Used by files:** [MainInequality.lean](../../../Reduction/MainInequality.lean/README.md)
+**Used by files:** [`src/New/Reduction/MainInequality.lean`](../../../Reduction/MainInequality.lean/README.md)
 <!-- /frag:index -->

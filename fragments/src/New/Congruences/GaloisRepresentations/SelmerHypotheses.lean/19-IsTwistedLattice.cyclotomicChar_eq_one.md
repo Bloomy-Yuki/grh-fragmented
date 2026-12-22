@@ -52,7 +52,7 @@ content_hash: e22ce2633625
 ## 1 · `IsTwistedLattice.cyclotomicChar_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a5c8df0a93b9 noted=a5c8df0a93b9 -->

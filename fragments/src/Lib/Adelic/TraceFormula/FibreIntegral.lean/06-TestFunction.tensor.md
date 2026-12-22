@@ -40,16 +40,16 @@ content_hash: 594fc5ddf481
 - [`TestFunction.isLocallyConstant`, `TestFunction.hasCompactSupport`](05-TestFunction.eval_apply-and-3-more.md#frag-5215348b)
 
 **Used by:**
-- [`TestFunction.exists_eq_sum_tensor`](19-TestFunction.exists_eq_sum_tensor.md#frag-5acec575)
-- [`TestFunction.map_eq_zero_of_integral_eq_zero`](20-TestFunction.map_eq_zero_of_integral_eq_zero.md#frag-c9ca3779)
 - [`TestFunction.tensor_apply`](07-TestFunction.tensor_apply.md#frag-dabf90df)
+- [`TestFunction.exists_eq_sum_tensor`](19-TestFunction.exists_eq_sum_tensor.md#frag-d6af66a2)
+- [`TestFunction.map_eq_zero_of_integral_eq_zero`](20-TestFunction.map_eq_zero_of_integral_eq_zero.md#frag-c9ca3779)
 <!-- /frag:links -->
 
 <a id="frag-e019bc38"></a>
 ## 1 · `TestFunction.tensor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=df7e701dc0dc noted=df7e701dc0dc -->

@@ -45,8 +45,8 @@ content_hash: e9c9be7f654d
 - [`simpleRootSum_mul`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/50-simpleRootSum_mul.md#frag-717a8885) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`exists_dotProduct_besselFn_eq_integral`](15-exists_dotProduct_besselFn_eq_integral.md#frag-15c1b8bd)
 - [`besselChar_mul_inv_inclX`](06-besselChar_inclX-and-1-more.md#frag-73d8293a)
+- [`exists_dotProduct_besselFn_eq_integral`](15-exists_dotProduct_besselFn_eq_integral.md#frag-15c1b8bd)
 - [`sourceFn_mul_of_mem_stdPrincipalLevel`](19-sourceFn_mul_of_mem_stdPrincipalLevel.md#frag-cebce67d)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: e9c9be7f654d
 ## 1 · `besselChar_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8d146597bc55 noted=8d146597bc55 -->

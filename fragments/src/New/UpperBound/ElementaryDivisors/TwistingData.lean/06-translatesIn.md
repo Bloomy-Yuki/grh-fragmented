@@ -41,18 +41,18 @@ content_hash: c7ddb5bfa14c
 - [`letterRep`](05-P-and-9-more.md#frag-5b8fb2bb)
 
 **Used by:**
-- [`mem_translatesIn_of_pow_smul_mem`](../ElementaryDivisorTheorem.lean/32-mem_translatesIn_of_pow_smul_mem.md#frag-2bd7c7a9) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
-- [`exists_originFunctions_factorization_det_dvd`](../Edges.lean/36-exists_originFunctions_factorization_det_dvd.md#frag-80f582eb) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`deepForms`, `defectConditions`](07-defectConditions-and-1-more.md#frag-9813c45f)
 - [`mem_translatesIn_iff`](../Edges.lean/13-mem_translatesIn_iff.md#frag-b9bc080b) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
 - [`residue_mem_translatesIn`](../Edges.lean/14-residue_mem_translatesIn.md#frag-edd278c0) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`exists_originFunctions_factorization_det_dvd`](../Edges.lean/36-exists_originFunctions_factorization_det_dvd.md#frag-80f582eb) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`mem_translatesIn_of_pow_smul_mem`](../ElementaryDivisorTheorem.lean/32-mem_translatesIn_of_pow_smul_mem.md#frag-2bd7c7a9) · `src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean`
+- [`defectConditions`, `deepForms`](07-defectConditions-and-1-more.md#frag-df02f376)
 <!-- /frag:links -->
 
 <a id="frag-1ec27a7a"></a>
 ## 1 · `translatesIn` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9699ad1962ca noted=9699ad1962ca -->

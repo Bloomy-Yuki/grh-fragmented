@@ -46,7 +46,7 @@ content_hash: 11095e4e3671
 ## 1 · `HasCupExponent.mono` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc66af487547 noted=fc66af487547 -->

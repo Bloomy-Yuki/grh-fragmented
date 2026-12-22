@@ -44,15 +44,15 @@ content_hash: fc23f97979c3
 - [`G.adeleMatrix_fst`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-b6e3a62d) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`exists_eq_smul_of_intertwines`](05-exists_eq_smul_of_intertwines.md#frag-8c4bd57a)
 - [`fst_blockEmb_one_one`](03-fst_blockEmb_one_one-and-2-more.md#frag-df31d2a4)
+- [`exists_eq_smul_of_intertwines`](05-exists_eq_smul_of_intertwines.md#frag-8c4bd57a)
 <!-- /frag:links -->
 
 <a id="frag-65fde5be"></a>
 ## 1 · `val_fst_blockEmb_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d31a9c78a934 noted=d31a9c78a934 -->

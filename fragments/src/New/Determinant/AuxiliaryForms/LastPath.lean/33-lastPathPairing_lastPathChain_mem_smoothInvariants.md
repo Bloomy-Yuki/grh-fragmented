@@ -44,6 +44,7 @@ content_hash: 128be12a9c46
 - [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38)
 - [`lastPathPairing`](16-lastPathPairing.md#frag-f54ddd82)
 - [`lastPathChain`, `lastPathBlockPoint`](27-lastPathKernel-and-4-more.md#frag-d462e12e)
+- [`smoothInvariants`](../../../../Lib/Adelic/Hecke/ClassSums.lean/07-smoothInvariants.md#frag-3840e413) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`stdRatPoints`](../../../../Lib/Adelic/Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`exists_lastPathBranching_equivariant`](17-exists_lastPathBranching_equivariant.md#frag-5991e57f)
 - [`stdSpace`](../../../../Lib/Adelic/Unitary/Defs.lean/35-stdSpace-and-2-more.md#frag-ea7488f9) · `src/Lib/Adelic/Unitary/Defs.lean`
@@ -102,7 +103,7 @@ lemma lastPathPairing_lastPathChain_mem_smoothInvariants (S : EdgeTuple ϑ)
         ((lastPathChain S true D.m (y true)).val (lastPathBlockPoint ϑ h))) ∈
       smoothInvariants stdRatPoints := by
 ```
-<sub>`frag:a26f8e5e` · L847–858 · uses [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`lastPathPairing`](16-lastPathPairing.md#frag-f54ddd82), [`lastPathChain`](27-lastPathKernel-and-4-more.md#frag-d462e12e), [`lastPathBlockPoint`](27-lastPathKernel-and-4-more.md#frag-bf0b73de) +1 more</sub>
+<sub>`frag:a26f8e5e` · L847–858 · uses [`EdgeTuple`](../PathData.lean/31-EdgeTuple-and-9-more.md#frag-4bf9962c), [`GridForm`](../PathData.lean/10-gridKernel-and-2-more.md#frag-0677beb8), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292), [`LastPathIndex`](10-LastPathIndex.md#frag-5ffc4c38), [`lastPathPairing`](16-lastPathPairing.md#frag-f54ddd82), [`lastPathChain`](27-lastPathKernel-and-4-more.md#frag-d462e12e), [`lastPathBlockPoint`](27-lastPathKernel-and-4-more.md#frag-bf0b73de) +2 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

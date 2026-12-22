@@ -43,16 +43,16 @@ content_hash: b2fd97064ee2
 - [`OC`](../../PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-c642aacc) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`PadicTest.isLine_compatibleRoots`](31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c)
-- [`PadicTest.exists_rootSystem_periodicSeq`](30-PadicTest.exists_rootSystem_periodicSeq.md#frag-10f7caa5)
-- [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-4f74f7d5)
-- [`koszulExact_lineEnvelope`](../Crystalline/ComparisonMap.lean/20-koszulExact_lineEnvelope.md#frag-6519221e) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd`](../Crystalline/ComparisonMap.lean/15-CrysPeriodAlgebra.p_mul_teichmuller_sub_one_dvd.md#frag-7382acb4) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`koszulExact_lineEnvelope`](../Crystalline/ComparisonMap.lean/20-koszulExact_lineEnvelope.md#frag-6519221e) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`compatibleRootsAreLines_crysTest`](../Crystalline/ComparisonMap.lean/21-compatibleRootsAreLines_crysTest.md#frag-7a83fcef) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`compatibleRoots.atOne`](15-compatibleRoots.atOne.md#frag-899531fc)
 - [`compatibleRoots`](14-compatibleRoots.md#frag-f075e1cc)
-- [`CompatibleRootsAreLines`, `compatibleRootsAt`](16-compatibleRootsAt-and-2-more.md#frag-28da846a)
+- [`compatibleRoots.atOne`](15-compatibleRoots.atOne.md#frag-899531fc)
+- [`PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq`](29-PadicTest.existsUnique_baseOfHom_eq_and_untilt_eq.md#frag-f03d8a78)
+- [`PadicTest.exists_rootSystem_periodicSeq`](30-PadicTest.exists_rootSystem_periodicSeq.md#frag-6fb130d5)
+- [`PadicTest.isLine_compatibleRoots`](31-PadicTest.isLine_compatibleRoots.md#frag-014d5e1c)
 - [`Comparison.IsBijective.isBijectiveOn_of_compatibleRoots`](../Crystalline/ComparisonMap.lean/23-Comparison.IsBijective.isBijectiveOn_of_compatibleRoots.md#frag-4d89c331) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`compatibleRootsAt`, `CompatibleRootsAreLines`](16-compatibleRootsAt-and-2-more.md#frag-7ae0e6f7)
 <!-- /frag:links -->
 
 <a id="frag-006c2abf"></a>

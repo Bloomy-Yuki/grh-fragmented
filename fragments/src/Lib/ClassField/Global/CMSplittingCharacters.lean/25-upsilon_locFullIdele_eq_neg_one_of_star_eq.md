@@ -47,8 +47,8 @@ content_hash: e5548f3d73c3
 - [`upsilon_atUniformizer_mul_star`](../../../Adelic/Adeles/LocalFactors.lean/09-upsilon_atUniformizer_mul_star.md#frag-6ae661f9) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
 
 **Used by:**
-- [`υ_star_eq_inv_and_apply_eq`](27-_star_eq_inv_and_apply_eq.md#frag-268dbd04)
 - [`upsilon_atUniformizer_eq_neg_one`](26-upsilon_atUniformizer_eq_neg_one.md#frag-aea0d137)
+- [`υ_star_eq_inv_and_apply_eq`](27-_star_eq_inv_and_apply_eq.md#frag-268dbd04)
 <!-- /frag:links -->
 
 <a id="frag-9963e2f9"></a>

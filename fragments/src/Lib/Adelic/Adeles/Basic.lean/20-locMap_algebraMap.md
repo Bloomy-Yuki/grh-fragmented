@@ -41,11 +41,11 @@ content_hash: d5a7cf2d805d
 - [`locMap`](18-locMap.md#frag-dd5aba6b)
 
 **Used by:**
-- [`valuation_star`](40-valuation_star.md#frag-121ab0bc)
-- [`adeleMap_algebraMap`](27-adeleMap_apply-and-2-more.md#frag-1652d075)
 - [`exists_v_locMap_eq_pow`](21-exists_v_locMap_eq_pow.md#frag-45ca9078)
-- [`valuation_galOfPlace`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/08-valuation_galOfPlace.md#frag-7dff9bd1) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`adeleMap_algebraMap`](27-adeleMap_apply-and-2-more.md#frag-1652d075)
+- [`valuation_star`](40-valuation_star.md#frag-121ab0bc)
 - [`relIndex_norm_unit_pow`](../../../ClassField/Global/AlbertBrauerHasseNoether.lean/23-relIndex_norm_unit_pow.md#frag-8f48bdcc) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
+- [`valuation_galOfPlace`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/08-valuation_galOfPlace.md#frag-7dff9bd1) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-fee5ee67"></a>

@@ -45,7 +45,7 @@ content_hash: b1666e78a7c4
 ## 1 · `_root_.New.ite_units_eq_mul_ite_units_eq` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4b91dcc5e8f1 noted=4b91dcc5e8f1 -->

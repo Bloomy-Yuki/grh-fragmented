@@ -42,11 +42,11 @@ content_hash: bd77b4d87cad
 - [`exists_isPlaceOver_of_val_ne_one`](19-exists_isPlaceOver_of_val_ne_one.md#frag-edb6ab54)
 
 **Used by:**
-- [`inertiaGroup_le_range_toGalPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/12-inertiaGroup_le_range_toGalPlus.md#frag-1c925ea0) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
-- [`IsPlaceOver.exists_smul`](22-IsPlaceOver.exists_smul.md#frag-2a9f5cf3)
-- [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
 - [`ncard_above_mul_relIndex_eq_finrank`](../../Global/ArtinMap.lean/03-ncard_above_mul_relIndex_eq_finrank.md#frag-b331339c) · `src/Lib/ClassField/Global/ArtinMap.lean`
 - [`New.GaloisRep.exists_isStepOfLocalChar`](../../Grunwald.lean/27-New.GaloisRep.exists_isStepOfLocalChar.md#frag-f19e2678) · `src/Lib/ClassField/Grunwald.lean`
+- [`IsPlaceOver.exists_smul`](22-IsPlaceOver.exists_smul.md#frag-2a9f5cf3)
+- [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741) · `src/Lib/GaloisRep/Main/OddRank.lean`
+- [`inertiaGroup_le_range_toGalPlus`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/12-inertiaGroup_le_range_toGalPlus.md#frag-1c925ea0) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-6847a7b2"></a>

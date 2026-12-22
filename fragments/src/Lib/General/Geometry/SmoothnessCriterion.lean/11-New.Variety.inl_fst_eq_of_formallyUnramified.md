@@ -46,7 +46,7 @@ content_hash: 4c969007a717
 ## 1 · `New.Variety.inl_fst_eq_of_formallyUnramified` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5030c44364fd noted=5030c44364fd -->

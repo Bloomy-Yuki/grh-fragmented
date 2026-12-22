@@ -46,7 +46,7 @@ content_hash: 070456098d88
 ## 1 · `instance : ModuleObj R ((pullback b).obj A)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c1392032826e noted=c1392032826e -->

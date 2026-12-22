@@ -41,7 +41,7 @@
 | 29 | [`isFiniteLerayHirsch_of_integrate_params`](29-isFiniteLerayHirsch_of_integrate_params.md) | lemma | 824–923 | — | — | ⬜ | *not described yet* |
 | 30 | [`isFiniteLerayHirsch_topPoints_of_surjective`](30-isFiniteLerayHirsch_topPoints_of_surjective.md) | lemma | 926–1032 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ChernClass.lean](../../../Cohomology/ProjectiveLine/ChernClass.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`](../../../Cohomology/ProjectiveLine/ChernClass.lean/README.md)
 
-**Used by files:** [ConstantLineFormula.lean](../../../Cohomology/ProjectiveLine/ConstantLineFormula.lean/README.md) · [GoodPairs.lean](../GoodPairs.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`](../../../Cohomology/ProjectiveLine/ConstantLineFormula.lean/README.md) · [`src/Lib/PadicComparison/Duality/GoodPairs.lean`](../GoodPairs.lean/README.md)
 <!-- /frag:index -->

@@ -52,10 +52,10 @@ content_hash: 9fcac786d8f6
 - [`fourierChar_eq_one_iff`](../../../Adelic/Adeles/AdditiveCharacter.lean/03-fourierChar_eq_one_iff.md#frag-a0f96483) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
-- [`mem_lagrangian_of_bicharacter_sq`](40-mem_lagrangian_of_bicharacter_sq.md#frag-05f11103)
-- [`exists_generator_thetaSpace`](41-exists_generator_thetaSpace.md#frag-34a633ce)
 - [`isAppellHumbert_of_le`](31-isAppellHumbert_of_le.md#frag-39fcf4a1)
 - [`dualLattice_periodLattice`](34-dualLattice_periodLattice.md#frag-7966289a)
+- [`mem_lagrangian_of_bicharacter_sq`](40-mem_lagrangian_of_bicharacter_sq.md#frag-05f11103)
+- [`exists_generator_thetaSpace`](41-exists_generator_thetaSpace.md#frag-34a633ce)
 <!-- /frag:links -->
 
 <a id="frag-81a8d4fe"></a>

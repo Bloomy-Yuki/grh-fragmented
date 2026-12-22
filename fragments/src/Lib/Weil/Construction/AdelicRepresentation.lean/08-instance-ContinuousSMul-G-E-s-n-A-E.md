@@ -46,7 +46,7 @@ content_hash: 1d778a9b845a
 ## 1 · `instance : ContinuousSMul (G E s) (n → 𝔸 E)` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e596ac689115 noted=e596ac689115 -->

@@ -45,7 +45,7 @@ content_hash: 9def14612e79
 ## 1 · `g₂_eq_of_mul_mem_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f6bb3acc3d3e noted=f6bb3acc3d3e -->

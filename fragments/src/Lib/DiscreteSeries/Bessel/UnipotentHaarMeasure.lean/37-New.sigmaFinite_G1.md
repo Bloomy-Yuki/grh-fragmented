@@ -46,7 +46,7 @@ content_hash: 5a8a517cc752
 ## 1 · `New.sigmaFinite_G₁` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f0886c478818 noted=f0886c478818 -->

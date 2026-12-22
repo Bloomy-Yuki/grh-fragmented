@@ -51,7 +51,7 @@ content_hash: 815cbd1b93c6
 ## 1 · `exists_eq_single_of_residue_coeff_pderiv_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d654f174da34 noted=d654f174da34 -->

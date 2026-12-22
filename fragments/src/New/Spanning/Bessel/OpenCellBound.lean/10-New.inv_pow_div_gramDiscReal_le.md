@@ -48,7 +48,7 @@ content_hash: 644e7cfc6620
 ## 1 · `New.inv_pow_div_gramDiscReal_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7caa41233312 noted=7caa41233312 -->

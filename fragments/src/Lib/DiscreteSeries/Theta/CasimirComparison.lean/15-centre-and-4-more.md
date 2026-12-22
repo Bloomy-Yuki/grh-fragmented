@@ -46,16 +46,16 @@ content_hash: f310cd53c5b9
 - [`indexSign`](../FockDualPair.lean/10-varSign-and-4-more.md#frag-f46f7a7c) · `src/Lib/DiscreteSeries/Theta/FockDualPair.lean`
 
 **Used by:**
-- [`sum_centredParam_sq`](25-sum_centredParam_sq.md#frag-08833498)
-- [`centredCasimir_swap_oscRows_eq_add`](24-centredCasimir_swap_oscRows_eq_add.md#frag-4f15e6be)
+- [`oscRows_E_sub_centre`](20-oscRows_E_sub_centre.md#frag-e4eddd81)
 - [`centredCasimir_oscRows`](22-centredCasimir_oscRows.md#frag-6dd1840c)
-- [`integratedRep_integratedRep_eq_self`](../LocalCorrespondence.lean/24-integratedRep_integratedRep_eq_self.md#frag-9a584939) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
-- [`oscRows_E_sub_centre`](20-oscRows_E_sub_centre.md#frag-9d45326d)
+- [`centredCasimir_swap_oscRows_eq_add`](24-centredCasimir_swap_oscRows_eq_add.md#frag-4f15e6be)
+- [`sum_centredParam_sq`](25-sum_centredParam_sq.md#frag-08833498)
 - [`IsMatch.centred_casimirValue_eq`](26-IsMatch.centred_casimirValue_eq.md#frag-a3fbeb04)
-- [`sum_columns_eq_quarticOp`](18-sum_columns_eq_quarticOp.md#frag-3d8a7b11)
+- [`integratedRep_integratedRep_eq_self`](../LocalCorrespondence.lean/24-integratedRep_integratedRep_eq_self.md#frag-9a584939) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`lower_mul_raise`](16-lower_mul_raise.md#frag-3ff9c966)
+- [`sum_columns_eq_quarticOp`](18-sum_columns_eq_quarticOp.md#frag-3d8a7b11)
+- [`swap_oscRows_E_sub_centre`](21-swap_oscRows_E_sub_centre.md#frag-d45673db)
 - [`centredCasimir_swap_oscRows`](23-centredCasimir_swap_oscRows.md#frag-85543ec6)
-- [`swap_oscRows_E_sub_centre`](21-swap_oscRows_E_sub_centre.md#frag-d0aebecf)
 - [`lower_mul_lower`](17-lower_mul_lower.md#frag-4d785f62)
 <!-- /frag:links -->
 

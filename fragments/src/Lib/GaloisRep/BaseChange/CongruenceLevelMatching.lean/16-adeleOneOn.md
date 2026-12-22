@@ -40,11 +40,11 @@ content_hash: "245539528e91"
 - [`idem`](../../../Adelic/Adeles/Basic.lean/69-idem.md#frag-2ebffc9e) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`congruenceLevel_adeleOneOn_eq_localIntGL_of_mem`](32-congruenceLevel_adeleOneOn_eq_localIntGL_of_mem.md#frag-291f2a04)
-- [`eventually_mem_kerCompNorm_of_apply_localNorm_eq_one`](19-eventually_mem_kerCompNorm_of_apply_localNorm_eq_one.md#frag-43194c62)
 - [`continuous_adeleOneOn`, `adeleOneOn_mul_adeleOneOn_of_mul_eq_one`](17-continuous_adeleOneOn-and-1-more.md#frag-522969a9)
-- [`eventually_mem_of_baseChangeGf_congr`](21-eventually_mem_of_baseChangeGf_congr.md#frag-930a8dff)
+- [`eventually_mem_kerCompNorm_of_apply_localNorm_eq_one`](19-eventually_mem_kerCompNorm_of_apply_localNorm_eq_one.md#frag-43194c62)
 - [`eventually_mem_kerCompNorm`](20-eventually_mem_kerCompNorm.md#frag-af08b5bc)
+- [`eventually_mem_of_baseChangeGf_congr`](21-eventually_mem_of_baseChangeGf_congr.md#frag-930a8dff)
+- [`congruenceLevel_adeleOneOn_eq_localIntGL_of_mem`](32-congruenceLevel_adeleOneOn_eq_localIntGL_of_mem.md#frag-291f2a04)
 - [`exists_isBaseChangeLevel`](35-exists_isBaseChangeLevel.md#frag-b8ff369d)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: "245539528e91"
 ## 1 · `adeleOneOn` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f2df8d3e0642 noted=f2df8d3e0642 -->

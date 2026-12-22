@@ -37,7 +37,7 @@
 | 25 | [`New.HasConstFunctions`](25-New.HasConstFunctions.md) | def | 502–517 | — | — | ⬜ | *not described yet* |
 | 26 | [`New.Variety.hasConstFunctions_of_isPullback`](26-New.Variety.hasConstFunctions_of_isPullback.md) | lemma | 520–562 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LineBundles.lean](../../../General/Geometry/LineBundles.lean/README.md) · [CongruenceSubgroups.lean](../../../General/Groups/CongruenceSubgroups.lean/README.md)
+**Uses files:** [`src/Lib/General/Geometry/LineBundles.lean`](../../../General/Geometry/LineBundles.lean/README.md) · [`src/Lib/General/Groups/CongruenceSubgroups.lean`](../../../General/Groups/CongruenceSubgroups.lean/README.md)
 
-**Used by files:** [GeometricPoints.lean](../../../General/Geometry/GeometricPoints.lean/README.md) · [PointsOfProperSchemes.lean](../../../General/Geometry/PointsOfProperSchemes.lean/README.md) · [Pairings.lean](../Pairings.lean/README.md) · [DefiniteTrace.lean](../../TraceFormula/DefiniteTrace.lean/README.md)
+**Used by files:** [`src/Lib/General/Geometry/GeometricPoints.lean`](../../../General/Geometry/GeometricPoints.lean/README.md) · [`src/Lib/General/Geometry/PointsOfProperSchemes.lean`](../../../General/Geometry/PointsOfProperSchemes.lean/README.md) · [`src/Lib/Shimura/AbelianScheme/Pairings.lean`](../Pairings.lean/README.md) · [`src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`](../../TraceFormula/DefiniteTrace.lean/README.md)
 <!-- /frag:index -->

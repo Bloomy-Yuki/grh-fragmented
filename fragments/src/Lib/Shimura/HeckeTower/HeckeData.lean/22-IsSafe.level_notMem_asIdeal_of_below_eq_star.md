@@ -49,7 +49,7 @@ content_hash: dc3f1cc32f7a
 ## 1 · `IsSafe.level_notMem_asIdeal_of_below_eq_star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d8b9094a1918 noted=d8b9094a1918 -->

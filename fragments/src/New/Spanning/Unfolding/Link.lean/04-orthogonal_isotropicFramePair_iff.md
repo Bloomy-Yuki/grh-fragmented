@@ -44,11 +44,11 @@ content_hash: 44b502ed7f07
 - [`splitGram_mulVec`](02-splitGram_mulVec.md#frag-3b5e57d3)
 
 **Used by:**
+- [`gram_linkMatrix_mul`](../../RemainingTerms/BorderedDeterminant.lean/03-gram_linkMatrix_mul.md#frag-d91d4ef8) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
+- [`exists_orthogonal_lift`](../../RemainingTerms/OrthogonalLifts.lean/05-exists_orthogonal_lift.md#frag-8db1a5a4) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
+- [`mem_link`](05-mem_link.md#frag-ef0d06d8)
 - [`Filling.link_inv_mul_mul_of_mem_besselU`](11-Filling.link_inv_mul_mul_of_mem_besselU.md#frag-06025853)
 - [`mem_isotropicPerp`](23-mem_isotropicPerp-and-6-more.md#frag-5d0084eb)
-- [`exists_orthogonal_lift`](../../RemainingTerms/OrthogonalLifts.lean/05-exists_orthogonal_lift.md#frag-8db1a5a4) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
-- [`gram_linkMatrix_mul`](../../RemainingTerms/BorderedDeterminant.lean/03-gram_linkMatrix_mul.md#frag-d91d4ef8) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
-- [`mem_link`](05-mem_link.md#frag-ef0d06d8)
 <!-- /frag:links -->
 
 <a id="frag-8e298a3d"></a>

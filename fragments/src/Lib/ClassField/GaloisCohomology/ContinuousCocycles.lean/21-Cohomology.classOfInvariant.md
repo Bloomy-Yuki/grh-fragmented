@@ -42,29 +42,29 @@ content_hash: 488e440c98f5
 - [`IsClassOfInvariant`](20-IsClassOfInvariant.md#frag-7b06a2ff)
 
 **Used by:**
-- [`resH2_classOfInvariant_eq_zero`](../../Local/InvariantMap.lean/10-resH2_classOfInvariant_eq_zero.md#frag-14c3c398) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`pairMapH2_classOfInvariant`](../../Local/InvariantMap.lean/08-pairMapH2_classOfInvariant.md#frag-1dfcebb7) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`classOfInvariant_bijective`](../../Local/InvariantMap.lean/11-classOfInvariant_bijective.md#frag-297924c4) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`abelianLift_artinAt_principal`](../../Local/ArtinMap.lean/27-abelianLift_artinAt_principal.md#frag-31792331) · `src/Lib/ClassField/Local/ArtinMap.lean`
 - [`Cohomology.isClassOfInvariant_classOfInvariant_of_exists`](22-Cohomology.isClassOfInvariant_classOfInvariant_of_exists.md#frag-5121b136)
-- [`Cohomology.char_eq_zero_of_cyclicClass_eq_zero`](../../LocalDuality/DualityInequality.lean/02-Cohomology.char_eq_zero_of_cyclicClass_eq_zero.md#frag-517bc0a7) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`pairMapH2_classOfInvariant_of_ordRat_eq`](../../Local/InvariantMap.lean/07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-51eccb9b) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`exists_resH2_classOfInvariant_eq`](../../Local/InvariantMap.lean/12-exists_resH2_classOfInvariant_eq.md#frag-90d9eec1) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`isClassOfInvariant_classOfInvariant`](../../Local/InvariantMap.lean/06-isClassOfInvariant_classOfInvariant.md#frag-a70f2b84) · `src/Lib/ClassField/Local/InvariantMap.lean`
-- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-b1f43c6f) · `src/Lib/ClassField/Local/ArtinMap.lean`
-- [`resH2_ker_cyclicClass_eq_zero`](../../Global/ArtinReciprocity.lean/11-resH2_ker_cyclicClass_eq_zero.md#frag-b7a57dd3) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`_root_.New.Cohomology.resH2_classOfInvariant`](../../Local/InvariantMap.lean/09-_root_.New.Cohomology.resH2_classOfInvariant.md#frag-beeeb718) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`IsLocalArtin`](23-IsLocalArtin.md#frag-d2810938)
-- [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`resH2_ker_cyclicClass_eq_zero`](../../Global/ArtinReciprocity.lean/11-resH2_ker_cyclicClass_eq_zero.md#frag-b7a57dd3) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 - [`abelianLift_artinAt_eq_of_cyclicClass_eq`](../../Global/ArtinReciprocity.lean/12-abelianLift_artinAt_eq_of_cyclicClass_eq.md#frag-f75e1bfd) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
+- [`localArtin_localNorm_eq_of_isCompletionEmb`](../../Local/ArtinMap.lean/17-localArtin_localNorm_eq_of_isCompletionEmb.md#frag-b1f43c6f) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`abelianLift_artinAt_principal`](../../Local/ArtinMap.lean/27-abelianLift_artinAt_principal.md#frag-31792331) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`isClassOfInvariant_classOfInvariant`](../../Local/InvariantMap.lean/06-isClassOfInvariant_classOfInvariant.md#frag-a70f2b84) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`pairMapH2_classOfInvariant_of_ordRat_eq`](../../Local/InvariantMap.lean/07-pairMapH2_classOfInvariant_of_ordRat_eq.md#frag-dc509303) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`pairMapH2_classOfInvariant`](../../Local/InvariantMap.lean/08-pairMapH2_classOfInvariant.md#frag-1dfcebb7) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`_root_.New.Cohomology.resH2_classOfInvariant`](../../Local/InvariantMap.lean/09-_root_.New.Cohomology.resH2_classOfInvariant.md#frag-beeeb718) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`resH2_classOfInvariant_eq_zero`](../../Local/InvariantMap.lean/10-resH2_classOfInvariant_eq_zero.md#frag-14c3c398) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`classOfInvariant_bijective`](../../Local/InvariantMap.lean/11-classOfInvariant_bijective.md#frag-297924c4) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`exists_resH2_classOfInvariant_eq`](../../Local/InvariantMap.lean/12-exists_resH2_classOfInvariant_eq.md#frag-90d9eec1) · `src/Lib/ClassField/Local/InvariantMap.lean`
+- [`Cohomology.char_eq_zero_of_cyclicClass_eq_zero`](../../LocalDuality/DualityInequality.lean/02-Cohomology.char_eq_zero_of_cyclicClass_eq_zero.md#frag-517bc0a7) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le`](../../LocalDuality/DualityInequality.lean/03-DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le.md#frag-79971350) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
 <!-- /frag:links -->
 
 <a id="frag-d13affe3"></a>
 ## 1 · `Cohomology.classOfInvariant` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec3771d20054 noted=ec3771d20054 -->

@@ -53,7 +53,7 @@ content_hash: 88b60b988462
 ## 1 · `IsMatch.three_mul_sum_sq_sub` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cfd4dc749efc noted=cfd4dc749efc -->

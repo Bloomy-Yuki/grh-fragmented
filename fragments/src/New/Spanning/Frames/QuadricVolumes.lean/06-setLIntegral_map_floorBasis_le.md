@@ -43,15 +43,15 @@ content_hash: 78b2b518ce4b
 - [`mem_vecsOfSize_of_floorBasis_mulVec`](02-mem_vecsOfSize_of_floorBasis_mulVec.md#frag-d4b69341)
 
 **Used by:**
-- [`setLIntegral_orthonormalPart_le`](07-setLIntegral_orthonormalPart_le.md#frag-73e6bcc6)
 - [`floorMassLe_one_of_le`](../QuadricPlancherel.lean/03-floorMassLe_one_of_le.md#frag-8d30291e) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`setLIntegral_orthonormalPart_le`](07-setLIntegral_orthonormalPart_le.md#frag-73e6bcc6)
 <!-- /frag:links -->
 
 <a id="frag-9ebeaaec"></a>
 ## 1 · `setLIntegral_map_floorBasis_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=090e299c6b70 noted=090e299c6b70 -->

@@ -47,8 +47,8 @@ content_hash: ea117cdef656
 - [`tie_mem_tieIdeal`, `ker_le_tieIdeal`](17-ker_le_tieIdeal-and-3-more.md#frag-09b027f4)
 
 **Used by:**
-- [`tie_mem_map_tiedRows`](41-tie_mem_map_tiedRows.md#frag-26877c8f)
 - [`exists_tiedRows_addVal_det_le`](38-exists_tiedRows_addVal_det_le.md#frag-eb979348)
+- [`tie_mem_map_tiedRows`](41-tie_mem_map_tiedRows.md#frag-26877c8f)
 <!-- /frag:links -->
 
 <a id="frag-7d4e63a4"></a>

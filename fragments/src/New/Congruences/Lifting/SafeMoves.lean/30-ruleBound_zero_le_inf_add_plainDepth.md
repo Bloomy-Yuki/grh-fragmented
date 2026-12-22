@@ -43,15 +43,15 @@ content_hash: e4b7661af69a
 - [`plainDepth`, `standardDepth`](../SidePoints.lean/12-inclKer-and-9-more.md#frag-aba7cdfc) · `src/New/Congruences/Lifting/SidePoints.lean`
 
 **Used by:**
-- [`SidePairing.isSafeMoveSnd_of_up`](32-SidePairing.isSafeMoveSnd_of_up.md#frag-b4395b46)
 - [`SidePairing.isSafeMoveFst_of_neg_le_jumps`](31-SidePairing.isSafeMoveFst_of_neg_le_jumps.md#frag-c6cf0fbe)
+- [`SidePairing.isSafeMoveSnd_of_up`](32-SidePairing.isSafeMoveSnd_of_up.md#frag-b4395b46)
 <!-- /frag:links -->
 
 <a id="frag-277d458d"></a>
 ## 1 · `ruleBound_zero_le_inf_add_plainDepth` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2bc3f0ead956 noted=2bc3f0ead956 -->

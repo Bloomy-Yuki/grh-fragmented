@@ -53,7 +53,7 @@ content_hash: 7b4f4ab9abae
 ## 1 · `isCohomEquiv_someUnitLocus_of_span_eq_top` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7da6d66f47b5 noted=7da6d66f47b5 -->

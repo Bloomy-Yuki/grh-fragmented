@@ -41,15 +41,15 @@ content_hash: 7d048edf8d76
 - [`eq_zero_iff_factors_zero_section`](../../AbelianScheme/Basic.lean/21-eq_zero_iff_factors_zero_section.md#frag-e1d5397e) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 
 **Used by:**
-- [`exists_param_pow_card_eq_zero`](26-exists_param_pow_card_eq_zero.md#frag-b14b77e4)
 - [`IsTwistedReduction.exists_comp_eq_smul`](../HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-e1db40fb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`exists_param_pow_card_eq_zero`](26-exists_param_pow_card_eq_zero.md#frag-b14b77e4)
 <!-- /frag:links -->
 
 <a id="frag-c13fc618"></a>
 ## 1 · `vanishesAlong_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a5055c608fff noted=a5055c608fff -->

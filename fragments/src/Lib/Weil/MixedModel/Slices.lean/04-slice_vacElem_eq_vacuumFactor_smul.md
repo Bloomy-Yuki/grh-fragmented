@@ -52,7 +52,7 @@ content_hash: e627ec76c633
 ## 1 · `slice_vacElem_eq_vacuumFactor_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a4120df4a0a noted=4a4120df4a0a -->

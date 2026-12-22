@@ -35,16 +35,17 @@ content_hash: d063caef3a83
 <!-- frag:links -->
 **Source:** [`src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean` L2–67](../../../../../../src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean#L2-L67) · **File overview:** [ThetaKernelEstimates.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`](../../../../Lib/DiscreteSeries/Holomorphic/ModelFunction.lean/README.md)
+- [`src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`](../../../../Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/README.md)
+- [`src/New/OneLift/ComparisonOperator/ExchangeData.lean`](../ExchangeData.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-678c3af2"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8ab0c9f775f4 noted=8ab0c9f775f4 -->
@@ -57,10 +58,7 @@ import New.OneLift.ComparisonOperator.ExchangeData
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-9c76ed14"></a>

@@ -50,15 +50,15 @@ content_hash: 6b3cd673b2a2
 - [`schrodingerOpAt`](../../Objects/Columns.lean/07-Space.vacuumProjFinPart-and-3-more.md#frag-70f0f82e) · `src/New/UpperBound/Objects/Columns.lean`
 
 **Used by:**
-- [`liftInPairs_gluedDoubleLiftDatum`](14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3)
 - [`liftLaw_liftAtN`](11-liftLaw_liftAtN.md#frag-9cc686a5)
+- [`liftInPairs_gluedDoubleLiftDatum`](14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3)
 <!-- /frag:links -->
 
 <a id="frag-af240e34"></a>
 ## 1 · `liftAtN_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3592a7b1a5a6 noted=3592a7b1a5a6 -->

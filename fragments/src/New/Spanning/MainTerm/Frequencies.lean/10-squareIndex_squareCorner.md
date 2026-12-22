@@ -46,7 +46,7 @@ content_hash: f4890f9e2b12
 ## 1 · `squareIndex_squareCorner` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd2a2a050298 noted=bd2a2a050298 -->

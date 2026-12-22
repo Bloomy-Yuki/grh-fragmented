@@ -38,15 +38,20 @@ content_hash: e873c944ae12
 **Depends on:**
 - [`New.Parameters`](../../../Reduction/Data/FieldsAndPlaces.lean/02-New.Parameters.md#frag-672c2ade) · `src/New/Reduction/Data/FieldsAndPlaces.lean`
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/DiscreteSeries/Character/FormalDegree.lean`](../../../../Lib/DiscreteSeries/Character/FormalDegree.lean/README.md)
+- [`src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`](../../../Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/README.md)
+- [`src/New/Spanning/Bessel/CutTailBound.lean`](../CutTailBound.lean/README.md)
+- [`src/New/Spanning/Bessel/SchurBound.lean`](../SchurBound.lean/README.md)
+- [`src/New/Spanning/Frames/RealBandLimits.lean`](../../Frames/RealBandLimits.lean/README.md)
+- [`src/New/Spanning/Unfolding/Climbing.lean`](../../Unfolding/Climbing.lean/README.md)
+- [`src/New/UpperBound/Objects/Rows.lean`](../../../UpperBound/Objects/Rows.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-1b7cb9aa"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=31c2d1670e9c noted=31c2d1670e9c -->
@@ -63,10 +68,7 @@ import New.UpperBound.Objects.Rows
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-648d5629"></a>

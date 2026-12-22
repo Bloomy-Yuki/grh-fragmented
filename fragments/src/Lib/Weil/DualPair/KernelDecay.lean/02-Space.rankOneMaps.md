@@ -39,21 +39,21 @@ content_hash: 47dcb22dce3c
 - [`Space`](../../../Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`coordMatrix_rankOneMaps`](06-coordMatrix_rankOneMaps.md#frag-01ab07a1)
-- [`exists_norm_schrodingerOp_le_of_isShortPair`](11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-11f36ef3)
-- [`isotropic_span_rankOneMaps`](08-isotropic_span_rankOneMaps.md#frag-3655fbb7)
-- [`col_rankOneMaps_mem_latticeBall`](07-col_rankOneMaps_mem_latticeBall.md#frag-4e5d9392)
-- [`IsShortPair.invariant_span`](10-IsShortPair.invariant_span.md#frag-569584c8)
 - [`IsShortPair`](03-IsShortPair.md#frag-80cbfd41)
-- [`subspaceMean_theta_sub_zeroTerm_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/09-subspaceMean_theta_sub_zeroTerm_eq_zero.md#frag-824b81c4) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
+- [`coordMatrix_rankOneMaps`](06-coordMatrix_rankOneMaps.md#frag-01ab07a1)
+- [`col_rankOneMaps_mem_latticeBall`](07-col_rankOneMaps_mem_latticeBall.md#frag-e9715329)
+- [`isotropic_span_rankOneMaps`](08-isotropic_span_rankOneMaps.md#frag-3655fbb7)
 - [`mem_span_rankOneMaps_iff`](09-mem_span_rankOneMaps_iff.md#frag-a971e41b)
+- [`IsShortPair.invariant_span`](10-IsShortPair.invariant_span.md#frag-569584c8)
+- [`exists_norm_schrodingerOp_le_of_isShortPair`](11-exists_norm_schrodingerOp_le_of_isShortPair.md#frag-11f36ef3)
+- [`subspaceMean_theta_sub_zeroTerm_eq_zero`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/09-subspaceMean_theta_sub_zeroTerm_eq_zero.md#frag-badf1ea5) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-1c0b442b"></a>
 ## 1 · `Space.rankOneMaps` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c30e09e5a754 noted=c30e09e5a754 -->

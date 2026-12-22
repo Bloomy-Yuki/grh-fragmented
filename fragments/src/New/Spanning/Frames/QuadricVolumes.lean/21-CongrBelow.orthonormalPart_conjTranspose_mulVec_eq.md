@@ -48,7 +48,7 @@ content_hash: 92d871f3aa52
 ## 1 · `CongrBelow.orthonormalPart_conjTranspose_mulVec_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d3fdb811bc48 noted=d3fdb811bc48 -->

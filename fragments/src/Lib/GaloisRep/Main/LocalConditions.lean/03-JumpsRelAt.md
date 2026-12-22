@@ -42,28 +42,28 @@ content_hash: cd378809723d
 - [`jump`](../../../PadicHodge/Crystalline/Basic.lean/12-jump-and-2-more.md#frag-0e3cf5f9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations`](../SeedRepresentation.lean/07-New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSma.md#frag-1ba62a73) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
-- [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-4c6134ec) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 - [`Variety.exists_twist_algHeckeChar`](../../../ClassField/Avatar/HeckeBaseChange.lean/21-Variety.exists_twist_algHeckeChar.md#frag-61a0fb7a) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
-- [`New.Variety.Model.jumpsRelAt_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/09-New.Variety.Model.jumpsRelAt_of_isEigenQuotient.md#frag-66391d68) · `src/Lib/Shimura/Eigenspace.lean`
-- [`IsSphericalAbove`](05-IsSphericalAbove.md#frag-67d2bbd2)
-- [`New.GaloisRep.local_clauses_of_retract`](24-New.GaloisRep.local_clauses_of_retract.md#frag-847cc4aa)
 - [`New.GaloisRep.exists_rep_span_diagonal`](../CuspidalTypes.lean/11-New.GaloisRep.exists_rep_span_diagonal.md#frag-864429a7) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
-- [`jumpsRelAt_of_retract`](22-jumpsRelAt_of_retract.md#frag-9f358b4e)
 - [`HasJumpsAt`](04-HasJumpsAt-and-1-more.md#frag-b7aa44d1)
-- [`hasJumpsAt_zero_of_finite_image_inertia`](../../../PadicHodge/Characters.lean/44-hasJumpsAt_zero_of_finite_image_inertia.md#frag-c36dd39d) · `src/Lib/PadicHodge/Characters.lean`
-- [`JumpsRelAt.congr`](../../../PadicHodge/Characters.lean/43-JumpsRelAt.congr.md#frag-cf953a0b) · `src/Lib/PadicHodge/Characters.lean`
-- [`local_clauses_of_trace_limit`](../../../PadicHodge/Limit/TraceLimit.lean/27-local_clauses_of_trace_limit.md#frag-d69ea8fb) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`IsSphericalAbove`](05-IsSphericalAbove.md#frag-67d2bbd2)
+- [`jumpsRelAt_of_retract`](22-jumpsRelAt_of_retract.md#frag-9f358b4e)
+- [`New.GaloisRep.local_clauses_of_retract`](24-New.GaloisRep.local_clauses_of_retract.md#frag-847cc4aa)
+- [`New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations`](../SeedRepresentation.lean/07-New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSma.md#frag-1ba62a73) · `src/Lib/GaloisRep/Main/SeedRepresentation.lean`
 - [`JumpsRelAt.twist`](../../../PadicHodge/Characters.lean/17-JumpsRelAt.twist.md#frag-d8df1772) · `src/Lib/PadicHodge/Characters.lean`
-- [`jumpsRelAt`](../../../PadicHodge/Limit/TraceLimit.lean/21-jumpsRelAt.md#frag-e085e74b) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`localConditions_twist`](../../../PadicHodge/Characters.lean/18-localConditions_twist.md#frag-f4c59612) · `src/Lib/PadicHodge/Characters.lean`
+- [`JumpsRelAt.congr`](../../../PadicHodge/Characters.lean/43-JumpsRelAt.congr.md#frag-cf953a0b) · `src/Lib/PadicHodge/Characters.lean`
+- [`hasJumpsAt_zero_of_finite_image_inertia`](../../../PadicHodge/Characters.lean/44-hasJumpsAt_zero_of_finite_image_inertia.md#frag-c36dd39d) · `src/Lib/PadicHodge/Characters.lean`
+- [`jumpsRelAt`](../../../PadicHodge/Limit/TraceLimit.lean/21-jumpsRelAt.md#frag-e085e74b) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`local_clauses_of_trace_limit`](../../../PadicHodge/Limit/TraceLimit.lean/27-local_clauses_of_trace_limit.md#frag-d69ea8fb) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`New.Variety.Model.jumpsRelAt_of_isEigenQuotient`](../../../Shimura/Eigenspace.lean/09-New.Variety.Model.jumpsRelAt_of_isEigenQuotient.md#frag-66391d68) · `src/Lib/Shimura/Eigenspace.lean`
+- [`isFiniteTypeAt_and_hasJumpsAt_of_conjPlace`](../../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/17-isFiniteTypeAt_and_hasJumpsAt_of_conjPlace.md#frag-4c6134ec) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 <!-- /frag:links -->
 
 <a id="frag-dcd27ca1"></a>
 ## 1 · `JumpsRelAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bfab26cb53f7 noted=bfab26cb53f7 -->

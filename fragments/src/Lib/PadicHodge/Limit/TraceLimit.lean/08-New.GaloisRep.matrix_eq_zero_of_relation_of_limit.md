@@ -44,8 +44,8 @@ content_hash: 899a66a8c61f
 - [`New.GaloisRep.eventually_trace_sub_sum_mem_closedBall`](07-New.GaloisRep.eventually_trace_sub_sum_mem_closedBall.md#frag-6f4b03ed)
 
 **Used by:**
-- [`eq_zero_of_relation`](22-eq_zero_of_relation.md#frag-0c8a4e42)
 - [`isGoodAt`](19-isGoodAt.md#frag-5f8485e6)
+- [`eq_zero_of_relation`](22-eq_zero_of_relation.md#frag-0c8a4e42)
 <!-- /frag:links -->
 
 <a id="frag-30078f48"></a>

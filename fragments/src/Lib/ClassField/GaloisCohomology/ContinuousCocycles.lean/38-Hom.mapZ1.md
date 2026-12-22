@@ -49,7 +49,7 @@ content_hash: 80b405ef38e8
 ## 1 · `Hom.mapZ1` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de99cd6421b2 noted=de99cd6421b2 -->

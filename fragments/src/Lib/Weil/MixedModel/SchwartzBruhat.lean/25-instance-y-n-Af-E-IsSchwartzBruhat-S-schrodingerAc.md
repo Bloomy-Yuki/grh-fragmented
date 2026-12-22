@@ -52,7 +52,7 @@ content_hash: 0179281d5504
 ## 1 · `instance (y : n → 𝔸f E) : IsSchwartzBruhat S (schrodingerAc…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7bd3b2febe7d noted=7bd3b2febe7d -->

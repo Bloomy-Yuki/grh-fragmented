@@ -45,15 +45,15 @@ content_hash: 3732a999b5f6
 - [`snd_invDifferentIdele`](09-snd_invDifferentIdele.md#frag-2f167812)
 
 **Used by:**
-- [`shiftedMean_add_of_isIntMatrix`](37-shiftedMean_add_of_isIntMatrix.md#frag-0d51e570)
 - [`centreCoeff_mul_radicalCentre`](15-centreCoeff_mul_radicalCentre.md#frag-dd9574dc)
+- [`shiftedMean_add_of_isIntMatrix`](37-shiftedMean_add_of_isIntMatrix.md#frag-0d51e570)
 <!-- /frag:links -->
 
 <a id="frag-48c6d6d7"></a>
 ## 1 · `stdAddChar_idemAdele_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5979c5a03630 noted=5979c5a03630 -->

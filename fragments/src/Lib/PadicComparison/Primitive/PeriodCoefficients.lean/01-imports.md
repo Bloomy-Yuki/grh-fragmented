@@ -35,16 +35,18 @@ content_hash: 10db66b02df9
 <!-- frag:links -->
 **Source:** [`src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean` L2–64](../../../../../../src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean#L2-L64) · **File overview:** [PeriodCoefficients.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Cohomology/TorsionTheories.lean`](../../../Cohomology/TorsionTheories.lean/README.md)
+- [`src/Lib/PadicComparison/Descent/AlmostDescent.lean`](../../Descent/AlmostDescent.lean/README.md)
+- [`src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`](../../HodgeTate/GenericFibre.lean/README.md)
+- [`src/Lib/PadicHodge/ArtinSchreierSequence.lean`](../../../PadicHodge/ArtinSchreierSequence.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-bfde9be5"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=30ca80614cc9 noted=30ca80614cc9 -->
@@ -58,10 +60,7 @@ import Lib.PadicHodge.ArtinSchreierSequence
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-66a2a7ab"></a>

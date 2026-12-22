@@ -45,7 +45,7 @@ content_hash: e5693b0e83e6
 ## 1 · `homOfLe_comp_homOfLe` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d28957455fae noted=d28957455fae -->

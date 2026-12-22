@@ -45,7 +45,7 @@ content_hash: 8f9eb3856197
 ## 1 · `New.continuous_pderiv_of_continuousMul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d8151721f60 noted=3d8151721f60 -->

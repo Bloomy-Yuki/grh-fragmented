@@ -41,8 +41,8 @@ content_hash: 403b150e8568
 - [`aeval_semiconj`](../MatrixPolynomials.lean/09-aeval_semiconj-and-1-more.md#frag-a6a5047a) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 
 **Used by:**
-- [`semiconjBy_radicalHom_aeval_sub`](10-semiconjBy_radicalHom_aeval_sub.md#frag-3fe3dabc)
 - [`semiconjBy_one_add_aeval_sub`](08-semiconjBy_one_add_aeval_sub.md#frag-7c90661e)
+- [`semiconjBy_radicalHom_aeval_sub`](10-semiconjBy_radicalHom_aeval_sub.md#frag-3fe3dabc)
 <!-- /frag:links -->
 
 <a id="frag-decdae60"></a>

@@ -41,8 +41,8 @@ content_hash: 538966df62e8
 - [`mapH2_sum_eq_index_smul`](12-mapH2_sum_eq_index_smul.md#frag-747668db)
 
 **Used by:**
-- [`mem_zmultiples_of_resH2_eq_zero`](../../Local/InvariantMap.lean/04-mem_zmultiples_of_resH2_eq_zero.md#frag-11df70eb) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`mem_of_prime_step`](19-mem_of_prime_step.md#frag-13e1021f)
+- [`mem_zmultiples_of_resH2_eq_zero`](../../Local/InvariantMap.lean/04-mem_zmultiples_of_resH2_eq_zero.md#frag-11df70eb) · `src/Lib/ClassField/Local/InvariantMap.lean`
 - [`exists_isClassOfInvariant`](../../Local/InvariantMap.lean/05-exists_isClassOfInvariant.md#frag-7144f842) · `src/Lib/ClassField/Local/InvariantMap.lean`
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: 538966df62e8
 ## 1 · `index_smul_eq_zero_of_resH2` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a860b7955d7f noted=a860b7955d7f -->

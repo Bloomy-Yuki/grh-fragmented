@@ -39,9 +39,9 @@ content_hash: 20287ef63f11
 - [`toCol`](06-toCol.md#frag-7c72c346)
 
 **Used by:**
+- [`toCorner_apply`, `measurePreserving_toCorner`](09-toCorner_apply-and-1-more.md#frag-6d528b35)
 - [`toCorner_symm_apply`](11-joinCol_inl-and-7-more.md#frag-0c6ea392)
 - [`exists_measurePreserving_hermCorner`](28-exists_measurePreserving_hermCorner.md#frag-4e446106)
-- [`measurePreserving_toCorner`, `toCorner_apply`](09-toCorner_apply-and-1-more.md#frag-534552db)
 - [`LeGramFibre.append_vector`](../GramFibre.lean/13-LeGramFibre.append_vector.md#frag-e180a52f) · `src/Lib/DiscreteSeries/Haar/GramFibre.lean`
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: 20287ef63f11
 ## 1 · `toCorner` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c987a54d2785 noted=c987a54d2785 -->

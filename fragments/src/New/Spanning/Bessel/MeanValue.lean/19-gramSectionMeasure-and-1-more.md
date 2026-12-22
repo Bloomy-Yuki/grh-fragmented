@@ -46,8 +46,8 @@ content_hash: d0316d44975d
 - [`gramSection`](../GramSection.lean/27-gramSection.md#frag-9584201d) · `src/New/Spanning/Bessel/GramSection.lean`
 
 **Used by:**
-- [`lintegral_gramSection_le`](25-lintegral_gramSection_le.md#frag-0220933e)
 - [`leGramFibre_gramSectionMeasure`](24-leGramFibre_gramSectionMeasure.md#frag-0255031c)
+- [`lintegral_gramSection_le`](25-lintegral_gramSection_le.md#frag-0220933e)
 <!-- /frag:links -->
 
 <a id="frag-db8f0140"></a>

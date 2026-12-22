@@ -46,15 +46,15 @@ content_hash: 2bf7aa183d27
 - [`forall_selfDualAddChar_mul_eq_one_iff`](../../Construction/FiniteMultiplier.lean/05-forall_selfDualAddChar_mul_eq_one_iff.md#frag-8be84983) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
 
 **Used by:**
-- [`primAddChar_reduction`, `isPrimitive_primAddChar`](32-primAddChar_reduction-and-1-more.md#frag-0e82a532)
 - [`primAddChar`](31-primAddChar.md#frag-48ae9dcc)
+- [`primAddChar_reduction`, `isPrimitive_primAddChar`](32-primAddChar_reduction-and-1-more.md#frag-0e82a532)
 <!-- /frag:links -->
 
 <a id="frag-6c4568b7"></a>
 ## 1 · `exists_isPrimitive_addChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d86f6e2185fc noted=d86f6e2185fc -->

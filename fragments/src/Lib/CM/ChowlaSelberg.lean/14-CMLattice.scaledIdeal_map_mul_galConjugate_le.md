@@ -55,7 +55,7 @@ content_hash: 1c258a30ab1c
 ## 1 · `CMLattice.scaledIdeal_map_mul_galConjugate_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0767592a541e noted=0767592a541e -->

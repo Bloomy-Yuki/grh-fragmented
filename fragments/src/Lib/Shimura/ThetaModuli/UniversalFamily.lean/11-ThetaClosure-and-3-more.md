@@ -49,18 +49,18 @@ content_hash: d1578796308f
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`nonempty_universalFamily`](24-nonempty_universalFamily.md#frag-176e0748)
 - [`holomorphicAt_complexPoint`](18-holomorphicAt_complexPoint.md#frag-b5c1d358)
 - [`point_eq_of_isLevelIso`](20-point_eq_of_isLevelIso.md#frag-f74fb5a4)
-- [`isHomogeneousCoords_complexPoint`, `isLinearSystem_coordBundle`](12-isLinearSystem_coordBundle-and-1-more.md#frag-76928bc3)
+- [`nonempty_universalFamily`](24-nonempty_universalFamily.md#frag-176e0748)
+- [`isLinearSystem_coordBundle`, `isHomogeneousCoords_complexPoint`](12-isLinearSystem_coordBundle-and-1-more.md#frag-cd703ad1)
 - [`isProjEmbedding_pi_coordBundle`](14-isProjEmbedding_pi_coordBundle.md#frag-84934007)
 - [`exists_hasThetaFibres`](17-exists_hasThetaFibres.md#frag-a78ee850)
-- [`exists_smooth_near_arc`](23-exists_smooth_near_arc.md#frag-0c2b5c0c)
-- [`exists_finite_isDenseFamily`](22-exists_finite_isDenseFamily.md#frag-2c4acfcc)
-- [`holomorphicAt_uniformisation`](19-holomorphicAt_uniformisation.md#frag-3f2dd963)
 - [`exists_arc_isGoodAt`](15-exists_arc_isGoodAt.md#frag-523f9933)
-- [`IsGenericParameter`](21-IsGenericParameter.md#frag-5854b76d)
 - [`HasThetaFibres`](16-HasThetaFibres.md#frag-f3ba05bd)
+- [`holomorphicAt_uniformisation`](19-holomorphicAt_uniformisation.md#frag-c9801a45)
+- [`IsGenericParameter`](21-IsGenericParameter.md#frag-5854b76d)
+- [`exists_finite_isDenseFamily`](22-exists_finite_isDenseFamily.md#frag-2c4acfcc)
+- [`exists_smooth_near_arc`](23-exists_smooth_near_arc.md#frag-0c2b5c0c)
 <!-- /frag:links -->
 
 <a id="frag-79c1f197"></a>

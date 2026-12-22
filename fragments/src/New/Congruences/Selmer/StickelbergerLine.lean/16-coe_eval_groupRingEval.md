@@ -43,15 +43,15 @@ content_hash: e978e3f8e893
 - [`map_groupRingEval`](../StickelbergerSystems.lean/10-map_groupRingEval-and-1-more.md#frag-aada5d84) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
 
 **Used by:**
-- [`coe_eval_zero_groupRingEval_lineChar`](18-coe_eval_zero_groupRingEval_lineChar.md#frag-c3f1fd4d)
 - [`coe_eval_groupRingEval_lineChar`](17-coe_eval_groupRingEval_lineChar.md#frag-cf4f8cbd)
+- [`coe_eval_zero_groupRingEval_lineChar`](18-coe_eval_zero_groupRingEval_lineChar.md#frag-c3f1fd4d)
 <!-- /frag:links -->
 
 <a id="frag-efd5d8d2"></a>
 ## 1 · `coe_eval_groupRingEval` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6702a10bad53 noted=6702a10bad53 -->

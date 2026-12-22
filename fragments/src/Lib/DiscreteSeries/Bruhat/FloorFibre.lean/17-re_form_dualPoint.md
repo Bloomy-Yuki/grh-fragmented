@@ -51,7 +51,7 @@ content_hash: 81b143a579f5
 ## 1 · `re_form_dualPoint` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1ad0e7e89f54 noted=1ad0e7e89f54 -->

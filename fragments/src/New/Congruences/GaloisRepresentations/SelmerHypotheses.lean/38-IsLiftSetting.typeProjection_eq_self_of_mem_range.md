@@ -42,19 +42,19 @@ content_hash: fe5b9417e8d5
 - [`isCentralProj_tupleIdem`](../../../../Lib/LocalGL/Green/LabelCharacters.lean/19-isCentralProj_tupleIdem-and-2-more.md#frag-5e326609) · `src/Lib/LocalGL/Green/LabelCharacters.lean`
 
 **Used by:**
-- [`exists_linearMap_eq_smul_mem_integralForms`](../../FirstOrder/DenominatorBound.lean/33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`IsLiftGenerator.typeProjection_eq_zero_or_mem_range`](../../FirstOrder/DenominatorBound.lean/23-IsLiftGenerator.typeProjection_eq_zero_or_mem_range.md#frag-1c1cbb4f) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`diagOp_toSmoothForm_typeProjection`](../../FirstOrder/DenominatorBound.lean/31-diagOp_toSmoothForm_typeProjection.md#frag-21fd62a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`span_isLiftGenerator_mem_invtSubmodule_typeProjection`](../../FirstOrder/DenominatorBound.lean/26-span_isLiftGenerator_mem_invtSubmodule_typeProjection.md#frag-3d816209) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`exists_baseLevel`](../BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-4e0cbf49) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`typeProjection_sub_starProjection_mem`](../../FirstOrder/DenominatorBound.lean/19-typeProjection_sub_starProjection_mem.md#frag-cf331387) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`IsLiftGenerator.typeProjection_eq_zero_or_mem_range`](../../FirstOrder/DenominatorBound.lean/23-IsLiftGenerator.typeProjection_eq_zero_or_mem_range.md#frag-1c1cbb4f) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`span_isLiftGenerator_mem_invtSubmodule_typeProjection`](../../FirstOrder/DenominatorBound.lean/26-span_isLiftGenerator_mem_invtSubmodule_typeProjection.md#frag-3d816209) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`diagOp_toSmoothForm_typeProjection`](../../FirstOrder/DenominatorBound.lean/31-diagOp_toSmoothForm_typeProjection.md#frag-21fd62a6) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_linearMap_eq_smul_mem_integralForms`](../../FirstOrder/DenominatorBound.lean/33-exists_linearMap_eq_smul_mem_integralForms.md#frag-15d42d92) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_baseLevel`](../BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-4e0cbf49) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 <!-- /frag:links -->
 
 <a id="frag-4157861b"></a>
 ## 1 · `IsLiftSetting.typeProjection_eq_self_of_mem_range` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f96507d0a3b noted=3f96507d0a3b -->

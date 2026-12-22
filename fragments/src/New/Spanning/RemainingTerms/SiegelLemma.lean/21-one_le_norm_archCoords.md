@@ -50,7 +50,7 @@ content_hash: 653705053cde
 ## 1 · `one_le_norm_archCoords` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5644c2d8cfc2 noted=5644c2d8cfc2 -->

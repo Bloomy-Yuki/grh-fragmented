@@ -41,15 +41,15 @@ content_hash: 8a310c5df577
 
 **Used by:**
 - [`PadicTest.tiltNearZeros`](17-genericTestOver-and-1-more.md#frag-5443cc5e)
-- [`tiltTheory`](23-tiltTheory.md#frag-b101fe2c)
 - [`PadicTest.mem_nearZeros_of_rTensor_eq_zero`](22-PadicTest.mem_nearZeros_of_rTensor_eq_zero.md#frag-b271f8fc)
+- [`tiltTheory`](23-tiltTheory.md#frag-b101fe2c)
 <!-- /frag:links -->
 
 <a id="frag-345a5636"></a>
 ## 1 · `PadicTest.nearZeros` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=05716ba0cf6c noted=05716ba0cf6c -->

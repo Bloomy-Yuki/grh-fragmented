@@ -42,15 +42,15 @@ content_hash: b19a2a8cc006
 - [`_root_.New.Lift.KummerChart.Letter.letterFrob_stepBack_succ`](33-_root_.New.Lift.KummerChart.Letter.letterFrob_stepBack_succ.md#frag-f288b701)
 
 **Used by:**
-- [`SidePairing.isScaledCupCoboundary_any_pattern`](36-SidePairing.isScaledCupCoboundary_any_pattern.md#frag-6b01f173)
 - [`_root_.New.Lift.KummerChart.Letter.IsNearestCut.hasSignBefore_or_isLongGap_of_two_sizes`](35-_root_.New.Lift.KummerChart.Letter.IsNearestCut.hasSignBefor.md#frag-8237483d)
+- [`SidePairing.isScaledCupCoboundary_any_pattern`](36-SidePairing.isScaledCupCoboundary_any_pattern.md#frag-6b01f173)
 <!-- /frag:links -->
 
 <a id="frag-77399a1c"></a>
 ## 1 · `_root_.New.Lift.KummerChart.Letter.cut_stepBack_one_or_two` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=972197cc8621 noted=972197cc8621 -->

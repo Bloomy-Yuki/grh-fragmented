@@ -42,15 +42,15 @@ content_hash: f7f895fffaac
 - [`eq_of_polarisationForm_eq`](../../IntegralModel/UniversalFamily.lean/22-eq_of_polarisationForm_eq.md#frag-0b7f180a) · `src/Lib/Shimura/IntegralModel/UniversalFamily.lean`
 - [`New.ThetaTori.PeriodMap.isSignedFrameFor`](../../Uniformisation/BallModel.lean/02-New.ThetaTori.PeriodMap.isSignedFrameFor.md#frag-6c08be75) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`exists_form_along_ballPeriod`](../../Uniformisation/BallModel.lean/12-exists_form_along_ballPeriod.md#frag-8e27573a) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`exists_map_eq_and_eq_polarisationForm_of_fourierChar_eq`](../../Uniformisation/ModelExists.lean/03-exists_map_eq_and_eq_polarisationForm_of_fourierChar_eq.md#frag-fc464181) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 - [`AnalyticFamily.heckeTranslate`](../../Uniformisation/BallModel.lean/21-AnalyticFamily.heckeTranslate.md#frag-fef8af8c) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`exists_map_eq_and_eq_polarisationForm_of_fourierChar_eq`](../../Uniformisation/ModelExists.lean/03-exists_map_eq_and_eq_polarisationForm_of_fourierChar_eq.md#frag-fc464181) · `src/Lib/Shimura/Uniformisation/ModelExists.lean`
 <!-- /frag:links -->
 
 <a id="frag-b7fbd713"></a>
 ## 1 · `xi_im_pos_and_re_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74db4b865116 noted=74db4b865116 -->

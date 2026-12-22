@@ -48,7 +48,7 @@ content_hash: a168482760ce
 ## 1 · `absIntegrallyClosedSubrings.isUnit_natCast_of_isUnit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=af75d25a20b6 noted=af75d25a20b6 -->

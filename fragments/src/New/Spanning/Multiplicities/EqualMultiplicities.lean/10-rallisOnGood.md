@@ -47,19 +47,19 @@ content_hash: 948e40d60ba1
 - [`heckeOnGood`](../HeckeEigensystems.lean/31-heckeOnGood.md#frag-3eb6a37d) · `src/New/Spanning/Multiplicities/HeckeEigensystems.lean`
 
 **Used by:**
-- [`det_rallisOnGood_eq`](12-det_rallisOnGood_eq.md#frag-528714c1)
-- [`exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant`](../../../Determinant/Chain/NormOfChain.lean/14-exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant.md#frag-5a432312) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`exists_inner_weightedChain_eq`](../../../Determinant/Chain/NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-701e7be5) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`exists_normDet_goodLift_sq_eq`](../../../Determinant/Chain/NormOfChain.lean/07-exists_normDet_goodLift_sq_eq.md#frag-ab88fa32) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`coe_rallisOnGood_apply`](11-coe_rallisOnGood_apply.md#frag-cbc3d268)
+- [`exists_normDet_goodLift_sq_eq`](../../../Determinant/Chain/NormOfChain.lean/07-exists_normDet_goodLift_sq_eq.md#frag-f216cc65) · `src/New/Determinant/Chain/NormOfChain.lean`
 - [`rallisProduct`](../../../Determinant/Chain/NormOfChain.lean/08-rallisProduct.md#frag-e0741b6d) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_inner_weightedChain_eq`](../../../Determinant/Chain/NormOfChain.lean/09-exists_inner_weightedChain_eq.md#frag-701e7be5) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant`](../../../Determinant/Chain/NormOfChain.lean/14-exists_chainDeterminant_eq_pow_mul_prod_liftDeterminant.md#frag-5a432312) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`coe_rallisOnGood_apply`](11-coe_rallisOnGood_apply.md#frag-cbc3d268)
+- [`det_rallisOnGood_eq`](12-det_rallisOnGood_eq.md#frag-528714c1)
 <!-- /frag:links -->
 
 <a id="frag-4fdfb8c9"></a>
 ## 1 · `rallisOnGood` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c1aa7146499f noted=c1aa7146499f -->

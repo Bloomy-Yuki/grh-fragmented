@@ -41,15 +41,15 @@ content_hash: 8f92a4aaae9d
 - [`scalarFin`](../../../../Lib/Weil/DualPair/FiniteAction.lean/03-scalarFin.md#frag-45d9cd0b) · `src/Lib/Weil/DualPair/FiniteAction.lean`
 
 **Used by:**
-- [`scalarFin_scalingGenerator_pow_mem_levelX_iff`](../../Size/ShortColumns.lean/28-scalarFin_scalingGenerator_pow_mem_levelX_iff.md#frag-794d3082) · `src/New/UpperBound/Size/ShortColumns.lean`
 - [`scalarFin_mem_maxCompactAt_of_isScalingAt`](../../Size/ShortColumns.lean/26-scalarFin_mem_maxCompactAt_of_isScalingAt.md#frag-9b23b3e4) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`scalarFin_scalingGenerator_pow_mem_levelX_iff`](../../Size/ShortColumns.lean/28-scalarFin_scalingGenerator_pow_mem_levelX_iff.md#frag-794d3082) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-7ebb161c"></a>
 ## 1 · `scalarFin_atPlace` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd223da30267 noted=dd223da30267 -->

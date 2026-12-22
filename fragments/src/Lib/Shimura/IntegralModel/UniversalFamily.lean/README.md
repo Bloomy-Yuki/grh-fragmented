@@ -45,7 +45,7 @@
 | 33 | [`exists_comp_datumPoint_act`](33-exists_comp_datumPoint_act.md) | lemma | 1075–1094 | — | — | ⬜ | *not described yet* |
 | 34 | [`smooth_and_isDenseFamily_and_exists_comp_eq_act`](34-smooth_and_isDenseFamily_and_exists_comp_eq_act.md) | lemma | 1097–1119 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GaloisCovers.lean](../../../General/Geometry/GaloisCovers.lean/README.md) · [SerreTheorem.lean](../../../General/Geometry/SerreTheorem.lean/README.md) · [Model.lean](../../HeckeTower/Model.lean/README.md) · [TorusModel.lean](../../Uniformisation/TorusModel.lean/README.md)
+**Uses files:** [`src/Lib/General/Geometry/GaloisCovers.lean`](../../../General/Geometry/GaloisCovers.lean/README.md) · [`src/Lib/General/Geometry/SerreTheorem.lean`](../../../General/Geometry/SerreTheorem.lean/README.md) · [`src/Lib/Shimura/HeckeTower/Model.lean`](../../HeckeTower/Model.lean/README.md) · [`src/Lib/Shimura/Uniformisation/TorusModel.lean`](../../Uniformisation/TorusModel.lean/README.md)
 
-**Used by files:** [HeckeNeighbours.lean](../../CongruenceRelation/HeckeNeighbours.lean/README.md) · [BallImmersion.lean](../BallImmersion.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`](../../CongruenceRelation/HeckeNeighbours.lean/README.md) · [`src/Lib/Shimura/IntegralModel/BallImmersion.lean`](../BallImmersion.lean/README.md)
 <!-- /frag:index -->

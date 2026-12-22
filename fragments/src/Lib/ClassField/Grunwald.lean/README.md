@@ -39,7 +39,7 @@
 | 27 | [`New.GaloisRep.exists_isStepOfLocalChar`](27-New.GaloisRep.exists_isStepOfLocalChar.md) | lemma | 894–968 | — | — | ⬜ | *not described yet* |
 | 28 | [`New.GaloisRep.exists_step_of_local_char`](28-New.GaloisRep.exists_step_of_local_char.md) | lemma | 971–980 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CMSplittingCharacters.lean](../Global/CMSplittingCharacters.lean/README.md) · [Chebotarev.lean](../Global/Chebotarev.lean/README.md) · [ExistenceTheorem.lean](../Global/ExistenceTheorem.lean/README.md) · [CommutingHeckeFamilies.lean](../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/README.md) · [CMFields.lean](../../General/NumberTheory/CMFields.lean/README.md) · [FrobeniusOrbits.lean](../../General/NumberTheory/FrobeniusOrbits.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Global/CMSplittingCharacters.lean`](../Global/CMSplittingCharacters.lean/README.md) · [`src/Lib/ClassField/Global/Chebotarev.lean`](../Global/Chebotarev.lean/README.md) · [`src/Lib/ClassField/Global/ExistenceTheorem.lean`](../Global/ExistenceTheorem.lean/README.md) · [`src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`](../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/README.md) · [`src/Lib/General/NumberTheory/CMFields.lean`](../../General/NumberTheory/CMFields.lean/README.md) · [`src/Lib/General/NumberTheory/FrobeniusOrbits.lean`](../../General/NumberTheory/FrobeniusOrbits.lean/README.md)
 
-**Used by files:** [QuadraticStep.lean](../../GaloisRep/Main/QuadraticStep.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/QuadraticStep.lean`](../../GaloisRep/Main/QuadraticStep.lean/README.md)
 <!-- /frag:index -->

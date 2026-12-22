@@ -41,15 +41,15 @@ content_hash: 3cb347f6d3ed
 - [`norm_eq_one_of_continuous`](../../../../Lib/GaloisRep/Main/AttachedRepresentations.lean/10-norm_eq_one_of_continuous.md#frag-4dc13a9a) · `src/Lib/GaloisRep/Main/AttachedRepresentations.lean`
 
 **Used by:**
-- [`ellVal_one_element_singleton_le`](../StickelbergerLine.lean/23-ellVal_one_element_singleton_le.md#frag-a18ddca3) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 - [`exists_congruence_lineChar_element`](../StickelbergerLine.lean/22-exists_congruence_lineChar_element.md#frag-fe8da2f5) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
+- [`ellVal_one_element_singleton_le`](../StickelbergerLine.lean/23-ellVal_one_element_singleton_le.md#frag-a18ddca3) · `src/New/Congruences/Selmer/StickelbergerLine.lean`
 <!-- /frag:links -->
 
 <a id="frag-c7fcea54"></a>
 ## 1 · `norm_twistChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=89aa8c01aa87 noted=89aa8c01aa87 -->

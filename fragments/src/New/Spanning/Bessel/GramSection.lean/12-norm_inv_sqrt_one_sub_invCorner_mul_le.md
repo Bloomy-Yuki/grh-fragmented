@@ -51,7 +51,7 @@ content_hash: 625513b6921a
 ## 1 · `norm_inv_sqrt_one_sub_invCorner_mul_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2bb796351827 noted=2bb796351827 -->

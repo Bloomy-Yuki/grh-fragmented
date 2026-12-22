@@ -43,8 +43,8 @@ content_hash: d0b7b926fda6
 - [`coeff_linSubst_monomial_eq_zero`](06-coeff_linSubst_monomial_eq_zero.md#frag-826ef30d)
 
 **Used by:**
-- [`exists_isAverage`](50-exists_isAverage.md#frag-a092bc88)
 - [`exists_isEdgePairing`](../Edges.lean/28-exists_isEdgePairing.md#frag-f03cdcb1) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`exists_isAverage`](50-exists_isAverage.md#frag-a092bc88)
 <!-- /frag:links -->
 
 <a id="frag-ea9f77fb"></a>

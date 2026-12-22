@@ -44,23 +44,23 @@ content_hash: fc9c9066e3ef
 - [`New.blockNumber`](02-New.blockNumber.md#frag-2191d953)
 
 **Used by:**
-- [`Θ`](../../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b) · `src/New/Determinant/Chain/NormOfChain.lean`
-- [`targetLattice`](../../../Reduction/IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056) · `src/New/Reduction/IntegralTargetForms.lean`
-- [`eq_one_of_mem_lastResidueLevel`, `mem_lastResidueLevel`](12-mem_lastResidueLevel-and-1-more.md#frag-52c70af5)
-- [`lastLevelChar`](20-lastLevelChar.md#frag-80caf2d0)
-- [`mem_parabolic_of_mem_lastResidueLevel`](13-mem_parabolic_of_mem_lastResidueLevel.md#frag-869fd1fe)
-- [`classAut_lastResidueLevel_eq_bot`, `levelOf_lastResidueLevel_le_chosenLevel`](../../../Reduction/IntegralTargetForms.lean/02-levelOf_lastResidueLevel_le_chosenLevel-and-1-more.md#frag-983f1fe2) · `src/New/Reduction/IntegralTargetForms.lean`
-- [`lastLevel`](14-lastLevel-and-2-more.md#frag-a58208be)
-- [`lowerChainAtLevel`](22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc)
 - [`stdLevelIndex_lastLevel_eq_prod`](../../../Determinant/Chain/ChainNorms.lean/21-stdLevelIndex_lastLevel_eq_prod.md#frag-c393d6c6) · `src/New/Determinant/Chain/ChainNorms.lean`
+- [`Θ`](../../../Determinant/Chain/NormOfChain.lean/05-fragment-and-1-more.md#frag-0af0119b) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`levelOf_lastResidueLevel_le_chosenLevel`, `classAut_lastResidueLevel_eq_bot`](../../../Reduction/IntegralTargetForms.lean/02-levelOf_lastResidueLevel_le_chosenLevel-and-1-more.md#frag-a9eb458e) · `src/New/Reduction/IntegralTargetForms.lean`
+- [`targetLattice`](../../../Reduction/IntegralTargetForms.lean/03-targetLattice.md#frag-441a5056) · `src/New/Reduction/IntegralTargetForms.lean`
+- [`mem_lastResidueLevel`, `eq_one_of_mem_lastResidueLevel`](12-mem_lastResidueLevel-and-1-more.md#frag-7dd219dd)
+- [`mem_parabolic_of_mem_lastResidueLevel`](13-mem_parabolic_of_mem_lastResidueLevel.md#frag-869fd1fe)
+- [`lastLevel`](14-lastLevel-and-2-more.md#frag-a58208be)
+- [`lastLevelChar`](20-lastLevelChar.md#frag-80caf2d0)
 - [`lowerChain_mem_levelSpace`](21-lowerChain_mem_levelSpace.md#frag-edafc02b)
+- [`lowerChainAtLevel`](22-lowerChainAtLevel-and-1-more.md#frag-c0de42dc)
 <!-- /frag:links -->
 
 <a id="frag-3da28ce9"></a>
 ## 1 · `lastResidueLevel` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a77289c760d6 noted=a77289c760d6 -->

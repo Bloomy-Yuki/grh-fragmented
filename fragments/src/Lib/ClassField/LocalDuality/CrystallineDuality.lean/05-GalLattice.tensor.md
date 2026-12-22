@@ -39,19 +39,19 @@ content_hash: ab2c774327c6
 - [`GalLattice`](02-GalLattice.md#frag-383770f6)
 
 **Used by:**
-- [`exists_isKilledBy_tateDual_tensor`](21-exists_isKilledBy_tateDual_tensor.md#frag-112cb1c6)
-- [`InClass.tensor`](20-InClass.tensor.md#frag-158a9322)
-- [`New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/04-New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary.md#frag-8be4edf7) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
+- [`Pairing`](06-Pairing.md#frag-dfce91c8)
 - [`Pairing.extensionForm`](13-instance-Free-Z_-p-L-and-1-more.md#frag-8f9bd4a6)
 - [`Pairing.extensionForm_equivariant`](14-Pairing.extensionForm_equivariant.md#frag-a32b5444)
-- [`Pairing`](06-Pairing.md#frag-dfce91c8)
+- [`InClass.tensor`](20-InClass.tensor.md#frag-158a9322)
+- [`exists_isKilledBy_tateDual_tensor`](21-exists_isKilledBy_tateDual_tensor.md#frag-3d1ebb4e)
+- [`New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary`](../../../../New/Congruences/LocalLoss/TateDualBound.lean/04-New.Selmer.exists_crysCocycles_pow_smul_eq_coboundary.md#frag-8e4843d0) · `src/New/Congruences/LocalLoss/TateDualBound.lean`
 <!-- /frag:links -->
 
 <a id="frag-abc46bf6"></a>
 ## 1 · `GalLattice.tensor` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bd88d02d89ee noted=bd88d02d89ee -->

@@ -34,7 +34,7 @@
 | 22 | [`New.Rows.ofMatrix_transvection_snd_mem_principalLevel`](22-New.Rows.ofMatrix_transvection_snd_mem_principalLevel.md) | lemma | 561–581 | — | — | ⬜ | *not described yet* |
 | 23 | [`New.Rows.IsPeak.le_firstMinimum`](23-New.Rows.IsPeak.le_firstMinimum.md) | theorem | 584–659 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HolomorphicData.lean](../../../Weil/DualPair/HolomorphicData.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/HolomorphicData.lean`](../../../Weil/DualPair/HolomorphicData.lean/README.md)
 
-**Used by files:** [ThetaKernelEstimates.lean](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/README.md)
+**Used by files:** [`src/New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean`](../../../../New/OneLift/ComparisonOperator/ThetaKernelEstimates.lean/README.md)
 <!-- /frag:index -->

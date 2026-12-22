@@ -54,9 +54,9 @@ content_hash: b2cbcb243ad8
 - [`finHeisenbergOp`](../../../../Lib/Weil/Construction/AdelicRepresentation.lean/45-instance-FunLike-S-V-n-A-E-C-and-5-more.md#frag-4e2beae8) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 
 **Used by:**
-- [`exists_rho_finiteImage_eq_and_coprime_mul_mem`](../StandardDataProducts.lean/11-exists_rho_finiteImage_eq_and_coprime_mul_mem.md#frag-09cc21d9) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`omega_mem_standardData`](13-omega_mem_standardData.md#frag-5593e36c)
 - [`mem_integralAfter_of_nsmul_mem`](../StandardDataProducts.lean/08-mem_integralAfter_of_nsmul_mem.md#frag-a6fc9a70) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`exists_rho_finiteImage_eq_and_coprime_mul_mem`](../StandardDataProducts.lean/11-exists_rho_finiteImage_eq_and_coprime_mul_mem.md#frag-09cc21d9) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`finHeisenbergOp_mem_standardData`](10-finHeisenbergOp_mem_standardData.md#frag-3fbd158f)
 <!-- /frag:links -->
 

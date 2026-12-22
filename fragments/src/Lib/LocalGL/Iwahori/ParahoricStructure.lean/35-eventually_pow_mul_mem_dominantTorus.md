@@ -40,16 +40,16 @@ content_hash: "152e66124391"
 - [`eventually_v_mul_pow_le_one`](34-eventually_v_mul_pow_le_one.md#frag-6504c208)
 
 **Used by:**
-- [`exists_mul_powers_eq_of_strictMono`](../SortedExponents.lean/17-exists_mul_powers_eq_of_strictMono.md#frag-2711238c) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
-- [`IsExponent.eventually_apply_diagGL_pow_eq_zero`](../SortedExponents.lean/16-IsExponent.eventually_apply_diagGL_pow_eq_zero.md#frag-7a5c7356) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 - [`IsExponent.apply_monomial_translate`](../QuadraticRelation.lean/17-IsExponent.apply_monomial_translate.md#frag-cb53d93c) · `src/Lib/LocalGL/Iwahori/QuadraticRelation.lean`
+- [`IsExponent.eventually_apply_diagGL_pow_eq_zero`](../SortedExponents.lean/16-IsExponent.eventually_apply_diagGL_pow_eq_zero.md#frag-7a5c7356) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
+- [`exists_mul_powers_eq_of_strictMono`](../SortedExponents.lean/17-exists_mul_powers_eq_of_strictMono.md#frag-2711238c) · `src/Lib/LocalGL/Iwahori/SortedExponents.lean`
 <!-- /frag:links -->
 
 <a id="frag-67af6103"></a>
 ## 1 · `eventually_pow_mul_mem_dominantTorus` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=49b3a77f9008 noted=49b3a77f9008 -->

@@ -41,8 +41,8 @@ content_hash: 1f7367b82e38
 - [`IsTest.exists_valuationSubring_atPrime`](../../Etale/Basic.lean/26-IsTest.exists_valuationSubring_atPrime.md#frag-5787b44e) · `src/Lib/Cohomology/Etale/Basic.lean`
 
 **Used by:**
-- [`New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime`](23-New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime.md#frag-57bc58a6)
 - [`New.Variety.CutsOutLocus.exists_lift_near_prime`](19-New.Variety.CutsOutLocus.exists_lift_near_prime.md#frag-efd67abf)
+- [`New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime`](23-New.Variety.CutsOutLocus.exists_map_mul_eq_map_near_prime.md#frag-57bc58a6)
 <!-- /frag:links -->
 
 <a id="frag-04b60788"></a>

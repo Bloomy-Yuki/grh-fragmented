@@ -52,7 +52,7 @@ content_hash: 39535189ac4f
 ## 1 · `IsPeriodBasis` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=25dd0eb87f87 noted=25dd0eb87f87 -->

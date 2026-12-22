@@ -50,7 +50,7 @@ content_hash: 47ca6fcda4b1
 ## 1 · `newRowOrder_symm_of_val_eq_succAbove` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eea848bd57db noted=eea848bd57db -->

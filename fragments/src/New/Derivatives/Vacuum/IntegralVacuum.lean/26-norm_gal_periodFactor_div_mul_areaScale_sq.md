@@ -49,8 +49,8 @@ content_hash: 260c72bb3750
 - [`area_mul_norm_chowlaSelbergUnit_sq`](../TightFrames.lean/05-norm_iota_chowlaSelbergUnit-and-1-more.md#frag-997da8f8) · `src/New/Derivatives/Vacuum/TightFrames.lean`
 
 **Used by:**
-- [`norm_jetScale_sq`](../Scale.lean/07-norm_jetScale_sq.md#frag-b1ca885c) · `src/New/Derivatives/Vacuum/Scale.lean`
 - [`exists_isJetConjugate_translates`](31-exists_isJetConjugate_translates.md#frag-c015c68a)
+- [`norm_jetScale_sq`](../Scale.lean/07-norm_jetScale_sq.md#frag-b1ca885c) · `src/New/Derivatives/Vacuum/Scale.lean`
 <!-- /frag:links -->
 
 <a id="frag-3f98f17d"></a>

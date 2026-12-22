@@ -52,7 +52,7 @@ content_hash: 85564d14392c
 ## 1 · `conjAtSplit_dualComponent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3032084f77b2 noted=3032084f77b2 -->

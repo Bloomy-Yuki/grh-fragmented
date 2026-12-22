@@ -38,9 +38,9 @@ content_hash: 4dbedf629721
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`norm_algebraMap_norm_gen_le`](../../../../New/Reduction/Lattices/Heights.lean/11-norm_algebraMap_norm_gen_le.md#frag-77b639ed) · `src/New/Reduction/Lattices/Heights.lean`
 - [`New.exists_ringHom_complex_extend`](03-New.exists_ringHom_complex_extend.md#frag-b55980a7)
 - [`New.isAlgebraic_of_norm_complexToCp_le`](../../NumberTheory/PadicLimitsValuation.lean/02-New.isAlgebraic_of_norm_complexToCp_le.md#frag-bd59d498) · `src/Lib/General/NumberTheory/PadicLimitsValuation.lean`
+- [`norm_algebraMap_norm_gen_le`](../../../../New/Reduction/Lattices/Heights.lean/11-norm_algebraMap_norm_gen_le.md#frag-77b639ed) · `src/New/Reduction/Lattices/Heights.lean`
 <!-- /frag:links -->
 
 <a id="frag-0fd3e655"></a>

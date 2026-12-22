@@ -47,7 +47,7 @@ content_hash: 9c4554b5c516
 ## 1 · `exists_point_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=23cdf9d2485c noted=23cdf9d2485c -->

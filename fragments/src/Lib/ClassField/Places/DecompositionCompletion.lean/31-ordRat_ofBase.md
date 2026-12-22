@@ -48,8 +48,8 @@ content_hash: 20db65e5b448
 
 **Used by:**
 - [`IsTameGeneratorFor.kummer_apply_conj`](../../GreenbergWiles/SplitPrimeReciprocity.lean/16-IsTameGeneratorFor.kummer_apply_conj.md#frag-0769eaec) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
-- [`ramification_in_tower`](34-ramification_in_tower.md#frag-c2b42346)
 - [`ordRat_smul`](32-ordRat_smul.md#frag-cabfa926)
+- [`ramification_in_tower`](34-ramification_in_tower.md#frag-c2b42346)
 <!-- /frag:links -->
 
 <a id="frag-6c99f8f7"></a>

@@ -42,9 +42,9 @@ content_hash: 3256f457296a
 - [`weierstrass_equation`](15-weierstrass_equation.md#frag-8139a0b5)
 
 **Used by:**
+- [`reducedOrder_translatedX`](../../FormalGroup/InseparableDegree.lean/10-reducedOrder_translatedX.md#frag-7d364452) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 - [`taylorVia_translatedX_mem_integralSeriesRing`](../../FormalGroup/IntegralParameter.lean/18-taylorVia_translatedX_mem_integralSeriesRing.md#frag-282bd354) · `src/Lib/CM/FormalGroup/IntegralParameter.lean`
 - [`taylorVia_curve_eq_subst_linearSeries`](../../Integrality/LogTheta.lean/33-taylorVia_curve_eq_subst_linearSeries.md#frag-4c930944) · `src/Lib/CM/Integrality/LogTheta.lean`
-- [`reducedOrder_translatedX`](../../FormalGroup/InseparableDegree.lean/10-reducedOrder_translatedX.md#frag-7d364452) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 - [`derivative_taylorVia_translatedX_sq`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/13-derivative_taylorVia_translatedX_sq.md#frag-ceadc461) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 3256f457296a
 ## 1 · `taylorVia_curve_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc810b777d3a noted=bc810b777d3a -->

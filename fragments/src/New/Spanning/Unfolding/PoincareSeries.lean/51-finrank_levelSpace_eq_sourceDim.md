@@ -59,7 +59,7 @@ content_hash: 45b9d0f64375
 ## 1 · `finrank_levelSpace_eq_sourceDim` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3b3106906380 noted=3b3106906380 -->

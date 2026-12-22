@@ -51,7 +51,7 @@ content_hash: ca7c9d1e02e1
 ## 1 · `KummerChart.IsChartFor` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22d2449c7f5f noted=22d2449c7f5f -->

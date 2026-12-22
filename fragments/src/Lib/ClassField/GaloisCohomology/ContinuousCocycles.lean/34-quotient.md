@@ -47,7 +47,7 @@ content_hash: 6573f83d7c02
 ## 1 · `quotient` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=706ba643882e noted=706ba643882e -->

@@ -46,15 +46,15 @@ content_hash: 94a3ed2b8105
 - [`cutPoints`](06-cutPoints.md#frag-8b21d353)
 
 **Used by:**
-- [`cutMultiplicity_smul`](11-cutMultiplicity_smul.md#frag-d44e9f78)
 - [`exists_cutMultiplicity_dvd`](09-mk_mem_cutPoints_zero-and-3-more.md#frag-e0dec062)
+- [`cutMultiplicity_smul`](11-cutMultiplicity_smul.md#frag-d44e9f78)
 <!-- /frag:links -->
 
 <a id="frag-28cd6b5d"></a>
 ## 1 · `cutMultiplicity` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=255817097035 noted=255817097035 -->

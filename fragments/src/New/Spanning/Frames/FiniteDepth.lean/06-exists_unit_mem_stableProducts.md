@@ -54,8 +54,8 @@ content_hash: fab367f57183
 - [`stableProducts_subset`](04-stableProducts_subset.md#frag-f9ebc639)
 
 **Used by:**
-- [`hasDeepVector_of_notMem_congruenceSubgroup`](../FiniteShells.lean/20-hasDeepVector_of_notMem_congruenceSubgroup.md#frag-37a03cb9) · `src/New/Spanning/Frames/FiniteShells.lean`
 - [`exists_volume_stableProducts_le`](14-exists_volume_stableProducts_le.md#frag-43c1aa8b)
+- [`hasDeepVector_of_notMem_congruenceSubgroup`](../FiniteShells.lean/20-hasDeepVector_of_notMem_congruenceSubgroup.md#frag-37a03cb9) · `src/New/Spanning/Frames/FiniteShells.lean`
 <!-- /frag:links -->
 
 <a id="frag-da75c940"></a>

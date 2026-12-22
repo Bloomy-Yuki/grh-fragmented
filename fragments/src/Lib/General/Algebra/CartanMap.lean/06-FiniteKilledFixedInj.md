@@ -40,33 +40,33 @@ content_hash: 3e3e55fa7690
 - [`TrivialOn`](02-IsHigmanProjective-and-1-more.md#frag-ba542116)
 
 **Used by:**
-- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-0682f6ea) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`card_mul_card_le_of_le_pairingAnnihilator`](../../../ClassField/LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-0b30b09f) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`devissage_induction`](11-devissage_induction.md#frag-1b3b8711)
-- [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-29f29556) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_range_eq_top`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/17-New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_rang.md#frag-34038359) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`FiniteKilledFixedInj.left_of_isShortExact`](07-FiniteKilledFixedInj.left_of_isShortExact.md#frag-450434be)
 - [`New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanProjective`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/12-New.IsLargeLevel.SplitPlaces.card_trivialised_of_isHigmanPro.md#frag-4d39e35a) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`apply_restrictAlong_eq_of_inv_mul_mem`](29-apply_restrictAlong_eq_of_inv_mul_mem.md#frag-53c3ad3e)
-- [`apply_eq_of_equiv`](28-apply_eq_of_equiv.md#frag-5e51f518)
-- [`FiniteKilledFixedInj.isHigmanProjective_of_coprime`](10-FiniteKilledFixedInj.isHigmanProjective_of_coprime.md#frag-681e176b)
-- [`FiniteKilledFixedInj.right_of_isShortExact`](08-FiniteKilledFixedInj.right_of_isShortExact.md#frag-68c67891)
 - [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_isHigmanProjective`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/13-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_isHigmanProje.md#frag-6f58a421) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`card_mul_card_le_of_orthogonal`](../../../ClassField/LocalDuality/DualityInequality.lean/07-card_mul_card_le_of_orthogonal.md#frag-749270a9) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
-- [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-7c0a01b5)
-- [`exists_diagonalPermModule_isHigmanProjective`](17-exists_diagonalPermModule_isHigmanProjective.md#frag-7c62df94)
-- [`apply_diagonalPermModule_eq_of_affine`](30-apply_diagonalPermModule_eq_of_affine.md#frag-9a141b2a)
-- [`New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_isHigmanProjective`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/16-New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_is.md#frag-9ffa47ae) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
-- [`IsMultiplicative`](27-IsMultiplicative.md#frag-b4aebe53)
-- [`FiniteKilledFixedInj.diagonalPermModule`](15-FiniteKilledFixedInj.diagonalPermModule.md#frag-d678536d)
 - [`New.IsLargeLevel.SplitPlaces.card_trivialisedCocycles_eq_of_isHigmanProjective`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/14-New.IsLargeLevel.SplitPlaces.card_trivialisedCocycles_eq_of_.md#frag-f30321f3) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_isHigmanProjective`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/16-New.IsLargeLevel.SplitPlaces.card_trivialised_restrict_of_is.md#frag-9ffa47ae) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_range_eq_top`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/17-New.IsLargeLevel.SplitPlaces.card_trivialised_eq_of_map_rang.md#frag-5b64d78d) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_hasFewCocycles`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/19-New.DiscreteModule.trivialisedCocycles.map_range_eq_top_of_h.md#frag-6376e704) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../../../ClassField/GreenbergWiles/CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-c8a03a7c) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`card_mul_card_le_of_le_pairingAnnihilator`](../../../ClassField/LocalDuality/DualityInequality.lean/06-card_mul_card_le_of_le_pairingAnnihilator.md#frag-0b30b09f) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`card_mul_card_le_of_orthogonal`](../../../ClassField/LocalDuality/DualityInequality.lean/07-card_mul_card_le_of_orthogonal.md#frag-749270a9) · `src/Lib/ClassField/LocalDuality/DualityInequality.lean`
+- [`FiniteKilledFixedInj.left_of_isShortExact`](07-FiniteKilledFixedInj.left_of_isShortExact.md#frag-450434be)
+- [`FiniteKilledFixedInj.right_of_isShortExact`](08-FiniteKilledFixedInj.right_of_isShortExact.md#frag-68c67891)
+- [`FiniteKilledFixedInj.isHigmanProjective_of_coprime`](10-FiniteKilledFixedInj.isHigmanProjective_of_coprime.md#frag-681e176b)
+- [`devissage_induction`](11-devissage_induction.md#frag-1b3b8711)
+- [`FiniteKilledFixedInj.diagonalPermModule`](15-FiniteKilledFixedInj.diagonalPermModule.md#frag-d678536d)
+- [`exists_diagonalPermModule_isHigmanProjective`](17-exists_diagonalPermModule_isHigmanProjective.md#frag-7c62df94)
+- [`IsMultiplicative`](27-IsMultiplicative.md#frag-b4aebe53)
+- [`apply_eq_of_equiv`](28-apply_eq_of_equiv.md#frag-5e51f518)
+- [`apply_restrictAlong_eq_of_inv_mul_mem`](29-apply_restrictAlong_eq_of_inv_mul_mem.md#frag-53c3ad3e)
+- [`apply_diagonalPermModule_eq_of_affine`](30-apply_diagonalPermModule_eq_of_affine.md#frag-9a141b2a)
+- [`IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective`](31-IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective.md#frag-e302d54f)
 <!-- /frag:links -->
 
 <a id="frag-90fb177f"></a>
 ## 1 · `FiniteKilledFixedInj` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7df257775064 noted=7df257775064 -->

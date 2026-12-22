@@ -52,12 +52,12 @@ content_hash: 5d67cde46377
 - [`G.adeleMatrix`](../Defs.lean/24-G.adeleMatrix.md#frag-ef657a3b) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`New.Space.exists_isLastColumn`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/11-New.Space.exists_isLastColumn.md#frag-4c69d4ac) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 - [`exists_theta_boxProd_eq_mul`](../../../Weil/MixedModel/ThetaInvariance.lean/20-exists_theta_boxProd_eq_mul.md#frag-bcc9e941) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`New.Space.exists_isLastColumn`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/11-New.Space.exists_isLastColumn.md#frag-4c69d4ac) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
 - [`theta_tripleWeil_mul_mul_eq_of_mem_Gamma`](../../../Weil/DualPair/TwoEdges.lean/16-theta_tripleWeil_mul_mul_eq_of_mem_Gamma.md#frag-28654d98) · `src/Lib/Weil/DualPair/TwoEdges.lean`
 - [`New.Space.tsum_eq_tsum_cosets`](../../../../New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean/16-New.Space.tsum_eq_tsum_cosets.md#frag-f129db18) · `src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`
-- [`gridSpace_subdiag`](../../../../New/Determinant/AuxiliaryForms/PathData.lean/20-gridSpace_subdiag.md#frag-58866cf6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`gridSpace_diag`](../../../../New/Determinant/AuxiliaryForms/PathData.lean/19-gridSpace_diag.md#frag-78209090) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
+- [`gridSpace_subdiag`](../../../../New/Determinant/AuxiliaryForms/PathData.lean/20-gridSpace_subdiag.md#frag-58866cf6) · `src/New/Determinant/AuxiliaryForms/PathData.lean`
 - [`New.Rows.IsPeak.le_firstMinimum`](../../../DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean/23-New.Rows.IsPeak.le_firstMinimum.md#frag-9cb5be9a) · `src/Lib/DiscreteSeries/Holomorphic/PeaksAwayFromCusp.lean`
 <!-- /frag:links -->
 

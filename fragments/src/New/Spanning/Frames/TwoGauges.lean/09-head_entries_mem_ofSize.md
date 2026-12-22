@@ -46,9 +46,9 @@ content_hash: 280bb5c4e8ce
 - [`dual_mem_vecsOfSize`](08-dual_mem_vecsOfSize.md#frag-122786a9)
 
 **Used by:**
-- [`hasMatrixSize_of_isHead`](12-hasMatrixSize_of_isHead.md#frag-0d8f85a4)
-- [`Gauge.sectionPoint_mem_vecsOfSize_of_isNear`](../QuadricVolumes.lean/22-Gauge.sectionPoint_mem_vecsOfSize_of_isNear.md#frag-0f427076) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`Gauge.lintegral_heisenbergMeasure_le_of_heads`](../Gains.lean/16-Gauge.lintegral_heisenbergMeasure_le_of_heads.md#frag-8d512371) · `src/New/Spanning/Frames/Gains.lean`
+- [`Gauge.sectionPoint_mem_vecsOfSize_of_isNear`](../QuadricVolumes.lean/22-Gauge.sectionPoint_mem_vecsOfSize_of_isNear.md#frag-0f427076) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`hasMatrixSize_of_isHead`](12-hasMatrixSize_of_isHead.md#frag-0d8f85a4)
 <!-- /frag:links -->
 
 <a id="frag-6f00b9e0"></a>

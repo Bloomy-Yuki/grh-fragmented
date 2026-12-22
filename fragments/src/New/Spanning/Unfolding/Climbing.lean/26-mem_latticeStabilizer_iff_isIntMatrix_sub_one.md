@@ -51,7 +51,7 @@ content_hash: dd5e3d86b098
 ## 1 · `mem_latticeStabilizer_iff_isIntMatrix_sub_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8f2c1eb2bfc3 noted=8f2c1eb2bfc3 -->

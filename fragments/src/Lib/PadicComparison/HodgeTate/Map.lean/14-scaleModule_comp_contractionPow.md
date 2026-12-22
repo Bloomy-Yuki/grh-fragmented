@@ -57,9 +57,9 @@ content_hash: 118c048e866c
 - [`act_comp_contractionPow`](13-act_comp_contractionPow.md#frag-9ebfd2b5)
 
 **Used by:**
-- [`HodgeTatePair.contractionPow_cup`](27-HodgeTatePair.contractionPow_cup.md#frag-320b860c)
-- [`hodgeTateMap_scale`](21-hodgeTateMap_scale.md#frag-56cae496)
 - [`hodgeTateMap_galois_twist`](../GaloisWeight.lean/07-hodgeTateMap_galois_twist.md#frag-e64c1fe3) · `src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`
+- [`hodgeTateMap_scale`](21-hodgeTateMap_scale.md#frag-56cae496)
+- [`HodgeTatePair.contractionPow_cup`](27-HodgeTatePair.contractionPow_cup.md#frag-320b860c)
 <!-- /frag:links -->
 
 <a id="frag-fefd5722"></a>

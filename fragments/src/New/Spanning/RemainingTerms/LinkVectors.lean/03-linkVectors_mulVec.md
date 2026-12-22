@@ -45,10 +45,10 @@ content_hash: 6675b279e029
 - [`dotProduct_positiveGram_mulVec_linkIsometry`](../../Unfolding/Link.lean/39-dotProduct_positiveGram_mulVec_linkIsometry.md#frag-88d92081) · `src/New/Spanning/Unfolding/Link.lean`
 
 **Used by:**
-- [`linkVectors_mulVec_perpToPositive`](07-linkVectors_mulVec_perpToPositive.md#frag-607b8e8d)
-- [`linkVectorPairs_mul_linkMetric_mul`](26-linkVectorPairs_mul_linkMetric_mul.md#frag-6cd7f54a)
 - [`linkVectors_mulVec_eq_zero_iff`](04-linkVectors_mulVec_eq_zero_iff.md#frag-8c7377e5)
+- [`linkVectors_mulVec_perpToPositive`](07-linkVectors_mulVec_perpToPositive.md#frag-607b8e8d)
 - [`gram_linkVectors`](14-gram_linkVectors.md#frag-fd8433a5)
+- [`linkVectorPairs_mul_linkMetric_mul`](26-linkVectorPairs_mul_linkMetric_mul.md#frag-6cd7f54a)
 <!-- /frag:links -->
 
 <a id="frag-506ee334"></a>

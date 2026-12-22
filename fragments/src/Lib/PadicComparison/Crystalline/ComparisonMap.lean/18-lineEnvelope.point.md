@@ -55,7 +55,7 @@ content_hash: 05d65747d4ee
 ## 1 · `lineEnvelope.point` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c015f19c0d77 noted=c015f19c0d77 -->

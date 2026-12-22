@@ -45,7 +45,7 @@ content_hash: 3d0998b8d2a6
 ## 1 · `frontPermutation_val` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bab15395d0d9 noted=bab15395d0d9 -->

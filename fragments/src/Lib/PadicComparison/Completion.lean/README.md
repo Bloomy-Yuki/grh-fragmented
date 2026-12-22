@@ -35,7 +35,7 @@
 | 23 | [`moduleCompletionIso`](23-moduleCompletionIso.md) | def | 515–530 | — | — | ⬜ | *not described yet* |
 | 24 | [`New.Variety.Comparison.coeffCompBijective_id_iff_restrict`](24-New.Variety.Comparison.coeffCompBijective_id_iff_restrict.md) | lemma | 533–560 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CohomologyBaseChange.lean](../../General/Algebra/CohomologyBaseChange.lean/README.md)
+**Uses files:** [`src/Lib/General/Algebra/CohomologyBaseChange.lean`](../../General/Algebra/CohomologyBaseChange.lean/README.md)
 
-**Used by files:** [EllAdicCohomology.lean](../../Cohomology/Etale/EllAdicCohomology.lean/README.md) · [DividedPowerEnvelope.lean](../Crystalline/DividedPowerEnvelope.lean/README.md) · [GenericFibre.lean](../HodgeTate/GenericFibre.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/Etale/EllAdicCohomology.lean`](../../Cohomology/Etale/EllAdicCohomology.lean/README.md) · [`src/Lib/PadicComparison/Crystalline/DividedPowerEnvelope.lean`](../Crystalline/DividedPowerEnvelope.lean/README.md) · [`src/Lib/PadicComparison/HodgeTate/GenericFibre.lean`](../HodgeTate/GenericFibre.lean/README.md)
 <!-- /frag:index -->

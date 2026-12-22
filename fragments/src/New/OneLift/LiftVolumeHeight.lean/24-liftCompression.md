@@ -42,17 +42,17 @@ content_hash: 9bc49aacf8b8
 - [`goodLift`](../../Determinant/Twist/FitTwists.lean/03-CriticalPair.ratio-and-3-more.md#frag-75bbe14a) · `src/New/Determinant/Twist/FitTwists.lean`
 
 **Used by:**
+- [`IsComparisonOperator.exists_normDet_sq_mul_det_eq`](25-IsComparisonOperator.exists_normDet_sq_mul_det_eq.md#frag-6c7f9239)
 - [`IsComparisonOperator.norm_padic_det_liftCompression_le`](26-IsComparisonOperator.norm_padic_det_liftCompression_le.md#frag-043b5acd)
-- [`IsComparisonOperator.exists_normDet_sq_mul_det_eq`](25-IsComparisonOperator.exists_normDet_sq_mul_det_eq.md#frag-171df5cb)
-- [`heightLe_liftDeterminant_ratio`](29-heightLe_liftDeterminant_ratio.md#frag-938cb516)
 - [`IsComparisonOperator.norm_map_det_liftCompression_le`](27-IsComparisonOperator.norm_map_det_liftCompression_le.md#frag-d85b9b1a)
+- [`heightLe_liftDeterminant_ratio`](29-heightLe_liftDeterminant_ratio.md#frag-938cb516)
 <!-- /frag:links -->
 
 <a id="frag-27aa6f4d"></a>
 ## 1 · `liftCompression` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62843f073c64 noted=62843f073c64 -->

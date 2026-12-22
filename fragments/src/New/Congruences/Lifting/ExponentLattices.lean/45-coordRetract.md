@@ -41,22 +41,22 @@ content_hash: c96103a46dba
 - [`exists_coordRetract`](44-exists_coordRetract.md#frag-9db888cb)
 
 **Used by:**
-- [`valueAt_coordRetract_sub_mem_hodgeFil`](../HodgeExpansion.lean/07-valueAt_coordRetract_sub_mem_hodgeFil.md#frag-0fdd2666) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`exists_lift_of_mem_liftIdeal`](../CupProductBound.lean/30-exists_lift_of_mem_liftIdeal.md#frag-4787c0a5) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`coordRetract_mem_withOrders`](../HodgeExpansion.lean/09-coordRetract_mem_withOrders.md#frag-776a19d0) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`coordRetract_smul`](46-coordRetract_smul.md#frag-a7c32ab0)
-- [`Hom.wittMap_coordRetract`](49-Hom.wittMap_coordRetract.md#frag-a7fd03af)
-- [`exists_sum_smul_mem_locKisinPart_sup`](../HodgeExpansion.lean/30-exists_sum_smul_mem_locKisinPart_sup.md#frag-c2614a6e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`coordRetract_of_mem_kisinLoc`](48-coordRetract_of_mem_kisinLoc.md#frag-c5b6d0c5)
-- [`valueAt_coordRetract_mem_hodgeFil`](../HodgeExpansion.lean/08-valueAt_coordRetract_mem_hodgeFil.md#frag-decb5717) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 - [`coordRetract_sum`](47-coordRetract_sum.md#frag-eef5772d)
+- [`coordRetract_of_mem_kisinLoc`](48-coordRetract_of_mem_kisinLoc.md#frag-c5b6d0c5)
+- [`Hom.wittMap_coordRetract`](49-Hom.wittMap_coordRetract.md#frag-a7fd03af)
+- [`valueAt_coordRetract_sub_mem_hodgeFil`](../HodgeExpansion.lean/07-valueAt_coordRetract_sub_mem_hodgeFil.md#frag-0fdd2666) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`valueAt_coordRetract_mem_hodgeFil`](../HodgeExpansion.lean/08-valueAt_coordRetract_mem_hodgeFil.md#frag-decb5717) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`coordRetract_mem_withOrders`](../HodgeExpansion.lean/09-coordRetract_mem_withOrders.md#frag-776a19d0) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`exists_sum_smul_mem_locKisinPart_sup`](../HodgeExpansion.lean/30-exists_sum_smul_mem_locKisinPart_sup.md#frag-c2614a6e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-f8f8a16b"></a>
 ## 1 · `coordRetract` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e6d87e7a6f30 noted=e6d87e7a6f30 -->

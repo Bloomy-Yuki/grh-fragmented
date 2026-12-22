@@ -42,8 +42,8 @@ content_hash: 4c3f7b374b2c
 - [`apply_inr_of_mem_besselU`](27-apply_inr_of_mem_besselU.md#frag-304a9080)
 
 **Used by:**
-- [`eq_one_of_mul_eq_mul_of_termDisc_ne_zero`](../../../../New/Spanning/RemainingTerms/Size.lean/10-eq_one_of_mul_eq_mul_of_termDisc_ne_zero.md#frag-24531b73) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`big_cell_factors_unique`](../../../DiscreteSeries/Bruhat/BigCell.lean/14-big_cell_factors_unique.md#frag-dfcf183c) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`eq_one_of_mul_eq_mul_of_termDisc_ne_zero`](../../../../New/Spanning/RemainingTerms/Size.lean/10-eq_one_of_mul_eq_mul_of_termDisc_ne_zero.md#frag-24531b73) · `src/New/Spanning/RemainingTerms/Size.lean`
 <!-- /frag:links -->
 
 <a id="frag-ec222768"></a>

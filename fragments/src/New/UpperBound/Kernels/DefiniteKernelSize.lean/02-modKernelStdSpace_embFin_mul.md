@@ -66,10 +66,10 @@ content_hash: cdb6664d956f
 - [`pairWeil_integrated_fin`](../../../../Lib/Weil/DualPair/WeilAction.lean/33-pairWeil_integrated_fin.md#frag-a3c9e4ea) · `src/Lib/Weil/DualPair/WeilAction.lean`
 
 **Used by:**
-- [`norm_mul_modKernelStdSpace_twistedChiMPow_le_one`](../../../OneLift/ComparisonOperator/FirstFactors.lean/17-norm_mul_modKernelStdSpace_twistedChiMPow_le_one.md#frag-16acd50d) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`modKernelBilin_stackedDetProdCoords_equivariant`](../../../OneLift/ComparisonOperator/FirstFactors.lean/06-modKernelBilin_stackedDetProdCoords_equivariant.md#frag-670d964c) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
-- [`detKernel_stdEmbFin_mul`](../../../OneLift/HeckeValues/PeriodAtOne.lean/06-detKernel_stdEmbFin_mul.md#frag-77bf7c4e) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
+- [`norm_mul_modKernelStdSpace_twistedChiMPow_le_one`](../../../OneLift/ComparisonOperator/FirstFactors.lean/17-norm_mul_modKernelStdSpace_twistedChiMPow_le_one.md#frag-16acd50d) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
 - [`norm_mul_modKernelStdSpace_one_le_one`](../../../OneLift/ComparisonOperator/FirstFactors.lean/18-norm_mul_modKernelStdSpace_one_le_one.md#frag-a3fe771c) · `src/New/OneLift/ComparisonOperator/FirstFactors.lean`
+- [`detKernel_stdEmbFin_mul`](../../../OneLift/HeckeValues/PeriodAtOne.lean/06-detKernel_stdEmbFin_mul.md#frag-77bf7c4e) · `src/New/OneLift/HeckeValues/PeriodAtOne.lean`
 <!-- /frag:links -->
 
 <a id="frag-d8dcc60f"></a>

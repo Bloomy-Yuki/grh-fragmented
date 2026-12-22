@@ -49,15 +49,15 @@ content_hash: 6d6457d486bd
 - [`RealPlace.norm_det_subframeBlock`](../OneRealPlace.lean/39-RealPlace.norm_det_subframeBlock.md#frag-03af1648) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
 
 **Used by:**
-- [`kernelBound_le`](23-kernelBound_le.md#frag-925e4352)
 - [`HasCellRank.det_subframeBlock_ne_zero`](16-HasCellRank.det_subframeBlock_ne_zero.md#frag-cc64595b)
+- [`kernelBound_le`](23-kernelBound_le.md#frag-925e4352)
 <!-- /frag:links -->
 
 <a id="frag-126a7be5"></a>
 ## 1 · `HasCellRank.norm_det_subframeBlock` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8975adebd142 noted=8975adebd142 -->

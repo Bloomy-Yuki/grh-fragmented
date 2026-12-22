@@ -40,16 +40,16 @@ content_hash: f6ce1fca181e
 - [`linkSource`](../../Unfolding/Link.lean/19-isotropicSpan-and-5-more.md#frag-0c03c2dc) · `src/New/Spanning/Unfolding/Link.lean`
 
 **Used by:**
-- [`gram_linkForm_eq_gram_sourceCols_sub`](12-gram_linkForm_eq_gram_sourceCols_sub.md#frag-76d21ab9)
-- [`one_le_mul_linkDiscSq`](13-one_le_mul_linkDiscSq.md#frag-81732ca3)
 - [`gram_linkMetric_eq_gram_sourceCols`](11-gram_linkMetric_eq_gram_sourceCols.md#frag-f07ce5fe)
+- [`gram_linkForm_eq_gram_sourceCols_sub`](12-gram_linkForm_eq_gram_sourceCols_sub.md#frag-a1c3546e)
+- [`one_le_mul_linkDiscSq`](13-one_le_mul_linkDiscSq.md#frag-81732ca3)
 <!-- /frag:links -->
 
 <a id="frag-14530b0c"></a>
 ## 1 · `sourceCols` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5634808ead09 noted=5634808ead09 -->

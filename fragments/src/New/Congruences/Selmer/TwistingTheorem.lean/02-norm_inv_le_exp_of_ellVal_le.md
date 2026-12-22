@@ -48,7 +48,7 @@ content_hash: 5ea1d3873802
 ## 1 · `norm_inv_le_exp_of_ellVal_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d3bc6fcf728c noted=d3bc6fcf728c -->

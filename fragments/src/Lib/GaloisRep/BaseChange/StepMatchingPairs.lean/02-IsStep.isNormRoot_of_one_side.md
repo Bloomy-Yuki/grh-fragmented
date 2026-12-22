@@ -69,8 +69,8 @@ content_hash: fe708b6f1c12
 - [`conjLoc`](../../../Adelic/Adeles/Basic.lean/38-conjLoc.md#frag-9d6f7cc7) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`isMatchingPairAbove_of_mem_biInvariantPairs`](14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5)
 - [`isMatchingPairAbove_proIwahori`](../IwahoriEigenforms.lean/20-isMatchingPairAbove_proIwahori.md#frag-bda5e7ef) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`isMatchingPairAbove_of_mem_biInvariantPairs`](14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5)
 <!-- /frag:links -->
 
 <a id="frag-f108ad4f"></a>

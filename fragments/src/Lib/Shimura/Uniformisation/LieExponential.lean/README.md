@@ -34,7 +34,7 @@
 | 22 | [`holomorphicAt_of_analyticAt_chart_comp`](22-holomorphicAt_of_analyticAt_chart_comp.md) | lemma | 735–757 | — | — | ⬜ | *not described yet* |
 | 23 | [`LineBundle.IsProjEmbedding.nonempty_uniformisation`](23-LineBundle.IsProjEmbedding.nonempty_uniformisation.md) | lemma | 760–832 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HolomorphicIntegrals.lean](../../../General/Analysis/HolomorphicIntegrals.lean/README.md) · [GeometricPoints.lean](../../../General/Geometry/GeometricPoints.lean/README.md) · [HolomorphicFamilies.lean](../HolomorphicFamilies.lean/README.md)
+**Uses files:** [`src/Lib/General/Analysis/HolomorphicIntegrals.lean`](../../../General/Analysis/HolomorphicIntegrals.lean/README.md) · [`src/Lib/General/Geometry/GeometricPoints.lean`](../../../General/Geometry/GeometricPoints.lean/README.md) · [`src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`](../HolomorphicFamilies.lean/README.md)
 
-**Used by files:** [Model.lean](../../HeckeTower/Model.lean/README.md) · [TorusModel.lean](../TorusModel.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/HeckeTower/Model.lean`](../../HeckeTower/Model.lean/README.md) · [`src/Lib/Shimura/Uniformisation/TorusModel.lean`](../TorusModel.lean/README.md)
 <!-- /frag:index -->

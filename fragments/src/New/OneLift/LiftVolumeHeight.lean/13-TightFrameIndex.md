@@ -45,18 +45,18 @@ content_hash: 443e810948b6
 - [`untwistedDescentPair`](../ComparisonOperator/ExchangeData.lean/09-PadIndex-and-9-more.md#frag-4e1ec647) · `src/New/OneLift/ComparisonOperator/ExchangeData.lean`
 
 **Used by:**
-- [`comparisonOp_mem_integralForms`](17-comparisonOp_mem_integralForms.md#frag-0c75466a)
-- [`normSqAt_comparisonOp_le`](19-normSqAt_comparisonOp_le.md#frag-38a272d8)
+- [`exists_tight_frame_formTuples`](15-exists_tight_frame_formTuples.md#frag-c1158f42)
 - [`comparisonOp_eq_sum`](16-comparisonOp_eq_sum.md#frag-45107b1c)
-- [`exists_tight_frame_formTuples`](15-exists_tight_frame_formTuples.md#frag-77dec016)
+- [`comparisonOp_mem_integralForms`](17-comparisonOp_mem_integralForms.md#frag-0c75466a)
 - [`card_prod_mul_card_tightFrameIndex_mul_sq_le`](18-card_prod_mul_card_tightFrameIndex_mul_sq_le.md#frag-b7f6e690)
+- [`normSqAt_comparisonOp_le`](19-normSqAt_comparisonOp_le.md#frag-38a272d8)
 <!-- /frag:links -->
 
 <a id="frag-13201763"></a>
 ## 1 · `TightFrameIndex` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8bb87b38e9a1 noted=8bb87b38e9a1 -->

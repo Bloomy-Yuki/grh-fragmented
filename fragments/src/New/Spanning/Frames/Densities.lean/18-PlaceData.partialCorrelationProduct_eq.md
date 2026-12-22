@@ -49,8 +49,8 @@ content_hash: 213a6fd5da59
 
 **Used by:**
 - [`PlaceData.floorForm_zero_eq_integral`](19-PlaceData.floorForm_zero_eq_integral.md#frag-0e348e70)
-- [`Gauge.formIntegrandL1Norm_sq_le_of_heads`](../Gains.lean/22-Gauge.formIntegrandL1Norm_sq_le_of_heads.md#frag-5d994a7c) · `src/New/Spanning/Frames/Gains.lean`
 - [`Gauge.integral_weight_mul_floorForm_succ`](21-Gauge.integral_weight_mul_floorForm_succ.md#frag-6ac07fe4)
+- [`Gauge.formIntegrandL1Norm_sq_le_of_heads`](../Gains.lean/22-Gauge.formIntegrandL1Norm_sq_le_of_heads.md#frag-5d994a7c) · `src/New/Spanning/Frames/Gains.lean`
 - [`IsCutBessel.formIntegrandL1Norm_zero_eq`](../RealBandLimits.lean/13-IsCutBessel.formIntegrandL1Norm_zero_eq.md#frag-e73e6e24) · `src/New/Spanning/Frames/RealBandLimits.lean`
 <!-- /frag:links -->
 

@@ -29,7 +29,7 @@
 | 17 | [`nonempty_linkSplitting`](17-nonempty_linkSplitting.md) | theorem | 551–664 | — | — | ⬜ | *not described yet* |
 | 18 | [`HasIntegralLifts.isIntMatrix_linkForm`](18-HasIntegralLifts.isIntMatrix_linkForm.md) | lemma | 667–736 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LinkLattice.lean](../LinkLattice.lean/README.md) · [LinkVectors.lean](../LinkVectors.lean/README.md)
+**Uses files:** [`src/New/Spanning/RemainingTerms/LinkLattice.lean`](../LinkLattice.lean/README.md) · [`src/New/Spanning/RemainingTerms/LinkVectors.lean`](../LinkVectors.lean/README.md)
 
-**Used by files:** [Gain.lean](../Gain.lean/README.md)
+**Used by files:** [`src/New/Spanning/RemainingTerms/Gain.lean`](../Gain.lean/README.md)
 <!-- /frag:index -->

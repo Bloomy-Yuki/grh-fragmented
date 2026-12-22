@@ -56,7 +56,7 @@ content_hash: 79446a54b75c
 ## 1 · `mem_frameBox_of_classCutoff_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3d77b19b78e2 noted=3d77b19b78e2 -->

@@ -52,7 +52,7 @@ content_hash: 280c97696d09
 ## 1 · `petersson_lift_eq_petersson_descent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fb35c87afb1f noted=fb35c87afb1f -->

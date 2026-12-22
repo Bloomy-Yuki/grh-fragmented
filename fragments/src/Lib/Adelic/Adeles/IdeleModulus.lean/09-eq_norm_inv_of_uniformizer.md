@@ -50,7 +50,7 @@ content_hash: ec06043d45f5
 ## 1 · `eq_norm_inv_of_uniformizer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=be2ec3473643 noted=be2ec3473643 -->

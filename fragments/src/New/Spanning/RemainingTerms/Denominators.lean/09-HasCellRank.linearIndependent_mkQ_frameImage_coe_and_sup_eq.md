@@ -56,7 +56,7 @@ content_hash: aeccab7fb786
 ## 1 · `HasCellRank.linearIndependent_mkQ_frameImage_coe_and_sup_eq` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2031702cf9c4 noted=2031702cf9c4 -->

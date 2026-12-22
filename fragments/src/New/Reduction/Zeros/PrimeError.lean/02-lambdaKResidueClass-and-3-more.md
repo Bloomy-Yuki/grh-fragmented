@@ -48,50 +48,50 @@ where $G_q$ is a mean of differences of logarithmic derivatives of $L$-functions
 **Used by:**
 - [`primeSum`](../../Data/AdmissibleData.lean/06-M-and-7-more.md#frag-0ff7f584) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`lambdaKResidueClass_eq_ite`](../../PrimeSums.lean/02-lambdaKResidueClass_eq_ite.md#frag-145d209f) · `src/New/Reduction/PrimeSums.lean`
-- [`primeRemainder_eq_sum`](13-primeRemainder_eq_sum.md#frag-31b686ce)
-- [`abs_countError_le`](../PrimeNumberTheorem.lean/04-abs_countError_le.md#frag-3cf3251d) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
-- [`sum_aPlaces_lambdaKResidueClass_mul_posPart`](../../PrimeSums.lean/08-sum_aPlaces_lambdaKResidueClass_mul_posPart.md#frag-43c07623) · `src/New/Reduction/PrimeSums.lean`
-- [`lambdaKResidueClass_le_two_mul`](05-lambdaKResidueClass_le_two_mul.md#frag-478f751a)
-- [`abs_lambdaKSum_exp_le`](08-abs_lambdaKSum_exp_le.md#frag-47bb241c)
 - [`sum_lambdaKResidueClass_mul_posPart`](../../PrimeSums.lean/03-sum_lambdaKResidueClass_mul_posPart.md#frag-5cae10cd) · `src/New/Reduction/PrimeSums.lean`
-- [`lambdaKResidueClass_nonneg`](03-one_sub_chiK_mem_Icc-and-1-more.md#frag-90356322)
-- [`intervalIntegrable_countError_div_sq`](../PrimeNumberTheorem.lean/05-intervalIntegrable_countError_div_sq.md#frag-993ea588) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
-- [`primeRemainder_eq_sum_posPart`](12-primeRemainder_eq_sum_posPart.md#frag-ad0d534a)
-- [`LSeries_lambdaKResidueClass`](14-LSeries_lambdaKResidueClass.md#frag-add3183e)
-- [`lambdaKResidueClass_le_two_mul_vonMangoldt`](04-lambdaKResidueClass_le_two_mul_vonMangoldt.md#frag-b6ae4d71)
-- [`countError`](../PrimeNumberTheorem.lean/03-countError.md#frag-d4a3d93a) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
-- [`primeRemainder_eq_integral_countError_sub`](../PrimeNumberTheorem.lean/06-primeRemainder_eq_integral_countError_sub.md#frag-e232af4a) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
-- [`lambdaKResidueClass_nonneg_and_abs_le`](07-lambdaKResidueClass_nonneg_and_abs_le.md#frag-e23381e8)
+- [`sum_aPlaces_lambdaKResidueClass_mul_posPart`](../../PrimeSums.lean/08-sum_aPlaces_lambdaKResidueClass_mul_posPart.md#frag-43c07623) · `src/New/Reduction/PrimeSums.lean`
 - [`lambdaKResidueClass_mul_posPart_le_ite`](../../PrimeSums.lean/13-lambdaKResidueClass_mul_posPart_le_ite.md#frag-ea744f19) · `src/New/Reduction/PrimeSums.lean`
+- [`lambdaKResidueClass_nonneg`](03-one_sub_chiK_mem_Icc-and-1-more.md#frag-90356322)
+- [`lambdaKResidueClass_le_two_mul_vonMangoldt`](04-lambdaKResidueClass_le_two_mul_vonMangoldt.md#frag-b6ae4d71)
+- [`lambdaKResidueClass_le_two_mul`](05-lambdaKResidueClass_le_two_mul.md#frag-478f751a)
+- [`lambdaKResidueClass_nonneg_and_abs_le`](07-lambdaKResidueClass_nonneg_and_abs_le.md#frag-e23381e8)
+- [`abs_lambdaKSum_exp_le`](08-abs_lambdaKSum_exp_le.md#frag-47bb241c)
+- [`primeRemainder_eq_sum_posPart`](12-primeRemainder_eq_sum_posPart.md#frag-ad0d534a)
+- [`primeRemainder_eq_sum`](13-primeRemainder_eq_sum.md#frag-31b686ce)
+- [`LSeries_lambdaKResidueClass`](14-LSeries_lambdaKResidueClass.md#frag-afe01757)
+- [`countError`](../PrimeNumberTheorem.lean/03-countError.md#frag-d4a3d93a) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
+- [`abs_countError_le`](../PrimeNumberTheorem.lean/04-abs_countError_le.md#frag-3cf3251d) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
+- [`intervalIntegrable_countError_div_sq`](../PrimeNumberTheorem.lean/05-intervalIntegrable_countError_div_sq.md#frag-993ea588) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
+- [`primeRemainder_eq_integral_countError_sub`](../PrimeNumberTheorem.lean/06-primeRemainder_eq_integral_countError_sub.md#frag-e232af4a) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
 - [`primeSum_eq_sum_localPrimeSum`](../../../UpperBound/Size/Estimates.lean/07-primeSum_eq_sum_localPrimeSum.md#frag-fff43b65) · `src/New/UpperBound/Size/Estimates.lean`
-- [`eventually_abs_primeRemainder_le`](../PrimeNumberTheorem.lean/12-eventually_abs_primeRemainder_le.md#frag-1210e943) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
-- [`isPolar_primeRemainder`](20-isPolar_primeRemainder.md#frag-1bb2ddd0)
 - [`abs_primeRemainder_exp_le`](11-abs_primeRemainder_exp_le.md#frag-8c92c3a2)
 - [`integral_primeRemainder`](16-integral_primeRemainder.md#frag-d5c6e719)
-- [`tendsto_sub_mul_logDerivMean`](18-tendsto_sub_mul_logDerivMean.md#frag-0054071a)
-- [`re_logDerivMean_one`, `analyticAt_logDerivMean_of_one_le_re`](10-re_logDerivMean_one-and-1-more.md#frag-04e0eb39)
-- [`re_logDerivMean_one_eq_add_re_logDeriv`](09-re_logDerivMean_one_eq_add_re_logDeriv.md#frag-18d1c582)
-- [`norm_logDerivMean_le`](../PrimeNumberTheorem.lean/10-norm_logDerivMean_le.md#frag-1cab10f9) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
-- [`LSeries_lambdaKResidueClass_eq_add_logDerivMean`](15-LSeries_lambdaKResidueClass_eq_add_logDerivMean.md#frag-281ece85)
-- [`card_aPlaces_mul_mainPrimeSum`](../../PrimeSums.lean/11-card_aPlaces_mul_mainPrimeSum.md#frag-2d661e99) · `src/New/Reduction/PrimeSums.lean`
-- [`tendsto_logDerivMean_residue`](19-tendsto_logDerivMean_residue.md#frag-33454d25)
-- [`ofReal_re_logDerivMean_one`](17-ofReal_re_logDerivMean_one.md#frag-44134596)
-- [`analyticAt_logDerivMean`](../PrimeNumberTheorem.lean/09-analyticAt_logDerivMean.md#frag-45ce5892) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
-- [`sum_aPlaces_primeSum`](../../PrimeSums.lean/09-sum_aPlaces_primeSum.md#frag-4b2396ce) · `src/New/Reduction/PrimeSums.lean`
-- [`jetSize_sub_mainPrimeSum_le`](../../../UpperBound/Size/ArchimedeanSize.lean/02-jetSize_sub_mainPrimeSum_le.md#frag-99c1873c) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`eventually_norm_logDerivMean_div_le`](../PrimeNumberTheorem.lean/11-eventually_norm_logDerivMean_div_le.md#frag-9f739324) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
+- [`isPolar_primeRemainder`](20-isPolar_primeRemainder.md#frag-1bb2ddd0)
+- [`eventually_abs_primeRemainder_le`](../PrimeNumberTheorem.lean/12-eventually_abs_primeRemainder_le.md#frag-1210e943) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
 - [`mainPrimeSum`](../../PrimeSums.lean/04-mainAmount-and-2-more.md#frag-d380f646) · `src/New/Reduction/PrimeSums.lean`
-- [`eventually_abs_primeRemainder_exp_le`](../../OneSidedBound.lean/04-eventually_abs_primeRemainder_exp_le.md#frag-06699bcf) · `src/New/Reduction/OneSidedBound.lean`
-- [`eventually_primeRemainder_le_rpow`](../../OneSidedBound.lean/09-eventually_primeRemainder_le_rpow.md#frag-06b05e79) · `src/New/Reduction/OneSidedBound.lean`
-- [`abs_primeRemainder_exp_sub_le`](../PrimeNumberTheorem.lean/08-abs_primeRemainder_exp_sub_le.md#frag-0e6ce435) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
-- [`New.LFunction_ne_zero_of_primeRemainder_le`](../Criterion.lean/02-New.LFunction_ne_zero_of_primeRemainder_le.md#frag-2ad71cf0) · `src/New/Reduction/Zeros/Criterion.lean`
-- [`eventually_primeRemainder_natCast_le`](../../OneSidedBound.lean/05-eventually_primeRemainder_natCast_le.md#frag-2c8b5b09) · `src/New/Reduction/OneSidedBound.lean`
-- [`tendsto_primeRemainder`](../PrimeNumberTheorem.lean/13-tendsto_primeRemainder.md#frag-435926d5) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
-- [`totalRemainder_eq`](../../PrimeSums.lean/12-totalRemainder_eq.md#frag-5ef862a9) · `src/New/Reduction/PrimeSums.lean`
-- [`abs_primeRemainder_sub_le`](../PrimeNumberTheorem.lean/07-abs_primeRemainder_sub_le.md#frag-7b63654d) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
+- [`sum_aPlaces_primeSum`](../../PrimeSums.lean/09-sum_aPlaces_primeSum.md#frag-4b2396ce) · `src/New/Reduction/PrimeSums.lean`
+- [`card_aPlaces_mul_mainPrimeSum`](../../PrimeSums.lean/11-card_aPlaces_mul_mainPrimeSum.md#frag-2d661e99) · `src/New/Reduction/PrimeSums.lean`
+- [`re_logDerivMean_one_eq_add_re_logDeriv`](09-re_logDerivMean_one_eq_add_re_logDeriv.md#frag-18d1c582)
+- [`re_logDerivMean_one`, `analyticAt_logDerivMean_of_one_le_re`](10-re_logDerivMean_one-and-1-more.md#frag-04e0eb39)
+- [`LSeries_lambdaKResidueClass_eq_add_logDerivMean`](15-LSeries_lambdaKResidueClass_eq_add_logDerivMean.md#frag-7f2ff517)
+- [`ofReal_re_logDerivMean_one`](17-ofReal_re_logDerivMean_one.md#frag-44134596)
+- [`tendsto_sub_mul_logDerivMean`](18-tendsto_sub_mul_logDerivMean.md#frag-0054071a)
+- [`tendsto_logDerivMean_residue`](19-tendsto_logDerivMean_residue.md#frag-33454d25)
+- [`analyticAt_logDerivMean`](../PrimeNumberTheorem.lean/09-analyticAt_logDerivMean.md#frag-45ce5892) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
+- [`norm_logDerivMean_le`](../PrimeNumberTheorem.lean/10-norm_logDerivMean_le.md#frag-5a9d0062) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
+- [`eventually_norm_logDerivMean_div_le`](../PrimeNumberTheorem.lean/11-eventually_norm_logDerivMean_div_le.md#frag-9f739324) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
+- [`jetSize_sub_mainPrimeSum_le`](../../../UpperBound/Size/ArchimedeanSize.lean/02-jetSize_sub_mainPrimeSum_le.md#frag-99c1873c) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`Data.primeRemainder_le`](../../OneSidedBound.lean/02-Data.primeRemainder_le.md#frag-9b986023) · `src/New/Reduction/OneSidedBound.lean`
-- [`grh`](../../OneSidedBound.lean/10-grh.md#frag-bab99dec) · `src/New/Reduction/OneSidedBound.lean`
+- [`eventually_abs_primeRemainder_exp_le`](../../OneSidedBound.lean/04-eventually_abs_primeRemainder_exp_le.md#frag-06699bcf) · `src/New/Reduction/OneSidedBound.lean`
+- [`eventually_primeRemainder_natCast_le`](../../OneSidedBound.lean/05-eventually_primeRemainder_natCast_le.md#frag-a9c5d988) · `src/New/Reduction/OneSidedBound.lean`
 - [`primeRemainder_sub_primeRemainder_floor_le`](../../OneSidedBound.lean/06-primeRemainder_sub_primeRemainder_floor_le.md#frag-df3c810c) · `src/New/Reduction/OneSidedBound.lean`
+- [`eventually_primeRemainder_le_rpow`](../../OneSidedBound.lean/09-eventually_primeRemainder_le_rpow.md#frag-06b05e79) · `src/New/Reduction/OneSidedBound.lean`
+- [`grh`](../../OneSidedBound.lean/10-grh.md#frag-bab99dec) · `src/New/Reduction/OneSidedBound.lean`
+- [`totalRemainder_eq`](../../PrimeSums.lean/12-totalRemainder_eq.md#frag-5ef862a9) · `src/New/Reduction/PrimeSums.lean`
+- [`New.LFunction_ne_zero_of_primeRemainder_le`](../Criterion.lean/02-New.LFunction_ne_zero_of_primeRemainder_le.md#frag-987b1a68) · `src/New/Reduction/Zeros/Criterion.lean`
+- [`abs_primeRemainder_sub_le`](../PrimeNumberTheorem.lean/07-abs_primeRemainder_sub_le.md#frag-ab1eec50) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
+- [`abs_primeRemainder_exp_sub_le`](../PrimeNumberTheorem.lean/08-abs_primeRemainder_exp_sub_le.md#frag-11db9e76) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
+- [`tendsto_primeRemainder`](../PrimeNumberTheorem.lean/13-tendsto_primeRemainder.md#frag-435926d5) · `src/New/Reduction/Zeros/PrimeNumberTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-dfcec411"></a>

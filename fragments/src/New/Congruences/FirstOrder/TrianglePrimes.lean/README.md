@@ -34,7 +34,7 @@
 | 22 | [`New.Selmer.isConjApart_of_injective_primeBelowPlus`](22-New.Selmer.isConjApart_of_injective_primeBelowPlus.md) | lemma | 647–656 | — | — | ⬜ | *not described yet* |
 | 23 | [`New.Selmer.exists_isPrimeTriangle`](23-New.Selmer.exists_isPrimeTriangle.md) | lemma | 659–742 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [OddSha.lean](../../../../Lib/Cyclotomic/OddSha.lean/README.md) · [TaylorWiles.lean](../../../../Lib/GaloisRep/TaylorWiles.lean/README.md) · [KummerMaps.lean](../KummerMaps.lean/README.md)
+**Uses files:** [`src/Lib/Cyclotomic/OddSha.lean`](../../../../Lib/Cyclotomic/OddSha.lean/README.md) · [`src/Lib/GaloisRep/TaylorWiles.lean`](../../../../Lib/GaloisRep/TaylorWiles.lean/README.md) · [`src/New/Congruences/FirstOrder/KummerMaps.lean`](../KummerMaps.lean/README.md)
 
-**Used by files:** [DenominatorBound.lean](../DenominatorBound.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/DenominatorBound.lean`](../DenominatorBound.lean/README.md)
 <!-- /frag:index -->

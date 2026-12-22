@@ -35,7 +35,7 @@
 | 23 | [`exists_smooth_near_arc`](23-exists_smooth_near_arc.md) | lemma | 499–534 | — | — | ⬜ | *not described yet* |
 | 24 | [`nonempty_universalFamily`](24-nonempty_universalFamily.md) | theorem | 537–577 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SmoothnessCriterion.lean](../../../General/Geometry/SmoothnessCriterion.lean/README.md) · [TangentBound.lean](../../Deformation/TangentBound.lean/README.md) · [MultiplicativeNorm.lean](../../GoodReduction/MultiplicativeNorm.lean/README.md) · [BallImmersion.lean](../../IntegralModel/BallImmersion.lean/README.md) · [FamilyFromPoints.lean](../FamilyFromPoints.lean/README.md)
+**Uses files:** [`src/Lib/General/Geometry/SmoothnessCriterion.lean`](../../../General/Geometry/SmoothnessCriterion.lean/README.md) · [`src/Lib/Shimura/Deformation/TangentBound.lean`](../../Deformation/TangentBound.lean/README.md) · [`src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`](../../GoodReduction/MultiplicativeNorm.lean/README.md) · [`src/Lib/Shimura/IntegralModel/BallImmersion.lean`](../../IntegralModel/BallImmersion.lean/README.md) · [`src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`](../FamilyFromPoints.lean/README.md)
 
-**Used by files:** [SeedRepresentation.lean](../../../GaloisRep/Main/SeedRepresentation.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Main/SeedRepresentation.lean`](../../../GaloisRep/Main/SeedRepresentation.lean/README.md)
 <!-- /frag:index -->

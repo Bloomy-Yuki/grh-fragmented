@@ -53,7 +53,7 @@ content_hash: d18e48a2fae1
 ## 1 · `commute_neighbourMatrix_diagonal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52a804004314 noted=52a804004314 -->

@@ -40,8 +40,8 @@ content_hash: 6649427100ed
 - [`New.seriesToCp`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/02-New.seriesToCp.md#frag-0b4b30f1) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 
 **Used by:**
-- [`exists_isGreatest_norm_deriv`](08-exists_isGreatest_norm_deriv.md#frag-4be32668)
 - [`LeastValLE.exists_monomial`](../LeastValuation.lean/22-LeastValLE.exists_monomial.md#frag-90a3802c) · `src/New/Derivatives/Sharpness/LeastValuation.lean`
+- [`exists_isGreatest_norm_deriv`](08-exists_isGreatest_norm_deriv.md#frag-4be32668)
 - [`exists_norm_coeff_le_norm_coeff_prod_pow`](14-exists_norm_coeff_le_norm_coeff_prod_pow.md#frag-b8f609ca)
 <!-- /frag:links -->
 

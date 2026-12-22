@@ -51,46 +51,46 @@ content_hash: 50f9ad0267e8
 - [`cyclotomicChar`](../GaloisDefs.lean/13-cyclotomicChar-and-1-more.md#frag-87dbbeb3) · `src/Lib/ClassField/Places/GaloisDefs.lean`
 
 **Used by:**
-- [`decompGroup_le_cycloGalGroup`](../../../GaloisRep/Main/SelmerModules.lean/18-decompGroup_le_cycloGalGroup.md#frag-120f644c) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 - [`artin_reciprocity_cyclotomic`](../../Global/ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`finite_vanishingCocycles`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/06-finite_vanishingCocycles.md#frag-62324ac5) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`exists_isUnit_cyclotomicChar_pow_sub_one`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/02-exists_isUnit_cyclotomicChar_pow_sub_one.md#frag-b641933b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`existsUnique_unramified_char`](../LocalFields.lean/22-existsUnique_unramified_char.md#frag-b6e2e02a) · `src/Lib/ClassField/Places/LocalFields.lean`
-- [`stickelberger`](../../../Cyclotomic/Stickelberger.lean/07-stickelberger.md#frag-b8a9fa44) · `src/Lib/Cyclotomic/Stickelberger.lean`
 - [`valuation_smul_div_sub_lt_one`](../../Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`existsUnique_unramified_char`](../LocalFields.lean/22-existsUnique_unramified_char.md#frag-b6e2e02a) · `src/Lib/ClassField/Places/LocalFields.lean`
+- [`finite_vanishingCocycles`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/06-finite_vanishingCocycles.md#frag-62324ac5) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
+- [`stickelberger`](../../../Cyclotomic/Stickelberger.lean/07-stickelberger.md#frag-b8a9fa44) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`decompGroup_le_cycloGalGroup`](../../../GaloisRep/Main/SelmerModules.lean/18-decompGroup_le_cycloGalGroup.md#frag-120f644c) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`exists_isUnit_cyclotomicChar_pow_sub_one`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/02-exists_isUnit_cyclotomicChar_pow_sub_one.md#frag-b641933b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
 - [`New.Selmer.mem_ker_inf_stabilizer_of_mem_normalClosure`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/09-New.Selmer.mem_ker_inf_stabilizer_of_mem_normalClosure.md#frag-fa7139f0) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`map_cyclotomicChar_smul`](14-map_cyclotomicChar_smul.md#frag-11c60785)
-- [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-14ebef7a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/34-derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily.md#frag-1bd0b674) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`derivative_sub_frob_mem_principalUnits`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/26-derivative_sub_frob_mem_principalUnits.md#frag-3f0213b5) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`nsmul_component_eq_zero`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/24-nsmul_component_eq_zero.md#frag-55df35f3) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`New.IsLargeLevel.exists_act_torsion_eq_nsmul`](../../GreenbergWiles/CocycleCounts.lean/03-New.IsLargeLevel.exists_act_torsion_eq_nsmul.md#frag-6458a7ce) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
+- [`map_cyclotomicChar_smul`](14-map_cyclotomicChar_smul.md#frag-11c60785)
+- [`exists_inertia_smul_add_ofZMod`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/23-exists_inertia_smul_add_ofZMod.md#frag-e7656f3f) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`derivative_sub_frob_mem_principalUnits`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/26-derivative_sub_frob_mem_principalUnits.md#frag-3f0213b5) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-cbb4e35b) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/34-derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily.md#frag-1bd0b674) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/36-derivativeSum_commutatorLog_mem_vanishingCocycles_of_isJacob.md#frag-14ebef7a) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`sum_mul_commutatorLog_eq_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/37-sum_mul_commutatorLog_eq_of_isJacobiFamily.md#frag-b1cf1bd9) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`nsmul_component_eq_zero`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/24-nsmul_component_eq_zero.md#frag-55df35f3) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`map_cyclotomicGp_smul`](../../../PadicHodge/BlochKato.lean/14-map_cyclotomicGp_smul.md#frag-883c1f7f) · `src/Lib/PadicHodge/BlochKato.lean`
 - [`mu_sq_dvd_smul_mu_sub`](../../../PadicHodge/PeriodRings/DeRhamPeriods.lean/04-mu_sq_dvd_smul_mu_sub.md#frag-a629c802) · `src/Lib/PadicHodge/PeriodRings/DeRhamPeriods.lean`
-- [`sum_mul_commutatorLog_eq_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/37-sum_mul_commutatorLog_eq_of_isJacobiFamily.md#frag-b1cf1bd9) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiFamily`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/33-cyclotomicPowDirichlet_sub_one_smul_sum_eq_zero_of_isJacobiF.md#frag-cbb4e35b) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`exists_inertia_smul_add_ofZMod`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/23-exists_inertia_smul_add_ofZMod.md#frag-e7656f3f) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
-- [`IsTameGeneratorFor.kummer_apply_conj`](../../GreenbergWiles/SplitPrimeReciprocity.lean/16-IsTameGeneratorFor.kummer_apply_conj.md#frag-0769eaec) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`exists_three_values`](../../GreenbergWiles/SelmerRelations.lean/08-exists_three_values.md#frag-0b394b5d) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
-- [`isTameGeneratorFor_conjGal_inv`](../../../../New/Congruences/Selmer/Mirror.lean/02-isTameGeneratorFor_conjGal_inv.md#frag-20e1d8b8) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`IsTameGeneratorFor.kummer_apply_conj`](../../GreenbergWiles/SplitPrimeReciprocity.lean/16-IsTameGeneratorFor.kummer_apply_conj.md#frag-0769eaec) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`exists_kummer_root`](../../GreenbergWiles/SplitPrimeReciprocity.lean/17-exists_kummer_root.md#frag-298275ad) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField`](../../GreenbergWiles/SplitPrimeReciprocity.lean/20-IsLargeLevel.SplitPlaces.kummer_frob_liftToFixedField.md#frag-881332fb) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`reciprocity_mod_ell`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/17-reciprocity_mod_ell.md#frag-b983ef6f) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
 - [`exists_isJacobiFamily`](../../../Cyclotomic/Stickelberger.lean/15-exists_isJacobiFamily.md#frag-dd4ee4f3) · `src/Lib/Cyclotomic/Stickelberger.lean`
+- [`isTameGeneratorFor_conjGal_inv`](../../../../New/Congruences/Selmer/Mirror.lean/02-isTameGeneratorFor_conjGal_inv.md#frag-20e1d8b8) · `src/New/Congruences/Selmer/Mirror.lean`
 - [`IsComplexConj.cyclotomicChar_eq_neg_one`](../../Global/AlbertBrauerHasseNoether.lean/09-IsComplexConj.cyclotomicChar_eq_neg_one.md#frag-05b8e162) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central`](../../GreenbergWiles/CocycleCounts.lean/22-New.IsLargeLevel.SplitPlaces.hasFewCocycles_of_central.md#frag-0682f6ea) · `src/Lib/ClassField/GreenbergWiles/CocycleCounts.lean`
 - [`IsFrob.cyclotomicChar_eq`](15-IsFrob.cyclotomicChar_eq.md#frag-1073615c)
-- [`New.Selmer.HasKummerType.eventually_eq_two_mul`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/09-New.Selmer.HasKummerType.eventually_eq_two_mul.md#frag-533494ae) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`cyclotomicChar_eq_of_equivariant`](18-cyclotomicChar_eq_of_equivariant.md#frag-5f8518ea)
-- [`mem_reductionKer_of_mem_inertiaAbove`](../../../../New/Congruences/Selmer/Count.lean/04-mem_reductionKer-and-3-more.md#frag-78404bca) · `src/New/Congruences/Selmer/Count.lean`
-- [`New.Period.exists_norm_normalizedTrace_le_of_pow_eq_one`](../../../PadicHodge/TateSen.lean/02-New.Period.exists_norm_normalizedTrace_le_of_pow_eq_one.md#frag-7fd4ba85) · `src/Lib/PadicHodge/TateSen.lean`
 - [`exists_inertia_cyclotomicPowDirichlet_eq`](../../../Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean/07-exists_inertia_cyclotomicPowDirichlet_eq.md#frag-a8ccd2c2) · `src/Lib/Cyclotomic/Kolyvagin/ReciprocityComponentBounds.lean`
-- [`New.Selmer.additive_apply_pow_mul_conj`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/08-New.Selmer.additive_apply_pow_mul_conj.md#frag-aa7561c5) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Period.exists_norm_normalizedTrace_le_of_pow_eq_one`](../../../PadicHodge/TateSen.lean/02-New.Period.exists_norm_normalizedTrace_le_of_pow_eq_one.md#frag-7fd4ba85) · `src/Lib/PadicHodge/TateSen.lean`
 - [`IsTameGeneratorFamily.cyclotomicInv_withConjInv_eq_one_and_dvd`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/08-IsTameGeneratorFamily.cyclotomicInv_withConjInv_eq_one_and_d.md#frag-ab61cd39) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 - [`cyclotomicPlusMod_apply`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/19-cyclotomicPlusMod_apply-and-2-more.md#frag-f5d7ac69) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`New.Selmer.additive_apply_pow_mul_conj`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/08-New.Selmer.additive_apply_pow_mul_conj.md#frag-aa7561c5) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
+- [`New.Selmer.HasKummerType.eventually_eq_two_mul`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/09-New.Selmer.HasKummerType.eventually_eq_two_mul.md#frag-533494ae) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
 - [`New.Selmer.TriangleEntry.exists_mayFollow`](../../../../New/Congruences/FirstOrder/TrianglePrimes.lean/15-New.Selmer.TriangleEntry.exists_mayFollow.md#frag-f94c3e37) · `src/New/Congruences/FirstOrder/TrianglePrimes.lean`
-- [`cyclotomicPowDirichlet_smul`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/07-cyclotomicPowDirichlet_smul.md#frag-872d2b6d) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
+- [`mem_reductionKer_of_mem_inertiaAbove`](../../../../New/Congruences/Selmer/Count.lean/04-mem_reductionKer-and-3-more.md#frag-78404bca) · `src/New/Congruences/Selmer/Count.lean`
 - [`exists_cyclotomicGp_eq_of_isClosed`](../TameInertia.lean/18-exists_cyclotomicGp_eq_of_isClosed.md#frag-c59fc585) · `src/Lib/ClassField/Places/TameInertia.lean`
+- [`cyclotomicPowDirichlet_smul`](../../../Cyclotomic/Kolyvagin/DerivativeCocycles.lean/07-cyclotomicPowDirichlet_smul.md#frag-872d2b6d) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 - [`four_dvd_cyclotomicChar_sub_one`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/06-four_dvd_cyclotomicChar_sub_one.md#frag-da9dd690) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
 <!-- /frag:links -->
 

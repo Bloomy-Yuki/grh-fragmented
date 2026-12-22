@@ -51,7 +51,7 @@ content_hash: 77a86fac4148
 ## 1 · `levelPoint` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7b623ffa2cfe noted=7b623ffa2cfe -->

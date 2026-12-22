@@ -47,7 +47,7 @@ content_hash: 48a1671c108c
 ## 1 · `IsIdempotentKernel.apply_one_nonneg` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=49a9942ac5cd noted=49a9942ac5cd -->

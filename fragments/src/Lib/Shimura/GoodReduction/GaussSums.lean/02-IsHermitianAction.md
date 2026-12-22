@@ -38,29 +38,29 @@ content_hash: f2b002e5928b
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`sum_conj_pow_four_eq_sum_pow_four`](17-sum_conj_pow_four_eq_sum_pow_four.md#frag-04423894)
-- [`New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm`](../MultiplicativeNorm.lean/27-New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm.md#frag-13519318) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`divLattice`, `normShift`, `multiplier`](07-multiplier-and-3-more.md#frag-29eba787)
-- [`isAppellHumbert`, `riemannForm_apply_beta_eq_sub`](08-map_divLattice_mem-and-3-more.md#frag-4430c89f)
-- [`isHermitianAction_pullForm`](../MultiplicativeNorm.lean/21-isHermitianAction_pullForm.md#frag-51e3bdc7) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`normShift_map_out`](11-normShift_map_out.md#frag-56ccc27b)
-- [`hasShiftBound_of_torsionAction`](../MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-59c15d0c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`normShift_normShift_of_mem`](10-normShift_normShift_of_mem.md#frag-66eb297e)
 - [`instance : NeZero (star a)`](03-instance-NeZero-star-a.md#frag-68f8dd8f)
-- [`code`](../MultiplicativeNorm.lean/01-imports.md#frag-8060ba69) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-a1510bb2) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`multiplier`, `normShift`, `divLattice`](07-multiplier-and-3-more.md#frag-dcac8d20)
+- [`riemannForm_apply_beta_eq_sub`, `isAppellHumbert`](08-map_divLattice_mem-and-3-more.md#frag-9de389fd)
 - [`riemannPhase_eq_one`](09-riemannPhase_eq_one.md#frag-ab0a6946)
-- [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](../MultiplicativeNorm.lean/24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-c2774eef) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`torsionAction`](../MultiplicativeNorm.lean/02-torsionAction.md#frag-eda86673) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
-- [`nsmul`](13-nsmul.md#frag-f47a85d6)
+- [`normShift_normShift_of_mem`](10-normShift_normShift_of_mem.md#frag-66eb297e)
+- [`normShift_map_out`](11-normShift_map_out.md#frag-56ccc27b)
 - [`multiplier_eq_exp`](12-multiplier_eq_exp.md#frag-f7a3ad19)
+- [`nsmul`](13-nsmul.md#frag-f47a85d6)
+- [`sum_conj_pow_four_eq_sum_pow_four`](17-sum_conj_pow_four_eq_sum_pow_four.md#frag-04423894)
+- [commands](../MultiplicativeNorm.lean/01-imports.md#frag-8060ba69) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`torsionAction`](../MultiplicativeNorm.lean/02-torsionAction.md#frag-eda86673) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`isHermitianAction_pullForm`](../MultiplicativeNorm.lean/21-isHermitianAction_pullForm.md#frag-51e3bdc7) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`hasShiftBound_of_torsionAction`](../MultiplicativeNorm.lean/22-hasShiftBound_of_torsionAction.md#frag-59c15d0c) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`hasMultiplicativeNorm_of_frequently_hasShiftBound`](../MultiplicativeNorm.lean/24-hasMultiplicativeNorm_of_frequently_hasShiftBound.md#frag-c2774eef) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm`](../MultiplicativeNorm.lean/27-New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm.md#frag-13519318) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
+- [`New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one`](../MultiplicativeNorm.lean/28-New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_on.md#frag-a1510bb2) · `src/Lib/Shimura/GoodReduction/MultiplicativeNorm.lean`
 <!-- /frag:links -->
 
 <a id="frag-7e0849a0"></a>
 ## 1 · `IsHermitianAction` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e33508d1b5e1 noted=e33508d1b5e1 -->

@@ -44,68 +44,68 @@ content_hash: 3b14ab498129
 - [`freeAb`](03-H-and-9-more.md#frag-c9e99bdd)
 
 **Used by:**
-- [`isBijective_of_fibres`](../BijectiveComparisons.lean/41-isBijective_of_fibres.md#frag-25d8ce2e) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`isCover_of_points`](../../../PadicComparison/Descent/AlmostDescent.lean/27-isCover_of_points.md#frag-2f812614) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`HasCoveringPoints`, `IsAffinelyCovered`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-40c1ef70) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`exists_isPointwiseSurjective_and_isAcyclicAt`](../../../PadicComparison/Descent/AlmostDescent.lean/30-exists_isPointwiseSurjective_and_isAcyclicAt.md#frag-be664263) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`IsPointwiseSurjective.isCover`](../BijectiveComparisons.lean/25-IsPointwiseSurjective.isCover.md#frag-ce44b93e) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`IsBijective.precomp_of_bijective`](../BijectiveComparisons.lean/39-IsBijective.precomp_of_bijective.md#frag-00a3395d) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`HasUniversalPoints.isBijective`, `HasUniversalPoints.isBijective_subfunctor`](../BijectiveComparisons.lean/45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`map_J_tensorAction_eq_pull`](../../../PadicComparison/CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-1557dd4b) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`homOfValue`](../BijectiveComparisons.lean/35-homOfValue.md#frag-1a727daf) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`coeffCompBijective_counitCoeff`](../../../PadicComparison/Crystalline/ComparisonMap.lean/29-coeffCompBijective_counitCoeff.md#frag-1cd1d9a5) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`IsLine`](../../../PadicComparison/ToricTower.lean/02-TimesBNat-and-5-more.md#frag-1f660f40) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../../ProjectiveLine/ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-2473c8de) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`finite_and_primitive_comparison`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`span_range_crysComparison_pull_eq_top`](../../../PadicComparison/Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-28192f31) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](../../WoodsHole.lean/04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2e40cb1c) · `src/Lib/Cohomology/WoodsHole.lean`
-- [`Comparison.IsBijective.transfer`](../../../PadicComparison/Descent/AlmostDescent.lean/28-Comparison.IsBijective.transfer.md#frag-3068dd5c) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`isBijective_reprBy_iff`](../BijectiveComparisons.lean/37-isBijective_reprBy_iff.md#frag-32a93106) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`isBijective_algToBaseChange`](../../SmoothBaseChange.lean/03-isBijective_algToBaseChange.md#frag-37a8498e) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`hasCrysComparison_of_witt`](../../../PadicComparison/Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
-- [`isBijective_of_adj`](../BijectiveComparisons.lean/47-isBijective_of_adj.md#frag-51fdb8e3) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst`](../../ProjectiveLine/ConstantLineFormula.lean/06-comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst.md#frag-5b03c5c1) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
-- [`New.Variety.IsProperOver.proper_base_change`](../../ProperBaseChange/Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-617e4824) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`New.Variety.map_scaledGraph_baseChange_cross`](../../WoodsHole.lean/03-New.Variety.map_scaledGraph_baseChange_cross.md#frag-63ac566c) · `src/Lib/Cohomology/WoodsHole.lean`
-- [`HasUniversalPoints.isCohomEquiv_incl_iff`](../BijectiveComparisons.lean/46-HasUniversalPoints.isCohomEquiv_incl_iff.md#frag-646458a3) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`isBijective_congr`](../BijectiveComparisons.lean/49-isBijective_congr.md#frag-6f68a472) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`IsLine.of_acyclic`](../../../PadicComparison/ToricTower.lean/12-IsLine.of_acyclic.md#frag-77b9e596) · `src/Lib/PadicComparison/ToricTower.lean`
-- [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`isBijective_relFreeAb_tautologicalSection`](../../TorsionTheories.lean/16-isBijective_relFreeAb_tautologicalSection.md#frag-9ad2d5e6) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`HasUniversalPoints.isBijective_of_isPullback`](../BijectiveComparisons.lean/44-HasUniversalPoints.isBijective_of_isPullback.md#frag-9fca59b6) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84) · `src/Lib/Cohomology/TorsionTheories.lean`
-- [`IdealFamily.isDetectedAtPoints_of_proper`](../../ProperBaseChange/Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-bf682a54) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
-- [`sum_linearFrob_apply_eq_zero`](../../../PadicComparison/CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-c3fbc3cf) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`bijectiveUpTo_of_cech_pred`](../BijectiveComparisons.lean/40-bijectiveUpTo_of_cech_pred.md#frag-c4aec608) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
-- [`ellAdicPull_frobEnd`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/04-ellAdicPull_frobEnd.md#frag-d14c29e4) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
+- [`isBijective_of_fibres`](../BijectiveComparisons.lean/41-isBijective_of_fibres.md#frag-25d8ce2e) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`IsAffinelyCovered`, `HasCoveringPoints`](../../../General/Geometry/EtaleCharts.lean/03-affineSpace-and-9-more.md#frag-8faa7b79) · `src/Lib/General/Geometry/EtaleCharts.lean`
+- [`isCover_of_points`](../../../PadicComparison/Descent/AlmostDescent.lean/27-isCover_of_points.md#frag-2f812614) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`exists_isPointwiseSurjective_and_isAcyclicAt`](../../../PadicComparison/Descent/AlmostDescent.lean/30-exists_isPointwiseSurjective_and_isAcyclicAt.md#frag-be664263) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`pull_cocycleClass`](../BijectiveComparisons.lean/16-pull_cocycleClass.md#frag-d4d2a487) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`homOfValue`](../BijectiveComparisons.lean/35-homOfValue.md#frag-1a727daf) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`isBijective_reprBy_iff`](../BijectiveComparisons.lean/37-isBijective_reprBy_iff.md#frag-32a93106) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`isBijective_of_repr`](../BijectiveComparisons.lean/38-isBijective_of_repr.md#frag-f900ab5b) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`IsBijective.precomp_of_bijective`](../BijectiveComparisons.lean/39-IsBijective.precomp_of_bijective.md#frag-00a3395d) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`bijectiveUpTo_of_cech_pred`](../BijectiveComparisons.lean/40-bijectiveUpTo_of_cech_pred.md#frag-c4aec608) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`HasUniversalPoints.isBijective_of_isPullback`](../BijectiveComparisons.lean/44-HasUniversalPoints.isBijective_of_isPullback.md#frag-9fca59b6) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`HasUniversalPoints.isBijective`, `HasUniversalPoints.isBijective_subfunctor`](../BijectiveComparisons.lean/45-HasUniversalPoints.isBijective-and-1-more.md#frag-11ddb013) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`HasUniversalPoints.isCohomEquiv_incl_iff`](../BijectiveComparisons.lean/46-HasUniversalPoints.isCohomEquiv_incl_iff.md#frag-646458a3) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`isBijective_of_adj`](../BijectiveComparisons.lean/47-isBijective_of_adj.md#frag-51fdb8e3) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`bijectiveUpTo_congr`](../BijectiveComparisons.lean/48-bijectiveUpTo_congr.md#frag-f89e58c4) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`isBijective_congr`](../BijectiveComparisons.lean/49-isBijective_congr.md#frag-6f68a472) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`IsAcyclicOver.of_bijective`](../FilteredLimits.lean/11-IsAcyclicOver.of_bijective.md#frag-f8b09141) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
+- [`comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst`](../../ProjectiveLine/ConstantLineFormula.lean/06-comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst.md#frag-5b03c5c1) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`etaOneClass_eq_zero_of_hasUniversalPoints`](../../ProjectiveLine/ConstantLineFormula.lean/07-etaOneClass_eq_zero_of_hasUniversalPoints.md#frag-2473c8de) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`New.Variety.IsProperOver.proper_base_change`](../../ProperBaseChange/Theorem.lean/17-New.Variety.IsProperOver.proper_base_change.md#frag-617e4824) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`IdealFamily.isDetectedAtPoints_of_proper`](../../ProperBaseChange/Theorem.lean/32-IdealFamily.isDetectedAtPoints_of_proper.md#frag-bf682a54) · `src/Lib/Cohomology/ProperBaseChange/Theorem.lean`
+- [`isBijective_algToBaseChange`](../../SmoothBaseChange.lean/03-isBijective_algToBaseChange.md#frag-37a8498e) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`isTestCohomEquiv_baseChangeTransition`](../../SmoothBaseChange.lean/07-isTestCohomEquiv_baseChangeTransition.md#frag-c686dcaa) · `src/Lib/Cohomology/SmoothBaseChange.lean`
+- [`isBijective_relFreeAb_tautologicalSection`](../../TorsionTheories.lean/16-isBijective_relFreeAb_tautologicalSection.md#frag-9ad2d5e6) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`sliceEquiv`](../../TorsionTheories.lean/18-sliceEquiv.md#frag-a83f1f84) · `src/Lib/Cohomology/TorsionTheories.lean`
+- [`New.Variety.map_scaledGraph_baseChange_cross`](../../WoodsHole.lean/03-New.Variety.map_scaledGraph_baseChange_cross.md#frag-6a3af70f) · `src/Lib/Cohomology/WoodsHole.lean`
+- [`New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero`](../../WoodsHole.lean/04-New.Variety.sum_mul_hodgeTateMap_scaledGraph_eq_zero.md#frag-2e40cb1c) · `src/Lib/Cohomology/WoodsHole.lean`
 - [`IsAcyclicAt`](../../../General/Algebra/CohomologyBaseChange.lean/15-IsAcyclicAt-and-1-more.md#frag-d8b3a003) · `src/Lib/General/Algebra/CohomologyBaseChange.lean`
 - [`Comparison.IsBijectiveOn`](../../../General/Geometry/EtaleCharts.lean/57-Comparison.IsBijectiveOn.md#frag-db3aded2) · `src/Lib/General/Geometry/EtaleCharts.lean`
-- [`New.Variety.exists_hasHodgeTateWeight`](../../../PadicComparison/HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`bijectiveUpTo_congr`](../BijectiveComparisons.lean/48-bijectiveUpTo_congr.md#frag-f89e58c4) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
-- [`IsAcyclicOver.of_bijective`](../FilteredLimits.lean/11-IsAcyclicOver.of_bijective.md#frag-f8b09141) · `src/Lib/Cohomology/Etale/FilteredLimits.lean`
-- [`isBijective_of_repr`](../BijectiveComparisons.lean/38-isBijective_of_repr.md#frag-f900ab5b) · `src/Lib/Cohomology/Etale/BijectiveComparisons.lean`
+- [`hasCrysComparison_of_witt`](../../../PadicComparison/Crystalline/ComparisonMap.lean/12-hasCrysComparison_of_witt.md#frag-44898fd2) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`coeffCompBijective_counitCoeff`](../../../PadicComparison/Crystalline/ComparisonMap.lean/29-coeffCompBijective_counitCoeff.md#frag-1cd1d9a5) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`span_range_crysComparison_pull_eq_top`](../../../PadicComparison/Crystalline/ComparisonMap.lean/35-span_range_crysComparison_pull_eq_top.md#frag-f7600505) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`map_J_tensorAction_eq_pull`](../../../PadicComparison/CrystallineFrobenius.lean/16-map_J_tensorAction_eq_pull.md#frag-1557dd4b) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`sum_linearFrob_apply_eq_zero`](../../../PadicComparison/CrystallineFrobenius.lean/17-sum_linearFrob_apply_eq_zero.md#frag-cb2e49da) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`ellAdicCohom.isCrystalline_and_linearFrob_rel`](../../../PadicComparison/CrystallineFrobenius.lean/18-ellAdicCohom.isCrystalline_and_linearFrob_rel.md#frag-923c4a1d) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`Comparison.IsBijective.transfer`](../../../PadicComparison/Descent/AlmostDescent.lean/28-Comparison.IsBijective.transfer.md#frag-3068dd5c) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
 - [`IsPadicPeriodMap`](../../../PadicComparison/HodgeTate/PeriodMap.lean/03-IsPadicPeriodMap.md#frag-fc0f1a30) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
-- [`comapAddMonoidHom_surjective_of_isComparableRing`](../../../PadicComparison/Descent/TestCategory.lean/24-comapAddMonoidHom_surjective_of_isComparableRing.md#frag-1031bec9) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
-- [`HasPartitions.hasZariskiDescent`](../DenseSubfunctors.lean/24-HasPartitions.hasZariskiDescent.md#frag-4c519938) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
-- [`IsComparableRing.id`](25-IsComparableRing.id-and-3-more.md#frag-6be1f7ae)
-- [`isAffinelyCovered_algPointsOf`](../../../General/Geometry/PointsOfProperSchemes.lean/16-isAffinelyCovered_algPointsOf.md#frag-b184587c) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
-- [`IsTest.isComparableRing_of_associated`](24-IsTest.isComparableRing_of_associated.md#frag-b55a4bcf)
+- [`exists_period_map`](../../../PadicComparison/HodgeTate/PeriodMap.lean/05-exists_period_map.md#frag-372d0bf1) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`New.Variety.exists_hasHodgeTateWeight`](../../../PadicComparison/HodgeTate/PeriodMap.lean/06-New.Variety.exists_hasHodgeTateWeight.md#frag-f01d5b29) · `src/Lib/PadicComparison/HodgeTate/PeriodMap.lean`
+- [`finite_and_primitive_comparison`](../../../PadicComparison/Primitive/ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-29b3fccd) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
+- [`IsLine`](../../../PadicComparison/ToricTower.lean/02-TimesBNat-and-5-more.md#frag-1f660f40) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`IsLine.of_acyclic`](../../../PadicComparison/ToricTower.lean/12-IsLine.of_acyclic.md#frag-77b9e596) · `src/Lib/PadicComparison/ToricTower.lean`
+- [`ellAdicPull_frobEnd`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/04-ellAdicPull_frobEnd.md#frag-d14c29e4) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 - [`IsTest`](13-IsAbsIntegrallyClosedLocal-and-9-more.md#frag-ee27562d)
-- [`New.Variety.exists_locallyOfFiniteType_forall_factors`](../../../General/Geometry/PointsOfProperSchemes.lean/07-New.Variety.exists_locallyOfFiniteType_forall_factors.md#frag-f41e9382) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`IsTest.isComparableRing_of_associated`](24-IsTest.isComparableRing_of_associated.md#frag-b55a4bcf)
+- [`IsComparableRing.id`](25-IsComparableRing.id-and-3-more.md#frag-6be1f7ae)
 - [`exists_dvd_idempotent_of_notMem`](../DenseSubfunctors.lean/18-exists_dvd_idempotent_of_notMem.md#frag-f8e55f16) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
-- [`relationLocus`](../DenseSubfunctors.lean/13-relationLocus.md#frag-28da075b) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
-- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
-- [`New.Variety.cancels_frobPow_comp_of_spec_map_comp_eq`](../../../PadicComparison/CrystallineFrobenius.lean/05-New.Variety.cancels_frobPow_comp_of_spec_map_comp_eq.md#frag-4ef86c9f) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`New.Variety.cancels_quotient_of_congruenceRelation`](../../../PadicComparison/CrystallineFrobenius.lean/04-New.Variety.cancels_quotient_of_congruenceRelation.md#frag-504fb5c6) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`galoisAction_eq_one_of_inertia`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/06-galoisAction_eq_one_of_inertia.md#frag-602a030d) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
+- [`HasPartitions.hasZariskiDescent`](../DenseSubfunctors.lean/24-HasPartitions.hasZariskiDescent.md#frag-4c519938) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`New.Variety.exists_locallyOfFiniteType_forall_factors`](../../../General/Geometry/PointsOfProperSchemes.lean/07-New.Variety.exists_locallyOfFiniteType_forall_factors.md#frag-f41e9382) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`isAffinelyCovered_algPointsOf`](../../../General/Geometry/PointsOfProperSchemes.lean/16-isAffinelyCovered_algPointsOf.md#frag-b184587c) · `src/Lib/General/Geometry/PointsOfProperSchemes.lean`
+- [`comapAddMonoidHom_surjective_of_isComparableRing`](../../../PadicComparison/Descent/TestCategory.lean/24-comapAddMonoidHom_surjective_of_isComparableRing.md#frag-1031bec9) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 - [`Cancels.mono`](10-Cancels.mono.md#frag-980a7d28)
-- [`New.Variety.exists_cancels_frobPow_locally`](../../../PadicComparison/CrystallineFrobenius.lean/06-New.Variety.exists_cancels_frobPow_locally.md#frag-9ee242ee) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`New.Variety.cancels_moebius_of_factorsThrough_sup`](../../../Shimura/IntegralModel/TowerExistence.lean/02-New.Variety.cancels_moebius_of_factorsThrough_sup.md#frag-a1a3b2f1) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 - [`CongruenceRelation`](48-CongruenceRelation.md#frag-e1de53ea)
+- [`relationLocus`](../DenseSubfunctors.lean/13-relationLocus.md#frag-28da075b) · `src/Lib/Cohomology/Etale/DenseSubfunctors.lean`
+- [`New.Variety.cancels_quotient_of_congruenceRelation`](../../../PadicComparison/CrystallineFrobenius.lean/04-New.Variety.cancels_quotient_of_congruenceRelation.md#frag-504fb5c6) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`New.Variety.cancels_frobPow_comp_of_spec_map_comp_eq`](../../../PadicComparison/CrystallineFrobenius.lean/05-New.Variety.cancels_frobPow_comp_of_spec_map_comp_eq.md#frag-4ef86c9f) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`New.Variety.exists_cancels_frobPow_locally`](../../../PadicComparison/CrystallineFrobenius.lean/06-New.Variety.exists_cancels_frobPow_locally.md#frag-9ee242ee) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`congruence_relation`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/05-congruence_relation.md#frag-4c58c314) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
+- [`galoisAction_eq_one_of_inertia`](../../../Shimura/CongruenceRelation/EichlerShimura.lean/06-galoisAction_eq_one_of_inertia.md#frag-602a030d) · `src/Lib/Shimura/CongruenceRelation/EichlerShimura.lean`
 - [`New.Variety.Model.exists_galois_rep`](../../../Shimura/Eigenspace.lean/12-New.Variety.Model.exists_galois_rep.md#frag-e984c15f) · `src/Lib/Shimura/Eigenspace.lean`
+- [`New.Variety.cancels_moebius_of_factorsThrough_sup`](../../../Shimura/IntegralModel/TowerExistence.lean/02-New.Variety.cancels_moebius_of_factorsThrough_sup.md#frag-a1a3b2f1) · `src/Lib/Shimura/IntegralModel/TowerExistence.lean`
 <!-- /frag:links -->
 
 <a id="frag-ee63878a"></a>

@@ -43,23 +43,23 @@ content_hash: 27cd022b7739
 - [`cyclotomicPowDirichlet_smul`](../DerivativeCocycles.lean/07-cyclotomicPowDirichlet_smul.md#frag-5ab8322c) · `src/Lib/Cyclotomic/Kolyvagin/DerivativeCocycles.lean`
 
 **Used by:**
-- [`tateTwist_smul_eq_self_of_nsmul_eq_zero`](../../OddSha.lean/06-tateTwist_smul_eq_self_of_nsmul_eq_zero.md#frag-1a5e85dd) · `src/Lib/Cyclotomic/OddSha.lean`
-- [`finite_component`](34-finite_component.md#frag-2108cf7a)
-- [`exists_apply_eq_galUnitsRep_sub`](15-exists_apply_eq_galUnitsRep_sub.md#frag-6d45e783)
 - [`pow_sub_one_smul_apply_eq_zero_of_mem_decompGroup`](09-pow_sub_one_smul_apply_eq_zero_of_mem_decompGroup.md#frag-78fe7ff8)
 - [`apply_conj_eq_smul_of_cyclotomicCharMod_eq`](10-apply_conj_eq_smul_of_cyclotomicCharMod_eq.md#frag-7d172771)
+- [`two_smul_apply_eq_zero_of_mul_self_eq_one`](11-two_smul_apply_eq_zero_of_mul_self_eq_one.md#frag-feff584b)
+- [`artin_reciprocity_of_mem_component`](14-artin_reciprocity_of_mem_component.md#frag-f3329d24)
+- [`exists_apply_eq_galUnitsRep_sub`](15-exists_apply_eq_galUnitsRep_sub.md#frag-6d45e783)
 - [`reciprocity_mod_ell`](17-reciprocity_mod_ell.md#frag-b983ef6f)
 - [`exists_isFrob_forall_isTrivialAbove`](30-exists_isFrob_forall_isTrivialAbove.md#frag-c14bf173)
+- [`finite_component`](34-finite_component.md#frag-2108cf7a)
 - [`finite_vanishingCocycles_inertiaOff_empty`](35-finite_vanishingCocycles_inertiaOff_empty.md#frag-e565d3d6)
-- [`artin_reciprocity_of_mem_component`](14-artin_reciprocity_of_mem_component.md#frag-f3329d24)
-- [`two_smul_apply_eq_zero_of_mul_self_eq_one`](11-two_smul_apply_eq_zero_of_mul_self_eq_one.md#frag-feff584b)
+- [`tateTwist_smul_eq_self_of_nsmul_eq_zero`](../../OddSha.lean/06-tateTwist_smul_eq_self_of_nsmul_eq_zero.md#frag-1a5e85dd) · `src/Lib/Cyclotomic/OddSha.lean`
 <!-- /frag:links -->
 
 <a id="frag-01027c0f"></a>
 ## 1 · `cyclotomicPowDirichlet_smul_eq_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=afb579501af6 noted=afb579501af6 -->

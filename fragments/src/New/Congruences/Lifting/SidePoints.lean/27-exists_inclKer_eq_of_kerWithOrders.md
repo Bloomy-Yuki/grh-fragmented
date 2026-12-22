@@ -43,15 +43,15 @@ content_hash: e192e726e953
 - [`mem_kisinLoc_of_inclKer`](26-mem_kisinLoc_of_inclKer.md#frag-f950043b)
 
 **Used by:**
-- [`SidePairing.isSafe_of_orders`](../SafeMoves.lean/05-SidePairing.isSafe_of_orders.md#frag-b2946a2f) · `src/New/Congruences/Lifting/SafeMoves.lean`
 - [`exists_sum_smul_sub_mem_deepElements`](../FewLowJumps.lean/07-exists_sum_smul_sub_mem_deepElements.md#frag-d69ab92a) · `src/New/Congruences/Lifting/FewLowJumps.lean`
+- [`SidePairing.isSafe_of_orders`](../SafeMoves.lean/05-SidePairing.isSafe_of_orders.md#frag-b2946a2f) · `src/New/Congruences/Lifting/SafeMoves.lean`
 <!-- /frag:links -->
 
 <a id="frag-fc52609d"></a>
 ## 1 · `exists_inclKer_eq_of_kerWithOrders` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e2624f3792ba noted=e2624f3792ba -->

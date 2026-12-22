@@ -43,15 +43,15 @@ content_hash: 507e66b4e1ee
 - [`underlyingSet`, `epsPowNNRat`](13-epsPowNNRat-and-1-more.md#frag-79ff2185)
 
 **Used by:**
-- [`compatibleRootsAt`](16-compatibleRootsAt-and-2-more.md#frag-7ae0e6f7)
 - [`Comparison.IsBijective.isBijectiveOn_of_compatibleRoots`](../Crystalline/ComparisonMap.lean/23-Comparison.IsBijective.isBijectiveOn_of_compatibleRoots.md#frag-ba8a763c) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`compatibleRootsAt`](16-compatibleRootsAt-and-2-more.md#frag-7ae0e6f7)
 <!-- /frag:links -->
 
 <a id="frag-899531fc"></a>
 ## 1 · `compatibleRoots.atOne` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=95d31232591d noted=95d31232591d -->

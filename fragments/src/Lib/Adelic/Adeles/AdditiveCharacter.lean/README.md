@@ -37,7 +37,7 @@
 | 25 | [Short theorems: `finite_setOf_toAdele_mem`, `isCovolOneLattice_ratVectors.finite_preimage`, `finite_setOf_map_toAdele_mem`](25-finite_setOf_toAdele_mem-and-2-more.md) | theorems | 516–536 | — | — | ⬜ | *not described yet* |
 | 26 | [`instance : IsClosed (X`](26-instance-IsClosed-X.md) | instance | 539–547 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Basic.lean](../Basic.lean/README.md) · [Basic.lean](../../QuotientMeasure/Basic.lean/README.md) · [CongruenceSubgroups.lean](../../../General/Groups/CongruenceSubgroups.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Adeles/Basic.lean`](../Basic.lean/README.md) · [`src/Lib/Adelic/QuotientMeasure/Basic.lean`](../../QuotientMeasure/Basic.lean/README.md) · [`src/Lib/General/Groups/CongruenceSubgroups.lean`](../../../General/Groups/CongruenceSubgroups.lean/README.md)
 
-**Used by files:** [Defs.lean](../../Unitary/Defs.lean/README.md) · [EmbeddingsAndDifferent.lean](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/README.md) · [AppellHumbertData.lean](../../../Shimura/ComplexTheta/AppellHumbertData.lean/README.md) · [PrincipalIdeles.lean](../../../SiegelWeil/Tower/PrincipalIdeles.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Unitary/Defs.lean`](../../Unitary/Defs.lean/README.md) · [`src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`](../../../General/NumberTheory/EmbeddingsAndDifferent.lean/README.md) · [`src/Lib/Shimura/ComplexTheta/AppellHumbertData.lean`](../../../Shimura/ComplexTheta/AppellHumbertData.lean/README.md) · [`src/Lib/SiegelWeil/Tower/PrincipalIdeles.lean`](../../../SiegelWeil/Tower/PrincipalIdeles.lean/README.md)
 <!-- /frag:index -->

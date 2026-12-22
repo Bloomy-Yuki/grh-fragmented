@@ -42,8 +42,8 @@ content_hash: d9a136d5f3fc
 - [`complexLinearPart_apply`](03-complexLinearPart_apply.md#frag-35575b69)
 
 **Used by:**
-- [`fockMatrixCoeff_eq_fockInner`](11-fockMatrixCoeff_eq_fockInner.md#frag-c9ef8f9a)
 - [`fockMatrixCoeff_one_left`](10-fockMatrixCoeff_one_left.md#frag-f377d4e1)
+- [`fockMatrixCoeff_eq_fockInner`](11-fockMatrixCoeff_eq_fockInner.md#frag-c9ef8f9a)
 <!-- /frag:links -->
 
 <a id="frag-1f8130e7"></a>

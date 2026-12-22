@@ -52,7 +52,7 @@ content_hash: dd3a25f7401e
 ## 1 · `det_eq_realIdele_mul_finIdeleIncl` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=621ff49a6ace noted=621ff49a6ace -->

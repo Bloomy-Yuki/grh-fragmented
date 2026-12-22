@@ -56,7 +56,7 @@ content_hash: f4a10bda65be
 ## 1 · `kernelForm_eq_vectorKernelForm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22c6edc9fd75 noted=22c6edc9fd75 -->

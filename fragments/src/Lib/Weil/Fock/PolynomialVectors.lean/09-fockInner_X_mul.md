@@ -43,9 +43,9 @@ content_hash: cb1646ac54eb
 - [`fockMatrixCoeff_raiseOp`](06-fockMatrixCoeff_raiseOp.md#frag-d1f0c8fd)
 
 **Used by:**
-- [`fockInner_polyVector`](10-fockInner_polyVector.md#frag-67545171)
-- [`fockMatrixCoeff_eq_fockInner`](../OscillatorPair.lean/11-fockMatrixCoeff_eq_fockInner.md#frag-c9ef8f9a) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`fockMatrixCoeff_one_left`](../OscillatorPair.lean/10-fockMatrixCoeff_one_left.md#frag-f377d4e1) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`fockMatrixCoeff_eq_fockInner`](../OscillatorPair.lean/11-fockMatrixCoeff_eq_fockInner.md#frag-c9ef8f9a) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`fockInner_polyVector`](10-fockInner_polyVector.md#frag-67545171)
 <!-- /frag:links -->
 
 <a id="frag-ebcab492"></a>

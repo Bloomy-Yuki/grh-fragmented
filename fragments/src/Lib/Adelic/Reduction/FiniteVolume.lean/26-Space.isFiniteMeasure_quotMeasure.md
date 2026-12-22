@@ -46,7 +46,7 @@ content_hash: 6e7617258ac9
 ## 1 · `Space.isFiniteMeasure_quotMeasure` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc76ac9ed256 noted=dc76ac9ed256 -->

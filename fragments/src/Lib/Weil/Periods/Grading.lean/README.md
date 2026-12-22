@@ -67,7 +67,7 @@
 | 55 | [`stringMap_mul_formAdjoint_stringMap_eq_shift`](55-stringMap_mul_formAdjoint_stringMap_eq_shift.md) | lemma | 986–1010 | — | — | ⬜ | *not described yet* |
 | 56 | [`formAdjoint_stringMap_mul_stringMap`](56-formAdjoint_stringMap_mul_stringMap.md) | lemma | 1013–1029 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [RationalPoints.lean](../../../Adelic/Unitary/RationalPoints.lean/README.md) · [KernelFixes.lean](../../../DiscreteSeries/Rigidity/KernelFixes.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Unitary/RationalPoints.lean`](../../../Adelic/Unitary/RationalPoints.lean/README.md) · [`src/Lib/DiscreteSeries/Rigidity/KernelFixes.lean`](../../../DiscreteSeries/Rigidity/KernelFixes.lean/README.md)
 
-**Used by files:** [OrbitalUnfolding.lean](../../../Adelic/TraceFormula/OrbitalUnfolding.lean/README.md) · [WeilAction.lean](../../DualPair/WeilAction.lean/README.md) · [Equivariant.lean](../Equivariant.lean/README.md) · [PointLattice.lean](../PointLattice.lean/README.md) · [Average.lean](../../../../New/Spanning/Bessel/Average.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`](../../../Adelic/TraceFormula/OrbitalUnfolding.lean/README.md) · [`src/Lib/Weil/DualPair/WeilAction.lean`](../../DualPair/WeilAction.lean/README.md) · [`src/Lib/Weil/Periods/Equivariant.lean`](../Equivariant.lean/README.md) · [`src/Lib/Weil/Periods/PointLattice.lean`](../PointLattice.lean/README.md) · [`src/New/Spanning/Bessel/Average.lean`](../../../../New/Spanning/Bessel/Average.lean/README.md)
 <!-- /frag:index -->

@@ -40,16 +40,16 @@ content_hash: 6bc5697c32b8
 - [`residueOverN`](../LiftLawsModuloN.lean/03-residueOverN.md#frag-9edd5532) · `src/New/UpperBound/Objects/LiftLawsModuloN.lean`
 
 **Used by:**
-- [`eq_zero_of_poleColumn_mem_integralBox`](../../Divisibility/ChainDatumExpansion.lean/04-eq_zero_of_poleColumn_mem_integralBox.md#frag-02f18d46) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`sum_translate_eq_gluedDatum`](25-sum_translate_eq_gluedDatum.md#frag-14c7fffb)
-- [`Seesaw.poleColumn_apply_eq_zero`, `Seesaw.poleRow_apply_eq_zero`](05-Seesaw.poleColumn_apply_eq_zero-and-1-more.md#frag-237bf03c)
-- [`Seesaw.doubleLiftGluing`](06-Seesaw.doubleLiftGluing.md#frag-8542a171)
-- [`arrowTensor_doubleLiftGluing`](../../Seesaw/NeighbourVacuum.lean/13-arrowTensor_doubleLiftGluing.md#frag-86d8c775) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`eq_zero_of_poleColumn_mem_integralBox`](../../Divisibility/ChainDatumExpansion.lean/04-eq_zero_of_poleColumn_mem_integralBox.md#frag-4e34883b) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`vacuumProjFinPart_gluedDoubleLiftDatum`](../../Divisibility/ChainDatumExpansion.lean/05-vacuumProjFinPart_gluedDoubleLiftDatum.md#frag-eee71051) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`gluedDoubleLiftDatum_translateDatum`](../../Divisibility/ChainDatumExpansion.lean/07-gluedDoubleLiftDatum_translateDatum.md#frag-d15061e7) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`gluingTuple`](../../Divisibility/ChainDatumExpansion.lean/09-gluingTuple.md#frag-9d4b03a5) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`gluingTuple_two_mul`](../../Divisibility/ChainDatumExpansion.lean/10-gluingTuple_two_mul.md#frag-b1a2cd01) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`Seesaw.poleColumn_apply_eq_zero`, `Seesaw.poleRow_apply_eq_zero`](05-Seesaw.poleColumn_apply_eq_zero-and-1-more.md#frag-237bf03c)
+- [`Seesaw.doubleLiftGluing`](06-Seesaw.doubleLiftGluing.md#frag-8542a171)
+- [`sum_translate_eq_gluedDatum`](25-sum_translate_eq_gluedDatum.md#frag-14c7fffb)
 - [`doubleLiftGluing_eq_sum_schrodingerOpAt`](26-doubleLiftGluing_eq_sum_schrodingerOpAt.md#frag-be15aa99)
-- [`gluedDoubleLiftDatum_translateDatum`](../../Divisibility/ChainDatumExpansion.lean/07-gluedDoubleLiftDatum_translateDatum.md#frag-d15061e7) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`vacuumProjFinPart_gluedDoubleLiftDatum`](../../Divisibility/ChainDatumExpansion.lean/05-vacuumProjFinPart_gluedDoubleLiftDatum.md#frag-eee71051) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`arrowTensor_doubleLiftGluing`](../../Seesaw/NeighbourVacuum.lean/13-arrowTensor_doubleLiftGluing.md#frag-86d8c775) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
 - [`gluingTuple_two_mul_add_one`](../../Divisibility/ChainDatumExpansion.lean/11-gluingTuple_two_mul_add_one.md#frag-81cc7ba2) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 <!-- /frag:links -->
 

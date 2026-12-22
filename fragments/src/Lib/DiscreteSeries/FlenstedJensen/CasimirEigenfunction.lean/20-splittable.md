@@ -39,19 +39,19 @@ content_hash: 1cc6e5b1eb2b
 - [`blockDiagAlg`](../Defs.lean/18-diagChar-and-8-more.md#frag-075d5c07) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`isOpen_splittable`](22-eventually_isAccretive_inv_mul-and-1-more.md#frag-11c613d2)
-- [`splitCoeff_triangular_mul_mul_triangular`](29-splitCoeff_triangular_mul_mul_triangular.md#frag-8741896a)
-- [`analyticOnNhd_splitCoeff`](28-analyticOnNhd_splitCoeff.md#frag-a5494df7)
-- [`HCParam.splitCoeff`](23-HCParam.splitCoeff.md#frag-af5c7abf)
 - [`mem_splittable_iff`](21-mem_splittable_iff.md#frag-c3eeb934)
+- [`isOpen_splittable`](22-eventually_isAccretive_inv_mul-and-1-more.md#frag-11c613d2)
+- [`HCParam.splitCoeff`](23-HCParam.splitCoeff.md#frag-af5c7abf)
 - [`splitCoeff_eq_flenstedJensen`](24-splitCoeff_eq_flenstedJensen.md#frag-d326c3d5)
+- [`analyticOnNhd_splitCoeff`](28-analyticOnNhd_splitCoeff.md#frag-a5494df7)
+- [`splitCoeff_triangular_mul_mul_triangular`](29-splitCoeff_triangular_mul_mul_triangular.md#frag-8741896a)
 <!-- /frag:links -->
 
 <a id="frag-1c1479e7"></a>
 ## 1 · `splittable` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=069824122870 noted=069824122870 -->

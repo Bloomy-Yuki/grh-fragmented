@@ -46,8 +46,8 @@ read as: if each $y_i$ has height at most $c_i$, and $y$ at most $c$.
 
 **Used by:**
 - [`HasSmallRatios.heightLe_inv_rpow_mul_prod`](../../../Determinant/Chain/Moduli.lean/14-HasSmallRatios.heightLe_inv_rpow_mul_prod.md#frag-87b1103f) · `src/New/Determinant/Chain/Moduli.lean`
-- [`heightLe_inv_heckeValueProd_div`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/25-heightLe_inv_heckeValueProd_div.md#frag-a5da97d2) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`heightLe_chainDeterminant_one_div`](../../../Determinant/Twist/LongForms.lean/08-heightLe_chainDeterminant_one_div.md#frag-a93108c9) · `src/New/Determinant/Twist/LongForms.lean`
+- [`heightLe_inv_heckeValueProd_div`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/25-heightLe_inv_heckeValueProd_div.md#frag-a5da97d2) · `src/New/OneLift/HeckeValues/TwistedValueHeights.lean`
 - [`covolume_add_index_nonneg`](../TwistedLattice.lean/28-covolume_add_index_nonneg.md#frag-58f7706d) · `src/New/Reduction/Lattices/TwistedLattice.lean`
 <!-- /frag:links -->
 

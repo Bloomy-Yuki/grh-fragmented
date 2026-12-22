@@ -55,7 +55,7 @@ content_hash: bec7e108edc0
 ## 1 · `projTrivial_depthOperator_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7aaaab10805d noted=7aaaab10805d -->

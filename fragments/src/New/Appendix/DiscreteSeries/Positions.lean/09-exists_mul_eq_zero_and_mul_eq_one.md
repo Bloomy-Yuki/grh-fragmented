@@ -50,7 +50,7 @@ content_hash: b90055b871c5
 ## 1 · `exists_mul_eq_zero_and_mul_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=67a934863bd2 noted=67a934863bd2 -->

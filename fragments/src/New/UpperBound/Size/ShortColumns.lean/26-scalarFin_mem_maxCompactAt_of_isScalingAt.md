@@ -58,7 +58,7 @@ content_hash: f08573aa3b89
 ## 1 · `scalarFin_mem_maxCompactAt_of_isScalingAt` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52492ebeb073 noted=52492ebeb073 -->

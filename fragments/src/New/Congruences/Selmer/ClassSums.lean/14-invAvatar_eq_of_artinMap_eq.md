@@ -48,17 +48,17 @@ content_hash: 79793d30dbb2
 - [`AlgHeckeChar.character`, `AlgHeckeChar.infinityType`](../../../../Lib/ClassField/Local/ArtinMap.lean/04-AlgHeckeChar-and-2-more.md#frag-e3ddaf72) · `src/Lib/ClassField/Local/ArtinMap.lean`
 
 **Used by:**
-- [`tamePart_ne_one_of_invAvatar_ne_one`](../TwistingTheorem.lean/10-tamePart_ne_one_of_invAvatar_ne_one.md#frag-2e8df6df) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`invAvatar_pow`](../TwistingTheorem.lean/09-invAvatar_pow.md#frag-602d95e8) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`exists_tameChar_invAvatar_eq`](15-exists_tameChar_invAvatar_eq.md#frag-deb1a793)
 - [`exists_groupRingEval_eq_of_isIntegralMeasure`](../LValueSystems.lean/10-exists_groupRingEval_eq_of_isIntegralMeasure.md#frag-eced120c) · `src/New/Congruences/Selmer/LValueSystems.lean`
+- [`invAvatar_pow`](../TwistingTheorem.lean/09-invAvatar_pow.md#frag-602d95e8) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`tamePart_ne_one_of_invAvatar_ne_one`](../TwistingTheorem.lean/10-tamePart_ne_one_of_invAvatar_ne_one.md#frag-2e8df6df) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 <!-- /frag:links -->
 
 <a id="frag-8f14953e"></a>
 ## 1 · `invAvatar_eq_of_artinMap_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f73751b31580 noted=f73751b31580 -->

@@ -46,7 +46,7 @@ content_hash: d6052737ca20
 ## 1 · `OFlat.mk_untiltRoot` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a81d33408af8 noted=a81d33408af8 -->

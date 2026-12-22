@@ -40,15 +40,15 @@ content_hash: "0204e3298825"
 - [`modelInner_apply`](24-modelInner_apply-and-1-more.md#frag-4737a955)
 
 **Used by:**
-- [`isUnitaryRep_detTwist`](../../Fock/OscillatorPair.lean/17-isUnitaryRep_detTwist.md#frag-1037e3a7) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`eq_zero_of_modelInner_self`](28-eq_zero_of_modelInner_self.md#frag-5f272a3c)
+- [`isUnitaryRep_detTwist`](../../Fock/OscillatorPair.lean/17-isUnitaryRep_detTwist.md#frag-1037e3a7) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 <!-- /frag:links -->
 
 <a id="frag-4f82929c"></a>
 ## 1 · `modelInner_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=455360ef83ea noted=455360ef83ea -->

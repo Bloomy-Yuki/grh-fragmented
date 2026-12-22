@@ -43,16 +43,16 @@ content_hash: 4cddab1185d5
 - [`finAdeleMatrix`](../SiegelLemma.lean/02-finAdeleMatrix.md#frag-44a30aad) · `src/New/Spanning/RemainingTerms/SiegelLemma.lean`
 
 **Used by:**
-- [`IsLatticeOfRank.discriminant_eq_mul_submoduleIndex`](29-IsLatticeOfRank.discriminant_eq_mul_submoduleIndex.md#frag-690c9c9d)
-- [`IsLatticeOfRank.of_submoduleIndex_ne_zero`](28-IsLatticeOfRank.of_submoduleIndex_ne_zero.md#frag-d4c1423d)
 - [`discriminant_colLattice`](21-discriminant_colLattice.md#frag-ea7348d8)
+- [`IsLatticeOfRank.of_submoduleIndex_ne_zero`](28-IsLatticeOfRank.of_submoduleIndex_ne_zero.md#frag-d4c1423d)
+- [`IsLatticeOfRank.discriminant_eq_mul_submoduleIndex`](29-IsLatticeOfRank.discriminant_eq_mul_submoduleIndex.md#frag-690c9c9d)
 <!-- /frag:links -->
 
 <a id="frag-9211737d"></a>
 ## 1 · `hasLeftInv_finAdeleMatrix_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=091abf0b082c noted=091abf0b082c -->

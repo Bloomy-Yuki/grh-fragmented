@@ -44,8 +44,8 @@ content_hash: 7205e4a36c6a
 
 **Used by:**
 - [`twistedTranslate_theta_add_two_mul`](../../ConjugateCurve.lean/23-twistedTranslate_theta_add_two_mul.md#frag-9830a752) · `src/Lib/CM/ConjugateCurve.lean`
-- [`twistedTranslate_theta_eq_neg_iff`](08-twistedTranslate_theta_eq_neg_iff.md#frag-b15031f7)
 - [`norm_squarePair_add_of_mem`](../../Integrality/TorsionValues.lean/19-norm_squarePair_add_of_mem.md#frag-ca6f1d15) · `src/Lib/CM/Integrality/TorsionValues.lean`
+- [`twistedTranslate_theta_eq_neg_iff`](08-twistedTranslate_theta_eq_neg_iff.md#frag-b15031f7)
 - [`multiplier_quadGen_mul`](28-multiplier_quadGen_mul.md#frag-db4439dd)
 <!-- /frag:links -->
 

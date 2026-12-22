@@ -40,9 +40,9 @@ content_hash: 63331382ee38
 - [`IsClassFunction`](02-finMean-and-5-more.md#frag-1bd884ed)
 
 **Used by:**
-- [`sum_norm_sq_conv_le`](46-sum_norm_sq_conv_le.md#frag-0222c152)
-- [`map`, `one_sub`](25-piTensorElem_mul_eq_zero-and-2-more.md#frag-18c0ef1b)
+- [`one_sub`, `map`](25-piTensorElem_mul_eq_zero-and-2-more.md#frag-88944ac3)
 - [`New.IsCentralProj.isChar_card_mul_coeff`](42-New.IsCentralProj.isChar_card_mul_coeff.md#frag-8c827c19)
+- [`sum_norm_sq_conv_le`](46-sum_norm_sq_conv_le.md#frag-0222c152)
 <!-- /frag:links -->
 
 <a id="frag-aebdbfe6"></a>

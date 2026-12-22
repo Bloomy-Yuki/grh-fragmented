@@ -38,16 +38,16 @@ content_hash: 5904f7ad4c8a
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-ba7aff12)
 - [`New.Period.map_mulVec_apply_eq_smul_of_isHodgeFrame`](05-New.Period.map_mulVec_apply_eq_smul_of_isHodgeFrame.md#frag-22892023)
 - [`New.Period.exists_uniform_trace_sum_eq_jump`](06-New.Period.exists_uniform_trace_sum_eq_jump.md#frag-8689ac90)
-- [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-ba7aff12)
 <!-- /frag:links -->
 
 <a id="frag-284b8d33"></a>
 ## 1 · `New.Period.jumpProjector` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=359cd4660bca noted=359cd4660bca -->

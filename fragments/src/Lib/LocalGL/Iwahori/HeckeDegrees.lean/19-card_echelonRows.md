@@ -48,7 +48,7 @@ content_hash: 5333b01b7814
 ## 1 · `card_echelonRows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d265b917857e noted=d265b917857e -->

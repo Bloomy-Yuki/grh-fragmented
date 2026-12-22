@@ -47,7 +47,7 @@ content_hash: d690cd2a79e8
 ## 1 · `IsChartCovered.prod` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f1c54b44aaa9 noted=f1c54b44aaa9 -->

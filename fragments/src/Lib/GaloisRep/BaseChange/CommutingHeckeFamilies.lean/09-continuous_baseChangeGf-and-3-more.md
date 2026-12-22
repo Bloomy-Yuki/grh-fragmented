@@ -51,14 +51,14 @@ content_hash: e5ce64184cf4
 - [`_root_.Set.conjClosure`](../../../Adelic/Unitary/ComponentsAndBlockSums.lean/03-_root_.Set.conjClosure.md#frag-15f7ef4c) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
-- [`New.twisted_trace_identity`](../TwistedTraceIdentity.lean/24-New.twisted_trace_identity.md#frag-331c7574) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`exists_eigenvector_of_isTransferLevel`](../PrimeDegreeTransfer.lean/27-exists_eigenvector_of_isTransferLevel.md#frag-f6c04d7f) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`isLocalMatching_shintani`](../ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-3129dbb8) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`New.twisted_trace_identity`](../TwistedTraceIdentity.lean/24-New.twisted_trace_identity.md#frag-331c7574) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 - [`baseChangeGf_mem_supportedOn`](11-baseChangeGf_mem_stdLevel-and-6-more.md#frag-7bbb92f9)
-- [`heckeSplit_comp_baseChangeGf`](../StepMatchingPairs.lean/03-heckeSplit_comp_baseChangeGf.md#frag-b6c9607e) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`baseChangeGf_mem_localLevel_univ`](../PrimeDegreeTransfer.lean/14-baseChangeGf_mem_localLevel_univ.md#frag-f9ff91bc) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
-- [`comap_localLevel_congruenceLevel_le`](../CongruenceLevelMatching.lean/33-comap_localLevel_congruenceLevel_le.md#frag-d3b2af68) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`isLocalMatching_shintani`](../ShintaniLift.lean/08-isLocalMatching_shintani.md#frag-3129dbb8) · `src/Lib/GaloisRep/BaseChange/ShintaniLift.lean`
+- [`heckeSplit_comp_baseChangeGf`](../StepMatchingPairs.lean/03-heckeSplit_comp_baseChangeGf.md#frag-b6c9607e) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
 - [`mem_localLevel_congruenceLevel`](../CongruenceLevelMatching.lean/24-mem_localLevel_congruenceLevel.md#frag-e63d0789) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`comap_localLevel_congruenceLevel_le`](../CongruenceLevelMatching.lean/33-comap_localLevel_congruenceLevel_le.md#frag-d3b2af68) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`inf_supportedOn_le_inf_localLevel`](../PrimeDegreeTransfer.lean/12-inf_supportedOn_le_inf_localLevel.md#frag-f9dff1cb) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
 <!-- /frag:links -->
 

@@ -42,13 +42,13 @@ content_hash: 8a406f27a3bd
 - [`θ`](../../Sigma/Basic.lean/40-fragment-and-7-more.md#frag-8db003e3) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`hasIntegralValues_monomialSection`](31-hasIntegralValues_monomialSection.md#frag-36c08d30)
 - [`norm_torsionValue_sigma_halvingPoint`](../IntegralSections.lean/19-norm_torsionValue_sigma_halvingPoint.md#frag-67ef7082) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`hasIntegralValues_translatedYThetaCube`](30-hasIntegralValues_translatedYThetaCube.md#frag-76c407fe)
 - [`norm_translatedX_le_one`](../IntegralSections.lean/20-add_t_notMem_of_norm_eq_one-and-2-more.md#frag-7887c91e) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`exists_rescale_twistedTranslate_eq_theta_pow_mul`](../IsogenyIntegrality.lean/07-exists_rescale_twistedTranslate_eq_theta_pow_mul.md#frag-6e3b4810) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
-- [`exists_rescale_theta_eq_theta_pow_mul`](../IsogenyIntegrality.lean/03-exists_rescale_theta_eq_theta_pow_mul.md#frag-70840352) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
+- [`hasIntegralValues_translatedYThetaCube`](30-hasIntegralValues_translatedYThetaCube.md#frag-76c407fe)
+- [`hasIntegralValues_monomialSection`](31-hasIntegralValues_monomialSection.md#frag-36c08d30)
 - [`norm_torsionValue_theta_halvingPoint`](../IntegralSections.lean/18-norm_torsionValue_theta_halvingPoint.md#frag-87fd3c80) · `src/Lib/CM/Integrality/IntegralSections.lean`
+- [`exists_rescale_theta_eq_theta_pow_mul`](../IsogenyIntegrality.lean/03-exists_rescale_theta_eq_theta_pow_mul.md#frag-70840352) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
+- [`exists_rescale_twistedTranslate_eq_theta_pow_mul`](../IsogenyIntegrality.lean/07-exists_rescale_twistedTranslate_eq_theta_pow_mul.md#frag-6e3b4810) · `src/Lib/CM/Integrality/IsogenyIntegrality.lean`
 - [`exists_rescale_theta_eq_pow_mul_aeval`](../../../../New/Derivatives/FormalGroup/FrobeniusCongruence.lean/08-exists_rescale_theta_eq_pow_mul_aeval.md#frag-e5351c31) · `src/New/Derivatives/FormalGroup/FrobeniusCongruence.lean`
 <!-- /frag:links -->
 

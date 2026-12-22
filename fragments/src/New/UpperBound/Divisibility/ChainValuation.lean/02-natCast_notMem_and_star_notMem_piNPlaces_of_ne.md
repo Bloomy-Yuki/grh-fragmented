@@ -44,15 +44,15 @@ content_hash: dbfe9d276a15
 - [`natCast_mem_iff_dvd`](../../../../Lib/General/NumberTheory/ImaginaryQuadraticField.lean/21-exists_natCast_mem-and-3-more.md#frag-e2ece18a) · `src/Lib/General/NumberTheory/ImaginaryQuadraticField.lean`
 
 **Used by:**
-- [`GaugeLe.restrictToY`](12-GaugeLe.restrictToY.md#frag-0a67f5ec)
 - [`IsWeakChainDatum.translateDatum_mem_standardData`](07-IsWeakChainDatum.translateDatum_mem_standardData.md#frag-de43e779)
+- [`GaugeLe.restrictToY`](12-GaugeLe.restrictToY.md#frag-0a67f5ec)
 <!-- /frag:links -->
 
 <a id="frag-1f167741"></a>
 ## 1 · `natCast_notMem_and_star_notMem_piNPlaces_of_ne` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f723e94e6eb1 noted=f723e94e6eb1 -->

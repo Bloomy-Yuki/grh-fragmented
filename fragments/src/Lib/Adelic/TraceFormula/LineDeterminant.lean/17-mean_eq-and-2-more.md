@@ -39,9 +39,9 @@ content_hash: f334ca55ac31
 - [`LineRelation`](16-LineRelation.md#frag-fbec9507)
 
 **Used by:**
+- [`restrict_maxGenEigenspace`](19-restrict_maxGenEigenspace.md#frag-5e9abb7b)
 - [`finrank_range_restrictGenEigenspace_eq`](23-finrank_range_restrictGenEigenspace_eq.md#frag-1ad8979c)
 - [`trace_mul_mean_eq`](24-trace_mul_mean_eq.md#frag-5473c9d4)
-- [`restrict_maxGenEigenspace`](19-restrict_maxGenEigenspace.md#frag-5e9abb7b)
 - [`restrict`](18-restrict.md#frag-7967a00b)
 <!-- /frag:links -->
 

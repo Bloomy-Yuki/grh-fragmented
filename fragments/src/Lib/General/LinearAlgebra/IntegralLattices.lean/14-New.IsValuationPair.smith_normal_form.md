@@ -42,9 +42,9 @@ content_hash: 7887ae74ff38
 - [`New.exists_eq_mul_diagonal_mul_of_pivot_dvd`](13-New.exists_eq_mul_diagonal_mul_of_pivot_dvd.md#frag-27807a2e)
 
 **Used by:**
-- [`inv_distribHaarChar_GL_eq_genIndex_det`](../../Measure/HaarModulus.lean/20-inv_distribHaarChar_GL_eq_genIndex_det.md#frag-189906e0) · `src/Lib/General/Measure/HaarModulus.lean`
 - [`exists_columnSpace_eq_smul_coordProjector`](../../../Adelic/TraceFormula/CoprimeFactors.lean/18-exists_columnSpace_eq_smul_coordProjector.md#frag-7d519166) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
 - [`exists_invTransposeGL_inv_eq`](17-exists_invTransposeGL_inv_eq.md#frag-c402c217)
+- [`inv_distribHaarChar_GL_eq_genIndex_det`](../../Measure/HaarModulus.lean/20-inv_distribHaarChar_GL_eq_genIndex_det.md#frag-189906e0) · `src/Lib/General/Measure/HaarModulus.lean`
 <!-- /frag:links -->
 
 <a id="frag-5a0fce89"></a>

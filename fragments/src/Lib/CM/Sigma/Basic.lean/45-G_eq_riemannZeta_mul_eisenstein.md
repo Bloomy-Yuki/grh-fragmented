@@ -38,8 +38,8 @@ content_hash: da05d49afbcd
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`g₃_eq_eisenstein`](47-g3_eq_eisenstein.md#frag-3008be40)
 - [`g₂_eq_eisenstein`](46-g2_eq_eisenstein.md#frag-f325b354)
+- [`g₃_eq_eisenstein`](47-g3_eq_eisenstein.md#frag-3008be40)
 <!-- /frag:links -->
 
 <a id="frag-c49e2e0c"></a>

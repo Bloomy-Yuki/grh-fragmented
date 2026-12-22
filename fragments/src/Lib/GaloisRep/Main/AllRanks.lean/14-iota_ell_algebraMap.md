@@ -39,16 +39,16 @@ content_hash: bfe405ac03e1
 - [`EllAdicIntegers`](13-EllAdicIntegers-and-1-more.md#frag-8bfed0af)
 
 **Used by:**
-- [`tameTrace_smul_eq_aevalHecke`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/26-tameTrace_smul_eq_aevalHecke.md#frag-2b70b8ad) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`ellIntegralForms`](../../TaylorWiles.lean/05-ellIntegralForms.md#frag-4b4166f3) · `src/Lib/GaloisRep/TaylorWiles.lean`
 - [`systemAction`](../../TaylorWiles.lean/21-systemAction.md#frag-4c736746) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`tameTrace_smul_eq_aevalHecke`](../../../../New/Congruences/FirstOrder/TiedTraces.lean/26-tameTrace_smul_eq_aevalHecke.md#frag-2b70b8ad) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-bc836d1c"></a>
 ## 1 · `iota_ell_algebraMap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8500e23925e0 noted=8500e23925e0 -->

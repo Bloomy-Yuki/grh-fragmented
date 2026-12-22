@@ -53,7 +53,7 @@ content_hash: 4625596c6ca1
 ## 1 · `exists_isLeast_length_selmerAtPoint` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ecef1f58bc31 noted=ecef1f58bc31 -->

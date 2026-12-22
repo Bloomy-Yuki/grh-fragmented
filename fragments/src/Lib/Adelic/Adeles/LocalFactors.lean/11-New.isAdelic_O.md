@@ -55,7 +55,7 @@ content_hash: 24c52e0280e8
 ## 1 · `New.isAdelic_Ô` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=acd7b6ceb93c noted=acd7b6ceb93c -->

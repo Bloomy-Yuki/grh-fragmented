@@ -41,18 +41,18 @@ content_hash: f61950eeccaf
 
 **Used by:**
 - [`exists_jouanolouRel_of_unimodular`](../GrothendieckSymbol.lean/07-exists_jouanolouRel_of_unimodular.md#frag-2ed3895d) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`EtaleChart.bijective_pointMap_univPoint`](28-EtaleChart.bijective_pointMap_univPoint.md#frag-ac5d3265)
-- [`EtaleChart.existsUnique_univPoint`](25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da)
-- [`toGeneric`](../../../PadicComparison/HodgeTate/Map.lean/09-toSqZero-and-4-more.md#frag-c588687c) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
-- [`EtaleChart.univPoint_comp_baseProj`](27-EtaleChart.univPoint_comp_baseProj-and-2-more.md#frag-ec115afb)
 - [`HodgeTest.baseProj_apply`, `HodgeTest.sqZeroExt_map_comp_baseProj`](18-HodgeTest.snd_sqZeroExt_map_apply-and-2-more.md#frag-eccf4efc)
+- [`EtaleChart.existsUnique_univPoint`](25-EtaleChart.existsUnique_univPoint.md#frag-ba3263da)
+- [`EtaleChart.univPoint_comp_baseProj`](27-EtaleChart.univPoint_comp_baseProj-and-2-more.md#frag-ec115afb)
+- [`EtaleChart.bijective_pointMap_univPoint`](28-EtaleChart.bijective_pointMap_univPoint.md#frag-ac5d3265)
+- [`toGeneric`](../../../PadicComparison/HodgeTate/Map.lean/09-toSqZero-and-4-more.md#frag-c588687c) · `src/Lib/PadicComparison/HodgeTate/Map.lean`
 <!-- /frag:links -->
 
 <a id="frag-e44eb019"></a>
 ## 1 · `HodgeTest.baseProj` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16a5f5eed6db noted=16a5f5eed6db -->

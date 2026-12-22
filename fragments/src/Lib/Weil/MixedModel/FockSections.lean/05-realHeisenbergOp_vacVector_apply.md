@@ -49,7 +49,7 @@ content_hash: 428f050fe502
 ## 1 · `realHeisenbergOp_vacVector_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4cbbd9e7bd2 noted=f4cbbd9e7bd2 -->

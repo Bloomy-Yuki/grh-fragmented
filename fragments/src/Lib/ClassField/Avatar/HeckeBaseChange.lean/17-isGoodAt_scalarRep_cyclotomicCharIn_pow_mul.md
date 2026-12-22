@@ -53,7 +53,7 @@ content_hash: 70c17239efbd
 ## 1 · `isGoodAt_scalarRep_cyclotomicCharIn_pow_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0f752668e8a2 noted=0f752668e8a2 -->

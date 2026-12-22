@@ -47,7 +47,7 @@ content_hash: 7e9dec69bab1
 ## 1 · `tensorDualExcept_mem_restrictTotalDegree` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15c38898e82b noted=15c38898e82b -->

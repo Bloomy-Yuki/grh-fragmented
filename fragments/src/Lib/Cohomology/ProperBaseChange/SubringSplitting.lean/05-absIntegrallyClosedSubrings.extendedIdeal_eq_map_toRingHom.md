@@ -47,7 +47,7 @@ content_hash: e70292076bb7
 ## 1 · `absIntegrallyClosedSubrings.extendedIdeal_eq_map_toRingHom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a22a9d8a5579 noted=a22a9d8a5579 -->

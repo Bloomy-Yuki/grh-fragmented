@@ -48,8 +48,8 @@ content_hash: d35d6d07b813
 
 **Used by:**
 - [`IsLocalGalois.isLocalExtension`](18-IsLocalGalois.isLocalExtension.md#frag-bc068945)
-- [`existsUnique_unramified_char`](22-existsUnique_unramified_char.md#frag-b6e2e02a)
 - [`index_le_of_isFrob_pow_mem`](17-index_le_of_isFrob_pow_mem.md#frag-ce4a4184)
+- [`existsUnique_unramified_char`](22-existsUnique_unramified_char.md#frag-b6e2e02a)
 <!-- /frag:links -->
 
 <a id="frag-1eeda320"></a>

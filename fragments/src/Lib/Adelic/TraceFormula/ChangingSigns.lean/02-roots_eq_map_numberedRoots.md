@@ -40,20 +40,20 @@ content_hash: 1d6310a99aee
 - [`roots_map_eq_map_numberedRoots`](../../../Shimura/HeckeTower/HeckeData.lean/16-roots_map_eq_map_numberedRoots.md#frag-e196c268) · `src/Lib/Shimura/HeckeTower/HeckeData.lean`
 
 **Used by:**
-- [`New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq`](../../../Shimura/Transfer/WeightOccurs.lean/06-New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq.md#frag-034b81a0) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`exists_eigenbasis_diag_form`](06-exists_eigenbasis_diag_form.md#frag-276a12db)
-- [`eval_localTerm_eq_mul_det`](../../../Shimura/Uniformisation/BallModel.lean/25-eval_localTerm_eq_mul_det.md#frag-298ee338) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
-- [`isEllipticSimilitude_of_norm_eq_one`](../TraceComparison.lean/06-isEllipticSimilitude_of_norm_eq_one.md#frag-6cb413c1) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`New.Variety.mul_trace_weylRep_eq_prod_rootCoeffEval`](../../../Shimura/Transfer/WeightOccurs.lean/12-New.Variety.mul_trace_weylRep_eq_prod_rootCoeffEval.md#frag-c1cdf17f) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
-- [`exists_isBallFamily`](../../../Shimura/Uniformisation/BallModel.lean/27-exists_isBallFamily.md#frag-e255d1c4) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 - [`isRoot_numberedRoots`](03-isRoot_numberedRoots-and-1-more.md#frag-e8d5450f)
+- [`exists_eigenbasis_diag_form`](06-exists_eigenbasis_diag_form.md#frag-276a12db)
+- [`isEllipticSimilitude_of_norm_eq_one`](../TraceComparison.lean/06-isEllipticSimilitude_of_norm_eq_one.md#frag-6cb413c1) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq`](../../../Shimura/Transfer/WeightOccurs.lean/06-New.Variety.sum_basis_comp_mul_prod_rootCoeffEval_eq.md#frag-034b81a0) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`New.Variety.mul_trace_weylRep_eq_prod_rootCoeffEval`](../../../Shimura/Transfer/WeightOccurs.lean/12-New.Variety.mul_trace_weylRep_eq_prod_rootCoeffEval.md#frag-c1cdf17f) · `src/Lib/Shimura/Transfer/WeightOccurs.lean`
+- [`eval_localTerm_eq_mul_det`](../../../Shimura/Uniformisation/BallModel.lean/25-eval_localTerm_eq_mul_det.md#frag-298ee338) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
+- [`exists_isBallFamily`](../../../Shimura/Uniformisation/BallModel.lean/27-exists_isBallFamily.md#frag-e255d1c4) · `src/Lib/Shimura/Uniformisation/BallModel.lean`
 <!-- /frag:links -->
 
 <a id="frag-04440f0b"></a>
 ## 1 · `roots_eq_map_numberedRoots` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8611d1436262 noted=8611d1436262 -->

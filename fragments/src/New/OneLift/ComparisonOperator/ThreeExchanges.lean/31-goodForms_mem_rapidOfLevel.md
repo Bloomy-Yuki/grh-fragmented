@@ -52,15 +52,15 @@ content_hash: 6e2a9590d08b
 
 **Used by:**
 - [`mul_firstFactorPairing_mem_rapidFunctions`](../GluingMaps.lean/21-mul_firstFactorPairing_mem_rapidFunctions.md#frag-628f1432) · `src/New/OneLift/ComparisonOperator/GluingMaps.lean`
-- [`mul_choiceFn_mem_rapidOfLevel`](34-mul_choiceFn_mem_rapidOfLevel.md#frag-b0639740)
 - [`eq_zero_of_integral_choiceFn_thetaKernelPairing`](../ProductsSpan.lean/24-eq_zero_of_integral_choiceFn_thetaKernelPairing.md#frag-fbfa1b9f) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`mul_choiceFn_mem_rapidOfLevel`](34-mul_choiceFn_mem_rapidOfLevel.md#frag-b0639740)
 <!-- /frag:links -->
 
 <a id="frag-a1f2b93c"></a>
 ## 1 · `goodForms_mem_rapidOfLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e708e70b7495 noted=e708e70b7495 -->

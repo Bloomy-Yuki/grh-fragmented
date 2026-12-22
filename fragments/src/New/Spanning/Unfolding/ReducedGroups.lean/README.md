@@ -50,7 +50,7 @@
 | 38 | [`reducedImage_besselS_le_normalizer`](38-reducedImage_besselS_le_normalizer.md) | lemma | 661–667 | — | — | ⬜ | *not described yet* |
 | 39 | [`card_reducedImage_besselS`](39-card_reducedImage_besselS.md) | theorem | 670–690 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Climbing.lean](../Climbing.lean/README.md)
+**Uses files:** [`src/New/Spanning/Unfolding/Climbing.lean`](../Climbing.lean/README.md)
 
-**Used by files:** [SiegelTopBound.lean](../../MainTerm/SiegelTopBound.lean/README.md) · [FillingAdmissible.lean](../FillingAdmissible.lean/README.md)
+**Used by files:** [`src/New/Spanning/MainTerm/SiegelTopBound.lean`](../../MainTerm/SiegelTopBound.lean/README.md) · [`src/New/Spanning/Unfolding/FillingAdmissible.lean`](../FillingAdmissible.lean/README.md)
 <!-- /frag:index -->

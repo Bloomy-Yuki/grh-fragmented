@@ -50,10 +50,10 @@ content_hash: ff4487eb0428
 - [`HasIntegralValues.mul`, `HasIntegralValues.pow`, `HasIntegralValues.comp_isogeny`](15-HasIntegralValues.mul-and-2-more.md#frag-5132ee97)
 - [`norm_torsionValue_sigma_sq_t`](../../FormalGroup/InseparableDegree.lean/15-norm_torsionValue_sigma_sq_t.md#frag-2041588f) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
 - [`squarePair_snd`](../IntegralSections.lean/14-squarePair_snd.md#frag-92f179c1) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`norm_deriv_translatedX_halvingPoint`](../IntegralSections.lean/22-norm_deriv_translatedX_halvingPoint.md#frag-af5f2e52) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`HasIntegralValues.norm_le_one_of_eq_theta_pow_mul`](../IntegralSections.lean/13-HasIntegralValues.norm_le_one_of_eq_theta_pow_mul.md#frag-e04b9f9d) · `src/Lib/CM/Integrality/IntegralSections.lean`
-- [`torsionValue_two_mul`](20-torsionValue_two_mul-and-1-more.md#frag-5dec7f6b)
+- [`norm_deriv_translatedX_halvingPoint`](../IntegralSections.lean/22-norm_deriv_translatedX_halvingPoint.md#frag-af5f2e52) · `src/Lib/CM/Integrality/IntegralSections.lean`
 - [`exists_rescale_sigma_sq_eq`](../../FormalGroup/InseparableDegree.lean/17-exists_rescale_sigma_sq_eq.md#frag-d7893eb6) · `src/Lib/CM/FormalGroup/InseparableDegree.lean`
+- [`torsionValue_two_mul`](20-torsionValue_two_mul-and-1-more.md#frag-5dec7f6b)
 <!-- /frag:links -->
 
 <a id="frag-c523d984"></a>

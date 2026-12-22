@@ -48,17 +48,17 @@ content_hash: abc7d5a1b741
 
 **Used by:**
 - [`stdKernel_sum_right`](17-stdKernel_sum_right.md#frag-02ce3cce)
-- [`modKernel_single_sum_right`](../../../../New/Determinant/Exchange/OneSquare.lean/11-modKernel_single_sum_right.md#frag-557f8530) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`rowLineKernel_mul_modKernel`](../../../../New/Determinant/AuxiliaryForms/DiagonalTurns.lean/18-rowLineKernel_mul_modKernel.md#frag-64a0f22b) · `src/New/Determinant/AuxiliaryForms/DiagonalTurns.lean`
-- [`exists_sum_choiceFn_eq_integral`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/15-exists_sum_choiceFn_eq_integral.md#frag-800893f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
+- [`modKernel_single_sum_right`](../../../../New/Determinant/Exchange/OneSquare.lean/11-modKernel_single_sum_right.md#frag-557f8530) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`integrable_and_mul_stdClassSum_eq_integral_mul`](../../../../New/OneLift/ComparisonOperator/OneExchange.lean/09-integrable_and_mul_stdClassSum_eq_integral_mul.md#frag-9039cdce) · `src/New/OneLift/ComparisonOperator/OneExchange.lean`
+- [`exists_sum_choiceFn_eq_integral`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/15-exists_sum_choiceFn_eq_integral.md#frag-800893f4) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 <!-- /frag:links -->
 
 <a id="frag-fd14761c"></a>
 ## 1 · `modKernel_sum_right` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d102203ffcff noted=d102203ffcff -->

@@ -55,7 +55,7 @@ content_hash: ea7999ea1269
 ## 1 · `paramsCorrespond_leftPair` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=39d2c89e46c8 noted=39d2c89e46c8 -->

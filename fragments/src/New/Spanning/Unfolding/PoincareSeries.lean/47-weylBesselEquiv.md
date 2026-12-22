@@ -42,12 +42,12 @@ content_hash: 9c0528bea521
 - [`exists_weylBesselEquiv`](46-exists_weylBesselEquiv.md#frag-5d3dbc4c)
 
 **Used by:**
-- [`sourceDim_eq_card_mul_finrank`](50-sourceDim_eq_card_mul_finrank.md#frag-30c03e45)
-- [`weylBesselEquiv_vecMul`](48-weylBesselEquiv_vecMul.md#frag-3efd6677)
-- [`exists_dotProduct_besselFn_eq_integral`](../SeriesPeriod.lean/15-exists_dotProduct_besselFn_eq_integral.md#frag-48f3b752) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`weylBesselEquiv_conjWeylRep`](../BesselFormula.lean/20-weylBesselEquiv_conjWeylRep.md#frag-4b639704) · `src/New/Spanning/Unfolding/BesselFormula.lean`
 - [`exists_besselFn_eq_integral`](../BesselFormula.lean/23-exists_besselFn_eq_integral.md#frag-692eac85) · `src/New/Spanning/Unfolding/BesselFormula.lean`
+- [`weylBesselEquiv_vecMul`](48-weylBesselEquiv_vecMul.md#frag-3efd6677)
 - [`sourceFormCoords`](49-sourceFormCoords.md#frag-8fb198e8)
+- [`sourceDim_eq_card_mul_finrank`](50-sourceDim_eq_card_mul_finrank.md#frag-30c03e45)
+- [`exists_dotProduct_besselFn_eq_integral`](../SeriesPeriod.lean/15-exists_dotProduct_besselFn_eq_integral.md#frag-48f3b752) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 - [`sourceFormCoords_apply`](../SeriesPeriod.lean/26-sourceFormCoords_apply.md#frag-d6b16131) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: 9c0528bea521
 ## 1 · `weylBesselEquiv` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1fd8f33e5d45 noted=1fd8f33e5d45 -->

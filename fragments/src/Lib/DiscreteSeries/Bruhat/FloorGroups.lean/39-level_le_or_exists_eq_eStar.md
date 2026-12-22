@@ -42,15 +42,15 @@ content_hash: cd8185292165
 - [`floorOf`](02-floorOf-and-1-more.md#frag-ca51c894)
 
 **Used by:**
-- [`inv_mul_mem_floorGroup_succ`](../FloorMeasures.lean/09-inv_mul_mem_floorGroup_succ.md#frag-4fc86ac7) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`unipotentBelow_mulVec_apply`](40-unipotentBelow_mulVec_apply.md#frag-7d7709b3)
+- [`inv_mul_mem_floorGroup_succ`](../FloorMeasures.lean/09-inv_mul_mem_floorGroup_succ.md#frag-4fc86ac7) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 <!-- /frag:links -->
 
 <a id="frag-c455dccd"></a>
 ## 1 · `level_le_or_exists_eq_eStar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=37fb8d251c0f noted=37fb8d251c0f -->

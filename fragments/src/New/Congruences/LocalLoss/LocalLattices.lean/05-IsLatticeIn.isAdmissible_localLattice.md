@@ -57,7 +57,7 @@ content_hash: cf6f9af28c46
 ## 1 · `IsLatticeIn.isAdmissible_localLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=50dbca5107f6 noted=50dbca5107f6 -->

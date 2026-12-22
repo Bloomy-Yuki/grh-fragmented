@@ -47,10 +47,10 @@ content_hash: e7db1dd3dff5
 - [`signs_comp_refl`](../../../../Lib/Weil/MixedModel/IsotropicSplitting.lean/04-signs_comp_refl.md#frag-a8ba0634) · `src/Lib/Weil/MixedModel/IsotropicSplitting.lean`
 
 **Used by:**
-- [`IsWittBump.isPeriodIdentity`](26-IsWittBump.isPeriodIdentity.md#frag-04e3651a)
+- [`exists_isSchwartzVector_exchangeSection`](17-exists_isSchwartzVector_exchangeSection.md#frag-e757d6f3)
 - [`exchangeSection_frameProjection_mul`](18-exchangeSection_frameProjection_mul.md#frag-14e86c64)
 - [`realPairWeil_exchangeSection`](21-realPairWeil_exchangeSection.md#frag-29dc693e)
-- [`exists_isSchwartzVector_exchangeSection`](17-exists_isSchwartzVector_exchangeSection.md#frag-53ce74ec)
+- [`IsWittBump.isPeriodIdentity`](26-IsWittBump.isPeriodIdentity.md#frag-04e3651a)
 - [`exists_rowColExchangeIdentity_sum`](27-exists_rowColExchangeIdentity_sum.md#frag-b36ba364)
 <!-- /frag:links -->
 
@@ -58,7 +58,7 @@ content_hash: e7db1dd3dff5
 ## 1 · `exchangeSection` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de711840986c noted=de711840986c -->

@@ -61,7 +61,7 @@ content_hash: 1f4fea99ad6d
 ## 1 · `gridChar_det` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8de5d75a9557 noted=8de5d75a9557 -->

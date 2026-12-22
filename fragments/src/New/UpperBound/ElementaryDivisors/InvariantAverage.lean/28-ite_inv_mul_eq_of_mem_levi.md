@@ -46,7 +46,7 @@ content_hash: 75d14df3af42
 ## 1 · `ite_inv_mul_eq_of_mem_levi` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0cfdb0bebb7c noted=0cfdb0bebb7c -->

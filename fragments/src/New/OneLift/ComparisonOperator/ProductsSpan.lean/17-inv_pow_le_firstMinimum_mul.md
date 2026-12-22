@@ -56,7 +56,7 @@ content_hash: 69ad0a8bcb8d
 ## 1 · `inv_pow_le_firstMinimum_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=091cb708085b noted=091cb708085b -->

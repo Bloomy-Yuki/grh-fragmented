@@ -47,7 +47,7 @@ content_hash: fe1ddbb85829
 ## 1 · `besselLength_le_norm_mul_add_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f7432abfa981 noted=f7432abfa981 -->

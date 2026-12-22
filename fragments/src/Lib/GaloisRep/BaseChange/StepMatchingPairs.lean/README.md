@@ -27,7 +27,7 @@
 | 15 | [`isHeckeStableAt_biInvariantPairs`](15-isHeckeStableAt_biInvariantPairs.md) | lemma | 486–564 | — | — | ⬜ | *not described yet* |
 | 16 | [`exists_isHeckeStableMatching`](16-exists_isHeckeStableMatching.md) | lemma | 567–616 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CommutingHeckeFamilies.lean](../CommutingHeckeFamilies.lean/README.md)
+**Uses files:** [`src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`](../CommutingHeckeFamilies.lean/README.md)
 
-**Used by files:** [PrimeDegreeTransfer.lean](../PrimeDegreeTransfer.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`](../PrimeDegreeTransfer.lean/README.md)
 <!-- /frag:index -->

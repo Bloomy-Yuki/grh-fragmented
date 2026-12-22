@@ -50,7 +50,7 @@ content_hash: 78824de4b8a0
 ## 1 · `dualDefect_eq_zero_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7ee883acacf6 noted=7ee883acacf6 -->

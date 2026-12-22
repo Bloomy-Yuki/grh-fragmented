@@ -46,7 +46,7 @@ content_hash: 0172fe9ce1b8
 ## 1 · `tsum_prod_le_prod_tsum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ab7102a133b noted=6ab7102a133b -->

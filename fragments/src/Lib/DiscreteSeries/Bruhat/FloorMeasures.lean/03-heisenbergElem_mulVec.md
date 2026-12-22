@@ -45,14 +45,14 @@ content_hash: 94f2f62168d0
 - [`eichlerMap_mulVec`](../../../Adelic/Witt/WittTheorem.lean/33-eichlerMap_mulVec.md#frag-2118964a) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`form_sub_form_heisenbergElem_inv_mulVec`](../../../../New/Spanning/Frames/Depth.lean/20-form_sub_form_heisenbergElem_inv_mulVec.md#frag-2fb9aebe) · `src/New/Spanning/Frames/Depth.lean`
-- [`Size.mem_vecsOfSize_of_congrBelow_heisenbergElem`](../../../../New/Spanning/Frames/Correlations.lean/13-Size.mem_vecsOfSize_of_congrBelow_heisenbergElem.md#frag-4206f5dd) · `src/New/Spanning/Frames/Correlations.lean`
-- [`heisenbergElem_mulVec_single_eStar`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/03-heisenbergElem_mulVec_single_eStar.md#frag-59394cc2) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
-- [`exists_sectionPoint_heisenbergElem_eq`](../../../../New/Spanning/Frames/QuadricVolumes.lean/15-exists_sectionPoint_heisenbergElem_eq.md#frag-87b204bd) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`leFibreMeasure_heisenbergMeasure`](../FloorFibre.lean/21-leFibreMeasure_heisenbergMeasure.md#frag-9abdefba) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`heisenbergElem_mulVec_single_eStar_of_lt`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/04-heisenbergElem_mulVec_single_eStar_of_lt.md#frag-a4c63f36) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 - [`frameMatrix_heisenbergElem`](22-frameMatrix_heisenbergElem.md#frag-ade7ec63)
+- [`Size.mem_vecsOfSize_of_congrBelow_heisenbergElem`](../../../../New/Spanning/Frames/Correlations.lean/13-Size.mem_vecsOfSize_of_congrBelow_heisenbergElem.md#frag-4206f5dd) · `src/New/Spanning/Frames/Correlations.lean`
+- [`form_sub_form_heisenbergElem_inv_mulVec`](../../../../New/Spanning/Frames/Depth.lean/20-form_sub_form_heisenbergElem_inv_mulVec.md#frag-2fb9aebe) · `src/New/Spanning/Frames/Depth.lean`
 - [`inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec`](../../../../New/Spanning/Frames/Levels.lean/12-inclMatrix_mulVec_flatChart_eq_heisenbergElem_mulVec.md#frag-fe501cc1) · `src/New/Spanning/Frames/Levels.lean`
+- [`exists_sectionPoint_heisenbergElem_eq`](../../../../New/Spanning/Frames/QuadricVolumes.lean/15-exists_sectionPoint_heisenbergElem_eq.md#frag-87b204bd) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`heisenbergElem_mulVec_single_eStar`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/03-heisenbergElem_mulVec_single_eStar.md#frag-59394cc2) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
+- [`heisenbergElem_mulVec_single_eStar_of_lt`](../../../../New/Spanning/Frames/RealPlaceGauge.lean/04-heisenbergElem_mulVec_single_eStar_of_lt.md#frag-a4c63f36) · `src/New/Spanning/Frames/RealPlaceGauge.lean`
 <!-- /frag:links -->
 
 <a id="frag-550df4d4"></a>

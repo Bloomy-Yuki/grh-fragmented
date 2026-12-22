@@ -50,7 +50,7 @@ content_hash: a25740045cef
 ## 1 · `smul_tripleBlock` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1241d6250086 noted=1241d6250086 -->

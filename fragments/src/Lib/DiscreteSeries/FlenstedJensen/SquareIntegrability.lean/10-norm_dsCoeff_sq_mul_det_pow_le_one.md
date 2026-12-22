@@ -50,8 +50,8 @@ content_hash: eb1ba9eb9f2b
 
 **Used by:**
 - [`DiscreteSeries.norm_dsCoeff_le_pow`](11-DiscreteSeries.norm_dsCoeff_le_pow.md#frag-5af1def7)
-- [`norm_dsCoeff_pow_four_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/30-norm_dsCoeff_pow_four_le.md#frag-d0e1ed3c) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 - [`DiscreteSeries.norm_dsCoeff_le_one`](15-DiscreteSeries.norm_dsCoeff_le_one.md#frag-efc3681f)
+- [`norm_dsCoeff_pow_four_le`](../../../../New/Appendix/DiscreteSeries/Localization.lean/30-norm_dsCoeff_pow_four_le.md#frag-d0e1ed3c) · `src/New/Appendix/DiscreteSeries/Localization.lean`
 <!-- /frag:links -->
 
 <a id="frag-b6a7085c"></a>

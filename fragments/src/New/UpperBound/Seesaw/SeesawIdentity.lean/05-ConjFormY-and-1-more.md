@@ -49,15 +49,15 @@ content_hash: bfdf2ff9b6b9
 - [`datumY`](../../Objects/RowChain.lean/06-datumY.md#frag-c38f9e9e) · `src/New/UpperBound/Objects/RowChain.lean`
 
 **Used by:**
-- [`hasLevel_transposedLiftY`](09-hasLevel_transposedLiftY.md#frag-1f31ca65)
-- [`integrable_unfoldStage_mul`](12-integrable_unfoldStage_mul.md#frag-39be2bd8)
-- [`integral_mul_liftY`](07-integral_mul_liftY.md#frag-483d85c3)
-- [`integral_unfoldStageOn_mul_transposedLiftY`](13-integral_unfoldStageOn_mul_transposedLiftY.md#frag-4a6673e1)
-- [`unfoldedPeriod`](11-unfoldedPeriod.md#frag-6025f0c4)
 - [`transposedLiftY_apply`](06-transposedLiftY_apply.md#frag-606b1c5c)
-- [`integral_mul_liftY_poincareAt`](15-integral_mul_liftY_poincareAt.md#frag-821eb76b)
+- [`integral_mul_liftY`](07-integral_mul_liftY.md#frag-483d85c3)
+- [`hasLevel_transposedLiftY`](09-hasLevel_transposedLiftY.md#frag-1f31ca65)
 - [`isRapid_conjFormY`](10-isRapid_conjFormY.md#frag-9ce1e68a)
-- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6)
+- [`unfoldedPeriod`](11-unfoldedPeriod.md#frag-6025f0c4)
+- [`integrable_unfoldStage_mul`](12-integrable_unfoldStage_mul.md#frag-39be2bd8)
+- [`integral_unfoldStageOn_mul_transposedLiftY`](13-integral_unfoldStageOn_mul_transposedLiftY.md#frag-4a6673e1)
+- [`integral_mul_liftY_poincareAt`](15-integral_mul_liftY_poincareAt.md#frag-821eb76b)
+- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-f6e22836)
 <!-- /frag:links -->
 
 <a id="frag-0ed80545"></a>

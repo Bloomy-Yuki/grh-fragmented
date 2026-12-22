@@ -56,8 +56,8 @@ content_hash: b1190c18c65a
 - [`IsDetectedAtPoints.eq_zero_of_setOf_map_eq_zero_eq_univ`](04-IsDetectedAtPoints.eq_zero_of_setOf_map_eq_zero_eq_univ.md#frag-f25c622b)
 
 **Used by:**
-- [`exists_isLerayHirschBasis_of_isCohomDense`](08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-8bd2abf3)
 - [`hasLineFormula_of_lerayHirsch_ne_zero`](../ConstantLineFormula.lean/14-hasLineFormula_of_lerayHirsch_ne_zero.md#frag-91d68b19) · `src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`
+- [`exists_isLerayHirschBasis_of_isCohomDense`](08-exists_isLerayHirschBasis_of_isCohomDense.md#frag-8bd2abf3)
 <!-- /frag:links -->
 
 <a id="frag-ce310c7d"></a>

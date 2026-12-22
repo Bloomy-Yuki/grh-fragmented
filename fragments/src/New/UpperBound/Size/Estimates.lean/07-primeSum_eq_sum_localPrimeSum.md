@@ -47,8 +47,8 @@ content_hash: 42c80423cbe1
 - [`lambdaKResidueClass`](../../../Reduction/Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-dfcec411) · `src/New/Reduction/Zeros/PrimeError.lean`
 
 **Used by:**
-- [`sum_localPrimeSumTotal_mul_log_le`](09-sum_localPrimeSumTotal_mul_log_le.md#frag-93ac7e1e)
 - [`two_mul_sum_gain_mul_log`](../ArchimedeanSize.lean/05-two_mul_sum_gain_mul_log.md#frag-a8ee741a) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`sum_localPrimeSumTotal_mul_log_le`](09-sum_localPrimeSumTotal_mul_log_le.md#frag-93ac7e1e)
 <!-- /frag:links -->
 
 <a id="frag-0d74c342"></a>

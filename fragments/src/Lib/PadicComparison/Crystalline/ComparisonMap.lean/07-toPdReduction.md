@@ -46,15 +46,15 @@ content_hash: 7a92f19829d6
 
 **Used by:**
 - [`testToPdReduction`](08-testToPdReduction.md#frag-1ea87536)
-- [`hasCrysComparison_of_witt`](12-hasCrysComparison_of_witt.md#frag-44898fd2)
 - [`bijective_comp_toPdReduction_app`](11-bijective_comp_toPdReduction_app.md#frag-656318c1)
+- [`hasCrysComparison_of_witt`](12-hasCrysComparison_of_witt.md#frag-44898fd2)
 <!-- /frag:links -->
 
 <a id="frag-e83e7412"></a>
 ## 1 · `toPdReduction` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3972d57ed68e noted=3972d57ed68e -->

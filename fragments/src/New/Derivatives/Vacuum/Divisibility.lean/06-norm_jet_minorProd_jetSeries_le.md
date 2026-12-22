@@ -62,7 +62,7 @@ content_hash: 2c514bb29add
 ## 1 · `norm_jet_minorProd_jetSeries_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=11e263706b29 noted=11e263706b29 -->

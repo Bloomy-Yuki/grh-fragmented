@@ -38,11 +38,11 @@ content_hash: ce73af386531
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`New.congruenceModulus`](14-New.congruenceModulus.md#frag-2de73af5)
 - [`sum_univ`](09-sum_univ.md#frag-61577e27)
-- [`New.norm_rpow_sum_cost_eq_prod_congruenceModulus`](15-New.norm_rpow_sum_cost_eq_prod_congruenceModulus.md#frag-b88b0b6d)
-- [`New.exists_newDirection_dvd`](17-New.exists_newDirection_dvd.md#frag-bb51d22d)
 - [`imposes`](10-sourceCount-and-4-more.md#frag-d6ee8824)
+- [`New.congruenceModulus`](14-New.congruenceModulus.md#frag-2de73af5)
+- [`New.norm_rpow_sum_cost_eq_prod_congruenceModulus`](15-New.norm_rpow_sum_cost_eq_prod_congruenceModulus.md#frag-d41c52bc)
+- [`New.exists_newDirection_dvd`](17-New.exists_newDirection_dvd.md#frag-bb51d22d)
 <!-- /frag:links -->
 
 <a id="frag-5f53f85c"></a>

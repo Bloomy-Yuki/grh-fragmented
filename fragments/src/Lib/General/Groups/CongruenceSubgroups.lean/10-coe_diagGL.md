@@ -39,20 +39,20 @@ content_hash: f3de7994d097
 - [`diagGL`](09-diagGL.md#frag-e14a7f88)
 
 **Used by:**
-- [`exists_summable_zeroTerm_bound`](../../../SiegelWeil/Formula/WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
-- [`integralFormsAt_one_le`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/07-integralFormsAt_one_le.md#frag-7153f1c4) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`proIwahori_doubleCoset_match`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/12-proIwahori_doubleCoset_match.md#frag-77fa14b1) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`isSaturating_diagGL`](../../../Weil/Construction/FiniteMultiplier.lean/29-isSaturating_diagGL.md#frag-858c42ba) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
-- [`conjSubst_diagGL_X`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/09-conjSubst_diagGL_X.md#frag-a955fd10) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
-- [`twistedNorm_diagGL`](../../LinearAlgebra/MatrixPolynomials.lean/13-twistedNorm_diagGL.md#frag-e75104dc) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
 - [`columnSpace_diagonal`](../../../Adelic/TraceFormula/CoprimeFactors.lean/17-columnSpace_diagonal.md#frag-f81cd354) · `src/Lib/Adelic/TraceFormula/CoprimeFactors.lean`
+- [`proIwahori_doubleCoset_match`](../../../GaloisRep/BaseChange/IwahoriEigenforms.lean/12-proIwahori_doubleCoset_match.md#frag-77fa14b1) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
+- [`twistedNorm_diagGL`](../../LinearAlgebra/MatrixPolynomials.lean/13-twistedNorm_diagGL.md#frag-e75104dc) · `src/Lib/General/LinearAlgebra/MatrixPolynomials.lean`
+- [`exists_summable_zeroTerm_bound`](../../../SiegelWeil/Formula/WeilRange.lean/08-exists_summable_zeroTerm_bound.md#frag-0e932094) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`isSaturating_diagGL`](../../../Weil/Construction/FiniteMultiplier.lean/29-isSaturating_diagGL.md#frag-858c42ba) · `src/Lib/Weil/Construction/FiniteMultiplier.lean`
+- [`integralFormsAt_one_le`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/07-integralFormsAt_one_le.md#frag-7153f1c4) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`conjSubst_diagGL_X`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/09-conjSubst_diagGL_X.md#frag-a955fd10) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
 <!-- /frag:links -->
 
 <a id="frag-f74dc321"></a>
 ## 1 · `coe_diagGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=680e0e50f346 noted=680e0e50f346 -->

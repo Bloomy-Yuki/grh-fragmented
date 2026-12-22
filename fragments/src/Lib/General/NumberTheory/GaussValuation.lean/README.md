@@ -38,7 +38,7 @@
 | 26 | [`ellVal_pow_sub_one_of_isPrimitiveRoot`](26-ellVal_pow_sub_one_of_isPrimitiveRoot.md) | lemma | 503–525 | — | — | ⬜ | *not described yet* |
 | 27 | [`ellVal_pow_sub_one_le`](27-ellVal_pow_sub_one_le.md) | lemma | 528–565 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PadicLimitsValuation.lean](../PadicLimitsValuation.lean/README.md)
+**Uses files:** [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../PadicLimitsValuation.lean/README.md)
 
-**Used by files:** [CoefficientInclusion.lean](../CoefficientInclusion.lean/README.md) · [RootsOfUnity.lean](../../../../New/Congruences/Selmer/RootsOfUnity.lean/README.md) · [StickelbergerSystems.lean](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/README.md)
+**Used by files:** [`src/Lib/General/NumberTheory/CoefficientInclusion.lean`](../CoefficientInclusion.lean/README.md) · [`src/New/Congruences/Selmer/RootsOfUnity.lean`](../../../../New/Congruences/Selmer/RootsOfUnity.lean/README.md) · [`src/New/Congruences/Selmer/StickelbergerSystems.lean`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/README.md)
 <!-- /frag:index -->

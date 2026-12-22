@@ -42,11 +42,11 @@ content_hash: f8aca513bd85
 - [`Filling.exists_frameImage_eq_of_pairOccursAt`](07-Filling.exists_frameImage_eq_of_pairOccursAt.md#frag-6f37e82e)
 
 **Used by:**
-- [`CharsAgree.leadingMinor_ne_zero`](../Climbing.lean/59-CharsAgree.leadingMinor_ne_zero.md#frag-092292f5) · `src/New/Spanning/Unfolding/Climbing.lean`
 - [`HasCellRank.exists_shared_frame_vector`](../../RemainingTerms/BorderedDeterminant.lean/27-HasCellRank.exists_shared_frame_vector.md#frag-0b1cbe66) · `src/New/Spanning/RemainingTerms/BorderedDeterminant.lean`
 - [`RealPlace.exists_common_vector_of_normOnePairOccursFrom`](../../RemainingTerms/OneRealPlace.lean/38-RealPlace.exists_common_vector_of_normOnePairOccursFrom.md#frag-4b5c80f5) · `src/New/Spanning/RemainingTerms/OneRealPlace.lean`
-- [`_root_.New.NormOnePairOccursFrom.flagSpan_coe_sup_commonIsotropic`](../TermStructure.lean/39-_root_.New.NormOnePairOccursFrom.flagSpan_coe_sup_commonIsot.md#frag-97345f56) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`HasCellRank.exists_isotropic_inter_vector`](../../RemainingTerms/OrthogonalLifts.lean/04-HasCellRank.exists_isotropic_inter_vector.md#frag-a09c3d2d) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
+- [`CharsAgree.leadingMinor_ne_zero`](../Climbing.lean/59-CharsAgree.leadingMinor_ne_zero.md#frag-092292f5) · `src/New/Spanning/Unfolding/Climbing.lean`
+- [`_root_.New.NormOnePairOccursFrom.flagSpan_coe_sup_commonIsotropic`](../TermStructure.lean/39-_root_.New.NormOnePairOccursFrom.flagSpan_coe_sup_commonIsot.md#frag-97345f56) · `src/New/Spanning/Unfolding/TermStructure.lean`
 - [`_root_.New.NormOnePairOccursFrom.flagSpan_one_sup_commonIsotropic`](../TermStructure.lean/40-_root_.New.NormOnePairOccursFrom.flagSpan_one_sup_commonIsot.md#frag-c062eec0) · `src/New/Spanning/Unfolding/TermStructure.lean`
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: f8aca513bd85
 ## 1 · `Filling.exists_frameImage_eq_of_normOnePairOccursFrom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dfa0a7ae4c60 noted=dfa0a7ae4c60 -->

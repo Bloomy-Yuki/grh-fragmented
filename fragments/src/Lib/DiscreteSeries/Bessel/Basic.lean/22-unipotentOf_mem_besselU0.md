@@ -45,13 +45,13 @@ content_hash: b273b5bc3fce
 - [`BesselIndex.level`](../../../General/Groups/BesselGroups.lean/08-BesselIndex.level-and-6-more.md#frag-0c82a8fd) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`_root_.New.Shape.besselHaar₀`](30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b)
-- [`besselLength_le_of_norm_orthoFrame`](../../../../New/Spanning/Bessel/Basic.lean/34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1) · `src/New/Spanning/Bessel/Basic.lean`
-- [`besselHaar₀_homogeneousBall`](../UnipotentHaarMeasure.lean/27-besselHaar0_homogeneousBall.md#frag-35cfa94f) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`exists_embedH_eq_of_fix_frameCols`](27-exists_embedH_eq_of_fix_frameCols.md#frag-97c3551d)
 - [`mem_besselU0_iff_unipotentOf`](29-mem_besselU0_iff_unipotentOf.md#frag-3b6e16cc)
+- [`_root_.New.Shape.besselHaar₀`](30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-2d12df8b)
+- [`besselHaar₀_homogeneousBall`](../UnipotentHaarMeasure.lean/27-besselHaar0_homogeneousBall.md#frag-35cfa94f) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`besselLength_le_of_norm_orthoFrame`](../../../../New/Spanning/Bessel/Basic.lean/34-besselLength_le_of_norm_orthoFrame.md#frag-2fee5ab1) · `src/New/Spanning/Bessel/Basic.lean`
 - [`New.exists_mul_eq_mul_gramSection_mul`](../../../../New/Spanning/Bessel/OpenCellBound.lean/19-New.exists_mul_eq_mul_gramSection_mul.md#frag-6be1ed3d) · `src/New/Spanning/Bessel/OpenCellBound.lean`
 - [`eichlerShift_mem`](../../../../New/Spanning/RemainingTerms/SchurOrbit.lean/12-measurable_eichlerShift-and-1-more.md#frag-6bf730eb) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
-- [`exists_embedH_eq_of_fix_frameCols`](27-exists_embedH_eq_of_fix_frameCols.md#frag-97c3551d)
 <!-- /frag:links -->
 
 <a id="frag-c373db73"></a>

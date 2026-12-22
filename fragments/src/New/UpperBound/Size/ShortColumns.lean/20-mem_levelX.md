@@ -55,10 +55,10 @@ content_hash: caa810c026c2
 - [`intValuation_piN`](../../Objects/LiftChains.lean/19-card_chosenPlace-and-3-more.md#frag-8c78787d) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`omega_schrodingerOpAtN_directDatum`](../../Divisibility/ValuationAtLevel.lean/16-omega_schrodingerOpAtN_directDatum.md#frag-3c026d10) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`atPlaces_conj_mem_mirabolic`](../../Divisibility/SetupAtLevel.lean/09-atPlaces_conj_mem_mirabolic.md#frag-55133b88) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`scalarFin_scalingGenerator_pow_mem_levelX_iff`](28-scalarFin_scalingGenerator_pow_mem_levelX_iff.md#frag-794d3082)
 - [`mem_levelX_of_mem_mirabolic`](../../Divisibility/SetupAtLevel.lean/10-mem_levelX_of_mem_mirabolic.md#frag-b5ade06b) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`omega_schrodingerOpAtN_directDatum`](../../Divisibility/ValuationAtLevel.lean/16-omega_schrodingerOpAtN_directDatum.md#frag-3c026d10) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
+- [`scalarFin_scalingGenerator_pow_mem_levelX_iff`](28-scalarFin_scalingGenerator_pow_mem_levelX_iff.md#frag-794d3082)
 <!-- /frag:links -->
 
 <a id="frag-010d1e9f"></a>

@@ -51,7 +51,7 @@ content_hash: 4bed2bb87747
 ## 1 · `index_le_finrank_of_adeleNorm_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d3cc7bf03162 noted=d3cc7bf03162 -->

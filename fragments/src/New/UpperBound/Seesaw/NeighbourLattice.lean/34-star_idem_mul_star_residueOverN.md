@@ -50,7 +50,7 @@ content_hash: 48b9a8cf436d
 ## 1 · `star_idem_mul_star_residueOverN` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=86c8b9baebc7 noted=86c8b9baebc7 -->

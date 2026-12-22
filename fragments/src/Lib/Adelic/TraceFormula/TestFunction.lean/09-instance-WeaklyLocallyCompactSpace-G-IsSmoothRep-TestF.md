@@ -36,6 +36,7 @@ content_hash: a35c008cf03a
 **Source:** [`src/Lib/Adelic/TraceFormula/TestFunction.lean` L103–114](../../../../../../src/Lib/Adelic/TraceFormula/TestFunction.lean#L103-L114) · **File overview:** [TestFunction.lean](README.md)
 
 **Depends on:**
+- [`IsSmoothRep`](../../Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`TestFunction.translate`](04-TestFunction.translate.md#frag-b057dc30)
 - [`TestFunction`](02-TestFunction.md#frag-f635279c)
 - [`schwartzBruhat.isLocallyConstant_curry`](../../Adeles/LocalFactors.lean/15-schwartzBruhat.isLocallyConstant_curry.md#frag-68b3e92f) · `src/Lib/Adelic/Adeles/LocalFactors.lean`
@@ -47,7 +48,7 @@ content_hash: a35c008cf03a
 ## 1 · `instance [WeaklyLocallyCompactSpace G] : IsSmoothRep (TestF…` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac429f99ccac noted=ac429f99ccac -->
@@ -65,7 +66,7 @@ instance [WeaklyLocallyCompactSpace G] : IsSmoothRep (TestFunction.translate (G 
 
 end Group
 ```
-<sub>`frag:d09b2a09` · L103–114 · uses [`TestFunction.translate`](04-TestFunction.translate.md#frag-b057dc30), [`TestFunction`](02-TestFunction.md#frag-f635279c), [`schwartzBruhat.isLocallyConstant_curry`](../../Adeles/LocalFactors.lean/15-schwartzBruhat.isLocallyConstant_curry.md#frag-68b3e92f)</sub>
+<sub>`frag:d09b2a09` · L103–114 · uses [`IsSmoothRep`](../../Hecke/ClassSums.lean/31-IsSmoothRep-and-3-more.md#frag-25cede64), [`TestFunction.translate`](04-TestFunction.translate.md#frag-b057dc30), [`TestFunction`](02-TestFunction.md#frag-f635279c), [`schwartzBruhat.isLocallyConstant_curry`](../../Adeles/LocalFactors.lean/15-schwartzBruhat.isLocallyConstant_curry.md#frag-68b3e92f)</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

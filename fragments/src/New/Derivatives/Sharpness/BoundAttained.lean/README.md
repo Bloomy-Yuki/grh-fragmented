@@ -25,7 +25,7 @@
 | 13 | [`norm_map_mul_intVacuum_le`](13-norm_map_mul_intVacuum_le.md) | lemma | 344–389 | — | — | ⬜ | *not described yet* |
 | 14 | [`exists_rpow_neg_localPrimeSumTotal_le_norm_coeff`](14-exists_rpow_neg_localPrimeSumTotal_le_norm_coeff.md) | theorem | 392–472 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Cases.lean](../Cases.lean/README.md)
+**Uses files:** [`src/New/Derivatives/Sharpness/Cases.lean`](../Cases.lean/README.md)
 
-**Used by files:** [TwistedValueHeights.lean](../../../OneLift/HeckeValues/TwistedValueHeights.lean/README.md)
+**Used by files:** [`src/New/OneLift/HeckeValues/TwistedValueHeights.lean`](../../../OneLift/HeckeValues/TwistedValueHeights.lean/README.md)
 <!-- /frag:index -->

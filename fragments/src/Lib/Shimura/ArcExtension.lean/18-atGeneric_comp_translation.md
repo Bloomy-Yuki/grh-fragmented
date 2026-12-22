@@ -47,7 +47,7 @@ content_hash: 7ba890ab0fd9
 ## 1 · `atGeneric_comp_translation` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ab7de34334d noted=4ab7de34334d -->

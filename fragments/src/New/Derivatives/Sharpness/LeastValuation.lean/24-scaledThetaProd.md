@@ -40,20 +40,20 @@ content_hash: 73a61e284292
 - [`CMLattice.thetaProd`](../../FormalGroup/Resolution.lean/09-CMLattice.thetaProd.md#frag-ed2c8c31) · `src/New/Derivatives/FormalGroup/Resolution.lean`
 
 **Used by:**
-- [`scaledThetaProd_mem`](27-scaledThetaProd_mem.md#frag-0c5c617a)
-- [`exists_scaledThetaProd_mem_mul_eq_one`](29-exists_scaledThetaProd_mem_mul_eq_one.md#frag-133fce6f)
-- [`scaledThetaProd_eq_prod_subst`](26-scaledThetaProd_eq_prod_subst.md#frag-3dbd4802)
-- [`exists_scaledThetaProd_mul_eq_one`](28-exists_scaledThetaProd_mul_eq_one.md#frag-970f5b1d)
-- [`leastValLE_of_unit_coefficients`](30-leastValLE_of_unit_coefficients.md#frag-b927e36c)
-- [`constantCoeff_scaledThetaProd`](25-constantCoeff_scaledThetaProd.md#frag-babe4e1a)
 - [`exists_prod_rescale_rescale_thetaProd_eq`](../Couplings.lean/26-exists_prod_rescale_rescale_thetaProd_eq.md#frag-db9ec1a5) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`constantCoeff_scaledThetaProd`](25-constantCoeff_scaledThetaProd.md#frag-babe4e1a)
+- [`scaledThetaProd_eq_prod_subst`](26-scaledThetaProd_eq_prod_subst.md#frag-3dbd4802)
+- [`scaledThetaProd_mem`](27-scaledThetaProd_mem.md#frag-0c5c617a)
+- [`exists_scaledThetaProd_mul_eq_one`](28-exists_scaledThetaProd_mul_eq_one.md#frag-970f5b1d)
+- [`exists_scaledThetaProd_mem_mul_eq_one`](29-exists_scaledThetaProd_mem_mul_eq_one.md#frag-133fce6f)
+- [`leastValLE_of_unit_coefficients`](30-leastValLE_of_unit_coefficients.md#frag-b927e36c)
 <!-- /frag:links -->
 
 <a id="frag-3ec31589"></a>
 ## 1 · `scaledThetaProd` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e5c288778c9d noted=e5c288778c9d -->

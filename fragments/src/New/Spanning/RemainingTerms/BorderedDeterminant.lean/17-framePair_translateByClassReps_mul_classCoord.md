@@ -49,16 +49,16 @@ content_hash: 8c9ae8b6b757
 - [`classCoord_gram`](10-classCoord_gram.md#frag-d90977c2)
 
 **Used by:**
-- [`linkVectors_mulVec_perpToPositive_mem`](../LinkVectors.lean/09-linkVectors_mulVec_perpToPositive_mem.md#frag-a939c59b) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
-- [`isotropicFramePair_mul_classCoord_eq_zero`](../Cut.lean/03-isotropicFramePair_mul_classCoord_eq_zero.md#frag-d7d55bd2) · `src/New/Spanning/RemainingTerms/Cut.lean`
 - [`zRowBlockDiagonal_mul_linkMatrix_mul_classCoord`](../Cut.lean/02-zRowBlockDiagonal_mul_linkMatrix_mul_classCoord.md#frag-f25716a0) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`isotropicFramePair_mul_classCoord_eq_zero`](../Cut.lean/03-isotropicFramePair_mul_classCoord_eq_zero.md#frag-d7d55bd2) · `src/New/Spanning/RemainingTerms/Cut.lean`
+- [`linkVectors_mulVec_perpToPositive_mem`](../LinkVectors.lean/09-linkVectors_mulVec_perpToPositive_mem.md#frag-a939c59b) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
 <!-- /frag:links -->
 
 <a id="frag-fb95c6b2"></a>
 ## 1 · `framePair_translateByClassReps_mul_classCoord` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae4dea9cda8f noted=ae4dea9cda8f -->

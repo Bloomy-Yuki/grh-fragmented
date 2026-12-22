@@ -28,7 +28,7 @@
 | 16 | [`volume_real_pieriCone_inter_degreeSlab_one`](16-volume_real_pieriCone_inter_degreeSlab_one.md) | lemma | 464–523 | — | — | ⬜ | *not described yet* |
 | 17 | [`prod_mul_volume_real_inter_degreeSlab`](17-prod_mul_volume_real_inter_degreeSlab.md) | theorem | 526–562 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../../../Lib/Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../../../Lib/Base.lean/README.md)
 
-**Used by files:** [DefectCount.lean](../DefectCount.lean/README.md)
+**Used by files:** [`src/New/UpperBound/ElementaryDivisors/DefectCount.lean`](../DefectCount.lean/README.md)
 <!-- /frag:index -->

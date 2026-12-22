@@ -39,14 +39,14 @@ content_hash: b99102905c0e
 
 **Used by:**
 - [`IsCutOut.map_cofactorForm_mem`](13-IsCutOut.map_cofactorForm_mem.md#frag-13f18352)
-- [`IsCutOut.ncard_diff_leadingExponents_le`](15-IsCutOut.ncard_diff_leadingExponents_le.md#frag-33c2bff0)
+- [`IsCutOut.ncard_diff_leadingExponents_le`](15-IsCutOut.ncard_diff_leadingExponents_le.md#frag-d1fd1f46)
 <!-- /frag:links -->
 
 <a id="frag-33e2adcc"></a>
 ## 1 · `cofactorForm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc528344c410 noted=bc528344c410 -->

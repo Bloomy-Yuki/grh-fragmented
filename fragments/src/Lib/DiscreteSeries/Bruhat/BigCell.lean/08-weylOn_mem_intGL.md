@@ -45,16 +45,16 @@ content_hash: 3f33e7b3e733
 - [`mem_intGL_of_isIntMatrix`](06-weylElem_congr-and-1-more.md#frag-c4cbc5e8)
 
 **Used by:**
-- [`isIntegralOff_weylElem_mul`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/10-isIntegralOff_weylElem_mul.md#frag-43432c03) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`exists_integral_big_cell_decomp`](11-exists_integral_big_cell_decomp.md#frag-81376ec7)
 - [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-b3507e3c)
+- [`exists_integral_big_cell_decomp`](11-exists_integral_big_cell_decomp.md#frag-81376ec7)
+- [`isIntegralOff_weylElem_mul`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/10-isIntegralOff_weylElem_mul.md#frag-43432c03) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
 <!-- /frag:links -->
 
 <a id="frag-ffb6f447"></a>
 ## 1 · `weylOn_mem_intGL` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e91ae6028ce2 noted=e91ae6028ce2 -->

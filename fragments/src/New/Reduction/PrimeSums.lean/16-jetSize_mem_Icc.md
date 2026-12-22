@@ -46,8 +46,8 @@ $$20\,y\log b\le s_\infty(y)\le25\,y\log b\qquad(y\le a).$$
 - [`log_M_div_bigOmega_mem_Icc`](../Data/Sizes.lean/13-log_M_div_bigOmega_mem_Icc.md#frag-d7d474d7) · `src/New/Reduction/Data/Sizes.lean`
 
 **Used by:**
-- [`sum_rowSizeSum_le`](../../UpperBound/Size/ArchimedeanSize.lean/12-sum_rowSizeSum_le.md#frag-24c385de) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`jetSize_sub_primeSum_mem_Icc`](17-jetSize_sub_primeSum_mem_Icc.md#frag-bd45fb56)
+- [`sum_rowSizeSum_le`](../../UpperBound/Size/ArchimedeanSize.lean/12-sum_rowSizeSum_le.md#frag-24c385de) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 <!-- /frag:links -->
 
 <a id="frag-f8af5874"></a>

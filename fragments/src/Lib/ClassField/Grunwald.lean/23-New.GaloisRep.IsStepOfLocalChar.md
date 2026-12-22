@@ -53,8 +53,8 @@ content_hash: d065f1ab401f
 - [`artinAt`](../Local/ArtinMap.lean/05-artinAt.md#frag-f09a1377) · `src/Lib/ClassField/Local/ArtinMap.lean`
 
 **Used by:**
-- [`New.GaloisRep.exists_step_of_local_char`](28-New.GaloisRep.exists_step_of_local_char.md#frag-0bc07a62)
 - [`New.GaloisRep.exists_isStepOfLocalChar`](27-New.GaloisRep.exists_isStepOfLocalChar.md#frag-a659ab61)
+- [`New.GaloisRep.exists_step_of_local_char`](28-New.GaloisRep.exists_step_of_local_char.md#frag-0bc07a62)
 - [`New.GaloisRep.exists_isStepOfLocalChar_inert`](../../GaloisRep/LocalGlobal/LabelCompatibility.lean/12-New.GaloisRep.exists_isStepOfLocalChar_inert.md#frag-d9cd078e) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 <!-- /frag:links -->
 
@@ -62,7 +62,7 @@ content_hash: d065f1ab401f
 ## 1 · `New.GaloisRep.IsStepOfLocalChar` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a912d5247b25 noted=a912d5247b25 -->

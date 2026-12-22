@@ -42,40 +42,40 @@ content_hash: db388b37fea2
 - [`E`](20-E.md#frag-8b1e2845)
 
 **Used by:**
-- [`eventually_exists_coeff_eq_of_fixed`](49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb)
-- [`exists_ev_eq_frobEnd_pow`](../../RadiusLemma.lean/16-exists_ev_eq_frobEnd_pow.md#frag-1bc559e6) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`IsChartOf.exists_isPeriodMatrixOf`](../PeriodMatrixBasis.lean/40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](../FrameTheorem.lean/32-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-57da4c1a) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`exists_mul_map_eq_frobenius_smul`](../PeriodMatrixFrame.lean/11-exists_mul_map_eq_frobenius_smul.md#frag-5867f83f) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
-- [`exists_bicommutant_mul_phi_E_eq_one`](../Bicommutant.lean/25-exists_bicommutant_mul_phi_E_eq_one.md#frag-5e58bfd3) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`frobEnd_mem_bicommutant`](../Bicommutant.lean/24-frobEnd_mem_bicommutant.md#frag-6358c709) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
-- [`coe_phi_pow`](34-coe_phi_pow.md#frag-70745911)
-- [`not_dvd_det_of_frobenius`](../PeriodMatrixFrame.lean/07-not_dvd_det_of_frobenius.md#frag-7203507b) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
-- [`z_dvd_frobE_sub_p`, `phi_pow_z`](35-phi_pow_z-and-1-more.md#frag-77a4f405)
-- [`weierstrass_division`](38-weierstrass_division.md#frag-7a6062d8)
+- [`exists_bicommutant_mul_phi_E_eq_one`](../Bicommutant.lean/25-exists_bicommutant_mul_phi_E_eq_one.md#frag-b3f863e9) · `src/Lib/PadicHodge/Kisin/Bicommutant.lean`
 - [`coe_phi_apply`](33-coe_phi_apply.md#frag-938efd02)
-- [`radius_lemma`](../../RadiusLemma.lean/20-radius_lemma.md#frag-c8c981a9) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`coe_phi_pow`](34-coe_phi_pow.md#frag-70745911)
+- [`phi_pow_z`, `z_dvd_frobE_sub_p`](35-phi_pow_z-and-1-more.md#frag-8aae39ec)
+- [`weierstrass_division`](38-weierstrass_division.md#frag-7a6062d8)
+- [`eventually_exists_coeff_eq_of_fixed`](49-eventually_exists_coeff_eq_of_fixed.md#frag-06aa09cb)
+- [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](../FrameTheorem.lean/32-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-57da4c1a) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`frobeniusConj`](../PeriodMatrixBasis.lean/13-frobeniusConj.md#frag-f5a6f5f0) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`IsChartOf.exists_isPeriodMatrixOf`](../PeriodMatrixBasis.lean/40-IsChartOf.exists_isPeriodMatrixOf.md#frag-222f40f5) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`not_dvd_det_of_frobenius`](../PeriodMatrixFrame.lean/07-not_dvd_det_of_frobenius.md#frag-7203507b) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
+- [`exists_mul_map_eq_frobenius_smul`](../PeriodMatrixFrame.lean/11-exists_mul_map_eq_frobenius_smul.md#frag-af578113) · `src/Lib/PadicHodge/Kisin/PeriodMatrixFrame.lean`
 - [`frobEnd_pow_ainfToBPlus`](../../RadiusLemma.lean/07-frobEnd_pow_ainfToBPlus-and-1-more.md#frag-f87d6655) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`mem_liftIdeal_of_mul_E_pow`](../../../../New/Congruences/Lifting/CupProductBound.lean/37-mem_liftIdeal_of_mul_E_pow.md#frag-12994655) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`smul_sub_mem_withOrders_of_stdOrders_one`](../../../../New/Congruences/Lifting/CupProductBound.lean/31-smul_sub_mem_withOrders_of_stdOrders_one.md#frag-1587d088) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`mul_E_pow_mem_liftIdeal_one`](../../../../New/Congruences/Lifting/CupProductBound.lean/24-mul_E_pow_mem_liftIdeal_one.md#frag-1a32523e) · `src/New/Congruences/Lifting/CupProductBound.lean`
-- [`exists_mem_bicommutant_of_mem_kisinModule`](../FrameTheorem.lean/29-exists_mem_bicommutant_of_mem_kisinModule.md#frag-3e72cb26) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`exists_ev_eq_frobEnd_pow`](../../RadiusLemma.lean/16-exists_ev_eq_frobEnd_pow.md#frag-1bc559e6) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`radius_lemma`](../../RadiusLemma.lean/20-radius_lemma.md#frag-c8c981a9) · `src/Lib/PadicHodge/RadiusLemma.lean`
 - [`exists_dvd_sub_sum_z_pow`](39-exists_dvd_sub_sum_z_pow.md#frag-3e7a4225)
-- [`exists_derivative_dvd_p_pow`](../KummerChartDeRham.lean/06-exists_derivative_dvd_p_pow.md#frag-48c69eab) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
-- [`IsRadiusFactorization`](../../RadiusLemma.lean/19-IsRadiusFactorization.md#frag-4cd9e964) · `src/Lib/PadicHodge/RadiusLemma.lean`
-- [`exists_frobE_dvd_sub_of_dvd`](46-exists_frobE_dvd_sub_of_dvd.md#frag-57123598)
-- [`mem_smul_kisinAinf_of_forall_crysForms`](../FrameTheorem.lean/30-mem_smul_kisinAinf_of_forall_crysForms.md#frag-5a0ae8be) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
 - [`frobE_dvd_iff`](44-frobE_dvd_iff.md#frag-5b205c5f)
+- [`exists_frobE_dvd_sub_of_dvd`](46-exists_frobE_dvd_sub_of_dvd.md#frag-619dc8d2)
 - [`mem_of_fixed_thetaPhiInvS`](48-mem_of_fixed_thetaPhiInvS.md#frag-6c5e2dbe)
-- [`exists_expansion_pow_E`](../../../../New/Congruences/Lifting/LongGap.lean/09-exists_expansion_pow_E.md#frag-96cd9d09) · `src/New/Congruences/Lifting/LongGap.lean`
-- [`associated_teichmuller_pow_p_pow_sub_one`](../PeriodMatrixBasis.lean/07-associated_teichmuller_pow_p_pow_sub_one.md#frag-9b0f1e18) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
-- [`mem_liftIdeal_of_eq_mul_smul_sub`](../../../../New/Congruences/Lifting/CupProductBound.lean/35-mem_liftIdeal_of_eq_mul_smul_sub.md#frag-b04cb613) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`pow_smul_mem_span_of_mem_valueFieldPoints`](../FrameTheorem.lean/28-pow_smul_mem_span_of_mem_valueFieldPoints.md#frag-b6e79942) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
-- [`exists_sum_smul_mem_locKisinPart_sup`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/30-exists_sum_smul_mem_locKisinPart_sup.md#frag-c2614a6e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
-- [`exists_tau_mul_E_eq_mul_epsTilt_pow_sub_one`](../PeriodMatrixBasis.lean/09-exists_tau_mul_E_eq_mul_epsTilt_pow_sub_one.md#frag-e097ca3d) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`exists_mem_bicommutant_of_mem_kisinModule`](../FrameTheorem.lean/29-exists_mem_bicommutant_of_mem_kisinModule.md#frag-3e72cb26) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`mem_smul_kisinAinf_of_forall_crysForms`](../FrameTheorem.lean/30-mem_smul_kisinAinf_of_forall_crysForms.md#frag-5a0ae8be) · `src/Lib/PadicHodge/Kisin/FrameTheorem.lean`
+- [`exists_derivative_dvd_p_pow`](../KummerChartDeRham.lean/06-exists_derivative_dvd_p_pow.md#frag-48c69eab) · `src/Lib/PadicHodge/Kisin/KummerChartDeRham.lean`
+- [`associated_teichmuller_pow_p_pow_sub_one`](../PeriodMatrixBasis.lean/07-associated_teichmuller_pow_p_pow_sub_one.md#frag-9b0f1e18) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
 - [`associated_teichmuller_pow_sub_one`](../PeriodMatrixBasis.lean/08-associated_teichmuller_pow_sub_one.md#frag-edb38e36) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`exists_tau_mul_E_eq_mul_epsTilt_pow_sub_one`](../PeriodMatrixBasis.lean/09-exists_tau_mul_E_eq_mul_epsTilt_pow_sub_one.md#frag-e097ca3d) · `src/Lib/PadicHodge/Kisin/PeriodMatrixBasis.lean`
+- [`IsRadiusFactorization`](../../RadiusLemma.lean/19-IsRadiusFactorization.md#frag-4cd9e964) · `src/Lib/PadicHodge/RadiusLemma.lean`
+- [`mul_E_pow_mem_liftIdeal_one`](../../../../New/Congruences/Lifting/CupProductBound.lean/24-mul_E_pow_mem_liftIdeal_one.md#frag-1a32523e) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`smul_sub_mem_withOrders_of_stdOrders_one`](../../../../New/Congruences/Lifting/CupProductBound.lean/31-smul_sub_mem_withOrders_of_stdOrders_one.md#frag-1587d088) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`mem_liftIdeal_of_eq_mul_smul_sub`](../../../../New/Congruences/Lifting/CupProductBound.lean/35-mem_liftIdeal_of_eq_mul_smul_sub.md#frag-b04cb613) · `src/New/Congruences/Lifting/CupProductBound.lean`
+- [`mem_liftIdeal_of_mul_E_pow`](../../../../New/Congruences/Lifting/CupProductBound.lean/37-mem_liftIdeal_of_mul_E_pow.md#frag-12994655) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`exists_sub_smul_one_eq_E_mul`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/29-exists_sub_smul_one_eq_E_mul.md#frag-f08fd072) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`exists_sum_smul_mem_locKisinPart_sup`](../../../../New/Congruences/Lifting/HodgeExpansion.lean/30-exists_sum_smul_mem_locKisinPart_sup.md#frag-c2614a6e) · `src/New/Congruences/Lifting/HodgeExpansion.lean`
+- [`exists_expansion_pow_E`](../../../../New/Congruences/Lifting/LongGap.lean/09-exists_expansion_pow_E.md#frag-96cd9d09) · `src/New/Congruences/Lifting/LongGap.lean`
 <!-- /frag:links -->
 
 <a id="frag-ad1c3e46"></a>

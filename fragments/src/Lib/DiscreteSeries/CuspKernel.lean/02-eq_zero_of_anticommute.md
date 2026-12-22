@@ -46,7 +46,7 @@ content_hash: b18de9d56560
 ## 1 · `eq_zero_of_anticommute` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=07d81f0ff17d noted=07d81f0ff17d -->

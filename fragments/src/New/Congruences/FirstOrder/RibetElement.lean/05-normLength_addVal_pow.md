@@ -49,7 +49,7 @@ content_hash: ddafec98bb28
 ## 1 · `normLength_addVal_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f16ea756b5ff noted=f16ea756b5ff -->

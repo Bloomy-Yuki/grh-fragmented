@@ -41,23 +41,23 @@ content_hash: adc6a163af05
 - [`permArray`](../../SchurModule/Basic.lean/07-hookNumber-and-7-more.md#frag-be8f623e) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`exists_eval_detPowToPoly_eq_mul_branchKernel`](../IntegralMap.lean/09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-0f14e891) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`branchKernel_borelMul`](../IntegralMap.lean/06-branchKernel_borelMul.md#frag-1b465241) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`weylNormSq_mulVec_le_of_equivariant`](30-weylNormSq_mulVec_le_of_equivariant.md#frag-1e4be760)
-- [`branchVector_eq_prod_tableauPoly`](18-branchVector_eq_prod_tableauPoly.md#frag-562e740f)
-- [`exists_int_branching_of_weylKernel`](../IntegralMap.lean/10-exists_int_branching_of_weylKernel.md#frag-76433dec) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`spansBranchingMaps_of_equivariant`](../IntegralMap.lean/11-spansBranchingMaps_of_equivariant.md#frag-7b29b61e) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`map_branchKernel`](../IntegralMap.lean/05-map_branchKernel.md#frag-a4417bb5) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`branchKernel`](../IntegralMap.lean/04-branchKernel-and-1-more.md#frag-b5c72da2) · `src/Lib/GLn/Branching/IntegralMap.lean`
-- [`rowSubst_branchVector`](04-rowSubst_branchVector.md#frag-d1c8f802)
+- [`map_branchKernel`](../IntegralMap.lean/05-map_branchKernel.md#frag-a4417bb5) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`branchKernel_borelMul`](../IntegralMap.lean/06-branchKernel_borelMul.md#frag-1b465241) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`exists_eval_detPowToPoly_eq_mul_branchKernel`](../IntegralMap.lean/09-exists_eval_detPowToPoly_eq_mul_branchKernel.md#frag-0f14e891) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`exists_int_branching_of_weylKernel`](../IntegralMap.lean/10-exists_int_branching_of_weylKernel.md#frag-76433dec) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`spansBranchingMaps_of_equivariant`](../IntegralMap.lean/11-spansBranchingMaps_of_equivariant.md#frag-8b168ef6) · `src/Lib/GLn/Branching/IntegralMap.lean`
+- [`rowSubst_branchVector`](04-rowSubst_branchVector.md#frag-ff49fda9)
+- [`branchVector_eq_prod_tableauPoly`](18-branchVector_eq_prod_tableauPoly.md#frag-562e740f)
 - [`det_mul_dotProduct_mulVec_eq_extendedTensor`](26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-e1cd0509)
+- [`weylNormSq_mulVec_le_of_equivariant`](30-weylNormSq_mulVec_le_of_equivariant.md#frag-1e4be760)
 <!-- /frag:links -->
 
 <a id="frag-ddb9060e"></a>
 ## 1 · `branchVector` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9eb5ccf81ab5 noted=9eb5ccf81ab5 -->

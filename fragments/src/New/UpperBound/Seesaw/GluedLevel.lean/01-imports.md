@@ -39,15 +39,15 @@ content_hash: b8b7762090d1
 - [`CMType`, `𝔸f`](../../../../Lib/Adelic/Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`Grading`](../../../../Lib/Weil/Periods/Grading.lean/03-Grading.md#frag-8d1e1435) · `src/Lib/Weil/Periods/Grading.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/Spanning/Unfolding/Climbing.lean`](../../../Spanning/Unfolding/Climbing.lean/README.md)
+- [`src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`](../AdmissibleCombinations.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-f2bde52c"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4dbfbe0ac5e4 noted=4dbfbe0ac5e4 -->
@@ -59,10 +59,7 @@ import New.UpperBound.Seesaw.AdmissibleCombinations
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-3ebfd456"></a>

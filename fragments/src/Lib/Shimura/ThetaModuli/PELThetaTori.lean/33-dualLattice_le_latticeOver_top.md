@@ -43,8 +43,8 @@ content_hash: 468724ba5b6d
 - [`nsmul_mem_latticeOver`](27-nsmul_mem_latticeOver.md#frag-ebb557fb)
 
 **Used by:**
-- [`exists_generator_thetaSpace`](41-exists_generator_thetaSpace.md#frag-34a633ce)
 - [`dualLattice_periodLattice`](34-dualLattice_periodLattice.md#frag-7966289a)
+- [`exists_generator_thetaSpace`](41-exists_generator_thetaSpace.md#frag-34a633ce)
 <!-- /frag:links -->
 
 <a id="frag-bb8241fe"></a>

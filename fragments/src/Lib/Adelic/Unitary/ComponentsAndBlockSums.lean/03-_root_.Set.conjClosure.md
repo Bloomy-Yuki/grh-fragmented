@@ -40,54 +40,54 @@ content_hash: b89a72d776e7
 - [`Gf`](../Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`exists_baseLevel`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-047c0b8f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`orthogonal_mem_invtSubmodule_heckePolyOnForms`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/15-orthogonal_mem_invtSubmodule_heckePolyOnForms.md#frag-0d0c81a7) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
-- [`normalisedRep_quadratic_on_inertia`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/22-normalisedRep_quadratic_on_inertia.md#frag-0dc01518) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`exists_mem_inertiaAbove_twist_eq`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/09-exists_mem_inertiaAbove_twist_eq.md#frag-16c566b3) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
-- [`IsTiedPrimes.character_tameGenerator_eq_ite`](../../../../New/Congruences/Selmer/SelmerData.lean/17-IsTiedPrimes.character_tameGenerator_eq_ite.md#frag-2153521d) · `src/New/Congruences/Selmer/SelmerData.lean`
-- [`γ₀_mul_mem_normalClosure_inertiaAbove`](../../../../New/Congruences/Selmer/Mirror.lean/09-0_mul_mem_normalClosure_inertiaAbove.md#frag-2cdfdfbe) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/09-IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero.md#frag-343aaeea) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
-- [`IsFromU1`](../../../GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
-- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-38538784) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`lineFinFactor_congr`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/11-lineFinFactor_congr.md#frag-39a068a7) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
-- [`IsFormOfType.isRepOfType_normalisedRep`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/20-IsFormOfType.isRepOfType_normalisedRep.md#frag-3c38ac56) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`DescentPair.hasHeckePolynomial_thetaLift`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/09-DescentPair.hasHeckePolynomial_thetaLift.md#frag-3ee7edc6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
-- [`L_inv`](../../../ClassField/Avatar/HeckeBaseChange.lean/08-L_inv.md#frag-42e447f9) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
-- [`projOn_translateDatum`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/04-projOn_translateDatum.md#frag-493ffabc) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`exists_auxiliary_place`](../../TraceFormula/CuspidalComparison.lean/03-exists_auxiliary_place.md#frag-51256b59) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
-- [`flipCoords_map_schrodingerOp`](../../../Weil/DualPair/Flip.lean/09-flipCoords_map_schrodingerOp.md#frag-53baca8f) · `src/Lib/Weil/DualPair/Flip.lean`
-- [`AutChar.L`](../../../ClassField/Avatar/HeckeBaseChange.lean/03-AutChar.L.md#frag-5e407691) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
-- [`natCast_notMem_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/20-natCast_notMem_of_mem_conjClosure.md#frag-6267eeaa) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
-- [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-631f7b14) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
-- [`exists_isNewAuxiliaryPrime`](../../../../New/Congruences/Selmer/Mirror.lean/10-exists_isNewAuxiliaryPrime.md#frag-63b1181f) · `src/New/Congruences/Selmer/Mirror.lean`
-- [`repOff`](../../../GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-6c833e84) · `src/Lib/GaloisRep/TaylorWiles.lean`
-- [`evenClasses`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/02-evenClasses-and-2-more.md#frag-6ff95433) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
-- [`exists_lineFinFactor_uniformizer_eq`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/08-exists_lineFinFactor_uniformizer_eq.md#frag-78a6ad69) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
-- [`lineFinFactor`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/06-lineFinFactor.md#frag-822461a9) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
-- [`star_mem_placesAbove`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/09-continuous_baseChangeGf-and-3-more.md#frag-823dc434) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
-- [`integral_finTateIntegrand`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/14-integral_finTateIntegrand.md#frag-8a5d8387) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
-- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-951cbcb4) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
 - [`Core.exists_form_pos_and_unit`](../../Landherr.lean/07-Core.exists_form_pos_and_unit.md#frag-96e20ffb) · `src/Lib/Adelic/Landherr.lean`
-- [`exists_tame_relations`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/30-exists_tame_relations.md#frag-97c55d28) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
-- [`ribet_columns`](../../../../New/Congruences/FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
-- [`exists_adjoint_heckePolyOnForms_comm`](../../../../New/OneLift/TestedForms.lean/25-exists_adjoint_heckePolyOnForms_comm.md#frag-aeb56a5b) · `src/New/OneLift/TestedForms.lean`
+- [`exists_auxiliary_place`](../../TraceFormula/CuspidalComparison.lean/03-exists_auxiliary_place.md#frag-7f42dfde) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
+- [`AutChar.L`](../../../ClassField/Avatar/HeckeBaseChange.lean/03-AutChar.L.md#frag-5e407691) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`L_inv`](../../../ClassField/Avatar/HeckeBaseChange.lean/08-L_inv.md#frag-42e447f9) · `src/Lib/ClassField/Avatar/HeckeBaseChange.lean`
+- [`star_mem_placesAbove`](../../../GaloisRep/BaseChange/CommutingHeckeFamilies.lean/09-continuous_baseChangeGf-and-3-more.md#frag-823dc434) · `src/Lib/GaloisRep/BaseChange/CommutingHeckeFamilies.lean`
 - [`exists_isBaseChangeLevel`](../../../GaloisRep/BaseChange/CongruenceLevelMatching.lean/35-exists_isBaseChangeLevel.md#frag-b8ff369d) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
 - [`New.GaloisRep.sphericalCompat_of_odd`](../../../GaloisRep/Main/OddRank.lean/15-New.GaloisRep.sphericalCompat_of_odd.md#frag-bc2367c8) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-bd468a3b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`SelmerDatum.apply_γ_eq_one`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/06-SelmerDatum.apply_-_eq_one.md#frag-bdbf5d8a) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
-- [`toSmoothForm_mem_levelSpace_repOff`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/16-toSmoothForm_mem_levelSpace_repOff.md#frag-ca082154) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`exists_isCommonRibetElement_ellVal_le`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/16-exists_isCommonRibetElement_ellVal_le.md#frag-d464fe9a) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`IsFromU1`](../../../GaloisRep/Main/SelmerModules.lean/08-IsFromU1.md#frag-3661f793) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
+- [`repOff`](../../../GaloisRep/TaylorWiles.lean/07-repOff-and-2-more.md#frag-6c833e84) · `src/Lib/GaloisRep/TaylorWiles.lean`
+- [`lineFinFactor`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/06-lineFinFactor.md#frag-822461a9) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
+- [`exists_lineFinFactor_uniformizer_eq`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/08-exists_lineFinFactor_uniformizer_eq.md#frag-78a6ad69) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
+- [`lineFinFactor_congr`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/11-lineFinFactor_congr.md#frag-86fb405d) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
+- [`integral_finTateIntegrand`](../../../SiegelWeil/Tower/FiniteTateIntegral.lean/14-integral_finTateIntegrand.md#frag-8a5d8387) · `src/Lib/SiegelWeil/Tower/FiniteTateIntegral.lean`
 - [`projOn_omega`](../../../Weil/Construction/VacuumProjections.lean/39-projOn_omega.md#frag-e4ce8864) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`flipCoords_map_schrodingerOp`](../../../Weil/DualPair/Flip.lean/09-flipCoords_map_schrodingerOp.md#frag-53baca8f) · `src/Lib/Weil/DualPair/Flip.lean`
 - [`invAvatar_eq_one_of_mem_inertiaAbove`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/09-invAvatar_eq_one_of_mem_inertiaAbove.md#frag-ee1ac23e) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
-- [`_root_.New.IsFromU1.apply_galoisLift`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/08-_root_.New.IsFromU1.apply_galoisLift.md#frag-f434e158) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
+- [`exists_isCommonRibetElement_ellVal_le`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/16-exists_isCommonRibetElement_ellVal_le.md#frag-d464fe9a) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`exists_ellVal_le_and_diagOp_mem_ellIntegralForms`](../../../../New/Congruences/FirstOrder/DenominatorBound.lean/17-exists_ellVal_le_and_diagOp_mem_ellIntegralForms.md#frag-bd468a3b) · `src/New/Congruences/FirstOrder/DenominatorBound.lean`
+- [`evenClasses`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/02-evenClasses-and-2-more.md#frag-6ff95433) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
+- [`IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero`](../../../../New/Congruences/FirstOrder/EvenClasses.lean/09-IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero.md#frag-77f04fe9) · `src/New/Congruences/FirstOrder/EvenClasses.lean`
+- [`orthogonal_mem_invtSubmodule_heckePolyOnForms`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/15-orthogonal_mem_invtSubmodule_heckePolyOnForms.md#frag-0d0c81a7) · `src/New/Congruences/FirstOrder/HeckeStrings.lean`
+- [`ribet_columns`](../../../../New/Congruences/FirstOrder/RibetElement.lean/10-ribet_columns.md#frag-9d81e9ad) · `src/New/Congruences/FirstOrder/RibetElement.lean`
 - [`hasTriangleCost_tateTwist`](../../../../New/Congruences/FirstOrder/TateTwistCocycles.lean/06-hasTriangleCost_tateTwist.md#frag-fcbb6495) · `src/New/Congruences/FirstOrder/TateTwistCocycles.lean`
+- [`exists_tame_relations`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/30-exists_tame_relations.md#frag-97c55d28) · `src/New/Congruences/FirstOrder/TraceRelations.lean`
+- [`toSmoothForm_mem_levelSpace_repOff`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/16-toSmoothForm_mem_levelSpace_repOff.md#frag-ca082154) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`IsFormOfType.isRepOfType_normalisedRep`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/20-IsFormOfType.isRepOfType_normalisedRep.md#frag-3c38ac56) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`exists_baseLevel`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/21-exists_baseLevel.md#frag-047c0b8f) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
+- [`natCast_notMem_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/20-natCast_notMem_of_mem_conjClosure.md#frag-6267eeaa) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/21-isFiniteTypeAt_and_polyKillsAt_of_mem_conjClosure.md#frag-38538784) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`normalisedRep_quadratic_on_inertia`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/22-normalisedRep_quadratic_on_inertia.md#frag-0dc01518) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
+- [`New.Selmer.exists_isAuxPrimeDataAt`](../../../../New/Congruences/Selmer/AuxiliaryPrimes.lean/10-New.Selmer.exists_isAuxPrimeDataAt.md#frag-631f7b14) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
+- [`exists_mem_inertiaAbove_twist_eq`](../../../../New/Congruences/Selmer/GeneralTheorem.lean/09-exists_mem_inertiaAbove_twist_eq.md#frag-16c566b3) · `src/New/Congruences/Selmer/GeneralTheorem.lean`
+- [`γ₀_mul_mem_normalClosure_inertiaAbove`](../../../../New/Congruences/Selmer/Mirror.lean/09-0_mul_mem_normalClosure_inertiaAbove.md#frag-bbfa8855) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`exists_isNewAuxiliaryPrime`](../../../../New/Congruences/Selmer/Mirror.lean/10-exists_isNewAuxiliaryPrime.md#frag-63b1181f) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`IsTiedPrimes.character_tameGenerator_eq_ite`](../../../../New/Congruences/Selmer/SelmerData.lean/17-IsTiedPrimes.character_tameGenerator_eq_ite.md#frag-2153521d) · `src/New/Congruences/Selmer/SelmerData.lean`
+- [`_root_.New.IsFromU1.apply_galoisLift`](../../../../New/Congruences/Selmer/StickelbergerSystems.lean/08-_root_.New.IsFromU1.apply_galoisLift.md#frag-f434e158) · `src/New/Congruences/Selmer/StickelbergerSystems.lean`
+- [`SelmerDatum.apply_γ_eq_one`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/06-SelmerDatum.apply_-_eq_one.md#frag-bdbf5d8a) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe`](../../../../New/Congruences/Selmer/TwistingTheorem.lean/07-SelmerDatum.TwistedLengthLe.hasDivisibleSelmerLengthLe.md#frag-951cbcb4) · `src/New/Congruences/Selmer/TwistingTheorem.lean`
+- [`DescentPair.hasHeckePolynomial_thetaLift`](../../../../New/Determinant/Norms/AdjointThetaLift.lean/09-DescentPair.hasHeckePolynomial_thetaLift.md#frag-3ee7edc6) · `src/New/Determinant/Norms/AdjointThetaLift.lean`
+- [`exists_adjoint_heckePolyOnForms_comm`](../../../../New/OneLift/TestedForms.lean/25-exists_adjoint_heckePolyOnForms_comm.md#frag-aeb56a5b) · `src/New/OneLift/TestedForms.lean`
+- [`projOn_translateDatum`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/04-projOn_translateDatum.md#frag-493ffabc) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
 <!-- /frag:links -->
 
 <a id="frag-15f7ef4c"></a>
 ## 1 · `_root_.Set.conjClosure` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0697d08e525b noted=0697d08e525b -->

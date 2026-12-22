@@ -45,7 +45,7 @@ content_hash: 79d514c9d4b8
 ## 1 · `_root_.RingHom.map_det_eq_zero_of_map_mulVec_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9e18bc12564e noted=9e18bc12564e -->

@@ -50,7 +50,7 @@ content_hash: 1bd2015feb24
 ## 1 · `pderiv_translatedX_subst_linearSeries` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a590acb0e92b noted=a590acb0e92b -->

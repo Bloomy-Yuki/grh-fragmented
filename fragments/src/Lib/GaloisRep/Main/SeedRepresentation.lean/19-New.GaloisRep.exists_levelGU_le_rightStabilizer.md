@@ -67,7 +67,7 @@ content_hash: 8476e32a4db3
 ## 1 · `New.GaloisRep.exists_levelGU_le_rightStabilizer` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1080a24d08a7 noted=1080a24d08a7 -->

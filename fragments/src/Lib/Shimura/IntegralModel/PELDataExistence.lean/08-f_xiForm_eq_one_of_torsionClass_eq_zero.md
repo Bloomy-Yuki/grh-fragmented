@@ -46,15 +46,15 @@ content_hash: b5783c54e84f
 - [`torsionClass_eq_zero`](../../Uniformisation/AdelicFrames.lean/12-torsionClass_eq_iff-and-4-more.md#frag-0930050b) · `src/Lib/Shimura/Uniformisation/AdelicFrames.lean`
 
 **Used by:**
-- [`exists_forall_dvd_exists_isSafeGoodPEL`](17-exists_forall_dvd_exists_isSafeGoodPEL.md#frag-928c641f)
 - [`exists_lagrangian_xiForm`](10-exists_lagrangian_xiForm.md#frag-ce806978)
+- [`exists_forall_dvd_exists_isSafeGoodPEL`](17-exists_forall_dvd_exists_isSafeGoodPEL.md#frag-928c641f)
 <!-- /frag:links -->
 
 <a id="frag-9d842eb1"></a>
 ## 1 · `ψf_xiForm_eq_one_of_torsionClass_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=83e6fcd68aad noted=83e6fcd68aad -->

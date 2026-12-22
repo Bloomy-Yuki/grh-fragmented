@@ -39,8 +39,8 @@ content_hash: d02bc566ad33
 
 **Used by:**
 - [`splittingPoly`](10-splittingPoly-and-1-more.md#frag-2bb248a0)
-- [`splittingIdempotent_ne_zero_and_ne_one`](12-splittingIdempotent_ne_zero_and_ne_one.md#frag-6df7fe99)
 - [`isIdempotentElem_splittingIdempotent`](11-isIdempotentElem_splittingIdempotent.md#frag-ab168a82)
+- [`splittingIdempotent_ne_zero_and_ne_one`](12-splittingIdempotent_ne_zero_and_ne_one.md#frag-6df7fe99)
 <!-- /frag:links -->
 
 <a id="frag-a2fc8a94"></a>

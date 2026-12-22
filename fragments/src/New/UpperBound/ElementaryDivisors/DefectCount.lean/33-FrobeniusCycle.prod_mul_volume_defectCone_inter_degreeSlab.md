@@ -53,7 +53,7 @@ content_hash: 58258d3d3f31
 ## 1 · `FrobeniusCycle.prod_mul_volume_defectCone_inter_degreeSlab` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=823973a641fc noted=823973a641fc -->

@@ -24,7 +24,7 @@
 | 12 | [`integral_cexp_neg_star_mul`](12-integral_cexp_neg_star_mul.md) | lemma | 209–229 | — | — | ⬜ | *not described yet* |
 | 13 | [`integral_gauss`](13-integral_gauss.md) | lemma | 232–261 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../../Base.lean/README.md)
 
-**Used by files:** [HolomorphicIntegrals.lean](../HolomorphicIntegrals.lean/README.md) · [HermitianMatrices.lean](../../LinearAlgebra/HermitianMatrices.lean/README.md)
+**Used by files:** [`src/Lib/General/Analysis/HolomorphicIntegrals.lean`](../HolomorphicIntegrals.lean/README.md) · [`src/Lib/General/LinearAlgebra/HermitianMatrices.lean`](../../LinearAlgebra/HermitianMatrices.lean/README.md)
 <!-- /frag:index -->

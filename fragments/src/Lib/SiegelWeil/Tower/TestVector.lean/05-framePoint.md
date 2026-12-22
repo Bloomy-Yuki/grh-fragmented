@@ -40,24 +40,24 @@ content_hash: aad67d2ecf08
 - [`_root_.New.Space.Splitting.IsAdapted.mixedModel`](../../../Weil/MixedModel/Slices.lean/06-_root_.New.Space.Splitting.IsAdapted.mixedModel.md#frag-3ea8a5b3) · `src/Lib/Weil/MixedModel/Slices.lean`
 
 **Used by:**
-- [`slice_polyVector_apply`](15-slice_polyVector_apply.md#frag-02059018)
-- [`framePoint_sub`](10-framePoint_sub.md#frag-0df6d357)
-- [`framePoint_lineTermSplitting_diag`](19-framePoint_lineTermSplitting_diag.md#frag-1997215a)
 - [`framePoint_eq_mulVec`](06-framePoint_eq_mulVec.md#frag-4439b392)
 - [`framePoint_apply`](07-framePoint_apply.md#frag-640a4911)
-- [`posProj_mulVec_framePoint`](08-posProj_mulVec_framePoint.md#frag-6a9eef93)
+- [`posProj_mulVec_framePoint`](08-posProj_mulVec_framePoint.md#frag-9e4a2ce4)
+- [`signMatrix_mulVec_framePoint`](09-signMatrix_mulVec_framePoint.md#frag-f491afd9)
+- [`framePoint_sub`](10-framePoint_sub.md#frag-0df6d357)
 - [`star_framePoint_dotProduct`](11-star_framePoint_dotProduct.md#frag-7de6f6d4)
-- [`lineTermReal_tateVector`](20-lineTermReal_tateVector.md#frag-8941b05d)
 - [`exists_framePoint_eq_of_posProj_eq`](12-exists_framePoint_eq_of_posProj_eq.md#frag-8ef55360)
 - [`slice_realHeisenbergOp_vacElem_apply`](13-slice_realHeisenbergOp_vacElem_apply.md#frag-aa52fe28)
-- [`signMatrix_mulVec_framePoint`](09-signMatrix_mulVec_framePoint.md#frag-f491afd9)
+- [`slice_polyVector_apply`](15-slice_polyVector_apply.md#frag-02059018)
+- [`framePoint_lineTermSplitting_diag`](19-framePoint_lineTermSplitting_diag.md#frag-c8615c3e)
+- [`lineTermReal_tateVector`](20-lineTermReal_tateVector.md#frag-8941b05d)
 <!-- /frag:links -->
 
 <a id="frag-079e6685"></a>
 ## 1 · `framePoint` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=87c5680f656b noted=87c5680f656b -->

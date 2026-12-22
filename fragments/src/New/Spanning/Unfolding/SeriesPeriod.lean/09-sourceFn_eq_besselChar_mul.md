@@ -59,7 +59,7 @@ content_hash: 5d48af974718
 ## 1 · `sourceFn_eq_besselChar_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2740a2951770 noted=2740a2951770 -->

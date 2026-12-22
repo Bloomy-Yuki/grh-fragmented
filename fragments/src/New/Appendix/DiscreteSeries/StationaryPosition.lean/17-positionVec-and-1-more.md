@@ -40,20 +40,20 @@ content_hash: bfe9391361b8
 - [`polyVec`, `isometryScale`](03-polyVec-and-2-more.md#frag-67a1d91e)
 
 **Used by:**
-- [`AreOppositeNodes.linearIndependent_positionVec`](27-AreOppositeNodes.linearIndependent_positionVec.md#frag-14be9f1e)
-- [`exists_intDiagonal_mul_positionIsometry`](33-exists_intDiagonal_mul_positionIsometry.md#frag-1f072cf3)
-- [`positionVec_apply_inr`](19-positionVec_apply_inr.md#frag-518f7d3a)
-- [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-551a7f31)
-- [`AreSeparatedNodes.norm_positionVec_le`](23-AreSeparatedNodes.norm_positionVec_le.md#frag-65a1765d)
-- [`AreSeparatedNodes.norm_pow_mulVec_positionVec_le`](32-AreSeparatedNodes.norm_pow_mulVec_positionVec_le.md#frag-8c5fd13b)
 - [`positionVec_apply_inl`](18-positionVec_apply_inl.md#frag-a9f52557)
-- [`IsSteep.gram_positionVec`](28-IsSteep.gram_positionVec.md#frag-c9b0aafe)
-- [`IsSteep.exists_isStationary`](35-IsSteep.exists_isStationary.md#frag-d5c6be1e)
+- [`positionVec_apply_inr`](19-positionVec_apply_inr.md#frag-518f7d3a)
+- [`AreSeparatedNodes.norm_positionVec_le`](23-AreSeparatedNodes.norm_positionVec_le.md#frag-65a1765d)
+- [`AreOppositeNodes.linearIndependent_positionVec`](27-AreOppositeNodes.linearIndependent_positionVec.md#frag-14be9f1e)
+- [`IsSteep.gram_positionVec`](28-IsSteep.gram_positionVec.md#frag-fdda6cad)
+- [`IsSteep.isPosition`](30-IsSteep.isPosition.md#frag-ed27cca5)
 - [`intDiagonal_mul_positionVec`](31-intDiagonal_mul_positionVec.md#frag-e192b853)
-- [`IsSteep.gram_positionIsometry_inr`](29-IsSteep.gram_positionIsometry_inr.md#frag-31f37cc7)
+- [`AreSeparatedNodes.norm_pow_mulVec_positionVec_le`](32-AreSeparatedNodes.norm_pow_mulVec_positionVec_le.md#frag-8c5fd13b)
+- [`exists_intDiagonal_mul_positionIsometry`](33-exists_intDiagonal_mul_positionIsometry.md#frag-85ff269b)
+- [`IsSteep.exists_isStationary`](35-IsSteep.exists_isStationary.md#frag-d5c6be1e)
 - [`positionIsometry_apply_inl`, `positionIsometry_apply_inl_inr`](20-positionIsometry_apply_inl-and-1-more.md#frag-3a3a89ec)
-- [`AreSeparatedNodes.norm_positionIsometry_le`](24-AreSeparatedNodes.norm_positionIsometry_le.md#frag-67a044b9)
 - [`positionIsometry_apply_inr_inr`](21-positionIsometry_apply_inr_inr.md#frag-9a6895e4)
+- [`AreSeparatedNodes.norm_positionIsometry_le`](24-AreSeparatedNodes.norm_positionIsometry_le.md#frag-67a044b9)
+- [`IsSteep.gram_positionIsometry_inr`](29-IsSteep.gram_positionIsometry_inr.md#frag-31f37cc7)
 <!-- /frag:links -->
 
 <a id="frag-07978332"></a>

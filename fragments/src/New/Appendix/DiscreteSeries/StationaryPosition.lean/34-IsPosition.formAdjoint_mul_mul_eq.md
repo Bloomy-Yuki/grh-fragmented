@@ -49,7 +49,7 @@ content_hash: 4be1998ccf0e
 ## 1 · `IsPosition.formAdjoint_mul_mul_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7c29214cb854 noted=7c29214cb854 -->

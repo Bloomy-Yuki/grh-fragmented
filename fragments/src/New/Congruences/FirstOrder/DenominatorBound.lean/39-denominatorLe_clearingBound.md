@@ -52,15 +52,15 @@ content_hash: 21358f3986b8
 - [`exists_operator_det_clearingBound`](38-exists_operator_det_clearingBound.md#frag-08761229)
 
 **Used by:**
-- [`New.Selmer.denominatorLe_span_trivialLift`](../../FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-02c231d3) · `src/New/Congruences/FitTwistsExist.lean`
 - [`New.Selmer.denominatorLe_range_goodLift`](../../FitTwistsExist.lean/17-New.Selmer.denominatorLe_range_goodLift.md#frag-ca499891) · `src/New/Congruences/FitTwistsExist.lean`
+- [`New.Selmer.denominatorLe_span_trivialLift`](../../FitTwistsExist.lean/18-New.Selmer.denominatorLe_span_trivialLift.md#frag-02c231d3) · `src/New/Congruences/FitTwistsExist.lean`
 <!-- /frag:links -->
 
 <a id="frag-3b87e94f"></a>
 ## 1 · `denominatorLe_clearingBound` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=27b1379537a6 noted=27b1379537a6 -->

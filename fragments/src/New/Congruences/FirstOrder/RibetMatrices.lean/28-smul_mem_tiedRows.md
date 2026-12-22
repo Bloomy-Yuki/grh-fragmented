@@ -43,16 +43,16 @@ content_hash: 0778a549f92d
 - [`rowValue_mem_augmentationIdeal`](24-polyAction_rowValue_coordRows_of_areCoordinates-and-2-more.md#frag-7593a571)
 
 **Used by:**
-- [`exists_unit_rows_mem_tiedRows`](45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7)
 - [`tie_mem_map_tiedRows`](41-tie_mem_map_tiedRows.md#frag-26877c8f)
 - [`exists_mem_fittingIdeal_character`](42-exists_mem_fittingIdeal_character.md#frag-314c96c9)
+- [`exists_unit_rows_mem_tiedRows`](45-exists_unit_rows_mem_tiedRows.md#frag-112a39c7)
 <!-- /frag:links -->
 
 <a id="frag-3c4688b3"></a>
 ## 1 · `smul_mem_tiedRows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=809dc34ac992 noted=809dc34ac992 -->

@@ -44,19 +44,19 @@ content_hash: 947ee38e493d
 - [`ratToInf`](12-latticeBasis-and-9-more.md#frag-eca86254)
 
 **Used by:**
-- [`IsBoxPartitionOfUnity.mem_frameBox`](../Packing.lean/05-IsBoxPartitionOfUnity.mem_frameBox.md#frag-185d58e0) · `src/New/Spanning/Unfolding/Packing.lean`
-- [`IsResidueDomain.isBoxPartitionOfUnity`](../ReducedPoints.lean/17-IsResidueDomain.isBoxPartitionOfUnity.md#frag-356e094f) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
-- [`isBoxPartitionOfUnity_reducedIndicator`](../Packing.lean/04-isBoxPartitionOfUnity_reducedIndicator.md#frag-472ba7e2) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`lintegral_boxCutoff_le_of_average`](../../RemainingTerms/SchurTest.lean/11-lintegral_boxCutoff_le_of_average.md#frag-b1972480) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
 - [`tsum_representative_weight_eq_one`](../../RemainingTerms/Size.lean/16-tsum_representative_weight_eq_one.md#frag-aa10f261) · `src/New/Spanning/RemainingTerms/Size.lean`
 - [`enorm_amplitudeSum_le_orbitBound_top`](../../RemainingTerms/Size.lean/17-enorm_amplitudeSum_le_orbitBound_top.md#frag-acfca881) · `src/New/Spanning/RemainingTerms/Size.lean`
-- [`lintegral_boxCutoff_le_of_average`](../../RemainingTerms/SchurTest.lean/11-lintegral_boxCutoff_le_of_average.md#frag-b1972480) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
+- [`isBoxPartitionOfUnity_reducedIndicator`](../Packing.lean/04-isBoxPartitionOfUnity_reducedIndicator.md#frag-472ba7e2) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`IsBoxPartitionOfUnity.mem_frameBox`](../Packing.lean/05-IsBoxPartitionOfUnity.mem_frameBox.md#frag-185d58e0) · `src/New/Spanning/Unfolding/Packing.lean`
+- [`IsResidueDomain.isBoxPartitionOfUnity`](../ReducedPoints.lean/17-IsResidueDomain.isBoxPartitionOfUnity.md#frag-356e094f) · `src/New/Spanning/Unfolding/ReducedPoints.lean`
 <!-- /frag:links -->
 
 <a id="frag-c72b28c9"></a>
 ## 1 · `IsBoxPartitionOfUnity` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2c160d77b534 noted=2c160d77b534 -->

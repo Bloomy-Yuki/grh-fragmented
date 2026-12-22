@@ -50,8 +50,8 @@ content_hash: 88f0b555657c
 - [`one_le_genIndex`](../../../../Lib/General/Measure/HaarModulus.lean/22-one_le_genIndex.md#frag-e581f745) · `src/Lib/General/Measure/HaarModulus.lean`
 
 **Used by:**
-- [`IsNearPairOverAgreeingBlock.one_le_pairDiscriminant`](../Sum.lean/02-eq_of_mem_termsOver-and-1-more.md#frag-4a397568) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`pairDiscriminant_sq_le`](31-pairDiscriminant_sq_le.md#frag-58fccf30)
+- [`IsNearPairOverAgreeingBlock.one_le_pairDiscriminant`](../Sum.lean/02-eq_of_mem_termsOver-and-1-more.md#frag-4a397568) · `src/New/Spanning/RemainingTerms/Sum.lean`
 <!-- /frag:links -->
 
 <a id="frag-540572a7"></a>

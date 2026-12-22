@@ -47,17 +47,17 @@ content_hash: c6a593f1db14
 - [`AutChar.baseChange_injective`](../../../../Lib/ClassField/HeckeCharacter/Basic.lean/18-AutChar.baseChange_injective.md#frag-68ce5b70) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
-- [`one_square_identity_of_isEdgeFamily`](../OneSquare.lean/30-one_square_identity_of_isEdgeFamily.md#frag-01bdf0c0) · `src/New/Determinant/Exchange/OneSquare.lean`
 - [`exists_sum_pairLift_comp_pairTransposedLift_eq_smul`](../OneSquare.lean/28-exists_sum_pairLift_comp_pairTransposedLift_eq_smul.md#frag-232a0180) · `src/New/Determinant/Exchange/OneSquare.lean`
-- [`exchange_identity`](28-exchange_identity.md#frag-d60ac17e)
 - [`equivariant_and_exists_sum_eq_of_areMatched`](../OneSquare.lean/29-equivariant_and_exists_sum_eq_of_areMatched.md#frag-dfbc7979) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`one_square_identity_of_isEdgeFamily`](../OneSquare.lean/30-one_square_identity_of_isEdgeFamily.md#frag-01bdf0c0) · `src/New/Determinant/Exchange/OneSquare.lean`
+- [`exchange_identity`](28-exchange_identity.md#frag-d60ac17e)
 <!-- /frag:links -->
 
 <a id="frag-c31c3580"></a>
 ## 1 · `spaceChar_mul_spaceChar_eq_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fddc6a45de23 noted=fddc6a45de23 -->

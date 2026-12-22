@@ -47,7 +47,7 @@ content_hash: 88ccb76d8349
 ## 1 · `EtaleChart.nonempty_basis_kaehler` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c10ed5d7444 noted=0c10ed5d7444 -->

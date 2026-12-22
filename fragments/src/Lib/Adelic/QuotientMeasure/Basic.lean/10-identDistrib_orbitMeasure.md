@@ -41,17 +41,17 @@ content_hash: 095fa2f4b53c
 - [`IsCutoff.measurePreserving`](09-IsCutoff.measurePreserving.md#frag-79c06237)
 
 **Used by:**
-- [`quotMeasure_bot`](22-quotMeasure_bot.md#frag-2119f985)
-- [`lintegral_mul_eq_of_isCutoff`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/32-lintegral_mul_eq_of_isCutoff.md#frag-9d924922) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
-- [`IsCutoff.integrable_orbitMeasure_iff`](../MovingTheQuotient.lean/02-IsCutoff.integrable_orbitMeasure_iff.md#frag-ab6a7152) · `src/Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean`
 - [`IsCutoff.integral_orbitMeasure`](12-IsCutoff.integral_orbitMeasure-and-1-more.md#frag-ee51d200)
+- [`quotMeasure_bot`](22-quotMeasure_bot.md#frag-2119f985)
+- [`IsCutoff.integrable_orbitMeasure_iff`](../MovingTheQuotient.lean/02-IsCutoff.integrable_orbitMeasure_iff.md#frag-ab6a7152) · `src/Lib/Adelic/QuotientMeasure/MovingTheQuotient.lean`
+- [`lintegral_mul_eq_of_isCutoff`](../../../../New/Spanning/Unfolding/AmplitudeSums.lean/32-lintegral_mul_eq_of_isCutoff.md#frag-9d924922) · `src/New/Spanning/Unfolding/AmplitudeSums.lean`
 <!-- /frag:links -->
 
 <a id="frag-7bd8dcb4"></a>
 ## 1 · `identDistrib_orbitMeasure` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=24fe61e523d7 noted=24fe61e523d7 -->

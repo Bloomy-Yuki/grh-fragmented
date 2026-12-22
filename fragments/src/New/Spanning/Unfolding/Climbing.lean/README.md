@@ -71,7 +71,7 @@
 | 59 | [`CharsAgree.leadingMinor_ne_zero`](59-CharsAgree.leadingMinor_ne_zero.md) | lemma | 1317–1355 | — | — | ⬜ | *not described yet* |
 | 60 | [`CharsAgree.exists_hasCellRank`](60-CharsAgree.exists_hasCellRank.md) | lemma | 1358–1381 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [UnfoldingInStages.lean](../../../../Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean/README.md) · [AmplitudeSums.lean](../AmplitudeSums.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`](../../../../Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean/README.md) · [`src/New/Spanning/Unfolding/AmplitudeSums.lean`](../AmplitudeSums.lean/README.md)
 
-**Used by files:** [FillingData.lean](../../Bessel/FillingData.lean/README.md) · [FixedLines.lean](../../Frames/FixedLines.lean/README.md) · [LatticesOfCorank.lean](../../RemainingTerms/LatticesOfCorank.lean/README.md) · [ReducedGroups.lean](../ReducedGroups.lean/README.md) · [TermStructure.lean](../TermStructure.lean/README.md) · [GluedLevel.lean](../../../UpperBound/Seesaw/GluedLevel.lean/README.md)
+**Used by files:** [`src/New/Spanning/Bessel/FillingData.lean`](../../Bessel/FillingData.lean/README.md) · [`src/New/Spanning/Frames/FixedLines.lean`](../../Frames/FixedLines.lean/README.md) · [`src/New/Spanning/RemainingTerms/LatticesOfCorank.lean`](../../RemainingTerms/LatticesOfCorank.lean/README.md) · [`src/New/Spanning/Unfolding/ReducedGroups.lean`](../ReducedGroups.lean/README.md) · [`src/New/Spanning/Unfolding/TermStructure.lean`](../TermStructure.lean/README.md) · [`src/New/UpperBound/Seesaw/GluedLevel.lean`](../../../UpperBound/Seesaw/GluedLevel.lean/README.md)
 <!-- /frag:index -->

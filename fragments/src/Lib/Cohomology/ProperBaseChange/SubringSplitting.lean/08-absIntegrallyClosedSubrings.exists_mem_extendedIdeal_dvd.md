@@ -49,7 +49,7 @@ content_hash: aeb5c8a24320
 ## 1 · `absIntegrallyClosedSubrings.exists_mem_extendedIdeal_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d12eefd58982 noted=d12eefd58982 -->

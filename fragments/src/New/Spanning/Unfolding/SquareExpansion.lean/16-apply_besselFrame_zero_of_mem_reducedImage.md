@@ -47,15 +47,15 @@ content_hash: 442b2c9302d9
 - [`apply_besselFrame_zero_of_mem_besselS`](15-apply_besselFrame_zero_of_mem_besselS.md#frag-3299422e)
 
 **Used by:**
-- [`avoidsScalarCosets_setOf_exists_apply_eq`](35-avoidsScalarCosets_setOf_exists_apply_eq.md#frag-36bd099c)
 - [`InScalarCoset.not_isOpenElement`](18-InScalarCoset.not_isOpenElement.md#frag-9987ee86)
+- [`avoidsScalarCosets_setOf_exists_apply_eq`](35-avoidsScalarCosets_setOf_exists_apply_eq.md#frag-36bd099c)
 <!-- /frag:links -->
 
 <a id="frag-935d8d50"></a>
 ## 1 · `apply_besselFrame_zero_of_mem_reducedImage` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dffe64a628a9 noted=dffe64a628a9 -->

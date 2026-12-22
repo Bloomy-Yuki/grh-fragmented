@@ -44,8 +44,8 @@ content_hash: 28edfe5a1fd0
 - [`conjTranspose_lAdelic_mul_stdForm_mul`, `conjTranspose_iAdelic_mul_stdForm_mul`](27-conjTranspose_lAdelic_mul_stdForm_mul-and-1-more.md#frag-7df1a504)
 
 **Used by:**
-- [`radicalElement`](37-radicalElement.md#frag-06870528)
 - [`homSource_zeroTerm_pairWeil`](../../DualPair/MixedModel.lean/15-homSource_zeroTerm_pairWeil.md#frag-3a1a0d8d) · `src/Lib/Weil/DualPair/MixedModel.lean`
+- [`radicalElement`](37-radicalElement.md#frag-06870528)
 - [`zeroTerm_omega_of_inclMatrix`](../../Periods/ConstantTerm.lean/08-zeroTerm_omega_of_inclMatrix.md#frag-8362d0f2) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 <!-- /frag:links -->
 
@@ -53,7 +53,7 @@ content_hash: 28edfe5a1fd0
 ## 1 · `coord_mul_frame_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e14c2f0cf015 noted=e14c2f0cf015 -->

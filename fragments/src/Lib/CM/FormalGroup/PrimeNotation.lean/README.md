@@ -35,7 +35,7 @@
 | 23 | [`QuadField.star_ne_of_chiK_eq_one`](23-QuadField.star_ne_of_chiK_eq_one.md) | lemma | 397–429 | — | — | ⬜ | *not described yet* |
 | 24 | [`exists_mul_conj_eq_pow`](24-exists_mul_conj_eq_pow.md) | lemma | 432–464 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PadicLimitsValuation.lean](../../../General/NumberTheory/PadicLimitsValuation.lean/README.md)
+**Uses files:** [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../../../General/NumberTheory/PadicLimitsValuation.lean/README.md)
 
-**Used by files:** [InseparableDegree.lean](../InseparableDegree.lean/README.md) · [ShortColumns.lean](../../../../New/UpperBound/Size/ShortColumns.lean/README.md)
+**Used by files:** [`src/Lib/CM/FormalGroup/InseparableDegree.lean`](../InseparableDegree.lean/README.md) · [`src/New/UpperBound/Size/ShortColumns.lean`](../../../../New/UpperBound/Size/ShortColumns.lean/README.md)
 <!-- /frag:index -->

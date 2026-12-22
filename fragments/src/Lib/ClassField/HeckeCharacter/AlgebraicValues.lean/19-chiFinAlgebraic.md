@@ -43,16 +43,16 @@ content_hash: 5e741f1a354a
 - [`HeckeChar`](../Basic.lean/03-charsTrivialOnPrincipal-and-4-more.md#frag-0215137d) · `src/Lib/ClassField/HeckeCharacter/Basic.lean`
 
 **Used by:**
-- [`Parameters.norm_finMultiplier_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/21-Parameters.norm_finMultiplier_eq_one.md#frag-4c240180) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
-- [`norm_map_chiFin`](22-norm_map_chiFin.md#frag-aebc74b5)
 - [`chiFinAlgebraic_exponent`](20-chiFinAlgebraic_apply-and-1-more.md#frag-c7555a14)
+- [`norm_map_chiFin`](22-norm_map_chiFin.md#frag-aebc74b5)
+- [`Parameters.norm_finMultiplier_eq_one`](../../../../New/UpperBound/Seesaw/AdmissibleCombinations.lean/21-Parameters.norm_finMultiplier_eq_one.md#frag-4c240180) · `src/New/UpperBound/Seesaw/AdmissibleCombinations.lean`
 <!-- /frag:links -->
 
 <a id="frag-1cf8cda0"></a>
 ## 1 · `chiFinAlgebraic` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=524ce59a1b56 noted=524ce59a1b56 -->

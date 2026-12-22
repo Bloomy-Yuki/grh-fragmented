@@ -52,7 +52,7 @@ content_hash: 11fdfd2c4a26
 ## 1 · `IsTameFor.exists_inv_rankTwist_inv` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dca6e9fbc938 noted=dca6e9fbc938 -->

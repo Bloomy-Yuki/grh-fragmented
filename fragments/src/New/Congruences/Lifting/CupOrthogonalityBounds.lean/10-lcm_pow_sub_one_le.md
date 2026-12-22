@@ -45,7 +45,7 @@ content_hash: d44e3c4316da
 ## 1 · `lcm_pow_sub_one_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0ee93093fa5f noted=0ee93093fa5f -->

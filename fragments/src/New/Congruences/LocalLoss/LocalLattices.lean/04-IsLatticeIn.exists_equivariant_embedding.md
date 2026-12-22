@@ -44,9 +44,9 @@ content_hash: 0a180ca4c218
 - [`matrixRep`](../../../../Lib/PadicHodge/Crystalline/Basic.lean/10-Dpcris-and-3-more.md#frag-98428bc9) · `src/Lib/PadicHodge/Crystalline/Basic.lean`
 
 **Used by:**
-- [`IsConjSelfDualOfLevel.hasJumps_localLattice`](09-IsConjSelfDualOfLevel.hasJumps_localLattice.md#frag-1fe75d4f)
 - [`IsLatticeIn.isAdmissible_localLattice`](05-IsLatticeIn.isAdmissible_localLattice.md#frag-aa99d3d5)
 - [`IsLatticeIn.isKilledBy_localLattice`](06-IsLatticeIn.isKilledBy_localLattice.md#frag-cb2da5d5)
+- [`IsConjSelfDualOfLevel.hasJumps_localLattice`](09-IsConjSelfDualOfLevel.hasJumps_localLattice.md#frag-1fe75d4f)
 <!-- /frag:links -->
 
 <a id="frag-607a9045"></a>

@@ -53,7 +53,7 @@ content_hash: eac6e877a39a
 ## 1 · `upIntegralForms` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0a6e82eecaa5 noted=0a6e82eecaa5 -->

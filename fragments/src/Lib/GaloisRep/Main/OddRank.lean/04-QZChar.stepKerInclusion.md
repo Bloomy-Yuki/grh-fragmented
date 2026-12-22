@@ -43,17 +43,17 @@ content_hash: 402a6275ad4a
 - [`QZChar.stepKer_le_fixingSubgroup`](03-QZChar.isOpen_stepKer-and-1-more.md#frag-0f9db60e)
 
 **Used by:**
+- [`GaloisRep.DescendsAt`](05-GaloisRep.DescendsAt.md#frag-c48bbef0)
+- [`IsWeakBaseChange.attached_comp_stepKerInclusion`](09-IsWeakBaseChange.attached_comp_stepKerInclusion.md#frag-f9f04315)
 - [`IsWeakBaseChange.descendsAt`](10-IsWeakBaseChange.descendsAt.md#frag-768a6322)
 - [`New.GaloisRep.sphericalCompat_of_odd`](15-New.GaloisRep.sphericalCompat_of_odd.md#frag-b1e52741)
-- [`GaloisRep.DescendsAt`](05-GaloisRep.DescendsAt.md#frag-c48bbef0)
-- [`IsWeakBaseChange.attached_comp_stepKerInclusion`](09-IsWeakBaseChange.attached_comp_stepKerInclusion.md#frag-eaa4904a)
 <!-- /frag:links -->
 
 <a id="frag-63f226a6"></a>
 ## 1 · `QZChar.stepKerInclusion` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4e52e90c0613 noted=4e52e90c0613 -->

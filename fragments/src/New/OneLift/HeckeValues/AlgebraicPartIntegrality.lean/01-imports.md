@@ -41,15 +41,15 @@ content_hash: 66548c63432f
 - [`CriticalPair`](../../../Derivatives/Field/ChosenPlaces.lean/17-CriticalPair.md#frag-9552afcd) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`HasLiftRank`](../CharacterLiftNorm.lean/02-HasLiftRank-and-3-more.md#frag-ea839c44) · `src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`
 - [`TameChar`](../../../Reduction/Data/LevelAndTwists.lean/16-TameChar.md#frag-2667d6c8) · `src/New/Reduction/Data/LevelAndTwists.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/New/OneLift/ComparisonOperator/FirstFactors.lean`](../../ComparisonOperator/FirstFactors.lean/README.md)
+- [`src/New/UpperBound/Divisibility/ChainValuation.lean`](../../../UpperBound/Divisibility/ChainValuation.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b860f79b"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b63460c5f172 noted=b63460c5f172 -->
@@ -61,10 +61,7 @@ import New.UpperBound.Divisibility.ChainValuation
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-7024b3d4"></a>

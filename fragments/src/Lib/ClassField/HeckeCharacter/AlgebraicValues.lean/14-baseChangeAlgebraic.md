@@ -47,16 +47,16 @@ content_hash: bc74698cb454
 - [`baseChange_apply_inf`](12-baseChange_apply_inf.md#frag-b8cee57b)
 
 **Used by:**
+- [`baseChangeAlgebraic_exponent`](15-baseChangeAlgebraic_exponent.md#frag-4fc71aff)
 - [`exists_baseChangeAlgebraic_apply_eq`](16-exists_baseChangeAlgebraic_apply_eq.md#frag-27dc9c60)
 - [`norm_map_eq_one`](17-norm_map_eq_one.md#frag-34c35923)
-- [`baseChangeAlgebraic_exponent`](15-baseChangeAlgebraic_exponent.md#frag-4fc71aff)
 <!-- /frag:links -->
 
 <a id="frag-2e874a7f"></a>
 ## 1 · `baseChangeAlgebraic` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c8128e81d6c8 noted=c8128e81d6c8 -->

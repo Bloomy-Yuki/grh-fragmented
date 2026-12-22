@@ -44,17 +44,17 @@ content_hash: 51d690691657
 - [`isCuspKernel_typeKernel`](../../Adelic/AutomorphicForms/RealConvolution.lean/07-isCuspKernel_typeKernel.md#frag-c081ccb4) · `src/Lib/Adelic/AutomorphicForms/RealConvolution.lean`
 
 **Used by:**
-- [`integral_fockInner_mul_typeKernel_ne_zero`](22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-410a406e)
 - [`lift_piTensor_integratedRep`](20-lift_piTensor_integratedRep.md#frag-493f6067)
-- [`isHalfEdge_of_oscillatorPair`](23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9)
 - [`integral_mul_lift_eq_lift_piTensor`](21-integral_mul_lift_eq_lift_piTensor.md#frag-fa4dd518)
+- [`integral_fockInner_mul_typeKernel_ne_zero`](22-integral_fockInner_mul_typeKernel_ne_zero.md#frag-410a406e)
+- [`isHalfEdge_of_oscillatorPair`](23-isHalfEdge_of_oscillatorPair.md#frag-5dd51ee9)
 <!-- /frag:links -->
 
 <a id="frag-a2478a77"></a>
 ## 1 · `isCuspKernel_typeKernel_neg_of_isJointHarmonic` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=193bc6f8397a noted=193bc6f8397a -->

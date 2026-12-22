@@ -43,9 +43,9 @@ content_hash: 0ad3a739ab27
 
 **Used by:**
 - [`isSaturating_diagGL`](29-isSaturating_diagGL.md#frag-858c42ba)
-- [`chiFin_denominatorIdele_star`](39-chiFin_star-and-1-more.md#frag-639fd134)
 - [`IsSaturating.v_det_eq_prod`](30-IsSaturating.v_det_eq_prod.md#frag-94c671ab)
 - [`chiFin_denominatorIdele_inv`](38-chiFin_denominatorIdele_inv.md#frag-b087afaa)
+- [`chiFin_denominatorIdele_star`](39-chiFin_star-and-1-more.md#frag-639fd134)
 <!-- /frag:links -->
 
 <a id="frag-f9ea563c"></a>

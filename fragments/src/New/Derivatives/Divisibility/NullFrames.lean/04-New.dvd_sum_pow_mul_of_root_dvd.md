@@ -46,7 +46,7 @@ content_hash: b9412a5b848a
 ## 1 · `New.dvd_sum_pow_mul_of_root_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6f0226efeabf noted=6f0226efeabf -->

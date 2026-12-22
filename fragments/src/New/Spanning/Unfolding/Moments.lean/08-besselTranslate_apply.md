@@ -55,7 +55,7 @@ content_hash: 3e99e1e6dca9
 ## 1 · `besselTranslate_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4518a4853f32 noted=4518a4853f32 -->

@@ -45,17 +45,17 @@ content_hash: 5dd388c2110c
 - [`targetParameter_add_liftWeight_le_neg_halfGap`](28-targetParameter_add_liftWeight_le_neg_halfGap.md#frag-4747dc77)
 
 **Used by:**
+- [`instance : (D.spaceW D.m).IsStd`](../Rows.lean/25-instance-D.spaceW-D.m-.IsStd-and-1-more.md#frag-ea3fbdce) · `src/New/UpperBound/Objects/Rows.lean`
 - [`hasGap_paramW`](../Rows.lean/26-hasGap_paramW.md#frag-4ce873e7) · `src/New/UpperBound/Objects/Rows.lean`
 - [`hcParameter_descentPair`](../Rows.lean/36-hcParameter_descentPair.md#frag-8b403a57) · `src/New/UpperBound/Objects/Rows.lean`
 - [`isParam_paramW`](../Rows.lean/39-isParam_paramW.md#frag-c9c28273) · `src/New/UpperBound/Objects/Rows.lean`
-- [`instance : (D.spaceW D.m).IsStd`](../Rows.lean/25-instance-D.spaceW-D.m-.IsStd-and-1-more.md#frag-ea3fbdce) · `src/New/UpperBound/Objects/Rows.lean`
 <!-- /frag:links -->
 
 <a id="frag-15df6895"></a>
 ## 1 · `targetParameter_add_liftWeight_gap` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74b3a9384341 noted=74b3a9384341 -->

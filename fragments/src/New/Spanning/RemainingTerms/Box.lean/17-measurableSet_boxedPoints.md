@@ -52,7 +52,7 @@ content_hash: 7dc308b0b250
 ## 1 · `measurableSet_boxedPoints` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=245cafeeb22a noted=245cafeeb22a -->

@@ -45,10 +45,10 @@ content_hash: b1b5abf2dbb8
 - [`inclMatrix`](../../../General/Groups/CongruenceSubgroups.lean/07-instance-Fintype-m-Fintype-n-MeasureSpace-R-Measur-and-2-more.md#frag-00590ad7) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-53b61b14) · `src/New/Spanning/Bessel/MeanValue.lean`
-- [`_root_.New.LeGramFibre.mconv_embedH_le`](../FrameFibre.lean/04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-b19b17f9) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 - [`embedH_mul_definiteCols`](../FrameFibre.lean/02-conjTranspose_definiteCols_mul_self-and-3-more.md#frag-c1cd6ebf) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
+- [`_root_.New.LeGramFibre.mconv_embedH_le`](../FrameFibre.lean/04-_root_.New.LeGramFibre.mconv_embedH_le.md#frag-b19b17f9) · `src/Lib/DiscreteSeries/Bessel/FrameFibre.lean`
 - [`continuous_embedH`](../UnipotentHaarMeasure.lean/02-mem_besselU0_iff_apply-and-1-more.md#frag-e428d6b3) · `src/Lib/DiscreteSeries/Bessel/UnipotentHaarMeasure.lean`
+- [`lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram`](../../../../New/Spanning/Bessel/MeanValue.lean/13-lintegral_eq_lintegral_sphereMass_mul_dualFrameOfGram.md#frag-53b61b14) · `src/New/Spanning/Bessel/MeanValue.lean`
 <!-- /frag:links -->
 
 <a id="frag-60f56008"></a>

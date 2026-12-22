@@ -44,15 +44,15 @@ content_hash: 85e09e806e8c
 - [`entrySign_eq_ite`](../../../UpperBound/Objects/Parameters.lean/05-entrySign_eq_ite.md#frag-9743bb1f) · `src/New/UpperBound/Objects/Parameters.lean`
 
 **Used by:**
-- [`exists_squareLaw_triangleReversedLift`](09-exists_squareLaw_triangleReversedLift.md#frag-83153d1c)
 - [`exists_squareLaw_triangleTransposedLift`](07-exists_squareLaw_triangleTransposedLift.md#frag-edf6e80e)
+- [`exists_squareLaw_triangleReversedLift`](09-exists_squareLaw_triangleReversedLift.md#frag-83153d1c)
 <!-- /frag:links -->
 
 <a id="frag-f2b1ed00"></a>
 ## 1 · `negCount_gridSigns_add` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9a79243c5313 noted=9a79243c5313 -->

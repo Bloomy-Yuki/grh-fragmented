@@ -48,7 +48,7 @@ content_hash: 4083a2abcf30
 ## 1 · `eq_iff_unimodularRow_fst_mul_snd_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=13143296de7d noted=13143296de7d -->

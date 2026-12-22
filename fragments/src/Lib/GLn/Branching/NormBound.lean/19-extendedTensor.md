@@ -43,16 +43,16 @@ content_hash: fc156f1c6401
 
 **Used by:**
 - [`extendedTensor_dotProduct`](24-extendedTensor_dotProduct.md#frag-2dfc08a4)
-- [`weylNormSq_mulVec_le_of_equivariant`](30-weylNormSq_mulVec_le_of_equivariant.md#frag-ac291fc6)
-- [`det_mul_dotProduct_mulVec_eq_extendedTensor`](26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-bcb6ae98)
+- [`det_mul_dotProduct_mulVec_eq_extendedTensor`](26-det_mul_dotProduct_mulVec_eq_extendedTensor.md#frag-e1cd0509)
 - [`star_extendedTensor`](28-star_extendedTensor.md#frag-bccb57d9)
+- [`weylNormSq_mulVec_le_of_equivariant`](30-weylNormSq_mulVec_le_of_equivariant.md#frag-ac291fc6)
 <!-- /frag:links -->
 
 <a id="frag-1b52ed8a"></a>
 ## 1 · `extendedTensor` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=99d326f0156e noted=99d326f0156e -->

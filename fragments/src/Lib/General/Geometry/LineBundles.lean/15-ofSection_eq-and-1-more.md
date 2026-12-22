@@ -41,25 +41,25 @@ content_hash: f4a3264c4994
 - [`PointFn.evalSection`](04-PointFn.IsRegularOn-and-1-more.md#frag-217d0a6d)
 
 **Used by:**
-- [`of_affine`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/14-of_affine.md#frag-09ce8802) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
-- [`ofSection_fromSpecStalk`](21-ofSection_fromSpecStalk.md#frag-13169e74)
-- [`New.Variety.hasConstFunctions_of_isPullback`](../../../Shimura/AbelianScheme/Basic.lean/26-New.Variety.hasConstFunctions_of_isPullback.md#frag-208294ce) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`ofSection_appLE`](16-ofSection_appLE.md#frag-2119961b)
-- [`exists_point_of_relations_eq_zero`](../../../Shimura/Uniformisation/LieExponential.lean/18-exists_point_of_relations_eq_zero.md#frag-3b08ff06) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`surjective_fderiv_relations`](../../../Shimura/Uniformisation/LieExponential.lean/16-surjective_fderiv_relations.md#frag-65621d60) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`HolomorphicAt.exists_isJet`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/24-HolomorphicAt.exists_isJet.md#frag-6efe0559) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`isRegularOn_ofSection`](17-isRegularOn_ofSection.md#frag-884a65d0)
+- [`point_eq_of_ofSection_eq`](19-landsIn_fromSpecStalk-and-2-more.md#frag-cb40afa4)
+- [`ofSection_map_fromSpec`](20-ofSection_map_fromSpec.md#frag-9a2d8107)
+- [`ofSection_fromSpecStalk`](21-ofSection_fromSpecStalk.md#frag-13169e74)
+- [`landsIn_basicOpen`](22-landsIn_basicOpen.md#frag-d3d57f86)
+- [`ofSection_ΓSpecIso_inv`](23-ofSection_appTop-and-2-more.md#frag-e1f9954a)
+- [`ProjSpace.coordRatio_mul`](../ProjectiveSpace.lean/06-ProjSpace.coordRatio_mul.md#frag-c930eef1) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`ProjSpace.hyperplaneBundle`](../ProjectiveSpace.lean/07-ProjSpace.hyperplaneBundle.md#frag-787d2054) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
 - [`_root_.New.isProjEmbedding_projSpace`](../ProjectiveSpace.lean/30-_root_.New.isProjEmbedding_projSpace.md#frag-85fa59a6) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
-- [`isRegularOn_ofSection`](17-isRegularOn_ofSection.md#frag-884a65d0)
-- [`ofSection_map_fromSpec`](20-ofSection_map_fromSpec.md#frag-9a2d8107)
-- [`ofSection_aeval_eq_eval`](../../../Shimura/Uniformisation/LieExponential.lean/15-ofSection_aeval_eq_eval.md#frag-c6d3f156) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
-- [`ProjSpace.coordRatio_mul`](../ProjectiveSpace.lean/06-ProjSpace.coordRatio_mul.md#frag-c930eef1) · `src/Lib/General/Geometry/ProjectiveSpace.lean`
-- [`point_eq_of_ofSection_eq`](19-landsIn_fromSpecStalk-and-2-more.md#frag-cb40afa4)
 - [`New.Variety.ofSection_eval₂Hom_eventuallyEq`](../SmoothnessCriterion.lean/16-New.Variety.ofSection_eval2Hom_eventuallyEq.md#frag-ce8d1311) · `src/Lib/General/Geometry/SmoothnessCriterion.lean`
-- [`IsChartPresentation`](../../../Shimura/ThetaModuli/FlatClosure.lean/21-IsChartPresentation.md#frag-cfe38127) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
-- [`landsIn_basicOpen`](22-landsIn_basicOpen.md#frag-d3d57f86)
+- [`New.Variety.hasConstFunctions_of_isPullback`](../../../Shimura/AbelianScheme/Basic.lean/26-New.Variety.hasConstFunctions_of_isPullback.md#frag-208294ce) · `src/Lib/Shimura/AbelianScheme/Basic.lean`
 - [`Variety.exists_isRegularOn_riemann_coefficient`](../../../Shimura/ThetaModuli/FamilyFromPoints.lean/17-Variety.exists_isRegularOn_riemann_coefficient.md#frag-d4585bb7) · `src/Lib/Shimura/ThetaModuli/FamilyFromPoints.lean`
-- [`ofSection_ΓSpecIso_inv`](23-ofSection_appTop-and-2-more.md#frag-e1f9954a)
+- [`IsChartPresentation`](../../../Shimura/ThetaModuli/FlatClosure.lean/21-IsChartPresentation.md#frag-cfe38127) · `src/Lib/Shimura/ThetaModuli/FlatClosure.lean`
+- [`of_affine`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/14-of_affine.md#frag-09ce8802) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`HolomorphicAt.exists_isJet`](../../../Shimura/Uniformisation/HolomorphicFamilies.lean/24-HolomorphicAt.exists_isJet.md#frag-6efe0559) · `src/Lib/Shimura/Uniformisation/HolomorphicFamilies.lean`
+- [`ofSection_aeval_eq_eval`](../../../Shimura/Uniformisation/LieExponential.lean/15-ofSection_aeval_eq_eval.md#frag-c6d3f156) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`surjective_fderiv_relations`](../../../Shimura/Uniformisation/LieExponential.lean/16-surjective_fderiv_relations.md#frag-65621d60) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
+- [`exists_point_of_relations_eq_zero`](../../../Shimura/Uniformisation/LieExponential.lean/18-exists_point_of_relations_eq_zero.md#frag-3b08ff06) · `src/Lib/Shimura/Uniformisation/LieExponential.lean`
 - [`exists_isSection_eq_mul`](29-exists_isSection_eq_mul.md#frag-19bbe833)
 <!-- /frag:links -->
 

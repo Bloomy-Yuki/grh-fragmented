@@ -49,7 +49,7 @@ content_hash: d9009563e348
 ## 1 · `isRapid_conjFormY` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a69efd67151c noted=a69efd67151c -->

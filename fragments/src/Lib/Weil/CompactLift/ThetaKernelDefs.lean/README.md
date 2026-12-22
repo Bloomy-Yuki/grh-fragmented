@@ -30,7 +30,7 @@
 | 18 | [`theta_pairWeil_schurCoeffPoly`](18-theta_pairWeil_schurCoeffPoly.md) | lemma | 369–392 | — | — | ⬜ | *not described yet* |
 | 19 | [`thetaKernel`](19-thetaKernel.md) | def | 395–448 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [WeilAction.lean](../../DualPair/WeilAction.lean/README.md)
+**Uses files:** [`src/Lib/Weil/DualPair/WeilAction.lean`](../../DualPair/WeilAction.lean/README.md)
 
-**Used by files:** [DefiniteThetaLift.lean](../DefiniteThetaLift.lean/README.md) · [TwoEdges.lean](../../DualPair/TwoEdges.lean/README.md) · [JetConjugatesAndBounds.lean](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/README.md) · [LiftChains.lean](../../../../New/UpperBound/Objects/LiftChains.lean/README.md)
+**Used by files:** [`src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`](../DefiniteThetaLift.lean/README.md) · [`src/Lib/Weil/DualPair/TwoEdges.lean`](../../DualPair/TwoEdges.lean/README.md) · [`src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`](../../../../New/UpperBound/Kernels/JetConjugatesAndBounds.lean/README.md) · [`src/New/UpperBound/Objects/LiftChains.lean`](../../../../New/UpperBound/Objects/LiftChains.lean/README.md)
 <!-- /frag:index -->

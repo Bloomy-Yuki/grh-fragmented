@@ -46,8 +46,8 @@ content_hash: f61c2cc16c79
 - [`landsIn_top`](../LineBundles.lean/03-landsIn_inf-and-3-more.md#frag-126cfbff) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
-- [`dense_smoothLocus_of_isDenseFamily`](20-dense_smoothLocus_of_isDenseFamily.md#frag-029be1dd)
 - [`stalk_eq_zero_of_dense`](19-stalk_eq_zero_of_dense.md#frag-16473499)
+- [`dense_smoothLocus_of_isDenseFamily`](20-dense_smoothLocus_of_isDenseFamily.md#frag-029be1dd)
 <!-- /frag:links -->
 
 <a id="frag-def6da24"></a>

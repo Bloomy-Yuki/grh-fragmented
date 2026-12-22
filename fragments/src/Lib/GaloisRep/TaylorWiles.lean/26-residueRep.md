@@ -49,28 +49,28 @@ content_hash: 857ad9e1a512
 - [`Gf.componentOn_mem_stdLevel`](../../Adelic/Unitary/ComponentsAndBlockSums.lean/12-Gf.atPlace_componentOn-and-2-more.md#frag-897fb8ee) · `src/Lib/Adelic/Unitary/ComponentsAndBlockSums.lean`
 
 **Used by:**
+- [`residueRep_apply_coe`](27-residueRep_apply_coe.md#frag-8ad83edf)
+- [`mem_formsOfLevel_empty_iff_residueRep_fixed`](28-mem_formsOfLevel_empty_iff_residueRep_fixed.md#frag-820ec8b2)
+- [`residueRep_mulSingle`](30-residueRep_mulSingle.md#frag-5218783a)
+- [`residueRep_mem_localOperators`](31-residueRep_mem_localOperators.md#frag-657dd073)
 - [`exists_higman_operator`](35-exists_higman_operator.md#frag-05891d19)
 - [`exists_mul_traceElement_tameGenerator_eq_frob`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/05-exists_mul_traceElement_tameGenerator_eq_frob.md#frag-0fa07a5e) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`heckeAction_mul_norm_mul_eq_zero`](../../../New/Congruences/FirstOrder/TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-12648ab3) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`norm_mul_heckeAction_apply`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/11-norm_mul_heckeAction_apply.md#frag-2fcc569d) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`exists_norm_apply_eq_smul`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/08-exists_norm_apply_eq_smul.md#frag-46914740) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`residueRep_mulSingle`](30-residueRep_mulSingle.md#frag-5218783a)
-- [`mem_formsOfLevel_empty_iff_residueRep_fixed`](28-mem_formsOfLevel_empty_iff_residueRep_fixed.md#frag-54d628f2)
-- [`sum_mul_residueRep_apply_eq_smul`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/12-sum_mul_residueRep_apply_eq_smul.md#frag-560156d1) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
-- [`residueRep_mem_localOperators`](31-residueRep_mem_localOperators.md#frag-657dd073)
-- [`placeRep`](../../../New/Congruences/FirstOrder/TiedTraces.lean/07-placeRep-and-1-more.md#frag-770d34e6) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
-- [`residueRep_apply_coe`](27-residueRep_apply_coe.md#frag-8ad83edf)
-- [`exists_deformed_norm_family`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/07-exists_deformed_norm_family.md#frag-979bd08a) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`exists_deformed_norm_family`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/07-exists_deformed_norm_family.md#frag-e1af716a) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`exists_norm_apply_eq_smul`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/08-exists_norm_apply_eq_smul.md#frag-869999ec) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`norm_mul_heckeAction_apply`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/11-norm_mul_heckeAction_apply.md#frag-d8210bc6) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`sum_mul_residueRep_apply_eq_smul`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/12-sum_mul_residueRep_apply_eq_smul.md#frag-e99b4d22) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
 - [`smul_top_coeff_mem_ellIntegralForms`](../../../New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean/13-smul_top_coeff_mem_ellIntegralForms.md#frag-c63ec8ba) · `src/New/Congruences/FirstOrder/AuxiliaryPrimeTie.lean`
+- [`placeRep`](../../../New/Congruences/FirstOrder/TiedTraces.lean/07-placeRep-and-1-more.md#frag-770d34e6) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`commute_heckeAction_residueRep`](../../../New/Congruences/FirstOrder/TiedTraces.lean/08-commute_heckeAction_residueRep.md#frag-cde45a6e) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 - [`norm_mul_traceElement_tameGenerator_eq_zero`](../../../New/Congruences/FirstOrder/TiedTraces.lean/28-norm_mul_traceElement_tameGenerator_eq_zero.md#frag-f0e38fb9) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
+- [`heckeAction_mul_norm_mul_eq_zero`](../../../New/Congruences/FirstOrder/TiedTraces.lean/33-heckeAction_mul_norm_mul_eq_zero.md#frag-12648ab3) · `src/New/Congruences/FirstOrder/TiedTraces.lean`
 <!-- /frag:links -->
 
 <a id="frag-04509f30"></a>
 ## 1 · `residueRep` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5cbed7d609b1 noted=5cbed7d609b1 -->

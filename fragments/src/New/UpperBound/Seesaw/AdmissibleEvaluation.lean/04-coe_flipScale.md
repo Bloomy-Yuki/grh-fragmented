@@ -47,7 +47,7 @@ content_hash: adc94dc2a63e
 ## 1 · `coe_flipScale` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c0a57c8b8fa2 noted=c0a57c8b8fa2 -->

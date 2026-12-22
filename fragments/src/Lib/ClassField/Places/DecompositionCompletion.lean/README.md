@@ -48,7 +48,7 @@
 | 36 | [`relIndex_decompGroup_eq`](36-relIndex_decompGroup_eq.md) | lemma | 863–872 | — | — | ⬜ | *not described yet* |
 | 37 | [`decompGroup_le`](37-decompGroup_le.md) | lemma | 875–903 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LocalFields.lean](../LocalFields.lean/README.md) · [AxTheorem.lean](../../../PadicHodge/PeriodRings/AxTheorem.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/Places/LocalFields.lean`](../LocalFields.lean/README.md) · [`src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`](../../../PadicHodge/PeriodRings/AxTheorem.lean/README.md)
 
-**Used by files:** [SemisimpleRepresentations.lean](../../../GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/README.md) · [Basic.lean](../../../PadicHodge/Crystalline/Basic.lean/README.md)
+**Used by files:** [`src/Lib/GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean`](../../../GaloisRep/Pseudocharacter/SemisimpleRepresentations.lean/README.md) · [`src/Lib/PadicHodge/Crystalline/Basic.lean`](../../../PadicHodge/Crystalline/Basic.lean/README.md)
 <!-- /frag:index -->

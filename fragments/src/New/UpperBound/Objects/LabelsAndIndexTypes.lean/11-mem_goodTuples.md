@@ -43,15 +43,15 @@ content_hash: 2fe5cda529fd
 
 **Used by:**
 - [`isLiftSetting_descentPair`](../../../Congruences/GaloisRepresentations/AttachedRepresentations.lean/03-isLiftSetting_descentPair.md#frag-26b3ecce) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`hyperplaneSum_mul_e₀`](27-hyperplaneSum_mul_e0.md#frag-a471f752)
 - [`New.re_coeff_one_sub_sum_tupleIdem_le`](../../../Spanning/MainTerm/BadTypes.lean/07-New.re_coeff_one_sub_sum_tupleIdem_le.md#frag-a7700a4a) · `src/New/Spanning/MainTerm/BadTypes.lean`
+- [`hyperplaneSum_mul_e₀`](27-hyperplaneSum_mul_e0.md#frag-a471f752)
 <!-- /frag:links -->
 
 <a id="frag-940ee384"></a>
 ## 1 · `mem_goodTuples` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9b1c680961b2 noted=9b1c680961b2 -->

@@ -56,7 +56,7 @@ content_hash: 7ae4af577d6a
 ## 1 · `isCrystallineUpTo_tateTwistHom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a605a8bd25ea noted=a605a8bd25ea -->

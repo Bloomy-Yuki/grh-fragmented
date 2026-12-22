@@ -38,11 +38,11 @@ content_hash: bb3fb9aaf327
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`newtonPoly_succ`, `newtonPoly_zero`](18-newtonPoly_zero-and-1-more.md#frag-32f5fb3e)
-- [`eval_newtonPoly`](19-eval_newtonPoly.md#frag-4d2df788)
-- [`exists_eq_nat_mul_of_eval_newtonPoly_eq_zero`](21-exists_eq_nat_mul_of_eval_newtonPoly_eq_zero.md#frag-8a4348f1)
 - [`New.GaloisRep.exists_attached_of_isApproximatingMonoid`](../../Main/SplitCase.lean/05-New.GaloisRep.exists_attached_of_isApproximatingMonoid.md#frag-9d460db0) · `src/Lib/GaloisRep/Main/SplitCase.lean`
+- [`newtonPoly_zero`, `newtonPoly_succ`](18-newtonPoly_zero-and-1-more.md#frag-a9aeedea)
+- [`eval_newtonPoly`](19-eval_newtonPoly.md#frag-4d2df788)
 - [`eval_newtonPoly_eq_pow_mul_prod_of_pow_succ_eq_smul`](20-eval_newtonPoly_eq_pow_mul_prod_of_pow_succ_eq_smul.md#frag-d5bee754)
+- [`exists_eq_nat_mul_of_eval_newtonPoly_eq_zero`](21-exists_eq_nat_mul_of_eval_newtonPoly_eq_zero.md#frag-8a4348f1)
 - [`exists_rep_of_trace_identities`](27-exists_rep_of_trace_identities.md#frag-ecd6d02a)
 <!-- /frag:links -->
 
@@ -50,7 +50,7 @@ content_hash: bb3fb9aaf327
 ## 1 · `newtonPoly` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=134d62842f31 noted=134d62842f31 -->

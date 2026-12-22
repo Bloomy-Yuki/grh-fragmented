@@ -56,7 +56,7 @@ content_hash: efced4877d58
 ## 1 · `exists_fundamental_domain_freeLattice` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=698127b6c6da noted=698127b6c6da -->

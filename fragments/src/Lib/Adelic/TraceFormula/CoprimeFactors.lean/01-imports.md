@@ -35,16 +35,16 @@ content_hash: c58fd41a7800
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/TraceFormula/CoprimeFactors.lean` L2–56](../../../../../../src/Lib/Adelic/TraceFormula/CoprimeFactors.lean#L2-L56) · **File overview:** [CoprimeFactors.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/TraceFormula/FibreIntegral.lean`](../FibreIntegral.lean/README.md)
+- [`src/Lib/General/LinearAlgebra/Eigenvalues.lean`](../../../General/LinearAlgebra/Eigenvalues.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-d994e352"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ade16ba5b5ec noted=ade16ba5b5ec -->
@@ -56,10 +56,7 @@ import Lib.General.LinearAlgebra.Eigenvalues
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-79b06360"></a>

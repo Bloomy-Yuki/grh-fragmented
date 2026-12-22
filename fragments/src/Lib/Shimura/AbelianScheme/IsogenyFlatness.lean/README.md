@@ -21,7 +21,7 @@
 | 9 | [`flat_of_isPullback_of_map_maximalIdeal_eq`](09-flat_of_isPullback_of_map_maximalIdeal_eq.md) | lemma | 223–243 | — | — | ⬜ | *not described yet* |
 | 10 | [`isIsogeny_of_locallyQuasiFinite`](10-isIsogeny_of_locallyQuasiFinite.md) | lemma | 246–309 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GeometricPoints.lean](../../../General/Geometry/GeometricPoints.lean/README.md) · [PointsOfProperSchemes.lean](../../../General/Geometry/PointsOfProperSchemes.lean/README.md)
+**Uses files:** [`src/Lib/General/Geometry/GeometricPoints.lean`](../../../General/Geometry/GeometricPoints.lean/README.md) · [`src/Lib/General/Geometry/PointsOfProperSchemes.lean`](../../../General/Geometry/PointsOfProperSchemes.lean/README.md)
 
-**Used by files:** [Model.lean](../../HeckeTower/Model.lean/README.md) · [TorusModel.lean](../../Uniformisation/TorusModel.lean/README.md)
+**Used by files:** [`src/Lib/Shimura/HeckeTower/Model.lean`](../../HeckeTower/Model.lean/README.md) · [`src/Lib/Shimura/Uniformisation/TorusModel.lean`](../../Uniformisation/TorusModel.lean/README.md)
 <!-- /frag:index -->

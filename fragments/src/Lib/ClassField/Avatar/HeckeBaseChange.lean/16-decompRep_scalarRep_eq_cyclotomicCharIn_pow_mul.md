@@ -54,7 +54,7 @@ content_hash: 8f82fa486ca7
 ## 1 · `decompRep_scalarRep_eq_cyclotomicCharIn_pow_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b5810caddcd8 noted=b5810caddcd8 -->

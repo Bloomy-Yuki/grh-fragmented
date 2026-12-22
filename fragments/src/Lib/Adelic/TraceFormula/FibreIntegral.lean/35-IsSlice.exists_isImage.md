@@ -46,8 +46,8 @@ content_hash: 58c5b15d4d4c
 - [`IsSlice.fibreIntegral_conj_eq`](33-IsSlice.fibreIntegral_conj_eq.md#frag-7921a06b)
 
 **Used by:**
-- [`IsInvariantDistribution.eq_zero_of_isImage`](37-IsInvariantDistribution.eq_zero_of_isImage.md#frag-67488762)
 - [`IsInvariantDistribution.exists_linearMap_eq_of_isImage`](36-IsInvariantDistribution.exists_linearMap_eq_of_isImage.md#frag-ffc35287)
+- [`IsInvariantDistribution.eq_zero_of_isImage`](37-IsInvariantDistribution.eq_zero_of_isImage.md#frag-67488762)
 <!-- /frag:links -->
 
 <a id="frag-c325d0e0"></a>

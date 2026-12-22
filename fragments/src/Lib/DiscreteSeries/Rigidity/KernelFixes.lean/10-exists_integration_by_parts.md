@@ -53,8 +53,8 @@ content_hash: 34a22d52145a
 - [`eq_unitaryLiePart_add_I_smul`](../../FlenstedJensen/RightDerivatives.lean/09-eq_unitaryLiePart_add_I_smul.md#frag-a72e2f1a) · `src/Lib/DiscreteSeries/FlenstedJensen/RightDerivatives.lean`
 
 **Used by:**
-- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`integratedRep_dsKernel_casimir`](11-integratedRep_dsKernel_casimir.md#frag-5057346b)
+- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 <!-- /frag:links -->
 
 <a id="frag-c231ff82"></a>

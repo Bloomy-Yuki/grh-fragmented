@@ -58,10 +58,10 @@ content_hash: 911fccfb24dd
 - [`fockMoment_zero`](../../Fock/WeightedNorms.lean/03-integrable_fockVector-and-4-more.md#frag-9572b37a) · `src/Lib/Weil/Fock/WeightedNorms.lean`
 
 **Used by:**
-- [`exists_tsum_thetaTerm_schrodingerOp_le`](../ThetaIntegrals.lean/10-exists_tsum_thetaTerm_schrodingerOp_le.md#frag-56c04f4a) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
 - [`pairTheta_decay_of_onto`](13-pairTheta_decay_of_onto.md#frag-699189fe)
-- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-beca78fc) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 - [`pairTheta_decay_of_injective`](14-pairTheta_decay_of_injective.md#frag-e0c941dd)
+- [`exists_tsum_thetaTerm_schrodingerOp_le`](../ThetaIntegrals.lean/10-exists_tsum_thetaTerm_schrodingerOp_le.md#frag-56c04f4a) · `src/Lib/Weil/DualPair/ThetaIntegrals.lean`
+- [`exists_norm_theta_sub_zeroTerm_le`](../../../../New/OneLift/FalseLifts/HyperbolicPlaneStep.lean/10-exists_norm_theta_sub_zeroTerm_le.md#frag-beca78fc) · `src/New/OneLift/FalseLifts/HyperbolicPlaneStep.lean`
 <!-- /frag:links -->
 
 <a id="frag-74c10af4"></a>

@@ -39,19 +39,19 @@ content_hash: dc6d7ee0a446
 - [`specMap`](../../../General/Geometry/LineBundles.lean/02-specMap-and-2-more.md#frag-2e4b11ca) · `src/Lib/General/Geometry/LineBundles.lean`
 
 **Used by:**
+- [`IsTwistedReduction.exists_comp_eq_smul`](../HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-e1db40fb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
+- [`vanishesAlong_iff`](14-vanishesAlong_iff.md#frag-c13fc618)
+- [`IsLocalEquation`](16-IsLocalEquation.md#frag-f52535be)
 - [`map_eq_zero_of_vanishesAlong_of_sections`](19-map_eq_zero_of_vanishesAlong_of_sections.md#frag-1ff356d2)
 - [`vanishesAlong_of_map_pow_card_eq_zero`](21-vanishesAlong_of_map_pow_card_eq_zero.md#frag-5317c832)
 - [`exists_param_pow_card_eq_zero`](26-exists_param_pow_card_eq_zero.md#frag-b14b77e4)
-- [`vanishesAlong_iff`](14-vanishesAlong_iff.md#frag-c13fc618)
-- [`IsTwistedReduction.exists_comp_eq_smul`](../HeckeNeighbours.lean/29-IsTwistedReduction.exists_comp_eq_smul.md#frag-e1db40fb) · `src/Lib/Shimura/CongruenceRelation/HeckeNeighbours.lean`
-- [`IsLocalEquation`](16-IsLocalEquation.md#frag-f52535be)
 <!-- /frag:links -->
 
 <a id="frag-27e310cd"></a>
 ## 1 · `VanishesAlong` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=012cf68a78fc noted=012cf68a78fc -->

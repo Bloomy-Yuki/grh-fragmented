@@ -56,8 +56,8 @@ content_hash: 077dd6f1560d
 - [`v_locMap_le_one_iff`](../../../Adelic/Adeles/Basic.lean/22-v_locMap_le_one_iff-and-1-more.md#frag-ffc79fc3) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`isMatchingLevel_congruenceLevel`](31-isMatchingLevel_congruenceLevel.md#frag-a4ead7ba)
 - [`galoisGf_mem_localLevel_congruenceLevel_iff`](30-galoisGf_mem_localLevel_congruenceLevel_iff.md#frag-c47be7cf)
+- [`isMatchingLevel_congruenceLevel`](31-isMatchingLevel_congruenceLevel.md#frag-a4ead7ba)
 <!-- /frag:links -->
 
 <a id="frag-98973f4a"></a>

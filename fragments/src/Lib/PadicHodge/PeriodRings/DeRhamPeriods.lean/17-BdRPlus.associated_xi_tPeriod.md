@@ -44,8 +44,8 @@ content_hash: b1390dd005b9
 - [`associated_mu_mul_p_tPeriodAmax`](09-associated_mu_mul_p_tPeriodAmax-and-2-more.md#frag-c849dd10)
 
 **Used by:**
-- [`prime_tPeriod`](../../TateSen.lean/10-prime_tPeriod.md#frag-3013d8ae) · `src/Lib/PadicHodge/TateSen.lean`
 - [`exists_isHodgeFrame`](../../Crystalline/HodgeTateJumps.lean/09-exists_isHodgeFrame.md#frag-5bcd8a08) · `src/Lib/PadicHodge/Crystalline/HodgeTateJumps.lean`
+- [`prime_tPeriod`](../../TateSen.lean/10-prime_tPeriod.md#frag-3013d8ae) · `src/Lib/PadicHodge/TateSen.lean`
 - [`algebraMap_mem_hodgeFil_iff_xi_pow_dvd`](../../TateSen.lean/13-algebraMap_mem_hodgeFil_iff_xi_pow_dvd.md#frag-8814520b) · `src/Lib/PadicHodge/TateSen.lean`
 <!-- /frag:links -->
 

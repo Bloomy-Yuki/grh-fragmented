@@ -62,8 +62,8 @@ content_hash: cfd233f011ab
 - [`subsingleton_H_freeAb_tiltPointsSum`](16-subsingleton_H_freeAb_tiltPointsSum.md#frag-143f8364)
 
 **Used by:**
-- [`isCohomEquiv_gluing_generic`](24-isCohomEquiv_gluing_generic.md#frag-29f78887)
 - [`isCohomEquiv_gluing_tilt`](23-isCohomEquiv_gluing_tilt.md#frag-4bad65bd)
+- [`isCohomEquiv_gluing_generic`](24-isCohomEquiv_gluing_generic.md#frag-29f78887)
 <!-- /frag:links -->
 
 <a id="frag-18e7ec0d"></a>

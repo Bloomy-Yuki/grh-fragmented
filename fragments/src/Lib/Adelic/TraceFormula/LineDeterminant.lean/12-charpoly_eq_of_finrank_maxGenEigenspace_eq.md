@@ -47,7 +47,7 @@ content_hash: 2b055e5b68ef
 ## 1 · `charpoly_eq_of_finrank_maxGenEigenspace_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c2b1d2c5d7e7 noted=c2b1d2c5d7e7 -->

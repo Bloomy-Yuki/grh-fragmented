@@ -47,19 +47,19 @@ content_hash: cef8be26adf8
 - [`radicalCentre`](../../../Adelic/Witt/IwasawaDecomposition.lean/13-radicalCentre.md#frag-93fa8b64) · `src/Lib/Adelic/Witt/IwasawaDecomposition.lean`
 
 **Used by:**
-- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-35004703) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
-- [`centreCoeff_rat_mul`](08-centreCoeff_rat_mul.md#frag-3ebe8aaa)
 - [`centreCoeff_mul_right_sub_smul`](04-centreCoeff_mul_right_sub_smul.md#frag-53347e1b)
-- [`borderedCentreCoeff_eq_quotMean`](36-borderedCentreCoeff_eq_quotMean.md#frag-66c3a949)
-- [`centreCoeff_radicalCentre_mul`](07-centreCoeff_radicalCentre_mul.md#frag-bdf8fdf7)
 - [`continuous_centreCoeff`](06-continuous_centreCoeff.md#frag-bf6bb5b2)
+- [`centreCoeff_radicalCentre_mul`](07-centreCoeff_radicalCentre_mul.md#frag-bdf8fdf7)
+- [`centreCoeff_rat_mul`](08-centreCoeff_rat_mul.md#frag-3ebe8aaa)
+- [`borderedCentreCoeff_eq_quotMean`](36-borderedCentreCoeff_eq_quotMean.md#frag-66c3a949)
+- [`New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_eq_zero`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/11-New.Exchange.IsEquivariantLift.apply_eq_zero_of_centreCoeff_.md#frag-35004703) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-9f1cb013"></a>
 ## 1 · `isContPeriodic_radicalCentre` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=03211ef21be4 noted=03211ef21be4 -->

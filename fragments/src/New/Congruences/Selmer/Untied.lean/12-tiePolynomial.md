@@ -43,17 +43,17 @@ content_hash: 529cebd3b97c
 - [`idOrConjInv`](../../../../Lib/ClassField/Global/CMSplittingCharacters.lean/31-idOrConjInv.md#frag-ddee9d24) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 
 **Used by:**
-- [`gaussVal_tiePolynomial_le`](../Line.lean/09-gaussVal_tiePolynomial_le.md#frag-143ba3a7) · `src/New/Congruences/Selmer/Line.lean`
+- [`gaussVal_tiePolynomial_le`](../Line.lean/09-gaussVal_tiePolynomial_le.md#frag-d6061756) · `src/New/Congruences/Selmer/Line.lean`
 - [`exists_boundsSelmer_and_eval_dvd`](../Line.lean/13-exists_boundsSelmer_and_eval_dvd.md#frag-702e2ced) · `src/New/Congruences/Selmer/Line.lean`
-- [`IsTiedPrimes.relLength_tied_le`](22-IsTiedPrimes.relLength_tied_le.md#frag-985819da)
 - [`exists_boundsSelmer_ellVal_eval_le`](../Line.lean/15-exists_boundsSelmer_ellVal_eval_le.md#frag-a00ebb9a) · `src/New/Congruences/Selmer/Line.lean`
+- [`IsTiedPrimes.relLength_tied_le`](22-IsTiedPrimes.relLength_tied_le.md#frag-985819da)
 <!-- /frag:links -->
 
 <a id="frag-67075414"></a>
 ## 1 · `tiePolynomial` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8a543296e803 noted=8a543296e803 -->

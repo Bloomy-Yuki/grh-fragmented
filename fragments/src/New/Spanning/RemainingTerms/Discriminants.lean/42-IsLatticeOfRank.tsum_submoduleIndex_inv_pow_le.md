@@ -50,7 +50,7 @@ content_hash: 62bbecf8c89f
 ## 1 · `IsLatticeOfRank.tsum_submoduleIndex_inv_pow_le` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cd5e0baf0025 noted=cd5e0baf0025 -->

@@ -41,22 +41,22 @@ content_hash: 9a11613e9041
 - [`besselLatticeBasis`](../../Bessel/Basic.lean/40-besselLatticeBasis.md#frag-d8ed00e5) · `src/New/Spanning/Bessel/Basic.lean`
 
 **Used by:**
-- [`unipotentChar_eq_of_mem_principalLevel`](43-unipotentChar_eq_of_mem_principalLevel.md#frag-17e3c68b)
-- [`range_inclHFin`](07-range_inclHFin.md#frag-6f40b9d1)
 - [`IsFillingData.testFunction_mulVec`](../../MainTerm/SiegelTopBound.lean/14-IsFillingData.testFunction_mulVec.md#frag-734f1e39) · `src/New/Spanning/MainTerm/SiegelTopBound.lean`
-- [`reduction_inclHFin_mem_reducedImage_besselH`](../ReducedGroups.lean/25-reduction_inclHFin_mem_reducedImage_besselH.md#frag-746a9225) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
+- [`range_inclHFin`](07-range_inclHFin.md#frag-6f40b9d1)
+- [`classRep_mem_besselS`](10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-fcf5d919)
+- [`unipotentChar_eq_of_mem_principalLevel`](43-unipotentChar_eq_of_mem_principalLevel.md#frag-17e3c68b)
 - [`eq_and_mem_classUnipotent_of_besselS`](46-eq_and_mem_classUnipotent_of_besselS.md#frag-8116b4fe)
 - [`mem_besselU_of_reduction_eq_one`](../Moments.lean/27-mem_besselU_of_reduction_eq_one.md#frag-8787b5d4) · `src/New/Spanning/Unfolding/Moments.lean`
-- [`translateByClassReps_mem_besselS`](../SquareExpansion.lean/11-translateByClassReps_mem_besselS.md#frag-a7ba4056) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`reduction_inclHFin_mem_reducedImage_besselH`](../ReducedGroups.lean/25-reduction_inclHFin_mem_reducedImage_besselH.md#frag-746a9225) · `src/New/Spanning/Unfolding/ReducedGroups.lean`
 - [`exists_eq_unipotent_mul_inclX`](../SeriesPeriod.lean/18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`classRep_mem_besselS`](10-classBasis_eq_latticeBasis_mul_classRep-and-5-more.md#frag-fcf5d919)
+- [`translateByClassReps_mem_besselS`](../SquareExpansion.lean/11-translateByClassReps_mem_besselS.md#frag-a7ba4056) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-1b918c8c"></a>
 ## 1 · `inclHFin_mem_besselH` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45ac022519f9 noted=45ac022519f9 -->

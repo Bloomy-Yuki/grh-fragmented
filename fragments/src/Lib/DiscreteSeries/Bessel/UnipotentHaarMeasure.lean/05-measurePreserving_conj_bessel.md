@@ -52,10 +52,10 @@ content_hash: d286e7730968
 - [`New.measure_sublevel_ne_zero`, `New.isCompact_U_norm_le`](../../Haar/TotalMass.lean/17-New.isCompact_U_norm_le-and-1-more.md#frag-fc00b432) · `src/Lib/DiscreteSeries/Haar/TotalMass.lean`
 
 **Used by:**
+- [`IsUnimodularHaar.of_freeEntries`](07-IsUnimodularHaar.of_freeEntries.md#frag-dbf9081c)
+- [`Shape.besselGraphMeasure_isMulRightInvariant`](../../../../New/Spanning/Bessel/Average.lean/08-Shape.besselGraphMeasure_isMulRightInvariant.md#frag-bfc8c5ba) · `src/New/Spanning/Bessel/Average.lean`
 - [`lintegral_fixerHaar_eq_inv`](../../../../New/Spanning/Bessel/MeanValue.lean/03-lintegral_fixerHaar_eq_inv.md#frag-08302b96) · `src/New/Spanning/Bessel/MeanValue.lean`
 - [`New.IsBesselFunction.integral_mul_conj_embedH_mul`](../../../../New/Spanning/Bessel/Orthonormality.lean/02-New.IsBesselFunction.integral_mul_conj_embedH_mul.md#frag-b6fe0687) · `src/New/Spanning/Bessel/Orthonormality.lean`
-- [`Shape.besselGraphMeasure_isMulRightInvariant`](../../../../New/Spanning/Bessel/Average.lean/08-Shape.besselGraphMeasure_isMulRightInvariant.md#frag-bfc8c5ba) · `src/New/Spanning/Bessel/Average.lean`
-- [`IsUnimodularHaar.of_freeEntries`](07-IsUnimodularHaar.of_freeEntries.md#frag-dbf9081c)
 <!-- /frag:links -->
 
 <a id="frag-1623bc51"></a>

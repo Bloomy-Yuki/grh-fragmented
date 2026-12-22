@@ -50,7 +50,7 @@ content_hash: 4dd316a5a793
 ## 1 · `relDifferent_spec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eb00a7142f13 noted=eb00a7142f13 -->

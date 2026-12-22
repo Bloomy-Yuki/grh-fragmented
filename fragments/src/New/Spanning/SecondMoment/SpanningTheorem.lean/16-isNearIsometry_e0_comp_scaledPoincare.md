@@ -56,7 +56,7 @@ content_hash: d683bf42de50
 ## 1 · `isNearIsometry_e₀_comp_scaledPoincare` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d49a8a54be8a noted=d49a8a54be8a -->

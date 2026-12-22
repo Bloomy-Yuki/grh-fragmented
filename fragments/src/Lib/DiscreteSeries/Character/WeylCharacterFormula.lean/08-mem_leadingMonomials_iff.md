@@ -39,16 +39,16 @@ content_hash: 3d1f192d5e32
 - [`leadingMonomials`](07-leadingMonomials.md#frag-662bb7ad)
 
 **Used by:**
-- [`single_sub_single_mem_leadingMonomials`](09-single_sub_single_mem_leadingMonomials.md#frag-67d6aa2f)
-- [`coeff_top_of_isConeSeriesMultiple`](../FormalDegree.lean/05-coeff_top_of_isConeSeriesMultiple.md#frag-94f38a42) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
 - [`lowerCount_dotProduct_lt_of_coeff_ne_zero`](../FormalDegree.lean/04-lowerCount_dotProduct_lt_of_coeff_ne_zero.md#frag-bacdb850) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`coeff_top_of_isConeSeriesMultiple`](../FormalDegree.lean/05-coeff_top_of_isConeSeriesMultiple.md#frag-94f38a42) · `src/Lib/DiscreteSeries/Character/FormalDegree.lean`
+- [`single_sub_single_mem_leadingMonomials`](09-single_sub_single_mem_leadingMonomials.md#frag-67d6aa2f)
 <!-- /frag:links -->
 
 <a id="frag-7884952d"></a>
 ## 1 · `mem_leadingMonomials_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=14384261c77d noted=14384261c77d -->

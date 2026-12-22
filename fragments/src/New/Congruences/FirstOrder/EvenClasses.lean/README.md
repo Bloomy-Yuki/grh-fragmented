@@ -21,7 +21,7 @@
 | 9 | [`IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero`](09-IsTameGeneratorFamily.mem_selmerModule_of_tame_eq_zero.md) | lemma | 201–240 | — | — | ⬜ | *not described yet* |
 | 10 | [`New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses`](10-New.Selmer.eq_zero_of_forall_mem_Z1_of_mem_evenClasses.md) | lemma | 243–282 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [TameSelmerCocycles.lean](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/README.md) · [PadicLimitsValuation.lean](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/README.md) · [AuxiliaryPrimes.lean](../../Selmer/AuxiliaryPrimes.lean/README.md)
+**Uses files:** [`src/Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean`](../../../../Lib/ClassField/GaloisCohomology/TameSelmerCocycles.lean/README.md) · [`src/Lib/General/NumberTheory/PadicLimitsValuation.lean`](../../../../Lib/General/NumberTheory/PadicLimitsValuation.lean/README.md) · [`src/New/Congruences/Selmer/AuxiliaryPrimes.lean`](../../Selmer/AuxiliaryPrimes.lean/README.md)
 
-**Used by files:** [KummerMaps.lean](../KummerMaps.lean/README.md) · [TateTwistCocycles.lean](../TateTwistCocycles.lean/README.md) · [TwistingTheorem.lean](../../Selmer/TwistingTheorem.lean/README.md)
+**Used by files:** [`src/New/Congruences/FirstOrder/KummerMaps.lean`](../KummerMaps.lean/README.md) · [`src/New/Congruences/FirstOrder/TateTwistCocycles.lean`](../TateTwistCocycles.lean/README.md) · [`src/New/Congruences/Selmer/TwistingTheorem.lean`](../../Selmer/TwistingTheorem.lean/README.md)
 <!-- /frag:index -->

@@ -46,15 +46,15 @@ content_hash: 411ae6e8943c
 - [`mem_unipotent_iff_mem_besselU`](../PoincareSeries.lean/42-mem_unipotent_iff_mem_besselU.md#frag-22ad1bc2) · `src/New/Spanning/Unfolding/PoincareSeries.lean`
 
 **Used by:**
-- [`exists_ratBessel_mul_mem_coset`](20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c)
 - [`exists_eq_unipotent_mul_inclX`](18-exists_eq_unipotent_mul_inclX.md#frag-b0640bf7)
+- [`exists_ratBessel_mul_mem_coset`](20-exists_ratBessel_mul_mem_coset.md#frag-acaeea7c)
 <!-- /frag:links -->
 
 <a id="frag-c2e36ff0"></a>
 ## 1 · `adelicToFin_adelicEquiv_mem_besselU` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0ff70855a69b noted=0ff70855a69b -->

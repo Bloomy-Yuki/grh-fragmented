@@ -47,7 +47,7 @@ content_hash: c01e16b4e695
 ## 1 · `mul_radical_mem_iwasawaSet_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c558c9385dd6 noted=c558c9385dd6 -->

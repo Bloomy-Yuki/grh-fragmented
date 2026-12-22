@@ -55,7 +55,7 @@ content_hash: a79a2d97763b
 ## 1 · `DescentPair.blockDatum_eq_vacuumDatum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=29eb2228b8c9 noted=29eb2228b8c9 -->

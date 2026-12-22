@@ -54,7 +54,7 @@ content_hash: 31d465bc5ac0
 ## 1 · `norm_ringEquiv_intVacuum_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b74e91c8f396 noted=b74e91c8f396 -->

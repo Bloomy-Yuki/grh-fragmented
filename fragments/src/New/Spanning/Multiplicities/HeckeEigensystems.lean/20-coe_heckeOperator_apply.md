@@ -48,16 +48,16 @@ content_hash: 2cafcfce05a1
 - [`coe_principalHeckeSplit_apply`](11-coe_principalHeckeSplit_apply.md#frag-df0634a4)
 
 **Used by:**
-- [`exists_mem_eigenPart_of_heckeSplit_eq_smul`](33-exists_mem_eigenPart_of_heckeSplit_eq_smul.md#frag-04a38925)
-- [`hasHeckePolynomial_of_mem_eigenPart`](22-mem_eigenPart-and-2-more.md#frag-e0fa985d)
 - [`exists_isMainSummand_descentPair`](../../../Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
+- [`hasHeckePolynomial_of_mem_eigenPart`](22-mem_eigenPart-and-2-more.md#frag-e0fa985d)
+- [`exists_mem_eigenPart_of_heckeSplit_eq_smul`](33-exists_mem_eigenPart_of_heckeSplit_eq_smul.md#frag-04a38925)
 <!-- /frag:links -->
 
 <a id="frag-390b6759"></a>
 ## 1 · `coe_heckeOperator_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fcda8d5ee600 noted=fcda8d5ee600 -->

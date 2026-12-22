@@ -46,7 +46,7 @@ content_hash: 92f337fb2ab8
 ## 1 · `isTopIndex_of_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aaafdd39b1a0 noted=aaafdd39b1a0 -->

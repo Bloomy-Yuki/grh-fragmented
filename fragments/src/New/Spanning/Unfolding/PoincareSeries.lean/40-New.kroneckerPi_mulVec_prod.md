@@ -45,7 +45,7 @@ content_hash: 13797df11304
 ## 1 · `New.kroneckerPi_mulVec_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ba8465369a4b noted=ba8465369a4b -->

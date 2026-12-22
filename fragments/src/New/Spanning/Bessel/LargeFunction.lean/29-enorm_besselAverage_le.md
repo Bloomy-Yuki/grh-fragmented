@@ -45,15 +45,15 @@ content_hash: 3ebd162a8502
 - [`enorm_besselIntegrand`](23-continuous_besselIntegrand-and-1-more.md#frag-9069039a)
 
 **Used by:**
-- [`integrable_besselAverage`](30-integrable_besselAverage.md#frag-41981a6f)
 - [`scaledBesselLength_pow_mul_enorm_besselAverage_le`](../CutTailBound.lean/07-scaledBesselLength_pow_mul_enorm_besselAverage_le.md#frag-f28ee18a) · `src/New/Spanning/Bessel/CutTailBound.lean`
+- [`integrable_besselAverage`](30-integrable_besselAverage.md#frag-41981a6f)
 <!-- /frag:links -->
 
 <a id="frag-f3faa253"></a>
 ## 1 · `enorm_besselAverage_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c1314a377b21 noted=c1314a377b21 -->

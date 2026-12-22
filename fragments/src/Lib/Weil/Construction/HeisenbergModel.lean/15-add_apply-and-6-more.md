@@ -47,39 +47,39 @@ content_hash: b0130d858ae2
 
 **Used by:**
 - [`heisenbergRep`](18-heisenbergRep.md#frag-d04fe2e9)
-- [`weilOp_inv_mul_weilOp_mul_weilOp`](../WeilOperators.lean/06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-622e0045) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`OrthogonalSum.exists_restriction`](../WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-6e578590) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`slice_realHeisenbergOp_vacElem_apply`](../../../SiegelWeil/Tower/TestVector.lean/13-slice_realHeisenbergOp_vacElem_apply.md#frag-c6226b7a) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`lineTermReal_tateVector`](../../../SiegelWeil/Tower/TestVector.lean/20-lineTermReal_tateVector.md#frag-8941b05d) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
 - [`map_omega`](../ProductsAndTransport.lean/18-map_omega.md#frag-9070c3be) · `src/Lib/Weil/Construction/ProductsAndTransport.lean`
 - [`integrated_integrated`](../VacuumProjections.lean/14-integrated_integrated.md#frag-b9284621) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`weilOp_inv_mul_weilOp_mul_weilOp`](../WeilOperators.lean/06-weilOp_inv_mul_weilOp_mul_weilOp.md#frag-622e0045) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.exists_restriction`](../WeilOperators.lean/32-OrthogonalSum.exists_restriction.md#frag-6e578590) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`Fock.realWeil_polyVector_of_mem_blockDiagAlg`](../../DualPair/WeilAction.lean/27-Fock.realWeil_polyVector_of_mem_blockDiagAlg.md#frag-c615c253) · `src/Lib/Weil/DualPair/WeilAction.lean`
-- [`slice_realHeisenbergOp_vacElem_apply`](../../../SiegelWeil/Tower/TestVector.lean/13-slice_realHeisenbergOp_vacElem_apply.md#frag-c6226b7a) · `src/Lib/SiegelWeil/Tower/TestVector.lean`
-- [`integrated_vacElem`, `hom_ext`](33-Rep.map_integrated-and-4-more.md#frag-054127e4)
-- [`Space.boxProd_projOn`](../../MixedModel/NamedData.lean/18-Space.boxProd_projOn.md#frag-14d53255) · `src/Lib/Weil/MixedModel/NamedData.lean`
-- [`eq_zero_of_modelInner_self`](28-eq_zero_of_modelInner_self.md#frag-5f272a3c)
-- [`det_complexLinearPart`](../../Fock/OscillatorPair.lean/04-det_complexLinearPart.md#frag-8a9b355f) · `src/Lib/Weil/Fock/OscillatorPair.lean`
 - [`lift_modDatum_eq_zero_of_mem_span`](../../../SiegelWeil/Reproduction.lean/09-lift_modDatum_eq_zero_of_mem_span.md#frag-9fb0b0b4) · `src/Lib/SiegelWeil/Reproduction.lean`
-- [`projOn_empty`](../VacuumProjections.lean/34-projOn_empty.md#frag-a773b2fb) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`eq_zero_of_modelInner_self`](28-eq_zero_of_modelInner_self.md#frag-5f272a3c)
+- [`integrated_vacElem`, `hom_ext`](33-Rep.map_integrated-and-4-more.md#frag-054127e4)
 - [`integrated_eq_smul`](34-integrated_eq_smul.md#frag-af608f49)
-- [`integral_piTensor_eq_integratedRep`](../../Lift.lean/17-integral_piTensor_eq_integratedRep.md#frag-b830682c) · `src/Lib/Weil/Lift.lean`
+- [`projOn_empty`](../VacuumProjections.lean/34-projOn_empty.md#frag-a773b2fb) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`projOn_union`](../VacuumProjections.lean/35-projOn_union.md#frag-c309f938) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 - [`OrthogonalSum.weilRep_tmul`](../WeilOperators.lean/28-OrthogonalSum.weilRep_tmul.md#frag-de411b70) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`kernelIntegral`](20-kernelIntegral.md#frag-02823fd7)
-- [`norm_transport`](../WeilOperators.lean/39-norm_transport.md#frag-1ff898fc) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`det_complexLinearPart`](../../Fock/OscillatorPair.lean/04-det_complexLinearPart.md#frag-8a9b355f) · `src/Lib/Weil/Fock/OscillatorPair.lean`
+- [`integral_piTensor_eq_integratedRep`](../../Lift.lean/17-integral_piTensor_eq_integratedRep.md#frag-b830682c) · `src/Lib/Weil/Lift.lean`
+- [`Space.boxProd_projOn`](../../MixedModel/NamedData.lean/18-Space.boxProd_projOn.md#frag-14d53255) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`norm_apply_le`](16-norm_apply_le.md#frag-99efa966)
-- [`OrthogonalSum.norm_tmul`](../WeilOperators.lean/27-OrthogonalSum.norm_tmul.md#frag-a01432c6) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`enorm_eq_lintegral_enorm`](../../Fock/WeightedNorms.lean/03-integrable_fockVector-and-4-more.md#frag-ae5bed95) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`kernelIntegral`](20-kernelIntegral.md#frag-02823fd7)
 - [`instance : CompleteSpace he.Model`](29-instance-CompleteSpace-he.Model.md#frag-b2ca788d)
+- [`OrthogonalSum.norm_tmul`](../WeilOperators.lean/27-OrthogonalSum.norm_tmul.md#frag-a01432c6) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`transport`](../WeilOperators.lean/37-transport.md#frag-fa5b0fec) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`norm_transport`](../WeilOperators.lean/39-norm_transport.md#frag-1ff898fc) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`enorm_eq_lintegral_enorm`](../../Fock/WeightedNorms.lean/03-integrable_fockVector-and-4-more.md#frag-ae5bed95) · `src/Lib/Weil/Fock/WeightedNorms.lean`
+- [`continuous`](17-continuous.md#frag-6b163969)
 - [`integrable_norm_sq`](23-integrable_norm_sq.md#frag-1309e090)
+- [`Rep.map_integrated_eq_integral`](31-Rep.integrated_apply-and-1-more.md#frag-e0790c01)
 - [`exists_lift`](36-exists_lift.md#frag-1794f8e2)
 - [`continuous_weilRep`](../WeilOperators.lean/18-continuous_weilRep.md#frag-2fca1927) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`continuous`](17-continuous.md#frag-6b163969)
 - [`Rep.integrated_tmul`](../WeilOperators.lean/29-Rep.integrated_tmul.md#frag-8af9624b) · `src/Lib/Weil/Construction/WeilOperators.lean`
-- [`Rep.map_integrated_eq_integral`](31-Rep.integrated_apply-and-1-more.md#frag-e0790c01)
 - [`modelInner_heisenbergOp_vacElem`](26-modelInner_heisenbergOp_vacElem.md#frag-6814432f)
-- [`OrthogonalSum.tmul_apply`](../WeilOperators.lean/25-OrthogonalSum.tmul_apply.md#frag-a1c99129) · `src/Lib/Weil/Construction/WeilOperators.lean`
 - [`weilRep_apply_of_vacuum_smul`](../WeilOperators.lean/15-weilRep_apply_of_vacuum_smul.md#frag-d1b34a6b) · `src/Lib/Weil/Construction/WeilOperators.lean`
+- [`OrthogonalSum.tmul_apply`](../WeilOperators.lean/25-OrthogonalSum.tmul_apply.md#frag-a1c99129) · `src/Lib/Weil/Construction/WeilOperators.lean`
 <!-- /frag:links -->
 
 <a id="frag-6ef75468"></a>

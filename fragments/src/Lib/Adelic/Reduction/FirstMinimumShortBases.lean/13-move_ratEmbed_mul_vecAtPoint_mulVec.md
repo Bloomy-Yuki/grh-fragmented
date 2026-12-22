@@ -46,15 +46,15 @@ content_hash: 4882821048da
 - [`G.adeleMatrix_mul`](../../Unitary/Defs.lean/25-G.adeleMatrix_fst-and-3-more.md#frag-30120949) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`norm_archCoords_move_ratEmbed_mul_mulVec`](15-norm_archCoords_move_ratEmbed_mul_mulVec-and-1-more.md#frag-0d488e24)
 - [`baseLattice_move_ratEmbed_mul`](14-baseLattice_move_ratEmbed_mul.md#frag-f726e17a)
+- [`norm_archCoords_move_ratEmbed_mul_mulVec`](15-norm_archCoords_move_ratEmbed_mul_mulVec-and-1-more.md#frag-0d488e24)
 <!-- /frag:links -->
 
 <a id="frag-d6b46d3b"></a>
 ## 1 · `move_ratEmbed_mul_vecAtPoint_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d618b5654ea2 noted=d618b5654ea2 -->

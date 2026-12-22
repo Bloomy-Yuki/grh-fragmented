@@ -47,7 +47,7 @@ content_hash: c46be4ee7611
 ## 1 · `symm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=402ac9c56df9 noted=402ac9c56df9 -->

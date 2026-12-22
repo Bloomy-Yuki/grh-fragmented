@@ -45,8 +45,8 @@ content_hash: c0ca9bb2d238
 - [`realVac`](../../../../Lib/Weil/Fock/Basic.lean/03-realVac-and-2-more.md#frag-2d111554) · `src/Lib/Weil/Fock/Basic.lean`
 
 **Used by:**
-- [`IsResolutionProduct.theta_translate`](34-IsResolutionProduct.theta_translate.md#frag-3765e2f2)
 - [`exists_mul_vacElem_integral_bounded`](../IntegralVacuum.lean/13-exists_mul_vacElem_integral_bounded.md#frag-7aaba4f1) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`IsResolutionProduct.theta_translate`](34-IsResolutionProduct.theta_translate.md#frag-3765e2f2)
 - [`jetSeries_eq_prod`](27-jetSeries_eq_prod.md#frag-25285c77)
 <!-- /frag:links -->
 

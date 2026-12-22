@@ -53,7 +53,7 @@ content_hash: 7423e41ee3da
 ## 1 · `New.IsDetectingFamily` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=433c261cc5f9 noted=433c261cc5f9 -->

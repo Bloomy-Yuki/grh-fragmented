@@ -46,7 +46,7 @@ content_hash: ce6495b5cb2b
 ## 1 · `abs_eval_nodal_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d79de1dcd07a noted=d79de1dcd07a -->

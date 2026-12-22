@@ -48,8 +48,8 @@ content_hash: 40e31593a441
 - [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`turned_tupleAction`](16-turned_tupleAction.md#frag-48d9e66b)
 - [`areMatched_columnFourier`](15-areMatched_columnFourier.md#frag-882afbb6)
+- [`turned_tupleAction`](16-turned_tupleAction.md#frag-48d9e66b)
 <!-- /frag:links -->
 
 <a id="frag-83af1242"></a>

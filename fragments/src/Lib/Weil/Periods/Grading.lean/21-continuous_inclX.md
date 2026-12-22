@@ -48,7 +48,7 @@ content_hash: dd076a8b0eb2
 ## 1 · `continuous_inclX` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d5f3f5d81f11 noted=d5f3f5d81f11 -->

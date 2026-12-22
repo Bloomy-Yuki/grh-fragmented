@@ -50,7 +50,7 @@ content_hash: f6030a4fcd9e
 ## 1 · `leadingMinor_mem_of_isNear` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b706353241f1 noted=b706353241f1 -->

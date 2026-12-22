@@ -50,28 +50,28 @@ content_hash: b04e8365575b
 **Used by:**
 - [`teichmullerCoordinate`](../../PointClass/ProjectiveNonvanishing.lean/14-teichmullerCoordinate.md#frag-021975e4) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`teichmullerCoordinate_mul_inv`](../../PointClass/ProjectiveNonvanishing.lean/15-teichmullerCoordinate_mul_inv.md#frag-0d69a082) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`pairProj`](18-pairProj.md#frag-11bd395b)
-- [`bijective_glueLinear`](20-bijective_glueLinear.md#frag-1405a8e4)
-- [`perfectRing_monoidAlg_nnrat`, `perfectRing_pointOrTorus`, `hasFlatBaseChange_freeAb_tiltPointsSum_pointOrTorus`](21-perfectRing_monoidAlg_nnrat-and-3-more.md#frag-14cab5eb)
-- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-633c05bb) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`exists_isTodaCancellation_etaClass`](../TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
-- [`exists_teichmuller_coordinate`](../../PointClass/ProjectiveNonvanishing.lean/17-exists_teichmuller_coordinate.md#frag-9f475c05) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
-- [`discTwist`, `pointOrTorusTwist`](10-pointOrTorusTwist-and-1-more.md#frag-a0d937a4)
-- [`glueLinear`](19-glueLinear.md#frag-a55a7b23)
 - [`teichmullerCoordinate_comp_proj_charTwist`](../../PointClass/ProjectiveNonvanishing.lean/16-teichmullerCoordinate_comp_proj_charTwist.md#frag-a904b4c5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`exists_teichmuller_coordinate`](../../PointClass/ProjectiveNonvanishing.lean/17-exists_teichmuller_coordinate.md#frag-9f475c05) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_map_eq_map_of_isTodaCancellation`](../../PointClass/ProjectiveNonvanishing.lean/21-projSpace.exists_map_eq_map_of_isTodaCancellation.md#frag-cc1862f0) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
+- [`projSpace.exists_hodgeTateMap_pointClass_line`](../../PointClass/ProjectiveNonvanishing.lean/23-projSpace.exists_hodgeTateMap_pointClass_line.md#frag-39783fd5) · `src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`
 - [`pointOrTorus_true`, `pointOrTorus_false`](04-pointOrTorus_true-and-1-more.md#frag-ae12a35f)
 - [`twoDiscs`](05-tiltPointsSum-and-1-more.md#frag-b04fbd1d)
-- [`subsingleton_H_cokernel_gluing`](25-subsingleton_H_cokernel_gluing.md#frag-db373a92)
+- [`discTwist`, `pointOrTorusTwist`](10-pointOrTorusTwist-and-1-more.md#frag-a0d937a4)
+- [`pairProj`](18-pairProj.md#frag-11bd395b)
+- [`glueLinear`](19-glueLinear.md#frag-a55a7b23)
+- [`bijective_glueLinear`](20-bijective_glueLinear.md#frag-1405a8e4)
+- [`perfectRing_monoidAlg_nnrat`, `perfectRing_pointOrTorus`, `hasFlatBaseChange_freeAb_tiltPointsSum_pointOrTorus`](21-perfectRing_monoidAlg_nnrat-and-3-more.md#frag-14cab5eb)
 - [`isCohomEquiv_tensorCoeff_gluing`](22-isCohomEquiv_tensorCoeff_gluing.md#frag-fa100695)
+- [`subsingleton_H_cokernel_gluing`](25-subsingleton_H_cokernel_gluing.md#frag-db373a92)
+- [`exists_isTodaCancellation_etaClass`](../TiltedLineFormula.lean/23-exists_isTodaCancellation_etaClass.md#frag-904cf6bb) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
+- [`gluing`](06-gluing.md#frag-bb541792)
 - [`charTwist_comp_discToTorus`, `charTwist_comp_evalZero`](09-charTwist_comp_evalZero-and-1-more.md#frag-3b5a65c7)
 - [`instance : Mono gluing`](14-instance-Mono-gluing.md#frag-88590c12)
-- [`gluing`](06-gluing.md#frag-bb541792)
 - [`evalZero_comp`](07-evalZero_comp.md#frag-229f7f22)
-- [`discTwist_comp_evalZero`](11-discTwist_comp_evalZero.md#frag-53a7e62a)
 - [`origin`](08-origin-and-2-more.md#frag-cc85013d)
-- [`isCohomEquiv_gluing_generic`](24-isCohomEquiv_gluing_generic.md#frag-29f78887)
+- [`discTwist_comp_evalZero`](11-discTwist_comp_evalZero.md#frag-53a7e62a)
 - [`isCohomEquiv_gluing_tilt`](23-isCohomEquiv_gluing_tilt.md#frag-4bad65bd)
+- [`isCohomEquiv_gluing_generic`](24-isCohomEquiv_gluing_generic.md#frag-29f78887)
 - [`exists_isTodaCancellation_etaClass_of_squares`](../TiltedLineFormula.lean/22-exists_isTodaCancellation_etaClass_of_squares.md#frag-a8a5a4b1) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 <!-- /frag:links -->
 

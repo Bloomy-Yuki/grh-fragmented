@@ -39,16 +39,16 @@ content_hash: 00ab52d582f3
 - [`Gp`](../../PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-a908a52a) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`coefficientEmbedding_surjective`](../../../../New/Congruences/LocalLoss/Basic.lean/20-coefficientEmbedding_surjective.md#frag-311aa03b) · `src/New/Congruences/LocalLoss/Basic.lean`
-- [`tendsto_jump`](../../Limit/TraceLimit.lean/20-tendsto_jump.md#frag-63a6123f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`jump_eq_jump_one_of_period`](../../Characters.lean/31-jump_eq_jump_one_of_period.md#frag-a145b33f) · `src/Lib/PadicHodge/Characters.lean`
+- [`tendsto_jump`](../../Limit/TraceLimit.lean/20-tendsto_jump.md#frag-63a6123f) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`coefficientEmbedding_surjective`](../../../../New/Congruences/LocalLoss/Basic.lean/20-coefficientEmbedding_surjective.md#frag-311aa03b) · `src/New/Congruences/LocalLoss/Basic.lean`
 <!-- /frag:links -->
 
 <a id="frag-114f6c46"></a>
 ## 1 · `exists_gp_eq_algHom` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=aa78b9a51b00 noted=aa78b9a51b00 -->

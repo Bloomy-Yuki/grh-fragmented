@@ -46,22 +46,22 @@ $$\mathrm{rem}=\sum_{\tau\in\Phi_a}\big(s_{\rm fin}(a,\tau)-s_{\rm main}\big).$$
 - [`logDerivMean`](../Zeros/PrimeError.lean/02-lambdaKResidueClass-and-3-more.md#frag-95a60dd3) · `src/New/Reduction/Zeros/PrimeError.lean`
 
 **Used by:**
-- [`star_inequality`](../MainInequality.lean/02-star_inequality.md#frag-01ce88ed) · `src/New/Reduction/MainInequality.lean`
-- [`weylNormSq_restrictedChain_le`](../../UpperBound/Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-0677f356) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`le_mainAmount`](19-le_mainAmount.md#frag-09d6500e)
 - [`heightLe_chainDeterminant_one_div`](../../Determinant/Twist/LongForms.lean/08-heightLe_chainDeterminant_one_div.md#frag-2929c2b2) · `src/New/Determinant/Twist/LongForms.lean`
-- [`span_short_integralRamified_eq_top`](../ShortAndEnough.lean/16-span_short_integralRamified_eq_top.md#frag-2c4e75df) · `src/New/Reduction/ShortAndEnough.lean`
-- [`integral_forms_long`](../../Determinant/Twist/LongForms.lean/09-integral_forms_long.md#frag-32e23b36) · `src/New/Determinant/Twist/LongForms.lean`
-- [`chainSize_sub_le`](../../UpperBound/Size/ArchimedeanSize.lean/13-chainSize_sub_le.md#frag-6a7a1ac4) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`weylNormSq_compositeLift_le`](../../UpperBound/Size/ArchimedeanSize.lean/15-weylNormSq_compositeLift_le.md#frag-86bf4644) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`integral_forms_long`](../../Determinant/Twist/LongForms.lean/09-integral_forms_long.md#frag-a7a42d3f) · `src/New/Determinant/Twist/LongForms.lean`
+- [`star_inequality`](../MainInequality.lean/02-star_inequality.md#frag-01ce88ed) · `src/New/Reduction/MainInequality.lean`
+- [`le_mainAmount`](19-le_mainAmount.md#frag-09d6500e)
 - [`mainAmount_nonneg`](20-mainAmount_nonneg.md#frag-a06dba17)
+- [`span_short_integralRamified_eq_top`](../ShortAndEnough.lean/16-span_short_integralRamified_eq_top.md#frag-2c4e75df) · `src/New/Reduction/ShortAndEnough.lean`
 - [`mainAmount_sub_add_two_mul_sum_gain`](../../UpperBound/Size/ArchimedeanSize.lean/06-mainAmount_sub_add_two_mul_sum_gain.md#frag-c9c92100) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`jetSize_sub_mainPrimeSum_le`](../../UpperBound/Size/ArchimedeanSize.lean/02-jetSize_sub_mainPrimeSum_le.md#frag-2cdf759f) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`chainSize_sub_le`](../../UpperBound/Size/ArchimedeanSize.lean/13-chainSize_sub_le.md#frag-6a7a1ac4) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`weylNormSq_restrictedChain_le`](../../UpperBound/Size/ArchimedeanSize.lean/14-weylNormSq_restrictedChain_le.md#frag-66c22e86) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`weylNormSq_compositeLift_le`](../../UpperBound/Size/ArchimedeanSize.lean/15-weylNormSq_compositeLift_le.md#frag-86bf4644) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`card_aPlaces_mul_mainPrimeSum`](11-card_aPlaces_mul_mainPrimeSum.md#frag-2d661e99)
+- [`jetSize_sub_mainPrimeSum_le`](../../UpperBound/Size/ArchimedeanSize.lean/02-jetSize_sub_mainPrimeSum_le.md#frag-2cdf759f) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
+- [`mul_jetSize_sub_mainPrimeSum_sub_le`](../../UpperBound/Size/ArchimedeanSize.lean/03-mul_jetSize_sub_mainPrimeSum_sub_le.md#frag-ea6f722f) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
 - [`card_aPlaces_mul_excess_le`](../../UpperBound/Size/ArchimedeanSize.lean/04-card_aPlaces_mul_excess_le.md#frag-c9331edc) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`mul_jetSize_sub_mainPrimeSum_sub_le`](../../UpperBound/Size/ArchimedeanSize.lean/03-mul_jetSize_sub_mainPrimeSum_sub_le.md#frag-de32e76f) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`totalRemainder_eq`](12-totalRemainder_eq.md#frag-5ef862a9)
 - [`Data.primeRemainder_le`](../OneSidedBound.lean/02-Data.primeRemainder_le.md#frag-bf102b94) · `src/New/Reduction/OneSidedBound.lean`
+- [`totalRemainder_eq`](12-totalRemainder_eq.md#frag-5ef862a9)
 <!-- /frag:links -->
 
 <a id="frag-9ba440b4"></a>

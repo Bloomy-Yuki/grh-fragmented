@@ -44,9 +44,9 @@ content_hash: b6adc640ff5d
 - [`sign`](../InsertBlock.lean/03-block-and-6-more.md#frag-fc7c0408) · `src/New/UpperBound/Objects/InsertBlock.lean`
 
 **Used by:**
-- [`paramsCorrespond_descentPair`](42-paramsCorrespond_descentPair.md#frag-1a3530b3)
-- [`isParam_paramV`](41-isParam_paramV.md#frag-3f9b03df)
 - [`isParam_paramW`](39-isParam_paramW.md#frag-c9c28273)
+- [`isParam_paramV`](41-isParam_paramV.md#frag-3f9b03df)
+- [`paramsCorrespond_descentPair`](42-paramsCorrespond_descentPair.md#frag-1a3530b3)
 <!-- /frag:links -->
 
 <a id="frag-5b648da9"></a>

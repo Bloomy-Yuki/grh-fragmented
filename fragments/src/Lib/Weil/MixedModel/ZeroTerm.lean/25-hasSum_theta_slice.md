@@ -61,8 +61,8 @@ content_hash: 70d1d6e61947
 - [`summable_norm_slice`](24-summable_norm_slice.md#frag-66852ce1)
 
 **Used by:**
-- [`zeroTerm_ne_zero`](26-zeroTerm_ne_zero.md#frag-9ccc43f1)
 - [`theta_omega_ratEmbed_of_mul_k`](../ThetaInvariance.lean/17-theta_omega_ratEmbed_of_mul_k.md#frag-c75f5431) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`zeroTerm_ne_zero`](26-zeroTerm_ne_zero.md#frag-9ccc43f1)
 <!-- /frag:links -->
 
 <a id="frag-e5c488f7"></a>

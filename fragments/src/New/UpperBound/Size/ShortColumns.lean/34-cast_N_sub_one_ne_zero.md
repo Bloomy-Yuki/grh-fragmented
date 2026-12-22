@@ -40,15 +40,15 @@ content_hash: 8e01ff8e2899
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 
 **Used by:**
-- [`sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub`](37-sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub.md#frag-0891b7a2)
 - [`ramifiedSourceForms_eq_range`](36-ramifiedSourceForms_eq_range.md#frag-a3a7ded7)
+- [`sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub`](37-sum_scalingGenerator_pow_eq_zero_iff_exists_eq_sub.md#frag-0891b7a2)
 <!-- /frag:links -->
 
 <a id="frag-e1d8e3aa"></a>
 ## 1 · `cast_N_sub_one_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ec335e24f1c5 noted=ec335e24f1c5 -->

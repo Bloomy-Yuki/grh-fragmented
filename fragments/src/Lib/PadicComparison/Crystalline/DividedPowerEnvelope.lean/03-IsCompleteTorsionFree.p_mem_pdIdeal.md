@@ -41,9 +41,9 @@ content_hash: d8e04410a3e4
 - [`pdIdeal`](../../Descent/TestCategory.lean/02-pdIdeal.md#frag-84ed1747) · `src/Lib/PadicComparison/Descent/TestCategory.lean`
 
 **Used by:**
-- [`teichReduction`](../../CrystallineFrobenius.lean/12-teichReduction-and-2-more.md#frag-05c750e9) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 - [`IsCompleteTorsionFree.monoidHom_lift_bijective`](05-IsCompleteTorsionFree.monoidHom_lift_bijective.md#frag-2f9c9ea0)
 - [`IsCompleteTorsionFree.existsUnique_witt_lift`](06-IsCompleteTorsionFree.existsUnique_witt_lift.md#frag-4201e260)
+- [`teichReduction`](../../CrystallineFrobenius.lean/12-teichReduction-and-2-more.md#frag-05c750e9) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
 <!-- /frag:links -->
 
 <a id="frag-8414b58d"></a>

@@ -52,7 +52,7 @@ content_hash: e37840d712b8
 ## 1 · `v_ideleM_lt_one` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d836e19101bc noted=d836e19101bc -->

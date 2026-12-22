@@ -40,17 +40,17 @@ content_hash: 867a03cf65a5
 - [`of_le_centrePrime`](08-of_le_centrePrime-and-2-more.md#frag-90e2ce08)
 
 **Used by:**
-- [`norm_iota_vacuumRoot`](../../../../New/Derivatives/Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
-- [`embeddingToward_mem_embValRing`](../../../../New/UpperBound/Divisibility/MarkOperator.lean/07-embeddingToward_mem_embValRing.md#frag-34ff8ffd) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
-- [`GaugeLe.restrictToY_of_diag`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-6c29516e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`IsIntegralAbove.norm_le_one`](../../../../New/Derivatives/FormalGroup/Resolution.lean/06-IsIntegralAbove.norm_le_one-and-1-more.md#frag-abc1d984) · `src/New/Derivatives/FormalGroup/Resolution.lean`
-- [`exists_schur_eq_map`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/31-exists_schur_eq_map.md#frag-adf2e1ad) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`exists_placeOfEmb_extension`](29-exists_placeOfEmb_extension.md#frag-d3e891b5)
-- [`exists_hasUnitLinearForm`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/29-exists_hasUnitLinearForm.md#frag-43ff6b09) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`norm_map_zeta_mul_dualVector`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/27-norm_map_zeta_mul_dualVector.md#frag-8462050e) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
-- [`exists_mem_inducedPlace_one_le_norm`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/03-exists_mem_inducedPlace_one_le_norm.md#frag-c5bf8255) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`placeOfEmb_comp_star`](34-placeOfEmb_comp_star.md#frag-d461bd03)
+- [`IsIntegralAbove.norm_le_one`](../../../../New/Derivatives/FormalGroup/Resolution.lean/06-IsIntegralAbove.norm_le_one-and-1-more.md#frag-abc1d984) · `src/New/Derivatives/FormalGroup/Resolution.lean`
+- [`norm_iota_vacuumRoot`](../../../../New/Derivatives/Vacuum/TightFrames.lean/13-norm_iota_vacuumRoot.md#frag-0a707542) · `src/New/Derivatives/Vacuum/TightFrames.lean`
+- [`GaugeLe.restrictToY_of_diag`](../../../../New/UpperBound/Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-6c29516e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`exists_schur_eq_map`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/31-exists_schur_eq_map.md#frag-adf2e1ad) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
+- [`embeddingToward_mem_embValRing`](../../../../New/UpperBound/Divisibility/MarkOperator.lean/07-embeddingToward_mem_embValRing.md#frag-34ff8ffd) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
 - [`exists_mul_conj_eq_pow`](../../../CM/FormalGroup/PrimeNotation.lean/24-exists_mul_conj_eq_pow.md#frag-f2cb7da5) · `src/Lib/CM/FormalGroup/PrimeNotation.lean`
+- [`placeOfEmb_comp_star`](34-placeOfEmb_comp_star.md#frag-d461bd03)
+- [`norm_map_zeta_mul_dualVector`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/27-norm_map_zeta_mul_dualVector.md#frag-8462050e) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`exists_hasUnitLinearForm`](../../../../New/Derivatives/Vacuum/ShortVectors.lean/29-exists_hasUnitLinearForm.md#frag-43ff6b09) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
+- [`exists_mem_inducedPlace_one_le_norm`](../../../../New/UpperBound/Divisibility/ValuationAtLevel.lean/03-exists_mem_inducedPlace_one_le_norm.md#frag-c5bf8255) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 <!-- /frag:links -->
 
 <a id="frag-98b83728"></a>

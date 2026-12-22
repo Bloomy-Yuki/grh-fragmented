@@ -54,7 +54,7 @@ content_hash: 5d8b203e7de0
 ## 1 · `_root_.New.Grading.conjTranspose_gradeZeroRows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d1efc50a1301 noted=d1efc50a1301 -->

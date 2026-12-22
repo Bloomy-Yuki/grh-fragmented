@@ -24,7 +24,7 @@
 | 12 | [Short theorems: `mem_inertiaGroup_iff`, `IsFrob.inv_mul_mem_inertiaGroup`](12-mem_inertiaGroup_iff-and-1-more.md) | theorems | 271–279 | — | — | ⬜ | *not described yet* |
 | 13 | [Short definitions: `cyclotomicChar`, `cyclotomicCharIn`](13-cyclotomicChar-and-1-more.md) | definitions | 282–296 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Base.lean](../../../Base.lean/README.md)
+**Uses files:** [`src/Lib/Base.lean`](../../../Base.lean/README.md)
 
-**Used by files:** [ContinuousCocycles.lean](../../GaloisCohomology/ContinuousCocycles.lean/README.md)
+**Used by files:** [`src/Lib/ClassField/GaloisCohomology/ContinuousCocycles.lean`](../../GaloisCohomology/ContinuousCocycles.lean/README.md)
 <!-- /frag:index -->

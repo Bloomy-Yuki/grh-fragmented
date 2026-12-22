@@ -41,15 +41,15 @@ content_hash: 3e74ecef362d
 
 **Used by:**
 - [`integral_finTateIntegrand`](14-integral_finTateIntegrand.md#frag-605b398a)
+- [`baseChange_mul_lineValue_eq_coneKernel_mul`](../LargeSideConstantTerm.lean/25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-ec30778a) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 - [`integral_zetaIntegrand_of_one_lt`](../LargeSideConstantTerm.lean/26-integral_zetaIntegrand_of_one_lt.md#frag-6d0c7f81) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
-- [`baseChange_mul_lineValue_eq_coneKernel_mul`](../LargeSideConstantTerm.lean/25-baseChange_mul_lineValue_eq_coneKernel_mul.md#frag-aadd13ec) · `src/Lib/SiegelWeil/Tower/LargeSideConstantTerm.lean`
 <!-- /frag:links -->
 
 <a id="frag-5ab4299b"></a>
 ## 1 · `finTateIntegrand` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e723342c3b3f noted=e723342c3b3f -->

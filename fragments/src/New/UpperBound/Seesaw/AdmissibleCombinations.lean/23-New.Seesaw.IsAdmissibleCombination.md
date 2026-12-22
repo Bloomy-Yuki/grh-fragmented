@@ -39,46 +39,46 @@ content_hash: 1a1820d3f30b
 - [`IsAdmissibleCoeffs`](05-IsAdmissibleCoeffs.md#frag-076b99bb)
 
 **Used by:**
-- [`isAdmissibleCombination_sum_ungluedVacuum`](../../Divisibility/ChainDatumExpansion.lean/18-isAdmissibleCombination_sum_ungluedVacuum.md#frag-0cef5b2e) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`isAdmissibleCombination_arrowProduct_translatedPointDatumY`](../GoodDatum.lean/17-isAdmissibleCombination_arrowProduct_translatedPointDatumY.md#frag-13915ddb) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`Parameters.isVacuumCombination_of_isAdmissibleCombination`](../../Kernels/JetConjugatesAndBounds.lean/25-Parameters.isVacuumCombination_of_isAdmissibleCombination.md#frag-1970aaa1) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`smul`, `bind_one`, `map`](27-bind_one-and-2-more.md#frag-19f82d7e)
-- [`isAdmissibleCombination_schrodingerOp_of_reduction`](37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-1a8f234f)
-- [`exists_isAdmissibleCombination_seesawDatum`](../SeesawIdentity.lean/22-exists_isAdmissibleCombination_seesawDatum.md#frag-28481b82) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`isAdmissibleCombination_sum_ungluedVacuum`](../../Divisibility/ChainDatumExpansion.lean/18-isAdmissibleCombination_sum_ungluedVacuum.md#frag-935cb310) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`IsChainDatum.exists_isWeakChainDatum_compositeLift_eq`](../../Divisibility/ChainDatumExpansion.lean/22-IsChainDatum.exists_isWeakChainDatum_compositeLift_eq.md#frag-2d55b6f4) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](../NeighbourVacuum.lean/15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-2f2298ad) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`isAdmissibleCombination_weil_of_mem_localLevel`](../GoodDatum.lean/11-isAdmissibleCombination_weil_of_mem_localLevel.md#frag-32a32182) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`finHeisenbergOp_generator_smul_pointDatumY`](../UnfoldingStages.lean/34-finHeisenbergOp_generator_smul_pointDatumY.md#frag-36326601) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`map_bilinear`](30-map_bilinear.md#frag-38510205)
-- [`isAdmissibleCombination_vacuumDatum_of_sum_le`](../../Kernels/ThetaLiftGauge.lean/19-isAdmissibleCombination_vacuumDatum_of_sum_le.md#frag-41a21cd0) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`normUnit_smul`](32-normUnit_smul.md#frag-537626cc)
-- [`smul_single`, `single`](25-smul_single-and-1-more.md#frag-5b2d3727)
-- [`exists_isAdmissibleCombination_gluedVacuum`](../GoodDatum.lean/19-exists_isAdmissibleCombination_gluedVacuum.md#frag-7233414e) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`isAdmissibleCombination_translatedPointDatumY`](../GoodDatum.lean/15-isAdmissibleCombination_translatedPointDatumY.md#frag-7586b0ac) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`isAdmissibleCombination_schrodingerOp`](38-isAdmissibleCombination_schrodingerOp.md#frag-87e28291)
-- [`seesaw_identity`](../SeesawIdentity.lean/23-seesaw_identity.md#frag-883a758a) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
-- [`New.Seesaw.IsAdmissibleCombination.pure`](33-New.Seesaw.IsAdmissibleCombination.pure.md#frag-8ac45a79)
-- [`isAdmissibleCombination_pointDatumY`](../GoodDatum.lean/14-isAdmissibleCombination_pointDatumY.md#frag-8ad37cfd) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`IsAdmissibleEval`](../NeighbourVacuum.lean/04-IsAdmissibleEval.md#frag-939e59cf) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
-- [`New.Seesaw.isAdmissibleCombination_weil_vacElem`](34-New.Seesaw.isAdmissibleCombination_weil_vacElem.md#frag-995818f4)
+- [`Parameters.isVacuumCombination_of_isAdmissibleCombination`](../../Kernels/JetConjugatesAndBounds.lean/25-Parameters.isVacuumCombination_of_isAdmissibleCombination.md#frag-1970aaa1) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`smul_schrodingerOp_mem_standardData`](../../Kernels/ThetaLiftGauge.lean/16-smul_schrodingerOp_mem_standardData.md#frag-9b6c88a1) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`exists_isAdmissibleCombination_evaluatedDatum`](../GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-a03e1b1a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`smul_of_eq_zero_or_isOfFinOrder`](28-smul_of_eq_zero_or_isOfFinOrder.md#frag-a5d7490c)
-- [`isAdmissibleCombination_cutSumAt`](../Cut.lean/17-isAdmissibleCombination_cutSumAt.md#frag-b92e09e6) · `src/New/UpperBound/Seesaw/Cut.lean`
-- [`of_sum`](24-of_sum.md#frag-c2361bea)
-- [`of_eq_isOfFinOrder_smul`](29-of_eq_isOfFinOrder_smul.md#frag-c413a6db)
-- [`isAdmissibleCombination_vacuumDatum_indicator`](../../Kernels/ThetaLiftGauge.lean/22-isAdmissibleCombination_vacuumDatum_indicator.md#frag-d472db33) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`isAdmissibleCombination_vacuumDatum_of_sum_le`](../../Kernels/ThetaLiftGauge.lean/19-isAdmissibleCombination_vacuumDatum_of_sum_le.md#frag-576a6e1d) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
 - [`isAdmissibleCombination_vacuumDatum`](../../Kernels/ThetaLiftGauge.lean/20-isAdmissibleCombination_vacuumDatum.md#frag-ec36664c) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
-- [`isAdmissibleCombination_cutSum`](../Cut.lean/18-isAdmissibleCombination_cutSum.md#frag-f18aff2d) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`isAdmissibleCombination_vacuumDatum_indicator`](../../Kernels/ThetaLiftGauge.lean/22-isAdmissibleCombination_vacuumDatum_indicator.md#frag-d472db33) · `src/New/UpperBound/Kernels/ThetaLiftGauge.lean`
+- [`of_sum`](24-of_sum.md#frag-c2361bea)
+- [`smul_single`, `single`](25-smul_single-and-1-more.md#frag-5b2d3727)
 - [`bind`](26-bind.md#frag-f6a8ac64)
+- [`bind_one`, `map`, `smul`](27-bind_one-and-2-more.md#frag-25f02b7a)
+- [`smul_of_eq_zero_or_isOfFinOrder`](28-smul_of_eq_zero_or_isOfFinOrder.md#frag-a5d7490c)
+- [`of_eq_isOfFinOrder_smul`](29-of_eq_isOfFinOrder_smul.md#frag-c413a6db)
+- [`map_bilinear`](30-map_bilinear.md#frag-38510205)
 - [`smul_mem`](31-smul_mem.md#frag-fdad1631)
+- [`normUnit_smul`](32-normUnit_smul.md#frag-b935bed7)
+- [`New.Seesaw.IsAdmissibleCombination.pure`](33-New.Seesaw.IsAdmissibleCombination.pure.md#frag-951ffba1)
+- [`New.Seesaw.isAdmissibleCombination_weil_vacElem`](34-New.Seesaw.isAdmissibleCombination_weil_vacElem.md#frag-995818f4)
+- [`isAdmissibleCombination_schrodingerOp_of_reduction`](37-isAdmissibleCombination_schrodingerOp_of_reduction.md#frag-1a8f234f)
+- [`isAdmissibleCombination_schrodingerOp`](38-isAdmissibleCombination_schrodingerOp.md#frag-87e28291)
+- [`isAdmissibleCombination_cutSumAt`](../Cut.lean/17-isAdmissibleCombination_cutSumAt.md#frag-b92e09e6) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`isAdmissibleCombination_cutSum`](../Cut.lean/18-isAdmissibleCombination_cutSum.md#frag-f18aff2d) · `src/New/UpperBound/Seesaw/Cut.lean`
+- [`isAdmissibleCombination_weil_of_mem_localLevel`](../GoodDatum.lean/11-isAdmissibleCombination_weil_of_mem_localLevel.md#frag-32a32182) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`isAdmissibleCombination_pointDatumY`](../GoodDatum.lean/14-isAdmissibleCombination_pointDatumY.md#frag-8ad37cfd) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`isAdmissibleCombination_translatedPointDatumY`](../GoodDatum.lean/15-isAdmissibleCombination_translatedPointDatumY.md#frag-7586b0ac) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`isAdmissibleCombination_arrowProduct_translatedPointDatumY`](../GoodDatum.lean/17-isAdmissibleCombination_arrowProduct_translatedPointDatumY.md#frag-13915ddb) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`exists_isAdmissibleCombination_evaluatedDatum`](../GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-e3c3258a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`exists_isAdmissibleCombination_gluedVacuum`](../GoodDatum.lean/19-exists_isAdmissibleCombination_gluedVacuum.md#frag-7233414e) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`IsAdmissibleEval`](../NeighbourVacuum.lean/04-IsAdmissibleEval.md#frag-939e59cf) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](../NeighbourVacuum.lean/15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-2f2298ad) · `src/New/UpperBound/Seesaw/NeighbourVacuum.lean`
+- [`exists_isAdmissibleCombination_seesawDatum`](../SeesawIdentity.lean/22-exists_isAdmissibleCombination_seesawDatum.md#frag-28481b82) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`seesaw_identity`](../SeesawIdentity.lean/23-seesaw_identity.md#frag-883a758a) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
+- [`finHeisenbergOp_generator_smul_pointDatumY`](../UnfoldingStages.lean/34-finHeisenbergOp_generator_smul_pointDatumY.md#frag-36326601) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-b6874e9f"></a>
 ## 1 · `New.Seesaw.IsAdmissibleCombination` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=873b6e5b9fdf noted=873b6e5b9fdf -->

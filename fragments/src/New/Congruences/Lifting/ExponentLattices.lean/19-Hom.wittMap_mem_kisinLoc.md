@@ -47,15 +47,15 @@ content_hash: 6402d7f65dc8
 - [`frobEUnit_zpow_smul_mem_kisinLoc_iff`](17-frobEUnit_zpow_smul_mem_kisinLoc_iff.md#frag-1e7da7e6)
 
 **Used by:**
-- [`JumpLattice.Hom.wittMap_mem_constantsModE`](../LongGap.lean/05-JumpLattice.Hom.wittMap_mem_constantsModE-and-1-more.md#frag-a0377e38) · `src/New/Congruences/Lifting/LongGap.lean`
 - [`Hom.wittMap_coordRetract`](49-Hom.wittMap_coordRetract.md#frag-a7fd03af)
+- [`JumpLattice.Hom.wittMap_mem_constantsModE`](../LongGap.lean/05-JumpLattice.Hom.wittMap_mem_constantsModE-and-1-more.md#frag-a0377e38) · `src/New/Congruences/Lifting/LongGap.lean`
 <!-- /frag:links -->
 
 <a id="frag-2347337f"></a>
 ## 1 · `Hom.wittMap_mem_kisinLoc` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=201d1e809cdd noted=201d1e809cdd -->

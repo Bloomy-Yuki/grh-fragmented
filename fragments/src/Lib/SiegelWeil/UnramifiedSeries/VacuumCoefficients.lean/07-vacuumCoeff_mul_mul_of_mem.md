@@ -46,16 +46,16 @@ content_hash: accf37224fb4
 - [`finMultiplier_mul_mul_of_mem_stdLevel`](02-finMultiplier_mul_mul_of_mem_stdLevel-and-1-more.md#frag-d0c4e2ae)
 
 **Used by:**
-- [`vacuumCoeff_mul_apply_cosetRep`](13-vacuumCoeff_mul_apply_cosetRep.md#frag-abfb7f4c)
 - [`rallisSeries_mul_of_mem_localLevel`](../RallisSeries.lean/07-rallisSeries_mul_of_mem_localLevel.md#frag-e92fc29a) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
 - [`vacuumCoeff_cosetRep_mk`](../RallisSeries.lean/21-rallisSeries_const-and-2-more.md#frag-fd2e7ac5) · `src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean`
+- [`vacuumCoeff_mul_apply_cosetRep`](13-vacuumCoeff_mul_apply_cosetRep.md#frag-abfb7f4c)
 <!-- /frag:links -->
 
 <a id="frag-e8b4f503"></a>
 ## 1 · `vacuumCoeff_mul_mul_of_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8c872aee6b9a noted=8c872aee6b9a -->

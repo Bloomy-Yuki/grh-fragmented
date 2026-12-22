@@ -45,15 +45,15 @@ content_hash: a052ca1c9dde
 
 **Used by:**
 - [`gram_classOf`](05-gram_classOf.md#frag-21f1e326)
-- [`exists_lifts_linkDiscSq_le`](11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4)
 - [`IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq`](07-IsOrthogonalLift.exists_mul_classOf_eq_and_linkMatrix_mul_eq.md#frag-c41947d9)
+- [`exists_lifts_linkDiscSq_le`](11-exists_lifts_linkDiscSq_le.md#frag-8b2fe6a4)
 <!-- /frag:links -->
 
 <a id="frag-9e8012ee"></a>
 ## 1 · `classCoord_orthogonal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4ad1108844e8 noted=4ad1108844e8 -->

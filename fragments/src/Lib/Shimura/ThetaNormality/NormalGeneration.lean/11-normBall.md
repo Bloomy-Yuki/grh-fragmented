@@ -41,22 +41,22 @@ content_hash: a4ea2804b7bb
 
 **Used by:**
 - [`formSpan_eq_normBall`](../../ThetaModuli/PELThetaTori.lean/55-formSpan_eq_normBall.md#frag-2fb028aa) · `src/Lib/Shimura/ThetaModuli/PELThetaTori.lean`
-- [`exists_eq_smul_normBall`](19-exists_eq_smul_normBall.md#frag-475abc37)
-- [`normBall_pow_pow`](18-normBall_pow_pow.md#frag-67bae84c)
-- [`normBall_pow`](17-normBall_pow.md#frag-6a93abf8)
-- [`exists_smul_thetaNorm_eq`](15-exists_smul_thetaNorm_eq.md#frag-7854ec3b)
-- [`thetaShift_mem_normBall`](13-thetaShift_mem_normBall.md#frag-90c21d01)
-- [`mem_of_mem_normBall`](16-mem_of_mem_normBall.md#frag-a69e1f3f)
-- [`thetaNorm_lt_iff_coords`](21-thetaNorm_lt_iff_coords.md#frag-ad73dda4)
-- [`finrank_reduction_eq`](20-finrank_reduction_eq.md#frag-b73a6926)
 - [`mem_normBall`](12-mem_normBall.md#frag-f79cb8bf)
+- [`thetaShift_mem_normBall`](13-thetaShift_mem_normBall.md#frag-90c21d01)
+- [`exists_smul_thetaNorm_eq`](15-exists_smul_thetaNorm_eq.md#frag-7854ec3b)
+- [`mem_of_mem_normBall`](16-mem_of_mem_normBall.md#frag-a69e1f3f)
+- [`normBall_pow`](17-normBall_pow.md#frag-6a93abf8)
+- [`normBall_pow_pow`](18-normBall_pow_pow.md#frag-92d6bdb7)
+- [`exists_eq_smul_normBall`](19-exists_eq_smul_normBall.md#frag-475abc37)
+- [`finrank_reduction_eq`](20-finrank_reduction_eq.md#frag-b73a6926)
+- [`thetaNorm_lt_iff_coords`](21-thetaNorm_lt_iff_coords.md#frag-b00a0fdf)
 <!-- /frag:links -->
 
 <a id="frag-985d1b41"></a>
 ## 1 · `normBall` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=45c6c822425c noted=45c6c822425c -->

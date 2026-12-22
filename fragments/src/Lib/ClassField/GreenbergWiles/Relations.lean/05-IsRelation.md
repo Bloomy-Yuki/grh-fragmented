@@ -43,8 +43,8 @@ content_hash: 2bfc57bdd7cf
 
 **Used by:**
 - [`relations`](06-relations.md#frag-68488549)
-- [`finite_relations`](08-finite_relations.md#frag-7f6df0ff)
 - [`mem_relations`](07-mem_relations.md#frag-aa2cb9c4)
+- [`finite_relations`](08-finite_relations.md#frag-7f6df0ff)
 - [`isRelation_ite_form`](16-isRelation_ite_form.md#frag-eee83392)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 2bfc57bdd7cf
 ## 1 · `IsRelation` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=82769003703b noted=82769003703b -->

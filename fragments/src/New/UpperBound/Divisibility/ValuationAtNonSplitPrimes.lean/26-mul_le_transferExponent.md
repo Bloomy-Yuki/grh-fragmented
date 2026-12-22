@@ -48,7 +48,7 @@ content_hash: 77c219ad4171
 ## 1 · `mul_le_transferExponent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a10ce466065d noted=a10ce466065d -->

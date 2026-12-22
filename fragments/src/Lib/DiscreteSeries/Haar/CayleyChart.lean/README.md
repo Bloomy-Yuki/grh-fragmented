@@ -44,7 +44,7 @@
 | 32 | [`measurePreserving_haarU`](32-measurePreserving_haarU.md) | theorem | 809–830 | — | — | ⬜ | *not described yet* |
 | 33 | [`instance : (volume (α`](33-instance-volume.md) | instance | 833–862 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [HermitianMatrices.lean](../../../General/LinearAlgebra/HermitianMatrices.lean/README.md) · [HaarNormalisation.lean](../../../General/Measure/HaarNormalisation.lean/README.md)
+**Uses files:** [`src/Lib/General/LinearAlgebra/HermitianMatrices.lean`](../../../General/LinearAlgebra/HermitianMatrices.lean/README.md) · [`src/Lib/General/Measure/HaarNormalisation.lean`](../../../General/Measure/HaarNormalisation.lean/README.md)
 
-**Used by files:** [FibreIntegral.lean](../../../Adelic/TraceFormula/FibreIntegral.lean/README.md) · [Basic.lean](../../Bessel/Basic.lean/README.md) · [Defs.lean](../../FlenstedJensen/Defs.lean/README.md) · [GramCoordinates.lean](../GramCoordinates.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/FibreIntegral.lean`](../../../Adelic/TraceFormula/FibreIntegral.lean/README.md) · [`src/Lib/DiscreteSeries/Bessel/Basic.lean`](../../Bessel/Basic.lean/README.md) · [`src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`](../../FlenstedJensen/Defs.lean/README.md) · [`src/Lib/DiscreteSeries/Haar/GramCoordinates.lean`](../GramCoordinates.lean/README.md)
 <!-- /frag:index -->

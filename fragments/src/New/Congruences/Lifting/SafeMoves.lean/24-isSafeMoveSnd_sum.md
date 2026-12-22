@@ -52,7 +52,7 @@ content_hash: 53fcf10f74ba
 ## 1 · `isSafeMoveSnd_sum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e41b9bf11988 noted=e41b9bf11988 -->

@@ -47,16 +47,16 @@ content_hash: e32b3a1e7704
 - [`locConstToTilt`](18-locConstToTilt.md#frag-919855b2)
 
 **Used by:**
-- [`finite_and_primitive_comparison`](../ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`primitivePeriodMap_isBijective`](../Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`oFlatLocConstOfSelfIso`](../ComparisonTheorem.lean/08-oFlatLocConstOfSelfIso.md#frag-80ed2a21) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
-- [`wittLocConstToPeriodAlg`](../Periods.lean/07-wittLocConstToPeriodAlg.md#frag-8fbe32a2) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`IsReductionMod.comp_wittLocConstBaseChange`](../Periods.lean/12-IsReductionMod.comp_wittLocConstBaseChange.md#frag-9fe3eebb) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`isPerfectTorsionFree_oFlatLocConst`](../Periods.lean/11-isPerfectTorsionFree_oFlatLocConst.md#frag-b10fd158) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`wittLocConstBaseChange`](../Periods.lean/06-wittLocConstBaseChange.md#frag-e6322951) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`finite_and_primitive_comparison`](../ComparisonTheorem.lean/09-finite_and_primitive_comparison.md#frag-27fb3d60) · `src/Lib/PadicComparison/Primitive/ComparisonTheorem.lean`
 - [`wittIncludeRight`](../Periods.lean/05-wittIncludeRight.md#frag-ee6c135e) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`exists_primitive_period_comparison`](../Periods.lean/14-exists_primitive_period_comparison.md#frag-22f839d7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`wittLocConstBaseChange`](../Periods.lean/06-wittLocConstBaseChange.md#frag-e6322951) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`wittLocConstToPeriodAlg`](../Periods.lean/07-wittLocConstToPeriodAlg.md#frag-8fbe32a2) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`isPerfectTorsionFree_oFlatLocConst`](../Periods.lean/11-isPerfectTorsionFree_oFlatLocConst.md#frag-b10fd158) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`IsReductionMod.comp_wittLocConstBaseChange`](../Periods.lean/12-IsReductionMod.comp_wittLocConstBaseChange.md#frag-9fe3eebb) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`primitivePeriodMap_isBijective`](../Periods.lean/13-primitivePeriodMap_isBijective.md#frag-345cf9a7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`primitivePeriodMap`](../Periods.lean/09-wittToPeriodAlg-and-1-more.md#frag-3dba3cb7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`exists_primitive_period_comparison`](../Periods.lean/14-exists_primitive_period_comparison.md#frag-22f839d7) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-6a4f2be3"></a>

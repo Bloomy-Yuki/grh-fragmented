@@ -48,7 +48,7 @@ content_hash: 6c4f54e214c3
 ## 1 · `IsOrthogonalLift.apply_inl` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f9ac850be60d noted=f9ac850be60d -->

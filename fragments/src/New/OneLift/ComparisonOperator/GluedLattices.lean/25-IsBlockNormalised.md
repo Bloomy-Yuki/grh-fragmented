@@ -42,19 +42,19 @@ content_hash: 1813fda09648
 - [`DividedSplitting.stackOverGenScalar`](20-DividedSplitting.stackOverGenScalar.md#frag-66a06a9c)
 
 **Used by:**
-- [`isBlockNormalised_iff`](31-isBlockNormalised_iff.md#frag-05812339)
-- [`IsGlued`](26-IsGlued.md#frag-0919a024)
 - [`normalizedDescent_productForm`](../GluedForms.lean/09-normalizedDescent_productForm.md#frag-0d4a8729) · `src/New/OneLift/ComparisonOperator/GluedForms.lean`
+- [`IsGlued`](26-IsGlued.md#frag-0919a024)
+- [`IsGlued.indicator_eq_sum`](27-IsGlued.indicator_eq_sum.md#frag-9cd11dab)
+- [`isBlockNormalised_iff`](31-isBlockNormalised_iff.md#frag-14e83530)
 - [`isBlockNormalised_mul_iff`](34-isBlockNormalised_mul_iff.md#frag-49658c63)
 - [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
-- [`IsGlued.indicator_eq_sum`](27-IsGlued.indicator_eq_sum.md#frag-9cd11dab)
 <!-- /frag:links -->
 
 <a id="frag-c1a855ec"></a>
 ## 1 · `IsBlockNormalised` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7aadb14804f0 noted=7aadb14804f0 -->

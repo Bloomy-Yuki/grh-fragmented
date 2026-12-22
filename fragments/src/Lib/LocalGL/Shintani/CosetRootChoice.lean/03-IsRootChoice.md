@@ -39,25 +39,25 @@ content_hash: c8d78fa42e48
 
 **Used by:**
 - [`exists_isRootChoice_GL`](../CosetDescent.lean/08-exists_isRootChoice_GL.md#frag-16985e77) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`exists_isRootChoice`](07-exists_isRootChoice.md#frag-1c68b6eb)
-- [`IsRootChoice.rangeInKer`, `IsRootChoice.conjRoot`](13-IsRootChoice.rangeInKer-and-1-more.md#frag-42d2de30)
-- [`IsRootChoice.apply_emb_eq_one`](12-IsRootChoice.apply_emb_eq_one.md#frag-5020ebaa)
-- [`IsRootChoice.index_mul_finMean_eq_classInner`](17-IsRootChoice.index_mul_finMean_eq_classInner.md#frag-a7239945)
-- [`IsRootChoice.conjCount_root`](20-IsRootChoice.conjCount_root.md#frag-aae52b33)
-- [`IsRootChoice.exists_conj_eq_of_map_eq`](16-IsRootChoice.exists_conj_eq_of_map_eq.md#frag-b85a7386)
-- [`IsRootChoice.restrict_subgroup`](18-IsRootChoice.restrict_subgroup.md#frag-c3ed36d7)
-- [`IsRootChoice.card_preimage_eq`](14-IsRootChoice.card_preimage_eq.md#frag-d1672fc3)
 - [`descendsTo_induceClassFn_of_rankInner_eq`](../CosetDescent.lean/25-descendsTo_induceClassFn_of_rankInner_eq.md#frag-d9e041f8) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
+- [`exists_isRootChoice`](07-exists_isRootChoice.md#frag-1c68b6eb)
+- [`IsRootChoice.apply_emb_eq_one`](12-IsRootChoice.apply_emb_eq_one.md#frag-5020ebaa)
+- [`IsRootChoice.rangeInKer`, `IsRootChoice.conjRoot`](13-IsRootChoice.rangeInKer-and-1-more.md#frag-42d2de30)
+- [`IsRootChoice.card_preimage_eq`](14-IsRootChoice.card_preimage_eq.md#frag-d1672fc3)
 - [`IsRootChoice.bijective_conjRoot`](15-IsRootChoice.bijective_conjRoot.md#frag-ddeb0444)
-- [`DescendsOnCoset.induce`](21-DescendsOnCoset.induce.md#frag-f1a05546)
+- [`IsRootChoice.exists_conj_eq_of_map_eq`](16-IsRootChoice.exists_conj_eq_of_map_eq.md#frag-b85a7386)
+- [`IsRootChoice.index_mul_finMean_eq_classInner`](17-IsRootChoice.index_mul_finMean_eq_classInner.md#frag-a7239945)
+- [`IsRootChoice.restrict_subgroup`](18-IsRootChoice.restrict_subgroup.md#frag-c3ed36d7)
 - [`IsRootChoice.descendsOnCoset_comp`](19-IsRootChoice.descendsOnCoset_comp.md#frag-fdcf6980)
+- [`IsRootChoice.conjCount_root`](20-IsRootChoice.conjCount_root.md#frag-aae52b33)
+- [`DescendsOnCoset.induce`](21-DescendsOnCoset.induce.md#frag-f1a05546)
 <!-- /frag:links -->
 
 <a id="frag-409a52a0"></a>
 ## 1 · `IsRootChoice` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6ccf3f50fd84 noted=6ccf3f50fd84 -->

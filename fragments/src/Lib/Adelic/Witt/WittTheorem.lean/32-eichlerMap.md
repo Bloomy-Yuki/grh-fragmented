@@ -38,29 +38,29 @@ content_hash: 71562c32b220
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_ratCoordMatrix_eq_eichlerMap`](../../../Weil/Periods/BesselIntegral.lean/05-exists_ratCoordMatrix_eq_eichlerMap.md#frag-0ce9a75d) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`exists_continuous_unipotent_besselRow_mul`](../../../Weil/Periods/BesselIntegral.lean/09-exists_continuous_unipotent_besselRow_mul.md#frag-20097df0) · `src/Lib/Weil/Periods/BesselIntegral.lean`
 - [`eichlerMap_mulVec`](33-eichlerMap_mulVec.md#frag-2118964a)
-- [`New.continuous_heisenbergElem_finAdele`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/38-New.continuous_heisenbergElem_finAdele-and-1-more.md#frag-276fa620) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`exists_mem_besselU_eq_eichlerMap`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/21-exists_mem_besselU_eq_eichlerMap.md#frag-3ad2ae1d) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
-- [`besselRow_eq_of_ratCoordMatrix_eq_eichlerMap`](../../../Weil/Periods/BesselIntegral.lean/08-besselRow_eq_of_ratCoordMatrix_eq_eichlerMap.md#frag-4eae18ad) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`heisenbergElem_mem_floorUnipotent`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/04-heisenbergElem_mem_floorUnipotent.md#frag-58a18827) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`exists_eichler_mem_latticeStabilizer`](../../../../New/Spanning/Unfolding/Climbing.lean/49-exists_eichler_mem_latticeStabilizer.md#frag-91062a7d) · `src/New/Spanning/Unfolding/Climbing.lean`
-- [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](../../../Weil/Periods/BesselIntegral.lean/14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-9c05684a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
-- [`heisenbergElem_mulVec`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/03-heisenbergElem_mulVec.md#frag-a0c8f446) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
-- [`New.map_heisenbergElem_finAdele`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/39-New.map_heisenbergElem_finAdele.md#frag-b9cc8e2a) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
 - [`exists_unitary_eq_eichlerMap`](34-exists_unitary_eq_eichlerMap.md#frag-c90602bc)
-- [`exists_mul_heisenbergElem_mem_unitaryLevel_iff`](../../../../New/Spanning/Frames/StandardLevel.lean/29-exists_mul_heisenbergElem_mem_unitaryLevel_iff.md#frag-c9ba464b) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`_root_.New.Floors.TraceOne.heisenbergElem`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/02-_root_.New.Floors.TraceOne.heisenbergElem.md#frag-97692b3b) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`heisenbergElem_mulVec`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/03-heisenbergElem_mulVec.md#frag-a0c8f446) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`heisenbergElem_mem_floorUnipotent`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/04-heisenbergElem_mem_floorUnipotent.md#frag-58a18827) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`heisenbergElem_inv`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/21-heisenbergElem_inv.md#frag-d5481022) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
 - [`continuous_heisenbergElem`](../../../DiscreteSeries/Bruhat/FloorMeasures.lean/43-continuous_heisenbergElem.md#frag-f02fc460) · `src/Lib/DiscreteSeries/Bruhat/FloorMeasures.lean`
+- [`exists_ratCoordMatrix_eq_eichlerMap`](../../../Weil/Periods/BesselIntegral.lean/05-exists_ratCoordMatrix_eq_eichlerMap.md#frag-0ce9a75d) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`besselRow_eq_of_ratCoordMatrix_eq_eichlerMap`](../../../Weil/Periods/BesselIntegral.lean/08-besselRow_eq_of_ratCoordMatrix_eq_eichlerMap.md#frag-4eae18ad) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`exists_continuous_unipotent_besselRow_mul`](../../../Weil/Periods/BesselIntegral.lean/09-exists_continuous_unipotent_besselRow_mul.md#frag-20097df0) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`formAdjoint_mul_self_mulVec_apply_eq_of_survives`](../../../Weil/Periods/BesselIntegral.lean/14-formAdjoint_mul_self_mulVec_apply_eq_of_survives.md#frag-9c05684a) · `src/Lib/Weil/Periods/BesselIntegral.lean`
+- [`exists_mul_heisenbergElem_mem_unitaryLevel_iff`](../../../../New/Spanning/Frames/StandardLevel.lean/29-exists_mul_heisenbergElem_mem_unitaryLevel_iff.md#frag-c9ba464b) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`exists_mem_besselU_eq_eichlerMap`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/21-exists_mem_besselU_eq_eichlerMap.md#frag-3ad2ae1d) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`New.continuous_heisenbergElem_finAdele`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/38-New.continuous_heisenbergElem_finAdele-and-1-more.md#frag-276fa620) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`New.map_heisenbergElem_finAdele`](../../../../New/Spanning/Unfolding/BesselLevelStructure.lean/39-New.map_heisenbergElem_finAdele.md#frag-b9cc8e2a) · `src/New/Spanning/Unfolding/BesselLevelStructure.lean`
+- [`exists_eichler_mem_latticeStabilizer`](../../../../New/Spanning/Unfolding/Climbing.lean/49-exists_eichler_mem_latticeStabilizer.md#frag-91062a7d) · `src/New/Spanning/Unfolding/Climbing.lean`
 <!-- /frag:links -->
 
 <a id="frag-49db2034"></a>
 ## 1 · `eichlerMap` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7a6883c5513 noted=b7a6883c5513 -->

@@ -37,15 +37,14 @@ content_hash: c4bf4da9350f
 
 **Depends on:**
 - [`finitePart`](../../Construction/VacuumProjections.lean/45-finitePart.md#frag-ed11d073) · `src/Lib/Weil/Construction/VacuumProjections.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Weil/DualPair/FiniteAction.lean`](../FiniteAction.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-5d899437"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc1aaa48b187 noted=bc1aaa48b187 -->
@@ -56,10 +55,7 @@ import Lib.Weil.DualPair.FiniteAction
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-54e63655"></a>

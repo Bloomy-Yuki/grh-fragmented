@@ -39,17 +39,17 @@ content_hash: 5e2717b9e2c5
 - [`Tableau`, `tableauPoly`, `nabla`, `diagramWeight`, `minor`](../Basic.lean/02-borelMul-and-9-more.md#frag-74a14c99) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`sum_schur_smul_nablaBasis`](21-sum_schur_smul_nablaBasis.md#frag-35649d9a)
-- [`exists_fillingMatrix_leftInverse`](../TensorModel.lean/17-exists_fillingMatrix_leftInverse.md#frag-4a83b3d8) · `src/Lib/GLn/SchurModule/TensorModel.lean`
-- [`New.mem_uniformClosure_weylRep_coeff`](../../../GaloisRep/WeightCongruence.lean/10-New.mem_uniformClosure_weylRep_coeff.md#frag-4eaa9783) · `src/Lib/GaloisRep/WeightCongruence.lean`
-- [`span_fillingPoly`](../TensorModel.lean/16-span_fillingPoly.md#frag-65fb0334) · `src/Lib/GLn/SchurModule/TensorModel.lean`
+- [`comulMatrix_mulVec_weylEval`](../GramMatrix.lean/24-comulMatrix_mulVec_weylEval.md#frag-fe441128) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`hasLeftInv_comulMatrix`](../GramMatrix.lean/29-hasLeftInv_comulMatrix.md#frag-a2f2eb95) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`exists_toPoly_eq_hookNumber_smul_leadingWedge`](../LeadingRows.lean/26-exists_toPoly_eq_hookNumber_smul_leadingWedge.md#frag-8a57f042) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
 - [`range_nablaCombination`](12-range_nablaCombination.md#frag-8f06b02a)
+- [`sum_schur_smul_nablaBasis`](21-sum_schur_smul_nablaBasis.md#frag-35649d9a)
 - [`weylKernel_mem_nablaFamily`](36-weylKernel_mem_nablaFamily.md#frag-a28df14c)
-- [`hasLeftInv_comulMatrix`](../GramMatrix.lean/29-hasLeftInv_comulMatrix.md#frag-a2f2eb95) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`integral_mul_sum_choiceFn_eq_zero`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/23-integral_mul_sum_choiceFn_eq_zero.md#frag-b1a9ee5b) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 - [`nablaCombination_fillingMatrixOver`](../TensorModel.lean/13-nablaCombination_fillingMatrixOver.md#frag-da1fcaa5) · `src/Lib/GLn/SchurModule/TensorModel.lean`
-- [`comulMatrix_mulVec_weylEval`](../GramMatrix.lean/24-comulMatrix_mulVec_weylEval.md#frag-fe441128) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
+- [`span_fillingPoly`](../TensorModel.lean/16-span_fillingPoly.md#frag-65fb0334) · `src/Lib/GLn/SchurModule/TensorModel.lean`
+- [`exists_fillingMatrix_leftInverse`](../TensorModel.lean/17-exists_fillingMatrix_leftInverse.md#frag-4a83b3d8) · `src/Lib/GLn/SchurModule/TensorModel.lean`
+- [`New.mem_uniformClosure_weylRep_coeff`](../../../GaloisRep/WeightCongruence.lean/10-New.mem_uniformClosure_weylRep_coeff.md#frag-4eaa9783) · `src/Lib/GaloisRep/WeightCongruence.lean`
+- [`integral_mul_sum_choiceFn_eq_zero`](../../../../New/OneLift/ComparisonOperator/ProductsSpan.lean/23-integral_mul_sum_choiceFn_eq_zero.md#frag-b1a9ee5b) · `src/New/OneLift/ComparisonOperator/ProductsSpan.lean`
 <!-- /frag:links -->
 
 <a id="frag-44649d8f"></a>

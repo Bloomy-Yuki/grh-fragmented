@@ -42,17 +42,17 @@ content_hash: 6884a54c9d25
 - [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 
 **Used by:**
-- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-0acd3f44)
+- [`weylNormSq_evalForm_productForm_le`](41-weylNormSq_evalForm_productForm_le.md#frag-a58c9670)
+- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-6e75225f)
+- [`exists_tight_frame_formTuples`](../../LiftVolumeHeight.lean/15-exists_tight_frame_formTuples.md#frag-c1158f42) · `src/New/OneLift/LiftVolumeHeight.lean`
 - [`normSqAt_comparisonOp_le`](../../LiftVolumeHeight.lean/19-normSqAt_comparisonOp_le.md#frag-38a272d8) · `src/New/OneLift/LiftVolumeHeight.lean`
-- [`weylNormSq_evalForm_productForm_le`](41-weylNormSq_evalForm_productForm_le.md#frag-6ad78873)
-- [`exists_tight_frame_formTuples`](../../LiftVolumeHeight.lean/15-exists_tight_frame_formTuples.md#frag-77dec016) · `src/New/OneLift/LiftVolumeHeight.lean`
 <!-- /frag:links -->
 
 <a id="frag-dfd7e8ef"></a>
 ## 1 · `formTupleNormSq` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9bfa23264428 noted=9bfa23264428 -->

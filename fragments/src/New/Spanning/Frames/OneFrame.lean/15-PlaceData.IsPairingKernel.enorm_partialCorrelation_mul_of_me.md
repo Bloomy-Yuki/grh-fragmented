@@ -43,8 +43,8 @@ content_hash: 3ce062292502
 - [`simpleRootSum`](../../../../Lib/DiscreteSeries/Bruhat/FloorGroups.lean/49-simpleRootSum.md#frag-a16f5a02) · `src/Lib/DiscreteSeries/Bruhat/FloorGroups.lean`
 
 **Used by:**
-- [`Gauge.lintegral_weightedSquare_le`](22-Gauge.lintegral_weightedSquare_le.md#frag-11c9d4c3)
 - [`Gauge.exists_factor_cutSquare_le`](21-Gauge.exists_factor_cutSquare_le.md#frag-8aa3b681)
+- [`Gauge.lintegral_weightedSquare_le`](22-Gauge.lintegral_weightedSquare_le.md#frag-11c9d4c3)
 <!-- /frag:links -->
 
 <a id="frag-1682b561"></a>

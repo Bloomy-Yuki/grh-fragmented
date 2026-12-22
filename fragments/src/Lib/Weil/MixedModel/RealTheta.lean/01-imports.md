@@ -43,15 +43,15 @@ content_hash: 7fc6c35173cc
 - [`realHeisenberg`](../../Fock/Basic.lean/02-realHeisenberg.md#frag-3a63bbef) · `src/Lib/Weil/Fock/Basic.lean`
 - [`realSigns`](../../Construction/AdelicRepresentation.lean/03-realSigns.md#frag-299f7f33) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
 - [`𝒮`](../../Construction/AdelicRepresentation.lean/12-S-and-9-more.md#frag-e09bc767) · `src/Lib/Weil/Construction/AdelicRepresentation.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Weil/Construction/ProductsAndTransport.lean`](../../Construction/ProductsAndTransport.lean/README.md)
+- [`src/Lib/Weil/MixedModel/IsotropicSplitting.lean`](../IsotropicSplitting.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-2811d916"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=424b36f062ed noted=424b36f062ed -->
@@ -63,10 +63,7 @@ import Lib.Weil.MixedModel.IsotropicSplitting
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-7cdde986"></a>

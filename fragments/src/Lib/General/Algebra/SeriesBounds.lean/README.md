@@ -31,7 +31,7 @@
 | 19 | [`mem_of_expSubst_smul_eq`](19-mem_of_expSubst_smul_eq.md) | lemma | 417–434 | — | — | ⬜ | *not described yet* |
 | 20 | [`expSubst_mem_of_pow_mem`](20-expSubst_mem_of_pow_mem.md) | lemma | 437–463 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [IntegralParameter.lean](../../../CM/FormalGroup/IntegralParameter.lean/README.md) · [AbsIntegrallyClosed.lean](../AbsIntegrallyClosed.lean/README.md)
+**Uses files:** [`src/Lib/CM/FormalGroup/IntegralParameter.lean`](../../../CM/FormalGroup/IntegralParameter.lean/README.md) · [`src/Lib/General/Algebra/AbsIntegrallyClosed.lean`](../AbsIntegrallyClosed.lean/README.md)
 
-**Used by files:** [LogTheta.lean](../../../CM/Integrality/LogTheta.lean/README.md) · [HeckeStrings.lean](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/README.md) · [NormalForm.lean](../../../../New/Derivatives/Divisibility/NormalForm.lean/README.md)
+**Used by files:** [`src/Lib/CM/Integrality/LogTheta.lean`](../../../CM/Integrality/LogTheta.lean/README.md) · [`src/New/Congruences/FirstOrder/HeckeStrings.lean`](../../../../New/Congruences/FirstOrder/HeckeStrings.lean/README.md) · [`src/New/Derivatives/Divisibility/NormalForm.lean`](../../../../New/Derivatives/Divisibility/NormalForm.lean/README.md)
 <!-- /frag:index -->

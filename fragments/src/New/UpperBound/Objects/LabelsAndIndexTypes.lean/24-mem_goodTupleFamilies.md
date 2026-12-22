@@ -52,7 +52,7 @@ content_hash: 72d0bdf8a09b
 ## 1 · `mem_goodTupleFamilies` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6d1f8d4cc508 noted=6d1f8d4cc508 -->

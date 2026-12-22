@@ -51,7 +51,7 @@ content_hash: 7b5255ea4a07
 ## 1 · `_root_.New.Space.gram_eq_iff_mem_orbit` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=42ddbaa6b944 noted=42ddbaa6b944 -->

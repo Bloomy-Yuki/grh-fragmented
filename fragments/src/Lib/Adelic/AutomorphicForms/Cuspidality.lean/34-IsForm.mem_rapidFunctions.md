@@ -50,7 +50,7 @@ content_hash: 29cc8b1081a5
 ## 1 · `IsForm.mem_rapidFunctions` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=74a4c3bb0e11 noted=74a4c3bb0e11 -->

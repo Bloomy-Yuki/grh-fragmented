@@ -47,7 +47,7 @@ content_hash: 17636589d251
 ## 1 · `instance : T.sahGroup.Normal` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b4ecebef6d4a noted=b4ecebef6d4a -->

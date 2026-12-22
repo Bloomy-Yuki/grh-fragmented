@@ -48,7 +48,7 @@ content_hash: bb92353ee860
 ## 1 · `algHeckeChars` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4cb1c0298308 noted=4cb1c0298308 -->

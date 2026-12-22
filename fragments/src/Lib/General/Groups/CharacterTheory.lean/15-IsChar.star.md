@@ -48,7 +48,7 @@ content_hash: b259e89d3af0
 ## 1 · `IsChar.star` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a02183fa04e5 noted=a02183fa04e5 -->

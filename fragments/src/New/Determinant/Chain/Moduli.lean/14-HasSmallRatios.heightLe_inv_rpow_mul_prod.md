@@ -47,8 +47,8 @@ content_hash: a6125fc8e443
 - [`prod`](../../../Reduction/Lattices/Heights.lean/10-prod-and-1-more.md#frag-d1a6774e) · `src/New/Reduction/Lattices/Heights.lean`
 
 **Used by:**
-- [`HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio`](../../Twist/LongForms.lean/04-HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio.md#frag-929f3f20) · `src/New/Determinant/Twist/LongForms.lean`
 - [`HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio`](../NormOfChain.lean/17-HasSmallRatios.heightLe_inv_rpow_mul_prod_quotientRatio.md#frag-da77fb10) · `src/New/Determinant/Chain/NormOfChain.lean`
+- [`HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio`](../../Twist/LongForms.lean/04-HasSmallRatios.heightLe_inv_rpow_mul_prod_turnRatio.md#frag-929f3f20) · `src/New/Determinant/Twist/LongForms.lean`
 <!-- /frag:links -->
 
 <a id="frag-3c93e4a5"></a>

@@ -47,7 +47,7 @@ content_hash: 33d52390bf31
 ## 1 · `map_mem_conjProIwahori_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=42aef412a3ef noted=42aef412a3ef -->

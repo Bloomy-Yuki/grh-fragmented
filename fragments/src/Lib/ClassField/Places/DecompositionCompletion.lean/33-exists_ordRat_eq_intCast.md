@@ -50,7 +50,7 @@ content_hash: 52548def9c5f
 ## 1 · `exists_ordRat_eq_intCast` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6bb4f641124f noted=6bb4f641124f -->

@@ -50,7 +50,7 @@ content_hash: b9afbfaab662
 ## 1 · `InverseRowsCongruent` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=72e0829914f6 noted=72e0829914f6 -->

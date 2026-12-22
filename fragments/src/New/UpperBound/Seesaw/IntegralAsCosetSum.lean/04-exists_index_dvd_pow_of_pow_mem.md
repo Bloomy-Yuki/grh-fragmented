@@ -46,7 +46,7 @@ content_hash: 5fad7c523ffd
 ## 1 · `exists_index_dvd_pow_of_pow_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5274b829708d noted=5274b829708d -->

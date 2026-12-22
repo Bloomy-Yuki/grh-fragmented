@@ -47,8 +47,8 @@ content_hash: 1db404bf3554
 - [`_root_.New.mulVec_finVec`](../../Construction/VacuumProjections.lean/08-exists_rho_integrated_eq-and-4-more.md#frag-6716b653) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
-- [`exists_map_schrodingerOp`](19-exists_map_schrodingerOp.md#frag-0c820ed0)
 - [`map_omega`](18-map_omega.md#frag-6ae48ccb)
+- [`exists_map_schrodingerOp`](19-exists_map_schrodingerOp.md#frag-0c820ed0)
 <!-- /frag:links -->
 
 <a id="frag-b843b05e"></a>

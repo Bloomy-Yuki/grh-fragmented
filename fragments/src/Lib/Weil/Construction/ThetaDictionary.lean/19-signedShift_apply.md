@@ -44,16 +44,16 @@ content_hash: b9ae28ebc458
 **Used by:**
 - [`IsThetaFunction.ratShift`](../FourierInversion.lean/07-relIndex_map_nsmul_toAddSubgroup-and-3-more.md#frag-3648865f) · `src/Lib/Weil/Construction/FourierInversion.lean`
 - [`IsThetaFunction.sum_signedShift`](../FourierInversion.lean/08-IsThetaFunction.sum_signedShift.md#frag-47a57a04) · `src/Lib/Weil/Construction/FourierInversion.lean`
-- [`Space.entireTheta_finHeisenbergOp`](35-Space.entireTheta_finHeisenbergOp.md#frag-5df2862a)
-- [`signedShift_add`](21-signedShift_add.md#frag-6397d64d)
 - [`IsThetaFunction.sum_ratShift_sum_signedShift`](../FourierInversion.lean/18-IsThetaFunction.sum_ratShift_sum_signedShift.md#frag-ed73e75a) · `src/Lib/Weil/Construction/FourierInversion.lean`
+- [`signedShift_add`](21-signedShift_add.md#frag-6397d64d)
+- [`Space.entireTheta_finHeisenbergOp`](35-Space.entireTheta_finHeisenbergOp.md#frag-5df2862a)
 <!-- /frag:links -->
 
 <a id="frag-977f05d3"></a>
 ## 1 · `signedShift_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf74ad79da4a noted=cf74ad79da4a -->

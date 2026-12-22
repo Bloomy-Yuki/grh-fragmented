@@ -58,7 +58,7 @@ content_hash: 7ee3a4406367
 ## 1 · `radicalCentre_comp_fromBlocks` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4136d4c19cfe noted=4136d4c19cfe -->

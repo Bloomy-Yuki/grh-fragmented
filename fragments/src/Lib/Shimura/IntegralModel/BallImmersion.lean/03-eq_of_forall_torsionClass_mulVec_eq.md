@@ -55,7 +55,7 @@ content_hash: e72e6bd042d4
 ## 1 · `eq_of_forall_torsionClass_mulVec_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6888db93498a noted=6888db93498a -->

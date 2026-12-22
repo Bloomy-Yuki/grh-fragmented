@@ -47,7 +47,7 @@ content_hash: 1b6b49671dd9
 ## 1 · `HasHeckePolyAt.unique` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=49883418b00e noted=49883418b00e -->

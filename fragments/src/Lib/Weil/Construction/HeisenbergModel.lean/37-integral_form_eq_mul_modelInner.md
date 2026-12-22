@@ -49,8 +49,8 @@ content_hash: df7b0853f956
 - [`conj_modelInner`](24-modelInner_apply-and-1-more.md#frag-8dc8d1ef)
 
 **Used by:**
-- [`integral_dataInner_slice`](../../MixedModel/ThetaInvariance.lean/06-integral_dataInner_slice.md#frag-b3d3e816) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 - [`form_eq_mul_modelInner`](38-form_eq_mul_modelInner.md#frag-cfe002c6)
+- [`integral_dataInner_slice`](../../MixedModel/ThetaInvariance.lean/06-integral_dataInner_slice.md#frag-b3d3e816) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
 <!-- /frag:links -->
 
 <a id="frag-c2f72a24"></a>

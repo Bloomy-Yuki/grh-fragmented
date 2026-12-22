@@ -54,8 +54,8 @@ content_hash: 811490b59b18
 - [`homTarget`](05-homTarget.md#frag-f0a1b357)
 
 **Used by:**
-- [`homSource_zeroTerm_pairWeil`](15-homSource_zeroTerm_pairWeil.md#frag-3a1a0d8d)
 - [`homSlice_rho`](12-homSlice_rho.md#frag-f862fb5b)
+- [`homSource_zeroTerm_pairWeil`](15-homSource_zeroTerm_pairWeil.md#frag-3a1a0d8d)
 - [`homSlice_eq_slice`](10-homSlice_eq_slice-and-1-more.md#frag-a2437b5a)
 - [`homTarget_zeroTerm_pairWeil`](16-homTarget_zeroTerm_pairWeil.md#frag-17e7342c)
 <!-- /frag:links -->

@@ -50,7 +50,7 @@ content_hash: 4030bf511cdb
 ## 1 · `New.GaloisRep.apply_eq_one_of_natCast_mem_asIdeal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=914e827d77d3 noted=914e827d77d3 -->

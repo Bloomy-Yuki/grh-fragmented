@@ -44,15 +44,15 @@ content_hash: 15549edd5468
 - [`Seesaw.IsSplitSquarefree.v_algebraMap`](06-Seesaw.IsSplitSquarefree.v_algebraMap.md#frag-623f4179)
 
 **Used by:**
-- [`mem_lattice_and_stringProj_eq_zero_iff`](16-mem_lattice_and_stringProj_eq_zero_iff.md#frag-90ad45c9)
 - [`mem_latticePlus_iff`](15-mem_latticePlus_iff.md#frag-9b9f65f4)
+- [`mem_lattice_and_stringProj_eq_zero_iff`](16-mem_lattice_and_stringProj_eq_zero_iff.md#frag-90ad45c9)
 <!-- /frag:links -->
 
 <a id="frag-cb1abd17"></a>
 ## 1 · `Seesaw.IsSplitSquarefree.algebraMap_mem_Ô` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c4b710575139 noted=c4b710575139 -->

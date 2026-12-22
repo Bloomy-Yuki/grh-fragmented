@@ -38,12 +38,12 @@ content_hash: f91c86438810
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`setIntegral_eq_finsum`](05-setIntegral_eq_finsum.md#frag-0d714a96)
-- [`enorm_classGaussSum_sq_le`](../../../SiegelWeil/OneVector/ClassGaussSums.lean/07-enorm_classGaussSum_sq_le.md#frag-29b53466) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
 - [`setIntegral_char`](04-setIntegral_char.md#frag-359d38ac)
-- [`localInner_liftFn`](../../../Weil/DualPair/Defs.lean/29-localInner_liftFn.md#frag-6e9dcfb5) · `src/Lib/Weil/DualPair/Defs.lean`
+- [`setIntegral_eq_finsum`](05-setIntegral_eq_finsum.md#frag-0d714a96)
 - [`gauss_sum_sq_le`](../../../SiegelWeil/Mass.lean/17-gauss_sum_sq_le.md#frag-77e0223a) · `src/Lib/SiegelWeil/Mass.lean`
+- [`enorm_classGaussSum_sq_le`](../../../SiegelWeil/OneVector/ClassGaussSums.lean/07-enorm_classGaussSum_sq_le.md#frag-29b53466) · `src/Lib/SiegelWeil/OneVector/ClassGaussSums.lean`
 - [`finHeisenbergOp_projOn`](../../../Weil/Construction/VacuumProjections.lean/21-finHeisenbergOp_projOn.md#frag-ad1eab5a) · `src/Lib/Weil/Construction/VacuumProjections.lean`
+- [`localInner_liftFn`](../../../Weil/DualPair/Defs.lean/29-localInner_liftFn.md#frag-6e9dcfb5) · `src/Lib/Weil/DualPair/Defs.lean`
 - [`fourier_boxIndicator`](../../../Weil/MixedModel/NamedData.lean/10-fourier_boxIndicator.md#frag-b6e2e593) · `src/Lib/Weil/MixedModel/NamedData.lean`
 - [`exists_local_gauss_sum`](../../../Weil/TameGaussSum.lean/08-exists_local_gauss_sum.md#frag-ecb27f13) · `src/Lib/Weil/TameGaussSum.lean`
 <!-- /frag:links -->
@@ -52,7 +52,7 @@ content_hash: f91c86438810
 ## 1 · `setIntegral_add_left_eq_self_of_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8040585daaab noted=8040585daaab -->

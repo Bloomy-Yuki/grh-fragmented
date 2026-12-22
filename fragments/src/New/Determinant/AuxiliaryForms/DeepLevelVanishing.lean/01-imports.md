@@ -40,15 +40,18 @@ content_hash: c4518cb02881
 - [`New.Data`](../../../Reduction/Data/AdmissibleData.lean/03-New.Data.md#frag-19156a9a) · `src/New/Reduction/Data/AdmissibleData.lean`
 - [`Space`](../../../../Lib/Adelic/Unitary/Defs.lean/31-Space.md#frag-1fe6e1f1) · `src/Lib/Adelic/Unitary/Defs.lean`
 - [`E`](../../../Reduction/Data/AdmissibleData.lean/04-x-and-9-more.md#frag-25ba5292) · `src/New/Reduction/Data/AdmissibleData.lean`
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+- [`src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`](../../../../Lib/Adelic/TraceFormula/OrbitalUnfolding.lean/README.md)
+- [`src/New/Appendix/DiscreteSeries/PositionGroup.lean`](../../../Appendix/DiscreteSeries/PositionGroup.lean/README.md)
+- [`src/New/Determinant/AuxiliaryForms/DeepLevelPoincarePeriod.lean`](../DeepLevelPoincarePeriod.lean/README.md)
+- [`src/New/Determinant/AuxiliaryForms/PathData.lean`](../PathData.lean/README.md)
+- [`src/New/UpperBound/Objects/RowChain.lean`](../../../UpperBound/Objects/RowChain.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-14cc072d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7a5a29160ea1 noted=7a5a29160ea1 -->
@@ -63,10 +66,7 @@ import New.UpperBound.Objects.RowChain
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-7f104222"></a>

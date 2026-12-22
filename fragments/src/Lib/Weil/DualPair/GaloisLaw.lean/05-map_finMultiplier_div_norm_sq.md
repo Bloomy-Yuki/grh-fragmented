@@ -47,7 +47,7 @@ content_hash: cc732abd3dcd
 ## 1 · `map_finMultiplier_div_norm_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=495e3d0f111b noted=495e3d0f111b -->

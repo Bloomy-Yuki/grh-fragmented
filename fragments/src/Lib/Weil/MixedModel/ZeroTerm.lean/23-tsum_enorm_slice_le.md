@@ -43,15 +43,15 @@ content_hash: e204ab600a86
 - [`isCovolOneLattice_ratVectors.finite_preimage`](../../../Adelic/Adeles/AdditiveCharacter.lean/25-finite_setOf_toAdele_mem-and-2-more.md#frag-09a542b9) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
-- [`summable_norm_slice`](24-summable_norm_slice.md#frag-66852ce1)
 - [`integrable_slice`](../ThetaInvariance.lean/03-integrable_slice.md#frag-d2666996) · `src/Lib/Weil/MixedModel/ThetaInvariance.lean`
+- [`summable_norm_slice`](24-summable_norm_slice.md#frag-66852ce1)
 <!-- /frag:links -->
 
 <a id="frag-0c7a164b"></a>
 ## 1 · `tsum_enorm_slice_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4cfd2edd95af noted=4cfd2edd95af -->

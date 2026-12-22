@@ -46,7 +46,7 @@ content_hash: e20d3c91d565
 ## 1 · `varrho_add_two_le_b_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f0a5f43efbf6 noted=f0a5f43efbf6 -->

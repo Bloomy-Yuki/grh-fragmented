@@ -50,7 +50,7 @@ content_hash: e750ac32fa03
 ## 1 · `thetaPhiInv_succ` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d9ed57b077a4 noted=d9ed57b077a4 -->

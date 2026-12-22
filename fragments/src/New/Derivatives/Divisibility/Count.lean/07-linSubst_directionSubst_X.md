@@ -47,7 +47,7 @@ content_hash: c7243a2ad398
 ## 1 · `linSubst_directionSubst_X` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fdeb249600c5 noted=fdeb249600c5 -->

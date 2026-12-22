@@ -48,7 +48,7 @@ content_hash: b1ceab08733b
 ## 1 · `scalarFin_mulVec` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5bb921b8bc76 noted=5bb921b8bc76 -->

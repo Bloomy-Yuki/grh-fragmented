@@ -39,15 +39,15 @@ content_hash: bc6327f46760
 - [`_root_.New.cayleyTransform`](06-_root_.New.cayleyTransform.md#frag-dc070176)
 
 **Used by:**
-- [`eventually_tendsto_cayleyMap`](16-eventually_tendsto_cayleyMap.md#frag-0f2cf096)
 - [`_root_.New.cayleyTransform_mul_eq_neg`](09-_root_.New.cayleyTransform_mul_eq_neg.md#frag-8f745ea5)
+- [`eventually_tendsto_cayleyMap`](16-eventually_tendsto_cayleyMap.md#frag-0f2cf096)
 <!-- /frag:links -->
 
 <a id="frag-40ee6d12"></a>
 ## 1 · `_root_.New.cayleyTransform_eq_inv_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=369f5903151f noted=369f5903151f -->

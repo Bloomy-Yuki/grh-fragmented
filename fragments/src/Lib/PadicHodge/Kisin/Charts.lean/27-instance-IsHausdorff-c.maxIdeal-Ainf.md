@@ -47,7 +47,7 @@ content_hash: a2db776d3aab
 ## 1 · `instance : IsHausdorff c.maxIdeal Ainf` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3440861b41c4 noted=3440861b41c4 -->

@@ -40,15 +40,15 @@ content_hash: 322be0915b48
 - [`QZ`](09-actionRep-and-7-more.md#frag-f5747a83)
 
 **Used by:**
-- [`QZChar.toHom`](16-IsUniformiser-and-4-more.md#frag-4978f937)
 - [`carry_smul_mem_Z2`](14-carry_smul_mem_Z2.md#frag-a5a04ab1)
+- [`QZChar.toHom`](16-IsUniformiser-and-4-more.md#frag-4978f937)
 <!-- /frag:links -->
 
 <a id="frag-6e1df3c7"></a>
 ## 1 · `QZChar.apply_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a04b037f9c12 noted=a04b037f9c12 -->

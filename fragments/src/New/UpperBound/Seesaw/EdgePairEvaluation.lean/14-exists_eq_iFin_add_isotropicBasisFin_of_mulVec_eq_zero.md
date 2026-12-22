@@ -53,7 +53,7 @@ content_hash: 5e74d7abdb72
 ## 1 · `exists_eq_iFin_add_isotropicBasisFin_of_mulVec_eq_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ecf4dfe33838 noted=ecf4dfe33838 -->

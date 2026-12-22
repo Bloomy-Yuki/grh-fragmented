@@ -40,17 +40,17 @@ content_hash: 4569605ee7eb
 - [`Lagrangian`](02-CompleteSplitting-and-2-more.md#frag-b1d7922b)
 
 **Used by:**
-- [`exists_graph_eq_of_zeroTerm_ne_zero`](../../RallisInner/Doubling.lean/15-exists_graph_eq_of_zeroTerm_ne_zero.md#frag-7b262a4e) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 - [`exists_lagrangian_equiv_containing`](18-exists_lagrangian_equiv_containing.md#frag-8e3a79c9)
-- [`New.SiegelWeil.eq_lagrangian_of_notMem_range_shear`](../../OneVector/SiegelClassSum.lean/03-New.SiegelWeil.eq_lagrangian_of_notMem_range_shear.md#frag-b7f63324) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
 - [`lagrangian_isometrySplitting_comp_eq`](../WeilRange.lean/07-lagrangian_isometrySplitting_comp_eq.md#frag-d2f433c8) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`New.SiegelWeil.eq_lagrangian_of_notMem_range_shear`](../../OneVector/SiegelClassSum.lean/03-New.SiegelWeil.eq_lagrangian_of_notMem_range_shear.md#frag-b7f63324) · `src/Lib/SiegelWeil/OneVector/SiegelClassSum.lean`
+- [`exists_graph_eq_of_zeroTerm_ne_zero`](../../RallisInner/Doubling.lean/15-exists_graph_eq_of_zeroTerm_ne_zero.md#frag-7b262a4e) · `src/Lib/SiegelWeil/RallisInner/Doubling.lean`
 <!-- /frag:links -->
 
 <a id="frag-03777f4e"></a>
 ## 1 · `Lagrangian.eq_of_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9591ef3663ca noted=9591ef3663ca -->

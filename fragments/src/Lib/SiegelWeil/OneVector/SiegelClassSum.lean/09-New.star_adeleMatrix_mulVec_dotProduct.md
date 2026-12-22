@@ -43,15 +43,15 @@ content_hash: 4d03153b6373
 - [`vecAtPoint`](../../../Adelic/Unitary/Defs.lean/32-toRatCoords-and-5-more.md#frag-32176b35) · `src/Lib/Adelic/Unitary/Defs.lean`
 
 **Used by:**
-- [`New.classSum_eq_mul_normDensity`](18-New.classSum_eq_mul_normDensity.md#frag-494ffd36)
 - [`New.SiegelWeil.siegel_weil_fourierCoeff`](11-New.SiegelWeil.siegel_weil_fourierCoeff.md#frag-ad87365f)
+- [`New.classSum_eq_mul_normDensity`](18-New.classSum_eq_mul_normDensity.md#frag-494ffd36)
 <!-- /frag:links -->
 
 <a id="frag-bd33c89c"></a>
 ## 1 · `New.star_adeleMatrix_mulVec_dotProduct` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=902a5d54d40b noted=902a5d54d40b -->

@@ -56,7 +56,7 @@ content_hash: 0abb8fa07363
 ## 1 · `centreCoeff_shear` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22e2af1df992 noted=22e2af1df992 -->

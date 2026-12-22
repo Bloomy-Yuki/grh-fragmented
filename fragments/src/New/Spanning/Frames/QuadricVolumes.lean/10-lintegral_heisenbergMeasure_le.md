@@ -54,8 +54,8 @@ content_hash: 132e03991cf8
 - [`lintegral_heisenbergElem_skewMeasure_le`](09-lintegral_heisenbergElem_skewMeasure_le.md#frag-c7a9d495)
 
 **Used by:**
-- [`parseval_heisenbergMeasure_le`](../QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`lintegral_heisenbergMeasure_inv_depth_le`](../Depth.lean/26-lintegral_heisenbergMeasure_inv_depth_le.md#frag-a3bd82cc) · `src/New/Spanning/Frames/Depth.lean`
+- [`parseval_heisenbergMeasure_le`](../QuadricPlancherel.lean/11-parseval_heisenbergMeasure_le.md#frag-0a897108) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`Gauge.setLIntegral_sectionMeasure_le`](23-Gauge.setLIntegral_sectionMeasure_le.md#frag-afb35939)
 <!-- /frag:links -->
 

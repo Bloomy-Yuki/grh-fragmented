@@ -44,8 +44,8 @@ content_hash: 7ce96b398782
 - [`ofZMod_injective`](../../../../Lib/General/Groups/ProfiniteCharacters.lean/09-ofZMod_injective.md#frag-0b88ce39) · `src/Lib/General/Groups/ProfiniteCharacters.lean`
 
 **Used by:**
-- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
 - [`card_reductions_le`](44-card_reductions_le.md#frag-857f39af)
+- [`exists_card_lt_finrank_kummerReductions`](45-exists_card_lt_finrank_kummerReductions.md#frag-5b5752e4)
 <!-- /frag:links -->
 
 <a id="frag-bfaeeafb"></a>

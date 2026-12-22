@@ -51,8 +51,8 @@ content_hash: caf946a3c67b
 - [`torsionIndex_mul_discriminant_commonPart_le`](18-torsionIndex_mul_discriminant_commonPart_le.md#frag-4391acd8)
 
 **Used by:**
-- [`sum_termSize_mul_inSameLinkClass_le`](../Sum.lean/15-sum_termSize_mul_inSameLinkClass_le.md#frag-7ba0d009) · `src/New/Spanning/RemainingTerms/Sum.lean`
 - [`IsNearPairOverAgreeingBlock.pairDiscriminant_sq_le`](../Sum.lean/03-IsNearPairOverAgreeingBlock.pairDiscriminant_sq_le.md#frag-94e93f0e) · `src/New/Spanning/RemainingTerms/Sum.lean`
+- [`sum_termSize_mul_inSameLinkClass_le`](../Sum.lean/15-sum_termSize_mul_inSameLinkClass_le.md#frag-7ba0d009) · `src/New/Spanning/RemainingTerms/Sum.lean`
 <!-- /frag:links -->
 
 <a id="frag-aabfc7f2"></a>

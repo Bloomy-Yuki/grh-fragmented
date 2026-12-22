@@ -48,8 +48,8 @@ content_hash: e0be58bd8634
 - [`transpose_rowShear_mul_inclMatrix`](07-transpose_rowShear_mul_inclMatrix.md#frag-15764a6b)
 - [`exists_leftMul_eq_of_translatedBlockFn_ne_zero`](54-exists_leftMul_eq_of_translatedBlockFn_ne_zero.md#frag-d48a33dc)
 - [`apply_eq_zero_of_transpose_mul_inclMatrix`](09-apply_eq_zero_of_transpose_mul_inclMatrix.md#frag-3e77dea4)
-- [`exists_isAnnihilatingRow_of_one_le`](21-exists_isAnnihilatingRow_of_one_le.md#frag-6e3b9bf6)
 - [`exists_isAnnihilatingRow_of_det_eq_zero`](20-exists_isAnnihilatingRow_of_det_eq_zero.md#frag-a2f0f2de)
+- [`exists_isAnnihilatingRow_of_one_le`](21-exists_isAnnihilatingRow_of_one_le.md#frag-6e3b9bf6)
 <!-- /frag:links -->
 
 <a id="frag-71e81993"></a>

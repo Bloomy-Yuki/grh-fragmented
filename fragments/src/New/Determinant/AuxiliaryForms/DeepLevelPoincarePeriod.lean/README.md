@@ -36,7 +36,7 @@
 | 24 | [`New.Exchange.tsum_div_norm_pow_le_of_separated`](24-New.Exchange.tsum_div_norm_pow_le_of_separated.md) | lemma | 635–661 | — | — | ⬜ | *not described yet* |
 | 25 | [`New.Exchange.norm_poincare_period_sub_le`](25-New.Exchange.norm_poincare_period_sub_le.md) | lemma | 664–804 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [SteepParameters.lean](../../../Appendix/DiscreteSeries/SteepParameters.lean/README.md) · [Columns.lean](../../../UpperBound/Objects/Columns.lean/README.md) · [Parameters.lean](../../../UpperBound/Objects/Parameters.lean/README.md)
+**Uses files:** [`src/New/Appendix/DiscreteSeries/SteepParameters.lean`](../../../Appendix/DiscreteSeries/SteepParameters.lean/README.md) · [`src/New/UpperBound/Objects/Columns.lean`](../../../UpperBound/Objects/Columns.lean/README.md) · [`src/New/UpperBound/Objects/Parameters.lean`](../../../UpperBound/Objects/Parameters.lean/README.md)
 
-**Used by files:** [DeepLevelVanishing.lean](../DeepLevelVanishing.lean/README.md) · [FillingData.lean](../../../Spanning/Bessel/FillingData.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean`](../DeepLevelVanishing.lean/README.md) · [`src/New/Spanning/Bessel/FillingData.lean`](../../../Spanning/Bessel/FillingData.lean/README.md)
 <!-- /frag:index -->

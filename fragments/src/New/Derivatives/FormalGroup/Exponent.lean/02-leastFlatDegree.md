@@ -38,24 +38,24 @@ content_hash: 4861361375ff
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_functional_equation_exponentSeries`](20-exists_functional_equation_exponentSeries.md#frag-02ffaefd)
-- [`exists_smul_rescale_negLogThetaPart_sub_rescale_eq`](19-exists_smul_rescale_negLogThetaPart_sub_rescale_eq.md#frag-06436e76)
-- [`norm_coeff_exponentSeries_sub_le`](22-norm_coeff_exponentSeries_sub_le.md#frag-11b32c2d)
-- [`add_one_modEq_leastFlatDegree`](08-add_one_modEq_leastFlatDegree.md#frag-1c98b153)
-- [`exists_smul_negLogThetaPart_sub_rescale_eq`](18-exists_smul_negLogThetaPart_sub_rescale_eq.md#frag-2b7a27ec)
-- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-3eff87c2)
-- [`norm_piPrime_mul_pow_leastFlatDegree_div`](09-norm_piPrime_mul_pow_leastFlatDegree_div.md#frag-a4b81823)
 - [`leastFlatDegree_pos`](03-leastFlatDegree_pos.md#frag-a968eef2)
 - [`leastFlatDegree_lt`](07-chiK_eq_zero_of_ramified-and-2-more.md#frag-b8a74044)
-- [`exists_seriesToCp_eq_exponentSeries_of_inert`](23-exists_seriesToCp_eq_exponentSeries_of_inert.md#frag-c31fd4a7)
+- [`add_one_modEq_leastFlatDegree`](08-add_one_modEq_leastFlatDegree.md#frag-1c98b153)
+- [`norm_piPrime_mul_pow_leastFlatDegree_div`](09-norm_piPrime_mul_pow_leastFlatDegree_div.md#frag-d421b69d)
+- [`exists_smul_negLogThetaPart_sub_rescale_eq`](18-exists_smul_negLogThetaPart_sub_rescale_eq.md#frag-b6b48c9f)
+- [`exists_smul_rescale_negLogThetaPart_sub_rescale_eq`](19-exists_smul_rescale_negLogThetaPart_sub_rescale_eq.md#frag-06436e76)
+- [`exists_functional_equation_exponentSeries`](20-exists_functional_equation_exponentSeries.md#frag-46405b1a)
 - [`coeff_exponentSeries_eq_zero_of_lt`](21-coeff_exponentSeries_eq_zero_of_lt.md#frag-f681b165)
+- [`norm_coeff_exponentSeries_sub_le`](22-norm_coeff_exponentSeries_sub_le.md#frag-11b32c2d)
+- [`exists_seriesToCp_eq_exponentSeries_of_inert`](23-exists_seriesToCp_eq_exponentSeries_of_inert.md#frag-c31fd4a7)
+- [`exists_seriesToCp_eq_exponentSeries_of_ramified`](24-exists_seriesToCp_eq_exponentSeries_of_ramified.md#frag-3eff87c2)
 <!-- /frag:links -->
 
 <a id="frag-ecece023"></a>
 ## 1 · `leastFlatDegree` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f75aa77c4839 noted=f75aa77c4839 -->

@@ -46,7 +46,7 @@ content_hash: a1a92263558a
 ## 1 · `lt_sign_mul_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=cf8937cdf5ce noted=cf8937cdf5ce -->

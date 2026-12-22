@@ -51,10 +51,12 @@ content_hash: 74f24a782f26
 - [`New.TensorChain`, `pure`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`lift`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-74efb551) · `src/Lib/General/LinearAlgebra/TensorChains.lean`
 - [`classIntegral`](../../../../Lib/Adelic/Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba) · `src/Lib/Adelic/Hecke/ClassSums.lean`
+- [`classIntegral_sum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/22-classIntegral_sum.md#frag-168773f2) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`rightStabilizer`](../../../../Lib/Adelic/Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`exists_linearMap_chain_eq_apply_pure`](07-exists_linearMap_chain_eq_apply_pure.md#frag-0b267cba)
 - [`chain_equivariant`](05-chain_equivariant.md#frag-4bfe85f5)
 - [`Kernel.omega_omega`](../../../../Lib/Weil/CompactLift/ThetaKernelDefs.lean/08-Kernel.omega_omega.md#frag-76184eff) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
+- [`classIntegral_eq_classSum`](../../../../Lib/Adelic/Hecke/ClassSums.lean/11-classIntegral_eq_classSum.md#frag-ef2eef42) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`classSum`](../../../../Lib/Adelic/Hecke/Basic.lean/06-classSum.md#frag-aeec5789) · `src/Lib/Adelic/Hecke/Basic.lean`
 - [`sum_classPoints_succ`](12-sum_classPoints_succ.md#frag-37e86d9a)
 
@@ -153,7 +155,7 @@ TODO(agent): one line saying what this block is.
     simpa [F, integrand, L', kernelProduct, classPoints, compUpTo] using
       ih h_inv' (fun i hi ↦ h_free i (by omega)) (Function.update g j r.out)
 ```
-<sub>`frag:1fe39064` · L255–297 · uses [`kernelProduct`](10-kernelProduct.md#frag-05c349c6), [`classPoints`](08-IsJointlyInvariant-and-1-more.md#frag-e7bc5297), [`chain`](02-chain.md#frag-0b80e894), [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`lift`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-74efb551) +11 more</sub>
+<sub>`frag:1fe39064` · L255–297 · uses [`kernelProduct`](10-kernelProduct.md#frag-05c349c6), [`classPoints`](08-IsJointlyInvariant-and-1-more.md#frag-e7bc5297), [`chain`](02-chain.md#frag-0b80e894), [`New.compUpTo`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/02-New.compUpTo.md#frag-53fc5ade), [`Gf`](../../../../Lib/Adelic/Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`New.TensorChain`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/06-New.TensorChain-and-1-more.md#frag-3f6c5cae), [`WeylIndex`](../../../../Lib/GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`lift`](../../../../Lib/General/LinearAlgebra/TensorChains.lean/08-liftInPairs-and-1-more.md#frag-74efb551) +13 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

@@ -47,7 +47,7 @@ content_hash: 1d03f72d2326
 ## 1 · `exists_pow_smul_notMem_and_succ_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=22e98bd857a6 noted=22e98bd857a6 -->

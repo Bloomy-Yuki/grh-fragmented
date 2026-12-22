@@ -50,7 +50,7 @@ content_hash: 03fdd8137988
 ## 1 · `exists_frameImage_one_mulVec_eq_of_nonpos` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32c57ab8fe2c noted=32c57ab8fe2c -->

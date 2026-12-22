@@ -48,7 +48,7 @@ content_hash: 62f0db3e4732
 ## 1 · `IsNegligible` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c5d650a8542a noted=c5d650a8542a -->

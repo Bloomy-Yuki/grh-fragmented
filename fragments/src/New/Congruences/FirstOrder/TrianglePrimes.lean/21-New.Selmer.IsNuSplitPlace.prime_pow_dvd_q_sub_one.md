@@ -49,7 +49,7 @@ content_hash: 0377b5c9f09c
 ## 1 · `New.Selmer.IsNuSplitPlace.prime_pow_dvd_q_sub_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1fc5663c5bb7 noted=1fc5663c5bb7 -->

@@ -38,18 +38,18 @@ content_hash: 77e5fe68eebf
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`IsSolvedIn.exists_blockChart`](22-IsSolvedIn.exists_blockChart.md#frag-2a27df81)
 - [`preimage_blockChart_coordinateBox`](14-preimage_blockChart_coordinateBox.md#frag-7314df9f)
 - [`star_blockChart_dotProduct_mulVec`](21-star_blockChart_dotProduct_mulVec.md#frag-791898d6)
-- [`IsSolvedIn.fourierSqNormLe`](24-IsSolvedIn.fourierSqNormLe.md#frag-b35f0533)
+- [`IsSolvedIn.exists_blockChart`](22-IsSolvedIn.exists_blockChart.md#frag-2a27df81)
 - [`IsSolvedIn.setLIntegral_le`](23-IsSolvedIn.setLIntegral_le.md#frag-ef75236e)
+- [`IsSolvedIn.fourierSqNormLe`](24-IsSolvedIn.fourierSqNormLe.md#frag-b35f0533)
 <!-- /frag:links -->
 
 <a id="frag-c45fed75"></a>
 ## 1 · `blockChart` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6bbcd8ee88dd noted=6bbcd8ee88dd -->

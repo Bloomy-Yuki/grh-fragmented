@@ -41,17 +41,17 @@ content_hash: 6441af4a83b8
 - [`_root_.New.DescentPair.genIntAdele`](09-_root_.New.DescentPair.genIdele-and-1-more.md#frag-0146f2fd)
 
 **Used by:**
-- [`isBlockNormalised_iff`](31-isBlockNormalised_iff.md#frag-05812339)
+- [`isBlockNormalised_iff`](31-isBlockNormalised_iff.md#frag-14e83530)
 - [`isBlockNormalised_mul_iff`](34-isBlockNormalised_mul_iff.md#frag-49658c63)
-- [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
 - [`exists_mul_glueMatrix_eq`](37-exists_mul_glueMatrix_eq.md#frag-8a3601fa)
+- [`exists_isGlued`](38-exists_isGlued.md#frag-864c45e4)
 <!-- /frag:links -->
 
 <a id="frag-94945bfb"></a>
 ## 1 · `glueMatrix` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6544dcb6c675 noted=6544dcb6c675 -->

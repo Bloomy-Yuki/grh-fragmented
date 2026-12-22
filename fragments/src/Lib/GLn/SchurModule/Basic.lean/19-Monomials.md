@@ -38,41 +38,41 @@ content_hash: 22606892724d
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`pow_div_factorial_le_card_monomials`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/30-pow_div_factorial_le_card_monomials.md#frag-003db17e) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
-- [`exponentOf`, `polyOfCoeffs`](22-exponentOf-and-1-more.md#frag-016b1ba0)
-- [`scaledCoeff_apply`, `tensorOrbit_apply`, `schurMap_mulVec_single_mem_largeWeightSubmodule`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/21-tensorOrbit_apply-and-6-more.md#frag-0b924413) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
-- [`eq_top_of_eval_monomial`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/19-eq_top_of_eval_monomial.md#frag-0cecb7d2) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
-- [`mul_sum_monomials_apply`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/03-mul_sum_monomials_apply.md#frag-0d9022a6) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`schurMap_mem_largeWeightSubmodule`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/34-schurMap_mem_largeWeightSubmodule.md#frag-1400e348) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
-- [`diagonal_pow_depth`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/15-diagonal_pow_depth.md#frag-1a679ede) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-- [`exists_equiv_schur_one_row_eq_symPowMatrix`](../SchurMatrix.lean/41-exists_equiv_schur_one_row_eq_symPowMatrix.md#frag-1e3f6856) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
-- [`symPowMatrix_mul_multinomial`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/12-symPowMatrix_mul_multinomial.md#frag-27813bc1) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
-- [`largeWeightRep`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/35-largeWeightRep.md#frag-2a607303) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
 - [`Monomials.degree_eq`, `sum_monomials_eq_of_isHomogeneous`](20-linSubst_eq_bind1-and-6-more.md#frag-2c9e0a25)
-- [`FrobeniusCycle.index_mul_finrank_defectConditions_le`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/34-FrobeniusCycle.index_mul_finrank_defectConditions_le.md#frag-2ecbd4db) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`symPowMatrix`](21-symPowMatrix.md#frag-e7a9082a)
+- [`exponentOf`, `polyOfCoeffs`](22-exponentOf-and-1-more.md#frag-016b1ba0)
+- [`exists_equiv_schur_one_row_eq_symPowMatrix`](../SchurMatrix.lean/41-exists_equiv_schur_one_row_eq_symPowMatrix.md#frag-1e3f6856) · `src/Lib/GLn/SchurModule/SchurMatrix.lean`
+- [`card_besselSystem_le_add_pow`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/06-card_besselSystem_le_add_pow.md#frag-b34dc5ff) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
 - [`colengthDvd_span_pow_monomials`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/02-colengthDvd_span_pow_monomials.md#frag-43acfe59) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
-- [`eq_top_of_schurMap_eq_leviMonomialValues`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/32-eq_top_of_schurMap_eq_leviMonomialValues.md#frag-4445638c) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
-- [`tensorOrbit`, `leviMonomialValues`, `scaledCoeff`, `schurMap`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/20-leviGeneric-and-8-more.md#frag-64373c82) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`mul_sum_monomials_apply`](../../../../New/UpperBound/Divisibility/ColengthAtLevel.lean/03-mul_sum_monomials_apply.md#frag-f307b0d2) · `src/New/UpperBound/Divisibility/ColengthAtLevel.lean`
+- [`exists_schur_eq_symPowMatrix`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/29-exists_schur_eq_symPowMatrix.md#frag-e2591110) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
 - [`exists_weylIndex_equiv`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/30-exists_weylIndex_equiv.md#frag-64df1eac) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`Exponents`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-- [`New.FrobeniusCycle.sum_finrank_deepForms_le`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/33-New.FrobeniusCycle.sum_finrank_deepForms_le.md#frag-6ac0b90f) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
-- [`New.mul_sum_exponentOf`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/30-New.mul_sum_exponentOf.md#frag-71847026) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
+- [`pow_div_factorial_le_card_monomials`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/30-pow_div_factorial_le_card_monomials.md#frag-003db17e) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`FrobeniusCycle.index_mul_finrank_defectConditions_le`](../../../../New/UpperBound/ElementaryDivisors/DefectCount.lean/34-FrobeniusCycle.index_mul_finrank_defectConditions_le.md#frag-2ecbd4db) · `src/New/UpperBound/ElementaryDivisors/DefectCount.lean`
+- [`New.mul_sum_exponentOf`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/30-New.mul_sum_exponentOf.md#frag-dfb80d22) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
+- [`New.FrobeniusCycle.sum_finrank_deepForms_le`](../../../../New/UpperBound/ElementaryDivisors/Depth.lean/33-New.FrobeniusCycle.sum_finrank_deepForms_le.md#frag-cb6472ca) · `src/New/UpperBound/ElementaryDivisors/Depth.lean`
+- [`symPowMatrix_mul_multinomial`](../../../../New/UpperBound/ElementaryDivisors/Edges.lean/12-symPowMatrix_mul_multinomial.md#frag-fdba9776) · `src/New/UpperBound/ElementaryDivisors/Edges.lean`
+- [`_root_.New.symPowMatrix_mem`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/12-_root_.New.symPowMatrix_mem.md#frag-a12d9e5d) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
 - [`coeff_linSubst_monomial_eq_zero`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/06-coeff_linSubst_monomial_eq_zero.md#frag-826ef30d) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`eq_top_of_eval_monomial`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/19-eq_top_of_eval_monomial.md#frag-0cecb7d2) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`schurMap`, `leviMonomialValues`, `scaledCoeff`, `tensorOrbit`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/20-leviGeneric-and-8-more.md#frag-f47583ef) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`tensorOrbit_apply`, `schurMap_mulVec_single_mem_largeWeightSubmodule`, `scaledCoeff_apply`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/21-tensorOrbit_apply-and-6-more.md#frag-9b79bd60) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
 - [`schurMap_apply_monomial`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/22-schurMap_apply_monomial.md#frag-907d6242) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
 - [`schurMap_aeval`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/23-schurMap_aeval.md#frag-9baf4331) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
-- [`_root_.New.symPowMatrix_mem`](../../../../New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean/12-_root_.New.symPowMatrix_mem.md#frag-a12d9e5d) · `src/New/UpperBound/ElementaryDivisors/FrobeniusFactors.lean`
-- [`card_besselSystem_le_add_pow`](../../../../New/Spanning/Unfolding/FillingAdmissible.lean/06-card_besselSystem_le_add_pow.md#frag-b34dc5ff) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`polyAction_polyOfCoeffs`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/16-polyAction_polyOfCoeffs.md#frag-e1264eda) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
-- [`exists_schur_eq_symPowMatrix`](../../../../New/UpperBound/Divisibility/HeckeEdges.lean/29-exists_schur_eq_symPowMatrix.md#frag-e2591110) · `src/New/UpperBound/Divisibility/HeckeEdges.lean`
-- [`symPowMatrix`](21-symPowMatrix.md#frag-e7a9082a)
+- [`eq_top_of_schurMap_eq_leviMonomialValues`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/32-eq_top_of_schurMap_eq_leviMonomialValues.md#frag-4445638c) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`schurMap_mem_largeWeightSubmodule`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/34-schurMap_mem_largeWeightSubmodule.md#frag-aa6cd888) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`largeWeightRep`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/35-largeWeightRep.md#frag-2a607303) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
 - [`coe_largeWeightRep_apply`](../../../../New/UpperBound/ElementaryDivisors/InvariantAverage.lean/36-coe_largeWeightRep_apply.md#frag-eff1b705) · `src/New/UpperBound/ElementaryDivisors/InvariantAverage.lean`
+- [`Exponents`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/02-Exponents-and-2-more.md#frag-67db6330) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`diagonal_pow_depth`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/15-diagonal_pow_depth.md#frag-1a679ede) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
+- [`polyAction_polyOfCoeffs`](../../../../New/UpperBound/ElementaryDivisors/TwistingData.lean/16-polyAction_polyOfCoeffs.md#frag-e1264eda) · `src/New/UpperBound/ElementaryDivisors/TwistingData.lean`
 <!-- /frag:links -->
 
 <a id="frag-2863462c"></a>
 ## 1 · `Monomials` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=045c95d76d3f noted=045c95d76d3f -->

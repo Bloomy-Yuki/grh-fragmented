@@ -46,8 +46,8 @@ content_hash: abb93c2b1f86
 - [`map_affinePt`](../../../Cohomology/ProjectiveLine/ChernClass.lean/32-map_affinePt-and-2-more.md#frag-d94e30a7) · `src/Lib/Cohomology/ProjectiveLine/ChernClass.lean`
 
 **Used by:**
-- [`isZariskiLocallyTop_range_rootPairsToProdLine_sup`](20-isZariskiLocallyTop_range_rootPairsToProdLine_sup.md#frag-307e318b)
 - [`rootPairsToProdLine_app_injective`](19-rootPairsToProdLine_app_injective.md#frag-4648b225)
+- [`isZariskiLocallyTop_range_rootPairsToProdLine_sup`](20-isZariskiLocallyTop_range_rootPairsToProdLine_sup.md#frag-307e318b)
 - [`isFiniteLerayHirsch_standard_etale`](23-isFiniteLerayHirsch_standard_etale.md#frag-e61d713a)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: abb93c2b1f86
 ## 1 · `rootPairsToProdLine` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8b8e0148f22f noted=8b8e0148f22f -->

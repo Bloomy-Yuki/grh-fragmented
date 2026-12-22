@@ -46,7 +46,7 @@ content_hash: 689036ae531f
 ## 1 · `frobE_ne_zero` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3afbc003daa5 noted=3afbc003daa5 -->

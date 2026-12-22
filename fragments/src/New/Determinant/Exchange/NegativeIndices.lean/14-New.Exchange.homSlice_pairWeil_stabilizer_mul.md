@@ -58,7 +58,7 @@ content_hash: 34d1ca713cbb
 ## 1 · `New.Exchange.homSlice_pairWeil_stabilizer_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ea63a2f8603e noted=ea63a2f8603e -->

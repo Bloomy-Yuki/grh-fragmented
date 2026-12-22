@@ -24,7 +24,7 @@
 | 12 | [`not_irreducible_charpoly`](12-not_irreducible_charpoly.md) | lemma | 203–211 | — | — | ⬜ | *not described yet* |
 | 13 | [`charpoly_radical_mul`](13-charpoly_radical_mul.md) | lemma | 214–264 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [FirstMinimumShortBases.lean](../../Reduction/FirstMinimumShortBases.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Reduction/FirstMinimumShortBases.lean`](../../Reduction/FirstMinimumShortBases.lean/README.md)
 
-**Used by files:** [Convergence.lean](../Convergence.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/Convergence.lean`](../Convergence.lean/README.md)
 <!-- /frag:index -->

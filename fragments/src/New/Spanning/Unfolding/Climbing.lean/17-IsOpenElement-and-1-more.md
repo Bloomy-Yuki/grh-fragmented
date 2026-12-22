@@ -46,18 +46,18 @@ content_hash: 6e226336e954
 - [`reduceAt`](../../../../Lib/Adelic/Adeles/Basic.lean/14-reduceAt-and-5-more.md#frag-489e4de1) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`secondMoment_fixer_isOpenElement_le`](../MomentBounds.lean/11-secondMoment_fixer_isOpenElement_le.md#frag-041e8624) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`IsOpenElement.leadingMinor_ne_zero`](../../MainTerm/EnergyEstimate.lean/04-IsOpenElement.leadingMinor_ne_zero.md#frag-d6759674) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
 - [`linkSecondMoment_isOpenElement_le`](../../MainTerm/EnergyEstimate.lean/16-linkSecondMoment_isOpenElement_le.md#frag-1784bbda) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
+- [`secondMoment_fixer_isOpenElement_le`](../MomentBounds.lean/11-secondMoment_fixer_isOpenElement_le.md#frag-0ede7a33) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`sum_not_isOpenElement_le`](../MomentBounds.lean/14-sum_not_isOpenElement_le.md#frag-20bffa34) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`sum_secondMoment_le`](../MomentBounds.lean/16-sum_secondMoment_le.md#frag-7e7e494d) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`InScalarCoset.not_isOpenElement`](../SquareExpansion.lean/18-InScalarCoset.not_isOpenElement.md#frag-ae07e3d3) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`IsOpenElement.leadingMinor_ne_zero`](../../MainTerm/EnergyEstimate.lean/04-IsOpenElement.leadingMinor_ne_zero.md#frag-d6759674) · `src/New/Spanning/MainTerm/EnergyEstimate.lean`
-- [`exists_scalar_mul_besselS`](../SquareExpansion.lean/14-exists_scalar_mul_besselS.md#frag-06b5f846) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`card_inScalarCoset_le`](../MomentBounds.lean/04-card_inScalarCoset_le.md#frag-3eff6e9c) · `src/New/Spanning/Unfolding/MomentBounds.lean`
-- [`inScalarCoset_one`](../SquareExpansion.lean/19-inScalarCoset_one.md#frag-580e2c53) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
-- [`secondMoment_fixer_univ_le`](../MomentBounds.lean/10-secondMoment_fixer_univ_le.md#frag-b90eae66) · `src/New/Spanning/Unfolding/MomentBounds.lean`
-- [`AvoidsScalarCosets`](../SquareExpansion.lean/24-AvoidsScalarCosets.md#frag-e75859df) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`card_inScalarCoset_le`](../MomentBounds.lean/04-card_inScalarCoset_le.md#frag-89455dc3) · `src/New/Spanning/Unfolding/MomentBounds.lean`
 - [`sum_secondMoment_inScalarCoset_le`](../MomentBounds.lean/07-sum_secondMoment_inScalarCoset_le.md#frag-ea556e09) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`secondMoment_fixer_univ_le`](../MomentBounds.lean/10-secondMoment_fixer_univ_le.md#frag-b90eae66) · `src/New/Spanning/Unfolding/MomentBounds.lean`
+- [`exists_scalar_mul_besselS`](../SquareExpansion.lean/14-exists_scalar_mul_besselS.md#frag-06b5f846) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`inScalarCoset_one`](../SquareExpansion.lean/19-inScalarCoset_one.md#frag-580e2c53) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
+- [`AvoidsScalarCosets`](../SquareExpansion.lean/24-AvoidsScalarCosets.md#frag-e75859df) · `src/New/Spanning/Unfolding/SquareExpansion.lean`
 <!-- /frag:links -->
 
 <a id="frag-f498f387"></a>

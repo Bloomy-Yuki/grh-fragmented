@@ -47,18 +47,18 @@ content_hash: fd40606193c0
 - [`conjGal`](../../../../Lib/GaloisRep/Main/SelmerModules.lean/07-conjGal.md#frag-a24354b0) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`mirrorForm_self_eq_zero`](18-mirrorForm_self_eq_zero.md#frag-2bf7897b)
-- [`γ₀_mem_reductionKerInfConj`](08-0_mem_reductionKerInfConj.md#frag-5cf2e9b1)
 - [`mem_reductionKerInfConj`, `isOpen_reductionKerInfConj`, `sahGroup_le_reductionKerInfConj`](06-mem_reductionKerInfConj-and-2-more.md#frag-8a542cba)
 - [`mem_reductionKerInfConj_of_mem_inertiaGroup`](07-mem_reductionKerInfConj_of_mem_inertiaGroup.md#frag-a0d31d7f)
+- [`γ₀_mem_reductionKerInfConj`](08-0_mem_reductionKerInfConj.md#frag-5cf2e9b1)
 - [`exists_apply_pair_eq_nsmul`](11-exists_apply_pair_eq_nsmul.md#frag-ff5e3a8e)
+- [`mirrorForm_self_eq_zero`](18-mirrorForm_self_eq_zero.md#frag-2bf7897b)
 <!-- /frag:links -->
 
 <a id="frag-0cb21b08"></a>
 ## 1 · `reductionKerInfConj` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5e248e0b227a noted=5e248e0b227a -->

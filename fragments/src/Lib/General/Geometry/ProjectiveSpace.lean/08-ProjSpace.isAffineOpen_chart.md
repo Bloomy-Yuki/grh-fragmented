@@ -40,8 +40,8 @@ content_hash: cb2401717c06
 - [`ProjSpace.X_mem_homogeneousSubmodule`](03-ProjSpace.X_mem_homogeneousSubmodule.md#frag-325fa3c2)
 
 **Used by:**
-- [`_root_.New.isProjEmbedding_projSpace`](30-_root_.New.isProjEmbedding_projSpace.md#frag-85fa59a6)
 - [`_root_.New.ProjSpace.exists_isHomogeneousCoords`](23-_root_.New.ProjSpace.exists_isHomogeneousCoords.md#frag-87b9ad65)
+- [`_root_.New.isProjEmbedding_projSpace`](30-_root_.New.isProjEmbedding_projSpace.md#frag-85fa59a6)
 - [`exists_affine_chart`](41-exists_affine_chart.md#frag-e94090d7)
 <!-- /frag:links -->
 
@@ -49,7 +49,7 @@ content_hash: cb2401717c06
 ## 1 · `ProjSpace.isAffineOpen_chart` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ed3ec2903e0d noted=ed3ec2903e0d -->

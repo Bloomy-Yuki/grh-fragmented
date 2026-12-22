@@ -49,7 +49,7 @@ content_hash: d436191724be
 ## 1 · `norm_weylEval_le_one_of_integral` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=de0d78bc5188 noted=de0d78bc5188 -->

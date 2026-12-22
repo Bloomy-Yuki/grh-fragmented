@@ -30,7 +30,7 @@
 | 18 | [`keepsLine_of_mem_parabolic`](18-keepsLine_of_mem_parabolic.md) | lemma | 332–339 | — | — | ⬜ | *not described yet* |
 | 19 | [`KeepsLine.rootMultiplicity_charpoly`](19-KeepsLine.rootMultiplicity_charpoly.md) | lemma | 342–362 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [BesselGroups.lean](../../../General/Groups/BesselGroups.lean/README.md)
+**Uses files:** [`src/Lib/General/Groups/BesselGroups.lean`](../../../General/Groups/BesselGroups.lean/README.md)
 
-**Used by files:** [LineStabiliser.lean](../LineStabiliser.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/TraceFormula/LineStabiliser.lean`](../LineStabiliser.lean/README.md)
 <!-- /frag:index -->

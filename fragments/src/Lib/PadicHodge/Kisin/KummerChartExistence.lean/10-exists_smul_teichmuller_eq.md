@@ -47,8 +47,8 @@ content_hash: 5c0e59c775bb
 - [`coeff_tiltMap`](../../PeriodRings/AxTheorem.lean/03-coeff_tiltMap-and-2-more.md#frag-15862e80) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`exists_inertia_smul_z_eq_teichmuller`](../../../../New/Congruences/Lifting/TameCharts.lean/12-exists_inertia_smul_z_eq_teichmuller.md#frag-0475fbf2) · `src/New/Congruences/Lifting/TameCharts.lean`
 - [`Chart.exists_smul_z_eq_of_transitive`](15-Chart.exists_smul_z_eq_of_transitive.md#frag-901c1d29)
+- [`exists_inertia_smul_z_eq_teichmuller`](../../../../New/Congruences/Lifting/TameCharts.lean/12-exists_inertia_smul_z_eq_teichmuller.md#frag-0475fbf2) · `src/New/Congruences/Lifting/TameCharts.lean`
 <!-- /frag:links -->
 
 <a id="frag-73337db9"></a>

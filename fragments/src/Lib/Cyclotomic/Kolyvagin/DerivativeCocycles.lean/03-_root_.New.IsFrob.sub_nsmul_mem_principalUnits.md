@@ -42,8 +42,8 @@ content_hash: 77683b1633a8
 - [`mem_principalUnits_iff`](02-mem_principalUnits_iff-and-1-more.md#frag-95e371d1)
 
 **Used by:**
-- [`telescoping_mem_principalUnits`](25-telescoping_mem_principalUnits.md#frag-5971c1f2)
 - [`exponent_eq_of_inertia`](24-exponent_eq_of_inertia.md#frag-cf3223d1)
+- [`telescoping_mem_principalUnits`](25-telescoping_mem_principalUnits.md#frag-5971c1f2)
 <!-- /frag:links -->
 
 <a id="frag-697c2fed"></a>

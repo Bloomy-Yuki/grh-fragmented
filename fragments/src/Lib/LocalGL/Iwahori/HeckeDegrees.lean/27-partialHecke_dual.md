@@ -48,9 +48,9 @@ content_hash: 6b4d7b684506
 - [`heckeFun_comp_inv_mul`](../../../Adelic/Hecke/Basic.lean/20-heckeFun_comp_inv_mul.md#frag-bea1a549) · `src/Lib/Adelic/Hecke/Basic.lean`
 
 **Used by:**
-- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
-- [`New.Patching.eq_apply_partialHecke_one_top`](../../SphericalChainLemma.lean/05-New.Patching.eq_apply_partialHecke_one_top.md#frag-910caba1) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 - [`New.Patching.eq_apply_partialHecke_zero_top`](../../SphericalChainLemma.lean/04-New.Patching.eq_apply_partialHecke_zero_top.md#frag-ef2535ef) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.eq_apply_partialHecke_one_top`](../../SphericalChainLemma.lean/05-New.Patching.eq_apply_partialHecke_one_top.md#frag-910caba1) · `src/Lib/LocalGL/SphericalChainLemma.lean`
+- [`New.Patching.compactMean_apply_inv_partialHecke_one_succ`](../../SphericalChainLemma.lean/06-New.Patching.compactMean_apply_inv_partialHecke_one_succ.md#frag-75f0d4b6) · `src/Lib/LocalGL/SphericalChainLemma.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b2399d8"></a>

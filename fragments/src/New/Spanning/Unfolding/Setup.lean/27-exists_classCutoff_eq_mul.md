@@ -45,16 +45,16 @@ content_hash: ac3031fb1667
 - [`exists_cutoff_classUnipotent`](25-exists_cutoff_classUnipotent.md#frag-68226984)
 
 **Used by:**
+- [`lintegral_boxCutoff_le_of_average`](../../RemainingTerms/SchurTest.lean/11-lintegral_boxCutoff_le_of_average.md#frag-b1972480) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
 - [`tsum_classCutoff_eq_one`](../Packing.lean/08-tsum_classCutoff_eq_one.md#frag-2715efd1) · `src/New/Spanning/Unfolding/Packing.lean`
 - [`measurable_classCutoff`](../Packing.lean/18-measurable_classCutoff.md#frag-8f8f6c3d) · `src/New/Spanning/Unfolding/Packing.lean`
-- [`lintegral_boxCutoff_le_of_average`](../../RemainingTerms/SchurTest.lean/11-lintegral_boxCutoff_le_of_average.md#frag-b1972480) · `src/New/Spanning/RemainingTerms/SchurTest.lean`
 <!-- /frag:links -->
 
 <a id="frag-98887ba4"></a>
 ## 1 · `exists_classCutoff_eq_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6c4538dc912f noted=6c4538dc912f -->

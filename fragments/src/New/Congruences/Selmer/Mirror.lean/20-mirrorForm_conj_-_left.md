@@ -60,7 +60,7 @@ content_hash: 9405b828b3b0
 ## 1 · `mirrorForm_conj_γ_left` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=333a4a900c7f noted=333a4a900c7f -->

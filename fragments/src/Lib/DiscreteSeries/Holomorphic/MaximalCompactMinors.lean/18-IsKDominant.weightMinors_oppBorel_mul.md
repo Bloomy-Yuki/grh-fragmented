@@ -44,10 +44,10 @@ content_hash: 814974d483e8
 - [`weightMinors_transpose`](../../../General/LinearAlgebra/MinorProducts.lean/02-DiscreteSeries.neg_sum_abs_le_and_le_sum_abs-and-2-more.md#frag-594fe62d) · `src/Lib/General/LinearAlgebra/MinorProducts.lean`
 
 **Used by:**
-- [`eventually_exists_isCircleFactorization`](../HighestVectorExtension.lean/27-eventually_exists_isCircleFactorization.md#frag-08100cdb) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
 - [`mean_coefficient_lowering`](../../Character/MultiplicityOrbitalIntegral.lean/04-mean_coefficient_lowering.md#frag-7a378e5b) · `src/Lib/DiscreteSeries/Character/MultiplicityOrbitalIntegral.lean`
-- [`IsKDominant.weightMinors_mul_mul_of_isBorelMatrix`](../ModelFunction.lean/17-IsKDominant.weightMinors_mul_mul_of_isBorelMatrix.md#frag-d4ec49a5) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 - [`weightMinors_conjTranspose_mul_mul_borel`](../../Character/OpenOrbitIntegral.lean/13-weightMinors_conjTranspose_mul_mul_borel.md#frag-def8a674) · `src/Lib/DiscreteSeries/Character/OpenOrbitIntegral.lean`
+- [`eventually_exists_isCircleFactorization`](../HighestVectorExtension.lean/27-eventually_exists_isCircleFactorization.md#frag-08100cdb) · `src/Lib/DiscreteSeries/Holomorphic/HighestVectorExtension.lean`
+- [`IsKDominant.weightMinors_mul_mul_of_isBorelMatrix`](../ModelFunction.lean/17-IsKDominant.weightMinors_mul_mul_of_isBorelMatrix.md#frag-d4ec49a5) · `src/Lib/DiscreteSeries/Holomorphic/ModelFunction.lean`
 <!-- /frag:links -->
 
 <a id="frag-f5530bb6"></a>

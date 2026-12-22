@@ -35,7 +35,7 @@
 | 23 | [`omega_schrodingerOp`](23-omega_schrodingerOp.md) | lemma | 561–607 | — | — | ⬜ | *not described yet* |
 | 24 | [`omega_schrodingerOp_of_mem_supportedOn`](24-omega_schrodingerOp_of_mem_supportedOn.md) | lemma | 610–650 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [ProductsAndTransport.lean](../../Construction/ProductsAndTransport.lean/README.md)
+**Uses files:** [`src/Lib/Weil/Construction/ProductsAndTransport.lean`](../../Construction/ProductsAndTransport.lean/README.md)
 
-**Used by files:** [Defs.lean](../../DualPair/Defs.lean/README.md) · [ZeroTerm.lean](../ZeroTerm.lean/README.md)
+**Used by files:** [`src/Lib/Weil/DualPair/Defs.lean`](../../DualPair/Defs.lean/README.md) · [`src/Lib/Weil/MixedModel/ZeroTerm.lean`](../ZeroTerm.lean/README.md)
 <!-- /frag:index -->

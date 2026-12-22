@@ -44,17 +44,17 @@ content_hash: 50d45b68b67f
 - [`nonDivisorIdeal`](../FittingBlock.lean/19-nonDivisorIdeal.md#frag-f8d57a78) · `src/New/Congruences/FirstOrder/FittingBlock.lean`
 
 **Used by:**
-- [`CharacterRows.addVal_constantCoeff_prod_le`](../RibetLemma.lean/13-CharacterRows.addVal_constantCoeff_prod_le.md#frag-254df295) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
-- [`nonempty_characterRows`](47-nonempty_characterRows.md#frag-5d6617f5)
 - [`CharacterRows.sum_prod_coeff_mul_prod_det_tiedMatrix`](../RibetLemma.lean/12-CharacterRows.sum_prod_coeff_mul_prod_det_tiedMatrix.md#frag-8c347788) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`CharacterRows.addVal_constantCoeff_prod_le`](../RibetLemma.lean/13-CharacterRows.addVal_constantCoeff_prod_le.md#frag-254df295) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
 - [`exists_isCommonRibetElement_addVal_le`](../RibetLemma.lean/18-exists_isCommonRibetElement_addVal_le.md#frag-a9a0e690) · `src/New/Congruences/FirstOrder/RibetLemma.lean`
+- [`nonempty_characterRows`](47-nonempty_characterRows.md#frag-5d6617f5)
 <!-- /frag:links -->
 
 <a id="frag-913687e8"></a>
 ## 1 · `CharacterRows` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=21b5858080ed noted=21b5858080ed -->

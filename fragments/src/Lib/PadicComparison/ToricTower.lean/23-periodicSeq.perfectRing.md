@@ -48,7 +48,7 @@ content_hash: a99f3528b4c7
 ## 1 · `periodicSeq.perfectRing` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3263e315f448 noted=3263e315f448 -->

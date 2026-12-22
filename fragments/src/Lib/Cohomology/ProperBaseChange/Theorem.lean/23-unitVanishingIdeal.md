@@ -52,7 +52,7 @@ content_hash: aa543f88bca8
 ## 1 · `unitVanishingIdeal` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6bab4beee650 noted=6bab4beee650 -->

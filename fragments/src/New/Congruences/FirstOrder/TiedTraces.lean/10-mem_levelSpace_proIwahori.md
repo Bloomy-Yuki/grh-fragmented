@@ -55,9 +55,9 @@ content_hash: b11949e6db6f
 - [`localFormRep_apply_eq_lineRep`](09-localFormRep_apply_eq_lineRep.md#frag-2d4650b1)
 
 **Used by:**
-- [`weightedSum_indLine_mem_levelSpace`](29-weightedSum_indLine_mem_levelSpace.md#frag-0ca4e89c)
-- [`mem_parahoricEigenspace_det`](12-mem_parahoricEigenspace_det.md#frag-0f790e4e)
 - [`mem_parahoricEigenspace_line`](11-mem_parahoricEigenspace_line.md#frag-784f7f50)
+- [`mem_parahoricEigenspace_det`](12-mem_parahoricEigenspace_det.md#frag-0f790e4e)
+- [`weightedSum_indLine_mem_levelSpace`](29-weightedSum_indLine_mem_levelSpace.md#frag-0ca4e89c)
 <!-- /frag:links -->
 
 <a id="frag-69b98946"></a>

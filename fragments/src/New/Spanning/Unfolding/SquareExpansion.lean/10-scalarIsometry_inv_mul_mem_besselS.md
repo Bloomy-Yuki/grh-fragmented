@@ -52,7 +52,7 @@ content_hash: 0c698dc7ac57
 ## 1 · `scalarIsometry_inv_mul_mem_besselS` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f105730f1d57 noted=f105730f1d57 -->

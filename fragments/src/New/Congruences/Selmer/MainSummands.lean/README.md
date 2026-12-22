@@ -26,7 +26,7 @@
 | 14 | [`IsMainSummandLike.exists_mem_inertiaAbove_eq_smul_one_isUnit`](14-IsMainSummandLike.exists_mem_inertiaAbove_eq_smul_one_isUnit.md) | lemma | 281–299 | — | — | ⬜ | *not described yet* |
 | 15 | [`IsMainSummandLike.eventually_exists_selmerDatum`](15-IsMainSummandLike.eventually_exists_selmerDatum.md) | theorem | 302–379 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AttachedRepresentations.lean](../../GaloisRepresentations/AttachedRepresentations.lean/README.md) · [LocalLattices.lean](../../LocalLoss/LocalLattices.lean/README.md) · [SelmerData.lean](../SelmerData.lean/README.md)
+**Uses files:** [`src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`](../../GaloisRepresentations/AttachedRepresentations.lean/README.md) · [`src/New/Congruences/LocalLoss/LocalLattices.lean`](../../LocalLoss/LocalLattices.lean/README.md) · [`src/New/Congruences/Selmer/SelmerData.lean`](../SelmerData.lean/README.md)
 
-**Used by files:** [TwistingTheorem.lean](../TwistingTheorem.lean/README.md)
+**Used by files:** [`src/New/Congruences/Selmer/TwistingTheorem.lean`](../TwistingTheorem.lean/README.md)
 <!-- /frag:index -->

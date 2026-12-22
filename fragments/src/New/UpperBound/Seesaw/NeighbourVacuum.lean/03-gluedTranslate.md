@@ -42,18 +42,18 @@ content_hash: a0e814fb130d
 - [`vacElem_mem_finitePart`](../../../../Lib/Weil/Construction/VacuumProjections.lean/46-vacElem_mem_finitePart.md#frag-5e037009) · `src/Lib/Weil/Construction/VacuumProjections.lean`
 
 **Used by:**
-- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-0f53b8e0)
-- [`exists_sum_finHeisenbergOp_neighbourTranslation_eq`](14-exists_sum_finHeisenbergOp_neighbourTranslation_eq.md#frag-7849da83)
-- [`IsAdmissibleEval`](04-IsAdmissibleEval.md#frag-939e59cf)
-- [`exists_isAdmissibleCombination_gluedVacuum`](../GoodDatum.lean/19-exists_isAdmissibleCombination_gluedVacuum.md#frag-d5e8424e) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
 - [`exists_isAdmissibleCombination_evaluatedDatum`](../GoodDatum.lean/18-exists_isAdmissibleCombination_evaluatedDatum.md#frag-e3c3258a) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`exists_isAdmissibleCombination_gluedVacuum`](../GoodDatum.lean/19-exists_isAdmissibleCombination_gluedVacuum.md#frag-d5e8424e) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`IsAdmissibleEval`](04-IsAdmissibleEval.md#frag-939e59cf)
+- [`exists_sum_finHeisenbergOp_neighbourTranslation_eq`](14-exists_sum_finHeisenbergOp_neighbourTranslation_eq.md#frag-7849da83)
+- [`isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRep`](15-isAdmissibleCombination_finHeisenbergOp_sum_neighbourCosetRe.md#frag-2f2298ad)
 <!-- /frag:links -->
 
 <a id="frag-f99cace8"></a>
 ## 1 · `gluedTranslate` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=197f859c38cc noted=197f859c38cc -->

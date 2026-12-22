@@ -45,7 +45,7 @@ content_hash: 13789b800dc0
 ## 1 · `convIndicator_single_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e2f5ba86edbd noted=e2f5ba86edbd -->

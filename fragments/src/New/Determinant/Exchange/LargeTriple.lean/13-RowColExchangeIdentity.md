@@ -48,22 +48,22 @@ content_hash: 71bfb713cc28
 - [`thetaSmall`](../EquivariantDifference.lean/02-thetaSmall.md#frag-ceb43363) · `src/New/Determinant/Exchange/EquivariantDifference.lean`
 
 **Used by:**
-- [`exists_rowColExchangeIdentity_removing_plane`](../RemovingPlanes.lean/19-exists_rowColExchangeIdentity_removing_plane.md#frag-02a93744) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`rowColExchangeIdentity_of_periods`](37-rowColExchangeIdentity_of_periods.md#frag-0a0c8741)
-- [`RowColExchangeIdentity.of_planeConstantTerm_eq`](../RemovingPlanes.lean/16-RowColExchangeIdentity.of_planeConstantTerm_eq.md#frag-2b193d56) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`exists_rowColExchangeIdentity_of_even_rank`](../TheoremForPartners.lean/11-exists_rowColExchangeIdentity_of_even_rank.md#frag-52080110) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
-- [`RowColExchangeIdentity.dualCone`](../RemovingPlanes.lean/18-RowColExchangeIdentity.dualCone.md#frag-6d5ba2c2) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`RowColExchangeIdentity.cone`](../RemovingPlanes.lean/17-RowColExchangeIdentity.cone.md#frag-9704d71f) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`exists_rowColExchangeIdentity_removing_planes`](../RemovingPlanes.lean/20-exists_rowColExchangeIdentity_removing_planes.md#frag-9c1648e4) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
-- [`RowColExchangeIdentity.congr_second_space`](../RemovingPlanes.lean/15-RowColExchangeIdentity.congr_second_space.md#frag-a0699ab6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
 - [`exists_rowColExchangeIdentity_sum`](../RealVectors.lean/27-exists_rowColExchangeIdentity_sum.md#frag-f7a2fe80) · `src/New/Determinant/Exchange/RealVectors.lean`
+- [`RowColExchangeIdentity.congr_second_space`](../RemovingPlanes.lean/15-RowColExchangeIdentity.congr_second_space.md#frag-a0699ab6) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`RowColExchangeIdentity.of_planeConstantTerm_eq`](../RemovingPlanes.lean/16-RowColExchangeIdentity.of_planeConstantTerm_eq.md#frag-2b193d56) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`RowColExchangeIdentity.cone`](../RemovingPlanes.lean/17-RowColExchangeIdentity.cone.md#frag-9704d71f) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`RowColExchangeIdentity.dualCone`](../RemovingPlanes.lean/18-RowColExchangeIdentity.dualCone.md#frag-6d5ba2c2) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`exists_rowColExchangeIdentity_removing_plane`](../RemovingPlanes.lean/19-exists_rowColExchangeIdentity_removing_plane.md#frag-02a93744) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`exists_rowColExchangeIdentity_removing_planes`](../RemovingPlanes.lean/20-exists_rowColExchangeIdentity_removing_planes.md#frag-db5b2e83) · `src/New/Determinant/Exchange/RemovingPlanes.lean`
+- [`exists_rowColExchangeIdentity_of_even_rank`](../TheoremForPartners.lean/11-exists_rowColExchangeIdentity_of_even_rank.md#frag-52080110) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 <!-- /frag:links -->
 
 <a id="frag-538d23cd"></a>
 ## 1 · `RowColExchangeIdentity` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0d7c03450110 noted=0d7c03450110 -->

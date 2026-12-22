@@ -49,7 +49,7 @@ content_hash: 9e8bcb6081f9
 ## 1 · `leadingMinor_frameGram_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f9fad250817 noted=3f9fad250817 -->

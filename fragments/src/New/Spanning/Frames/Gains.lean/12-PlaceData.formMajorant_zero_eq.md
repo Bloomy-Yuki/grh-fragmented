@@ -43,15 +43,15 @@ content_hash: ab6503ebc491
 - [`weylRatio`](../Lengths.lean/03-weylRatio.md#frag-7fab4a02) · `src/New/Spanning/Frames/Lengths.lean`
 
 **Used by:**
-- [`Gauge.formMajorant_zero_sq_le_of_hasDeepVector`](13-Gauge.formMajorant_zero_sq_le_of_hasDeepVector.md#frag-1683bf59)
 - [`massIntegral_le_main_add_error`](../FiniteShells.lean/23-massIntegral_le_main_add_error.md#frag-dd80d92f) · `src/New/Spanning/Frames/FiniteShells.lean`
+- [`Gauge.formMajorant_zero_sq_le_of_hasDeepVector`](13-Gauge.formMajorant_zero_sq_le_of_hasDeepVector.md#frag-1683bf59)
 <!-- /frag:links -->
 
 <a id="frag-f7fddab6"></a>
 ## 1 · `PlaceData.formMajorant_zero_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=38fc93115f26 noted=38fc93115f26 -->

@@ -44,15 +44,15 @@ content_hash: 03fd9b6224ce
 
 **Used by:**
 - [`toSmoothForm_typeProjection`](06-toSmoothForm_typeProjection.md#frag-27441991)
-- [`exists_baseLevel`](21-exists_baseLevel.md#frag-4e0cbf49)
 - [`IsFormOfType.isRepOfType_normalisedRep`](20-IsFormOfType.isRepOfType_normalisedRep.md#frag-abcf7ba8)
+- [`exists_baseLevel`](21-exists_baseLevel.md#frag-4e0cbf49)
 <!-- /frag:links -->
 
 <a id="frag-f67289ce"></a>
 ## 1 · `componentOn_places_eq_self` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2b0ddf416603 noted=2b0ddf416603 -->

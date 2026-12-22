@@ -38,19 +38,19 @@ content_hash: 374ed65ab94d
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`IsStageCut`](../Cut.lean/04-IsStageCut.md#frag-ded3de8c) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`cutMultiplicity`](../Cut.lean/08-cutMultiplicity.md#frag-28cd6b5d) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`coverMultiplicity_smul`](03-coverMultiplicity_smul.md#frag-5c7568a1)
-- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 - [`coverMultiplicity_eq_index_stabilizer`](05-coverMultiplicity_eq_index_stabilizer.md#frag-a929f82d)
-- [`IsStageCut`](../Cut.lean/04-IsStageCut.md#frag-ded3de8c) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`exists_finset_coverMultiplicity_dvd_pow`](08-exists_finset_coverMultiplicity_dvd_pow.md#frag-e537c2a1)
+- [`exists_integral_mul_lowerChainUpTo_eq_cutSum`](../SeesawIdentity.lean/16-exists_integral_mul_lowerChainUpTo_eq_cutSum.md#frag-a0b56ab6) · `src/New/UpperBound/Seesaw/SeesawIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-3d6dbcf8"></a>
 ## 1 · `coverMultiplicity` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ae0224accd5f noted=ae0224accd5f -->

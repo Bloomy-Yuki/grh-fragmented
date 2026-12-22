@@ -48,7 +48,7 @@ content_hash: f6943efa8fd9
 ## 1 · `mem_Ô_of_add_mul_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7b29336311b3 noted=7b29336311b3 -->

@@ -43,11 +43,11 @@ content_hash: d05c1c5cd9b1
 - [`frame`](13-frame.md#frag-a404027f)
 
 **Used by:**
-- [`orbit_injective`](20-orbit_injective.md#frag-0c560195)
 - [`coset_eq_mk_iff`](16-coset_eq_mk_iff.md#frag-12a570e9)
-- [`finite_support_countTerm_definite`](23-finite_support_countTerm_definite.md#frag-27ef7afa)
-- [`isSignedFrame_one_iff`](18-isSignedFrame_one_iff.md#frag-53afcc9d)
 - [`eq_and_eq_of_coset_eq`](17-eq_and_eq_of_coset_eq.md#frag-61683d3a)
+- [`isSignedFrame_one_iff`](18-isSignedFrame_one_iff.md#frag-53afcc9d)
+- [`orbit_injective`](20-orbit_injective.md#frag-0c560195)
+- [`finite_support_countTerm_definite`](23-finite_support_countTerm_definite.md#frag-27ef7afa)
 - [`finite_definiteForms_and_trace_eq_finsum_definiteClass`](24-finite_definiteForms_and_trace_eq_finsum_definiteClass.md#frag-6862dffd)
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: d05c1c5cd9b1
 ## 1 · `coset` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=006c15523d18 noted=006c15523d18 -->

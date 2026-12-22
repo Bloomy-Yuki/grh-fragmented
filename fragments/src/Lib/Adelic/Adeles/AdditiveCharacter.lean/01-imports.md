@@ -35,16 +35,17 @@ content_hash: 5e6036e67dbc
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/Adeles/AdditiveCharacter.lean` L2–57](../../../../../../src/Lib/Adelic/Adeles/AdditiveCharacter.lean#L2-L57) · **File overview:** [AdditiveCharacter.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Adelic/Adeles/Basic.lean`](../Basic.lean/README.md)
+- [`src/Lib/Adelic/QuotientMeasure/Basic.lean`](../../QuotientMeasure/Basic.lean/README.md)
+- [`src/Lib/General/Groups/CongruenceSubgroups.lean`](../../../General/Groups/CongruenceSubgroups.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-475fedb5"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fbb5ff602ef6 noted=fbb5ff602ef6 -->
@@ -57,10 +58,7 @@ import Lib.General.Groups.CongruenceSubgroups
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c7659578"></a>

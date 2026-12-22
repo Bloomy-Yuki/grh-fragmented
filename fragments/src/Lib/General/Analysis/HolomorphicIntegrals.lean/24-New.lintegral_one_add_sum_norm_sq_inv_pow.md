@@ -47,7 +47,7 @@ content_hash: cdc620c8bed3
 ## 1 · `New.lintegral_one_add_sum_norm_sq_inv_pow` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dd04e5022682 noted=dd04e5022682 -->

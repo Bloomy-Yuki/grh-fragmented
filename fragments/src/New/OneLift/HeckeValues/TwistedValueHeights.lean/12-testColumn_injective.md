@@ -44,16 +44,16 @@ content_hash: b10fff9b0eb3
 - [`inclMatrix_mulVecLin_injective`](../../../../Lib/General/LinearAlgebra/BlockEmbeddings.lean/02-inclMatrix_mulVecLin_injective.md#frag-925ce455) · `src/Lib/General/LinearAlgebra/BlockEmbeddings.lean`
 
 **Used by:**
-- [`exists_isTestForm_inner_kernelForm_eq`](15-exists_isTestForm_inner_kernelForm_eq.md#frag-080db785)
 - [`inner_pointForm_kernelForm`](13-inner_pointForm_kernelForm.md#frag-1b61e229)
 - [`isTestForm_trivialLiftClassSum_pointForm`](14-isTestForm_trivialLiftClassSum_pointForm.md#frag-7363a6cf)
+- [`exists_isTestForm_inner_kernelForm_eq`](15-exists_isTestForm_inner_kernelForm_eq.md#frag-080db785)
 <!-- /frag:links -->
 
 <a id="frag-70cafab8"></a>
 ## 1 · `testColumn_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ea31afc5f968 noted=ea31afc5f968 -->

@@ -46,15 +46,15 @@ content_hash: 238b143d0df4
 - [`detPow_zero`](../Basic.lean/33-detPow_zero.md#frag-6f967619) · `src/Lib/GLn/SchurModule/Basic.lean`
 
 **Used by:**
-- [`New.exists_toPoly_single_eq`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/11-New.exists_toPoly_single_eq.md#frag-20905da0) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`weylGram_mul_fockPairing`](../GramMatrix.lean/04-weylGram_mul_fockPairing.md#frag-4a95d0d6) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`weylEval_dotProduct_weylGram_mulVec_weylEval`](../../Branching/NormBound.lean/25-weylEval_dotProduct_weylGram_mulVec_weylEval.md#frag-4b4861f1) · `src/Lib/GLn/Branching/NormBound.lean`
+- [`weylGram_mul_fockPairing`](../GramMatrix.lean/04-weylGram_mul_fockPairing.md#frag-4a95d0d6) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 - [`weylNormSq_weylEval_permArray`](../GramMatrix.lean/19-weylNormSq_weylEval_permArray.md#frag-5896b321) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
-- [`New.HasWeightNormSqLe.one`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/04-New.HasWeightNormSqLe.one.md#frag-88b5a6a1) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
-- [`toPoly_schur`](27-toPoly_schur.md#frag-9970db4d)
 - [`GL.weylGram_eq_submatrix`](19-GL.weylGram_eq_submatrix.md#frag-a7e77b74)
-- [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../../../Weil/CompactLift/DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
 - [`fillingMatrix_transpose_mul_self`](22-fillingMatrix_transpose_mul_self.md#frag-ff85d027)
+- [`toPoly_schur`](27-toPoly_schur.md#frag-9970db4d)
+- [`New.exists_smul_schurCoeffPoly_eq_jointHarmonic`](../../../Weil/CompactLift/DefiniteThetaLift.lean/04-New.exists_smul_schurCoeffPoly_eq_jointHarmonic.md#frag-b0d13fc8) · `src/Lib/Weil/CompactLift/DefiniteThetaLift.lean`
+- [`New.HasWeightNormSqLe.one`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/04-New.HasWeightNormSqLe.one.md#frag-88b5a6a1) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
+- [`New.exists_toPoly_single_eq`](../../../../New/OneLift/ComparisonOperator/LineCoordinates.lean/11-New.exists_toPoly_single_eq.md#frag-20905da0) · `src/New/OneLift/ComparisonOperator/LineCoordinates.lean`
 <!-- /frag:links -->
 
 <a id="frag-67fa7b97"></a>

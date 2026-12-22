@@ -25,7 +25,7 @@
 | 13 | [`CriticalPair.IsMainPair.negWeight_sub_z_mem_Icc`](13-CriticalPair.IsMainPair.negWeight_sub_z_mem_Icc.md) | lemma | 465–482 | — | — | ⬜ | *not described yet* |
 | 14 | [`heightLe_norm_trivialLift_sq`](14-heightLe_norm_trivialLift_sq.md) | lemma | 485–550 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [AlgebraicPartIntegrality.lean](../AlgebraicPartIntegrality.lean/README.md) · [TwistedRatio.lean](../TwistedRatio.lean/README.md)
+**Uses files:** [`src/New/OneLift/HeckeValues/AlgebraicPartIntegrality.lean`](../AlgebraicPartIntegrality.lean/README.md) · [`src/New/OneLift/HeckeValues/TwistedRatio.lean`](../TwistedRatio.lean/README.md)
 
-**Used by files:** [TwistedValueHeights.lean](../TwistedValueHeights.lean/README.md)
+**Used by files:** [`src/New/OneLift/HeckeValues/TwistedValueHeights.lean`](../TwistedValueHeights.lean/README.md)
 <!-- /frag:index -->

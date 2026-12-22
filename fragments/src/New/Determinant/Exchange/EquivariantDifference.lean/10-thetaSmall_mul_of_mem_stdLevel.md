@@ -60,7 +60,7 @@ content_hash: 67aea512e912
 ## 1 · `thetaSmall_mul_of_mem_stdLevel` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5ad402eb0ca9 noted=5ad402eb0ca9 -->

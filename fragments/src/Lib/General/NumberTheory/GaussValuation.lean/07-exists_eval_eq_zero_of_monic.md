@@ -48,7 +48,7 @@ content_hash: d7567f40798f
 ## 1 · `exists_eval_eq_zero_of_monic` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9db6fcb58885 noted=9db6fcb58885 -->

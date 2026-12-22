@@ -49,16 +49,16 @@ content_hash: ddaad3930119
 - [`continuous_U_iff_matrix`](../../Haar/CayleyChart.lean/03-exists_U_coe_eq-and-2-more.md#frag-e657e253) · `src/Lib/DiscreteSeries/Haar/CayleyChart.lean`
 
 **Used by:**
-- [`hasDerivAt_curve`](16-hasDerivAt_curve.md#frag-060c0a0d)
+- [`smoothMatrixFunctions.mulRightDeriv`](10-smoothMatrixFunctions.mulRightDeriv.md#frag-b177dce2)
 - [`restrictU_rightDerivMatrix_eq_zero`](13-restrictU_rightDerivMatrix_eq_zero.md#frag-22359f6f)
 - [`SmoothU.continuous`](15-rightDeriv_restrictU-and-1-more.md#frag-a9fe1c6b)
-- [`smoothMatrixFunctions.mulRightDeriv`](10-smoothMatrixFunctions.mulRightDeriv.md#frag-b177dce2)
+- [`hasDerivAt_curve`](16-hasDerivAt_curve.md#frag-060c0a0d)
 - [`casimir_dsCoeffSmooth`](../CasimirEigenfunction.lean/36-casimir_dsCoeffSmooth.md#frag-64b20e12) · `src/Lib/DiscreteSeries/FlenstedJensen/CasimirEigenfunction.lean`
+- [`hasDerivAt_rightDeriv_expU`](17-hasDerivAt_rightDeriv_expU.md#frag-d57f678c)
 - [`rightDeriv_apply_eq_of_hasFDerivAt`](18-rightDeriv_apply_eq_of_hasFDerivAt.md#frag-114bfd8f)
 - [`rightDeriv_smear`](26-rightDeriv_smear.md#frag-2e712676)
-- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 - [`isDerivedAction_toL2`](../SquareIntegrability.lean/28-isDerivedAction_toL2.md#frag-a4b8decb) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
-- [`hasDerivAt_rightDeriv_expU`](17-hasDerivAt_rightDeriv_expU.md#frag-d57f678c)
+- [`exists_bump_integratedRep_eq`](../../Theta/LocalCorrespondence.lean/26-exists_bump_integratedRep_eq.md#frag-485d01dc) · `src/Lib/DiscreteSeries/Theta/LocalCorrespondence.lean`
 <!-- /frag:links -->
 
 <a id="frag-06f4d9ce"></a>

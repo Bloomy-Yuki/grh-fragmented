@@ -46,8 +46,8 @@ content_hash: 9e6019ce6d0c
 - [`basisScale`](../Setup.lean/04-reduction-and-4-more.md#frag-8deece9e) · `src/New/Spanning/Unfolding/Setup.lean`
 
 **Used by:**
-- [`norm_Φ_sub_mul_norm_basisScale_div_le`](13-norm_-_sub_mul_norm_basisScale_div_le.md#frag-24ad6491)
 - [`tsum_schurWeight_fibre_le`](../../RemainingTerms/SchurOrbit.lean/19-tsum_schurWeight_fibre_le.md#frag-2f13a687) · `src/New/Spanning/RemainingTerms/SchurOrbit.lean`
+- [`norm_Φ_sub_mul_norm_basisScale_div_le`](13-norm_-_sub_mul_norm_basisScale_div_le.md#frag-24ad6491)
 <!-- /frag:links -->
 
 <a id="frag-79daae7b"></a>

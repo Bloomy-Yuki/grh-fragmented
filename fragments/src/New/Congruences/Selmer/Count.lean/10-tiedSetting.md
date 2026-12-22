@@ -53,21 +53,21 @@ content_hash: b1d8510d1035
 - [`coboundary_mem_selmerModule`](07-coboundary_mem_selmerModule.md#frag-76d633c1)
 
 **Used by:**
-- [`exists_length_cocycles_le`](16-exists_length_cocycles_le.md#frag-06c84d5c)
-- [`length_add_length_tiedSelmer_le`](15-length_add_length_tiedSelmer_le.md#frag-429a348b)
-- [`exists_length_tiedSelmer_le`](20-exists_length_tiedSelmer_le.md#frag-4f005df6)
-- [`dualSelmer`](13-dualSelmer.md#frag-4fc06fe7)
 - [`mem_cocycles_tiedSetting`](11-mem_cocycles_tiedSetting.md#frag-86c7846e)
 - [`tiedSetting_avoids`](12-tiedSetting_avoids.md#frag-a1526eda)
-- [`dualSelmer_frob_add_conj_frob_eq_zero`](../Mirror.lean/17-dualSelmer_frob_add_conj_frob_eq_zero.md#frag-e931d37d) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`dualSelmer`](13-dualSelmer.md#frag-4fc06fe7)
+- [`length_add_length_tiedSelmer_le`](15-length_add_length_tiedSelmer_le.md#frag-db6dcb67)
+- [`exists_length_cocycles_le`](16-exists_length_cocycles_le.md#frag-c90f2441)
+- [`exists_length_tiedSelmer_le`](20-exists_length_tiedSelmer_le.md#frag-4f005df6)
 - [`apply_conj_of_mem_dualSelmer`](../Mirror.lean/14-apply_conj_of_mem_dualSelmer.md#frag-ffc1fc1c) · `src/New/Congruences/Selmer/Mirror.lean`
+- [`dualSelmer_frob_add_conj_frob_eq_zero`](../Mirror.lean/17-dualSelmer_frob_add_conj_frob_eq_zero.md#frag-e931d37d) · `src/New/Congruences/Selmer/Mirror.lean`
 <!-- /frag:links -->
 
 <a id="frag-798b5c1b"></a>
 ## 1 · `tiedSetting` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=417573ef7751 noted=417573ef7751 -->

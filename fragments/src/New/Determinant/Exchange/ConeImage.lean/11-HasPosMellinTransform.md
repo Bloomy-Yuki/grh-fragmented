@@ -41,17 +41,17 @@ content_hash: d91730a5a7a5
 - [`realIdele`](../../../../Lib/SiegelWeil/Tower/RealConeIntegral.lean/02-realIdele.md#frag-6910d636) · `src/Lib/SiegelWeil/Tower/RealConeIntegral.lean`
 
 **Used by:**
+- [`HasPosMellinTransform.mul_sqrt_pow`](12-HasPosMellinTransform.mul_sqrt_pow.md#frag-ee7bd19b)
 - [`hasPosMellinTransform_comp_conePoint`](13-hasPosMellinTransform_comp_conePoint.md#frag-2f3d72fe)
 - [`exists_hasPosMellinTransform_mulVec_eq_smul`](14-exists_hasPosMellinTransform_mulVec_eq_smul.md#frag-81968a78)
 - [`exists_coneIntegrand_eq_smul`](16-exists_coneIntegrand_eq_smul.md#frag-cbc310a6)
-- [`HasPosMellinTransform.mul_sqrt_pow`](12-HasPosMellinTransform.mul_sqrt_pow.md#frag-ee7bd19b)
 <!-- /frag:links -->
 
 <a id="frag-6b39c7db"></a>
 ## 1 · `HasPosMellinTransform` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ed9c663e1133 noted=ed9c663e1133 -->

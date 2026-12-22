@@ -41,21 +41,21 @@ content_hash: 08ed23a02107
 - [`addOrderOf_mk_inv`](02-Continuous.of_isOpen_ker-and-4-more.md#frag-45f00309)
 
 **Used by:**
-- [`finite_kummerReductions`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/43-finite_kummerReductions.md#frag-1f821b13) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
-- [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](../../../ClassField/GreenbergWiles/SplitPrimeReciprocity.lean/26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-4fe32d2a) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
-- [`IsKummerMap.hasKummerType`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/32-IsKummerMap.hasKummerType.md#frag-5ff3ab72) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
-- [`mem_sup_of_kummerChar_artinMap_eq_one`](../../../ClassField/Global/ExistenceTheorem.lean/25-mem_sup_of_kummerChar_artinMap_eq_one.md#frag-947b035b) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
 - [`New.QZChar.exists_ker_eq_of_isCyclic`](../../../ClassField/GaloisCohomology/ShapiroCorestriction.lean/04-New.QZChar.exists_ker_eq_of_isCyclic.md#frag-a4882555) · `src/Lib/ClassField/GaloisCohomology/ShapiroCorestriction.lean`
-- [`bijective_ofZMod_comp`](11-bijective_ofZMod_comp.md#frag-b348e45f)
-- [`IsKummerMap.sum_eq_zero`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/36-IsKummerMap.sum_eq_zero.md#frag-bec0046a) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`mem_sup_of_kummerChar_artinMap_eq_one`](../../../ClassField/Global/ExistenceTheorem.lean/25-mem_sup_of_kummerChar_artinMap_eq_one.md#frag-947b035b) · `src/Lib/ClassField/Global/ExistenceTheorem.lean`
+- [`IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero`](../../../ClassField/GreenbergWiles/SplitPrimeReciprocity.lean/26-IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_z.md#frag-4fe32d2a) · `src/Lib/ClassField/GreenbergWiles/SplitPrimeReciprocity.lean`
 - [`valuation_smul_div_sub_lt_one`](../../../ClassField/Local/ArtinMap.lean/29-valuation_smul_div_sub_lt_one.md#frag-f1528acf) · `src/Lib/ClassField/Local/ArtinMap.lean`
+- [`bijective_ofZMod_comp`](11-bijective_ofZMod_comp.md#frag-b348e45f)
+- [`IsKummerMap.hasKummerType`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/32-IsKummerMap.hasKummerType.md#frag-5ff3ab72) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`IsKummerMap.sum_eq_zero`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/36-IsKummerMap.sum_eq_zero.md#frag-bec0046a) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
+- [`finite_kummerReductions`](../../../../New/Congruences/FirstOrder/KummerMaps.lean/43-finite_kummerReductions.md#frag-1f821b13) · `src/New/Congruences/FirstOrder/KummerMaps.lean`
 <!-- /frag:links -->
 
 <a id="frag-0b88ce39"></a>
 ## 1 · `ofZMod_injective` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=63147a1c324d noted=63147a1c324d -->

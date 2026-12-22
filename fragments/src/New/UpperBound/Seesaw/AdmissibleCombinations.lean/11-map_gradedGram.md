@@ -40,15 +40,15 @@ content_hash: 5644ed304622
 - [`New.reindex_equiv`](../../../../Lib/General/Groups/CongruenceSubgroups.lean/03-New.reindex_equiv.md#frag-3745d8b2) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix`](18-exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix.md#frag-946befcf)
 - [`isHermitian_map_gradedGram_natCast`](12-isHermitian_map_gradedGram_natCast.md#frag-afe9d001)
+- [`exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix`](18-exists_conjTranspose_mul_gradedGram_mul_eq_signMatrix.md#frag-946befcf)
 <!-- /frag:links -->
 
 <a id="frag-52bde79b"></a>
 ## 1 · `map_gradedGram` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=52a2d829d3b2 noted=52a2d829d3b2 -->

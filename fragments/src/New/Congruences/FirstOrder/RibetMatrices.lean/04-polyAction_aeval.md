@@ -40,15 +40,15 @@ content_hash: 041c64cb95ca
 - [`polyAction_single`](03-polyAction_single.md#frag-7d263c7d)
 
 **Used by:**
-- [`tie_mem_traceLeftIdeal`](34-tie_mem_traceLeftIdeal.md#frag-e7af396a)
 - [`single_mem_tiedRows`](32-single_mem_tiedRows.md#frag-fcb116be)
+- [`tie_mem_traceLeftIdeal`](34-tie_mem_traceLeftIdeal.md#frag-e7af396a)
 <!-- /frag:links -->
 
 <a id="frag-db2a888c"></a>
 ## 1 · `polyAction_aeval` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dc19cdd6939f noted=dc19cdd6939f -->

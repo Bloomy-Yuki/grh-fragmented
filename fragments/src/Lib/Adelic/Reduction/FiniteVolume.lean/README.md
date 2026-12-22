@@ -37,7 +37,7 @@
 | 25 | [`Space.lintegral_encard_ne_top`](25-Space.lintegral_encard_ne_top.md) | lemma | 747–812 | — | — | ⬜ | *not described yet* |
 | 26 | [`Space.isFiniteMeasure_quotMeasure`](26-Space.isFiniteMeasure_quotMeasure.md) | instance | 815–824 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [MinkowskiTheorems.lean](../MinkowskiTheorems.lean/README.md) · [WeakApproximation.lean](../../Unitary/WeakApproximation.lean/README.md) · [SUnitsAndClassNumber.lean](../../../General/NumberTheory/SUnitsAndClassNumber.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Reduction/MinkowskiTheorems.lean`](../MinkowskiTheorems.lean/README.md) · [`src/Lib/Adelic/Unitary/WeakApproximation.lean`](../../Unitary/WeakApproximation.lean/README.md) · [`src/Lib/General/NumberTheory/SUnitsAndClassNumber.lean`](../../../General/NumberTheory/SUnitsAndClassNumber.lean/README.md)
 
-**Used by files:** [DefiniteClassSums.lean](../DefiniteClassSums.lean/README.md) · [DefiniteTrace.lean](../../../Shimura/TraceFormula/DefiniteTrace.lean/README.md)
+**Used by files:** [`src/Lib/Adelic/Reduction/DefiniteClassSums.lean`](../DefiniteClassSums.lean/README.md) · [`src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`](../../../Shimura/TraceFormula/DefiniteTrace.lean/README.md)
 <!-- /frag:index -->

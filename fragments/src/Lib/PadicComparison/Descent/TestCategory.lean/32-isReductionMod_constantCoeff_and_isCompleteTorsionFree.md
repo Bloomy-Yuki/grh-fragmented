@@ -45,22 +45,22 @@ content_hash: 0634c42a15ae
 - [`coeff_lt_eq_zero_iff_exists_p_pow_smul_eq`](31-coeff_lt_eq_zero_iff_exists_p_pow_smul_eq.md#frag-6c875e83)
 
 **Used by:**
-- [`teichReduction`](../../CrystallineFrobenius.lean/12-teichReduction-and-2-more.md#frag-05c750e9) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
-- [`exists_ellAdicCoeff_modShortExact`](../../../Cohomology/Etale/EllAdicCohomology.lean/09-exists_ellAdicCoeff_modShortExact.md#frag-17381271) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`exists_ellAdicCoeff_modShortExact_pow`](../../../Cohomology/Etale/EllAdicCohomology.lean/08-exists_ellAdicCoeff_modShortExact_pow.md#frag-4a09a05e) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
-- [`isSMulRegular_tensor_witt`](../AlmostDescent.lean/05-isSMulRegular_tensor_witt.md#frag-9cabf6f2) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
-- [`IsReductionMod.comp_wittLocConstBaseChange`](../../Primitive/Periods.lean/12-IsReductionMod.comp_wittLocConstBaseChange.md#frag-a23332bb) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`exists_isReductionMod_wittOfMaxIdeal`](../../Primitive/PeriodCoefficients.lean/09-exists_isReductionMod_wittOfMaxIdeal.md#frag-abcb9573) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
-- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`exists_ellAdicCoeff_modShortExact`](../../../Cohomology/Etale/EllAdicCohomology.lean/09-exists_ellAdicCoeff_modShortExact.md#frag-17381271) · `src/Lib/Cohomology/Etale/EllAdicCohomology.lean`
 - [`bijective_comp_toPdReduction_app`](../../Crystalline/ComparisonMap.lean/11-bijective_comp_toPdReduction_app.md#frag-d6d5ae48) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
 - [`exists_isCompletionBijective_witt_tensor`](../../Crystalline/ComparisonMap.lean/13-exists_isCompletionBijective_witt_tensor.md#frag-eecc3f52) · `src/Lib/PadicComparison/Crystalline/ComparisonMap.lean`
+- [`teichReduction`](../../CrystallineFrobenius.lean/12-teichReduction-and-2-more.md#frag-05c750e9) · `src/Lib/PadicComparison/CrystallineFrobenius.lean`
+- [`isSMulRegular_tensor_witt`](../AlmostDescent.lean/05-isSMulRegular_tensor_witt.md#frag-9cabf6f2) · `src/Lib/PadicComparison/Descent/AlmostDescent.lean`
+- [`exists_isReductionMod_wittOfMaxIdeal`](../../Primitive/PeriodCoefficients.lean/09-exists_isReductionMod_wittOfMaxIdeal.md#frag-abcb9573) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff`](../../Primitive/PeriodCoefficients.lean/11-CoeffCompBijective.completion_wittOfMaxIdeal_of_almostCoeff.md#frag-d1f4ab1a) · `src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`
+- [`IsReductionMod.comp_wittLocConstBaseChange`](../../Primitive/Periods.lean/12-IsReductionMod.comp_wittLocConstBaseChange.md#frag-a23332bb) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 <!-- /frag:links -->
 
 <a id="frag-e234f6f2"></a>
 ## 1 · `isReductionMod_constantCoeff_and_isCompleteTorsionFree` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ad4a616fbc04 noted=ad4a616fbc04 -->

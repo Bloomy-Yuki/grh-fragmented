@@ -41,16 +41,16 @@ content_hash: 1bf7171c1e5d
 - [`arbitraryIndexEmbedding`](../CharacterLift.lean/04-arbitraryIndexEmbedding.md#frag-5ab016f4) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
 
 **Used by:**
-- [`exists_isTestForm_inner_kernelForm_eq`](15-exists_isTestForm_inner_kernelForm_eq.md#frag-080db785)
 - [`inner_pointForm_kernelForm`](13-inner_pointForm_kernelForm.md#frag-1b61e229)
 - [`isTestForm_trivialLiftClassSum_pointForm`](14-isTestForm_trivialLiftClassSum_pointForm.md#frag-7363a6cf)
+- [`exists_isTestForm_inner_kernelForm_eq`](15-exists_isTestForm_inner_kernelForm_eq.md#frag-080db785)
 <!-- /frag:links -->
 
 <a id="frag-22ba9114"></a>
 ## 1 · `twistRow` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=438cd56473e2 noted=438cd56473e2 -->

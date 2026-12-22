@@ -53,6 +53,7 @@ content_hash: 954b6cb320fa
 - [`star_ofAlgForm`](19-star_ofAlgForm.md#frag-7522eef0)
 - [`rightStabilizer`](../../Hecke/ClassSums.lean/02-rightStabilizer.md#frag-3cc86b51) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 - [`isCompact_stdLevel`](../../Unitary/Defs.lean/20-mem_localLevel-and-3-more.md#frag-bd9884a0) · `src/Lib/Adelic/Unitary/Defs.lean`
+- [`classIntegral_eq_classSum`](../../Hecke/ClassSums.lean/11-classIntegral_eq_classSum.md#frag-ef2eef42) · `src/Lib/Adelic/Hecke/ClassSums.lean`
 
 **Used by:**
 - [`LevelPlaces.LevelForm.inner_eq_petersson`](../../../../New/OneLift/HeckeValues/CharacterLift.lean/02-LevelPlaces.LevelForm.inner_eq_petersson.md#frag-376d2bb1) · `src/New/OneLift/HeckeValues/CharacterLift.lean`
@@ -129,7 +130,7 @@ end New
 
 end
 ```
-<sub>`frag:09c91483` · L424–449 · uses [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`integral_mul_eq_classIntegral`](18-integral_mul_eq_classIntegral.md#frag-b233fba0) +5 more</sub>
+<sub>`frag:09c91483` · L424–449 · uses [`petersson`](../Basic.lean/06-petersson-and-1-more.md#frag-05ea89a0), [`ofAlgForm`](../SmoothAlgebraicForms.lean/04-Space.weightRep-and-6-more.md#frag-6070cfb7), [`WeylIndex`](../../../GLn/SchurModule/Basic.lean/06-BasisTableau-and-9-more.md#frag-ccba46c6), [`classIntegral`](../../Hecke/ClassSums.lean/04-classIntegral.md#frag-5ea8fbba), [`stdRatPoints`](../../Unitary/Defs.lean/36-stdRatPoints.md#frag-a65802e8), [`Gf`](../../Unitary/Defs.lean/10-localIntGL-and-3-more.md#frag-b6203006), [`gramForm`](../../../GLn/SchurModule/SchurOrthogonality.lean/02-conjWeylMatrix-and-6-more.md#frag-909063e4), [`integral_mul_eq_classIntegral`](18-integral_mul_eq_classIntegral.md#frag-b233fba0) +6 more</sub>
 <!-- /frag:code -->
 
 <!-- frag:notes -->

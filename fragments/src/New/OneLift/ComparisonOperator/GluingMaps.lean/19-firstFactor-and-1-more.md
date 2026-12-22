@@ -50,19 +50,19 @@ content_hash: ca2ccbfbb0fc
 - [`splittingV`](11-splittingV.md#frag-d6b1297e)
 
 **Used by:**
-- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-0acd3f44)
 - [`firstFactorPairing_eq_mul_thirdExchangeLeftSide`](20-firstFactorPairing_eq_mul_thirdExchangeLeftSide.md#frag-22c349ec)
-- [`inner_adjoint_glue`](26-inner_adjoint_glue.md#frag-4a9053d3)
-- [`weylNormSq_firstFactor_le`, `weylGauge_firstFactor_le_one`, `isIntegralAndSmall_firstFactor`, `twistFactor_mul_firstFactorPairing`](24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-50e09a73)
-- [`weylNormSq_evalForm_productForm_le`](41-weylNormSq_evalForm_productForm_le.md#frag-6ad78873)
-- [`thetaKernelPairing_adjoint_glue_eq_zero`](49-thetaKernelPairing_adjoint_glue_eq_zero.md#frag-b8008789)
-- [`conj_normalizedDescent_glue`](29-conj_normalizedDescent_glue.md#frag-dd13aa6a)
+- [`isIntegralAndSmall_firstFactor`, `weylGauge_firstFactor_le_one`, `weylNormSq_firstFactor_le`, `twistFactor_mul_firstFactorPairing`](24-exists_norm_twistFactor_sq_eq-and-4-more.md#frag-91df7e72)
 - [`glue`](25-glue.md#frag-de4eadb8)
-- [`inner_adjoint_glue_goodLift_eq_sum_integral`](32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-0c3ce757)
+- [`inner_adjoint_glue`](26-inner_adjoint_glue.md#frag-4a9053d3)
+- [`conj_normalizedDescent_glue`](29-conj_normalizedDescent_glue.md#frag-dd13aa6a)
+- [`weylNormSq_evalForm_productForm_le`](41-weylNormSq_evalForm_productForm_le.md#frag-a58c9670)
+- [`normSqAt_glue_le`](43-normSqAt_glue_le.md#frag-0acd3f44)
+- [`thetaKernelPairing_adjoint_glue_eq_zero`](49-thetaKernelPairing_adjoint_glue_eq_zero.md#frag-b8008789)
 - [`mul_firstFactorPairing_mem_rapidFunctions`](21-mul_firstFactorPairing_mem_rapidFunctions.md#frag-138f6e0d)
-- [`twistFactor_mul_inner_adjoint_glue`](52-twistFactor_mul_inner_adjoint_glue.md#frag-24ba99e7)
-- [`exists_mul_firstFactorPairing_eq`](22-exists_mul_firstFactorPairing_eq.md#frag-3c37914b)
+- [`exists_mul_firstFactorPairing_eq`](22-exists_mul_firstFactorPairing_eq.md#frag-b6b74729)
 - [`mul_mul_thetaKernelPairing_mem_rapidFunctions`](31-mul_mul_thetaKernelPairing_mem_rapidFunctions.md#frag-6f6136d4)
+- [`inner_adjoint_glue_goodLift_eq_sum_integral`](32-inner_adjoint_glue_goodLift_eq_sum_integral.md#frag-a3a302dc)
+- [`twistFactor_mul_inner_adjoint_glue`](52-twistFactor_mul_inner_adjoint_glue.md#frag-24ba99e7)
 <!-- /frag:links -->
 
 <a id="frag-1945fb65"></a>

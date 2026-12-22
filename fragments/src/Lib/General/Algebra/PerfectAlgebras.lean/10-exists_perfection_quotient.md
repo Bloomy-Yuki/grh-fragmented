@@ -40,8 +40,8 @@ content_hash: 57f1146133ed
 - [`natCast_eq_zero_of_algebra`](08-natCast_eq_zero_of_algebra.md#frag-523523a8)
 
 **Used by:**
-- [`exists_perfect_blowup_charts`](22-exists_perfect_blowup_charts.md#frag-45da9306)
 - [`exists_injective_algHom_perfect`](16-exists_injective_algHom_perfect.md#frag-69827589)
+- [`exists_perfect_blowup_charts`](22-exists_perfect_blowup_charts.md#frag-45da9306)
 <!-- /frag:links -->
 
 <a id="frag-54ddd603"></a>

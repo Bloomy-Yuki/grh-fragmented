@@ -53,10 +53,10 @@ content_hash: 4f9c2ee15a56
 - [`mem_stdPrincipalLevel_iff`](15-mem_stdPrincipalLevel_iff.md#frag-9902847c)
 
 **Used by:**
-- [`exists_tsum_enorm_cutBessel_le`](22-exists_tsum_enorm_cutBessel_le.md#frag-4022ae43)
 - [`enorm_cutBessel_ratEquiv_mul_le`](18-enorm_cutBessel_ratEquiv_mul_le.md#frag-5e796e67)
-- [`petersson_poincare`](38-petersson_poincare.md#frag-80095667)
 - [`tsum_cutBessel_classUnipotent`](21-tsum_cutBessel_classUnipotent.md#frag-eab44c9d)
+- [`exists_tsum_enorm_cutBessel_le`](22-exists_tsum_enorm_cutBessel_le.md#frag-4022ae43)
+- [`petersson_poincare`](38-petersson_poincare.md#frag-80095667)
 <!-- /frag:links -->
 
 <a id="frag-e828b8c5"></a>

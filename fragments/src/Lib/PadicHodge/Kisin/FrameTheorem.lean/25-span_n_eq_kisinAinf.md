@@ -49,8 +49,8 @@ content_hash: 2a3b56a1fe5f
 
 **Used by:**
 - [`span_phi_pow_smul_n_eq_valueFieldPoints`](26-span_phi_pow_smul_n_eq_valueFieldPoints.md#frag-19c4b14a)
-- [`tau_pow_smul_mem_kisinAinf_of_mem_ainfLattice`, `tau_pow_smul_mem_ainfLattice_of_mem_kisinAinf`](31-tau_pow_smul_mem_ainfLattice_of_mem_kisinAinf-and-1-more.md#frag-455eb448)
 - [`mem_smul_kisinAinf_of_forall_crysForms`](30-mem_smul_kisinAinf_of_forall_crysForms.md#frag-5a0ae8be)
+- [`tau_pow_smul_mem_ainfLattice_of_mem_kisinAinf`, `tau_pow_smul_mem_kisinAinf_of_mem_ainfLattice`](31-tau_pow_smul_mem_ainfLattice_of_mem_kisinAinf-and-1-more.md#frag-ca457686)
 <!-- /frag:links -->
 
 <a id="frag-390c86c3"></a>

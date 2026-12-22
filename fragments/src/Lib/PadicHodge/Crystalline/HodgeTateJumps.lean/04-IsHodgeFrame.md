@@ -42,17 +42,17 @@ content_hash: 35c580c63239
 - [`hodgeMatrix`](02-hodgeMatrix-and-1-more.md#frag-7b630657)
 
 **Used by:**
-- [`New.Period.map_mulVec_apply_eq_smul_of_isHodgeFrame`](../../Limit/TraceLimit.lean/05-New.Period.map_mulVec_apply_eq_smul_of_isHodgeFrame.md#frag-22892023) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
-- [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-ba7aff12) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 - [`exists_isHodgeFrame`](09-exists_isHodgeFrame.md#frag-dffd8677)
 - [`IsPotentiallyCrystalline.exists_isHodgeTateFrame`](13-IsPotentiallyCrystalline.exists_isHodgeTateFrame.md#frag-e69d6d09)
+- [`New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame`](../../Limit/TraceLimit.lean/04-New.Period.sum_thetaBdR_mul_trace_eq_jump_of_isHodgeFrame.md#frag-ba7aff12) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
+- [`New.Period.map_mulVec_apply_eq_smul_of_isHodgeFrame`](../../Limit/TraceLimit.lean/05-New.Period.map_mulVec_apply_eq_smul_of_isHodgeFrame.md#frag-22892023) · `src/Lib/PadicHodge/Limit/TraceLimit.lean`
 <!-- /frag:links -->
 
 <a id="frag-653a6a85"></a>
 ## 1 · `IsHodgeFrame` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e015c15cb0b7 noted=e015c15cb0b7 -->

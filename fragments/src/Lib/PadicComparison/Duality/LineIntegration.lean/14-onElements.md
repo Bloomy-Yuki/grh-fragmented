@@ -50,7 +50,7 @@ content_hash: 495fb19859d8
 ## 1 · `onElements` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0c4ee848cda7 noted=0c4ee848cda7 -->

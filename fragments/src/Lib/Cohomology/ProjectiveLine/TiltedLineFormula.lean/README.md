@@ -35,7 +35,7 @@
 | 23 | [`exists_isTodaCancellation_etaClass`](23-exists_isTodaCancellation_etaClass.md) | lemma | 943–1074 | — | — | ⬜ | *not described yet* |
 | 24 | [`hasLineFormula_tiltTheory`](24-hasLineFormula_tiltTheory.md) | lemma | 1077–1101 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PerfectLine.lean](../PerfectLine.lean/README.md) · [Theorem.lean](../../ProperBaseChange/Theorem.lean/README.md)
+**Uses files:** [`src/Lib/Cohomology/ProjectiveLine/PerfectLine.lean`](../PerfectLine.lean/README.md) · [`src/Lib/Cohomology/ProperBaseChange/Theorem.lean`](../../ProperBaseChange/Theorem.lean/README.md)
 
-**Used by files:** [ProjectiveNonvanishing.lean](../../PointClass/ProjectiveNonvanishing.lean/README.md) · [ConstantLineFormula.lean](../ConstantLineFormula.lean/README.md) · [GoodPairs.lean](../../../PadicComparison/Duality/GoodPairs.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`](../../PointClass/ProjectiveNonvanishing.lean/README.md) · [`src/Lib/Cohomology/ProjectiveLine/ConstantLineFormula.lean`](../ConstantLineFormula.lean/README.md) · [`src/Lib/PadicComparison/Duality/GoodPairs.lean`](../../../PadicComparison/Duality/GoodPairs.lean/README.md)
 <!-- /frag:index -->

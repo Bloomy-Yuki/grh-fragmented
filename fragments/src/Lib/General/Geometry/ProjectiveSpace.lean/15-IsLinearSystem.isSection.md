@@ -50,7 +50,7 @@ content_hash: 00cde96f2580
 ## 1 · `IsLinearSystem.isSection` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a32267975c00 noted=a32267975c00 -->

@@ -44,8 +44,8 @@ content_hash: f24821b40956
 - [`lintegral_mul_left_eq_setLIntegral_openOrbit`](17-lintegral_mul_left_eq_setLIntegral_openOrbit.md#frag-91637bdb)
 
 **Used by:**
-- [`integral_unitary_mul_left_of_density`](22-integral_unitary_mul_left_of_density.md#frag-179eebf4)
 - [`integral_haar_eq_setIntegral_openOrbit`](20-integrable_haar_of_isFlagDensity-and-1-more.md#frag-45ae98be)
+- [`integral_unitary_mul_left_of_density`](22-integral_unitary_mul_left_of_density.md#frag-179eebf4)
 <!-- /frag:links -->
 
 <a id="frag-15081a19"></a>

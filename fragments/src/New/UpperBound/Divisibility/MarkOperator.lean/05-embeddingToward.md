@@ -44,19 +44,19 @@ content_hash: bda99361c23c
 - [`inducedPlace`](../MarkedPrimes.lean/02-inducedPlace.md#frag-d7cab9e8) · `src/New/UpperBound/Divisibility/MarkedPrimes.lean`
 
 **Used by:**
+- [`placeOfEmb_embeddingToward`](06-placeOfEmb_embeddingToward.md#frag-b44b0078)
 - [`embeddingToward_mem_embValRing`](07-embeddingToward_mem_embValRing.md#frag-34ff8ffd)
 - [`letterEmbedding`](08-letterEmbedding.md#frag-5317698a)
 - [`coe_letterEmbedding`](09-coe_letterEmbedding-and-1-more.md#frag-8daa388b)
-- [`placeOfEmb_embeddingToward`](06-placeOfEmb_embeddingToward.md#frag-b44b0078)
-- [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md#frag-bf4ca9f4)
 - [`dvd_letterEmbedding_sub_pow`](10-dvd_letterEmbedding_sub_pow.md#frag-ec3f5def)
+- [`IsMarked.isOntoUpToColength_scaledHeckeOperator`](13-IsMarked.isOntoUpToColength_scaledHeckeOperator.md#frag-bf4ca9f4)
 <!-- /frag:links -->
 
 <a id="frag-cfccee21"></a>
 ## 1 · `embeddingToward` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c4d973032c50 noted=c4d973032c50 -->

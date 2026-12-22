@@ -48,14 +48,14 @@ content_hash: be4f9e733f50
 - [`PeriodPair.area`](../Sigma/Basic.lean/03-PeriodPair.area-and-2-more.md#frag-2a588ca5) · `src/Lib/CM/Sigma/Basic.lean`
 
 **Used by:**
-- [`CMLattice.riemannZeta₁_mul_entireL_eq_sum`](../ChowlaSelberg.lean/16-CMLattice.riemannZeta1_mul_entireL_eq_sum.md#frag-1ca5a372) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`CMLattice.complex_multiplication_theta`](../ChowlaSelberg.lean/09-CMLattice.complex_multiplication_theta.md#frag-451127b7) · `src/Lib/CM/ChowlaSelberg.lean`
-- [`exists_isThetaProduct_cmCurve`](../../../New/Derivatives/Vacuum/IntegralVacuum.lean/10-exists_isThetaProduct_cmCurve.md#frag-59c62679) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
-- [`exists_isVacuumExpansion`](../../../New/Derivatives/Vacuum/StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
+- [`CMLattice.riemannZeta₁_mul_entireL_eq_sum`](../ChowlaSelberg.lean/16-CMLattice.riemannZeta1_mul_entireL_eq_sum.md#frag-1ca5a372) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`CMLattice.prod_area_mul_norm_disc_galConjugate`](../ChowlaSelberg.lean/19-CMLattice.prod_area_mul_norm_disc_galConjugate.md#frag-f24f7256) · `src/Lib/CM/ChowlaSelberg.lean`
 - [`area_eq_of_latticeModule_eq`](../FiniteLattices.lean/08-area_eq_of_latticeModule_eq.md#frag-79ad274d) · `src/Lib/CM/FiniteLattices.lean`
 - [`exists_integral_isThetaFunction_twelveTaylor_eq`](../../../New/Derivatives/Sharpness/BoundAttained.lean/10-exists_integral_isThetaFunction_twelveTaylor_eq.md#frag-8dac9625) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`exists_isThetaProduct_cmCurve`](../../../New/Derivatives/Vacuum/IntegralVacuum.lean/10-exists_isThetaProduct_cmCurve.md#frag-59c62679) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
 - [`norm_jetScale_sq`](../../../New/Derivatives/Vacuum/Scale.lean/07-norm_jetScale_sq.md#frag-b1ca885c) · `src/New/Derivatives/Vacuum/Scale.lean`
-- [`CMLattice.prod_area_mul_norm_disc_galConjugate`](../ChowlaSelberg.lean/19-CMLattice.prod_area_mul_norm_disc_galConjugate.md#frag-f24f7256) · `src/Lib/CM/ChowlaSelberg.lean`
+- [`exists_isVacuumExpansion`](../../../New/Derivatives/Vacuum/StandardDataProducts.lean/18-exists_isVacuumExpansion.md#frag-770edfdc) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 <!-- /frag:links -->
 
 <a id="frag-b3078424"></a>

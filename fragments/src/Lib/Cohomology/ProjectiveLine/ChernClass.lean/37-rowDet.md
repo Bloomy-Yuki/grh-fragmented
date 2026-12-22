@@ -40,15 +40,15 @@ content_hash: 33af34e4fddb
 - [`unimodularRow`](24-projLinePow-and-3-more.md#frag-e88b8a30)
 
 **Used by:**
+- [`map_rowDet`](38-map_rowDet.md#frag-f6f40304)
 - [`exists_etaClass_supported_diagonal`](49-exists_etaClass_supported_diagonal.md#frag-2f850d63)
-- [`map_rowDet`](38-map_rowDet.md#frag-b5eb7037)
 <!-- /frag:links -->
 
 <a id="frag-027709f8"></a>
 ## 1 · `rowDet` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5574f2967206 noted=5574f2967206 -->

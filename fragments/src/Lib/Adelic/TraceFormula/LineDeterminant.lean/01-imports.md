@@ -35,16 +35,15 @@ content_hash: 6c41bf01c060
 <!-- frag:links -->
 **Source:** [`src/Lib/Adelic/TraceFormula/LineDeterminant.lean` L2–29](../../../../../../src/Lib/Adelic/TraceFormula/LineDeterminant.lean#L2-L29) · **File overview:** [LineDeterminant.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Base.lean`](../../../Base.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-ea4ea6cb"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=10a32ce118b6 noted=10a32ce118b6 -->
@@ -55,10 +54,7 @@ import Lib.Base
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-52b3bfda"></a>

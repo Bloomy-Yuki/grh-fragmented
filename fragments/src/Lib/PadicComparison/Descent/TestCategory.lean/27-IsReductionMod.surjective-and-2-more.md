@@ -42,14 +42,14 @@ content_hash: 4bf5e999c8e2
 - [`IsReductionMod`](26-perfectRing_locConstAlg-and-3-more.md#frag-71a390a8)
 
 **Used by:**
-- [`IsReductionMod.bijective_rTensor`](34-IsReductionMod.bijective_rTensor.md#frag-36655d62)
 - [`IsReductionMod.lTensor`](33-pFlat_ne_zero-and-2-more.md#frag-6b7f10eb)
-- [`IsReductionMod.comp_of_exact_of_comp`](../../Primitive/Periods.lean/03-IsReductionMod.comp_of_exact_of_comp.md#frag-2377f7b2) · `src/Lib/PadicComparison/Primitive/Periods.lean`
+- [`IsReductionMod.bijective_rTensor`](34-IsReductionMod.bijective_rTensor.md#frag-36655d62)
 - [`IsReductionMod.comp_algebraMap`](../../Completion.lean/20-IsReductionMod.comp_algebraMap.md#frag-2987dc17) · `src/Lib/PadicComparison/Completion.lean`
+- [`IsReductionMod.comp_of_exact_of_comp`](../../Primitive/Periods.lean/03-IsReductionMod.comp_of_exact_of_comp.md#frag-2377f7b2) · `src/Lib/PadicComparison/Primitive/Periods.lean`
 - [`IsReductionMod.comp_wittLocConstBaseChange`](../../Primitive/Periods.lean/12-IsReductionMod.comp_wittLocConstBaseChange.md#frag-a23332bb) · `src/Lib/PadicComparison/Primitive/Periods.lean`
-- [`coeff_lt_eq_zero_iff_exists_p_pow_smul_eq`](31-coeff_lt_eq_zero_iff_exists_p_pow_smul_eq.md#frag-6c875e83)
 - [`isReductionMod_constantCoeff`](28-isReductionMod_constantCoeff.md#frag-9645c603)
 - [`isCompleteTorsionFree_wittVector`](29-isCompleteTorsionFree_wittVector.md#frag-dc29f4ac)
+- [`coeff_lt_eq_zero_iff_exists_p_pow_smul_eq`](31-coeff_lt_eq_zero_iff_exists_p_pow_smul_eq.md#frag-6c875e83)
 <!-- /frag:links -->
 
 <a id="frag-5b76e0bc"></a>

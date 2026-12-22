@@ -51,8 +51,8 @@ content_hash: 1f192a600397
 - [`frameMatrix_unitriangular`](../../../../Lib/Adelic/Witt/WittTheorem.lean/25-besselFrame_castSucc-and-5-more.md#frag-8983bf34) · `src/Lib/Adelic/Witt/WittTheorem.lean`
 
 **Used by:**
-- [`gramSchmidtMatrix_besselS_mul`](31-gramSchmidtMatrix_besselS_mul.md#frag-1bb2d79b)
 - [`norm_orthoFrame_mem_Icc`](29-norm_orthoFrame_mem_Icc.md#frag-374e4310)
+- [`gramSchmidtMatrix_besselS_mul`](31-gramSchmidtMatrix_besselS_mul.md#frag-1bb2d79b)
 <!-- /frag:links -->
 
 <a id="frag-16532c10"></a>

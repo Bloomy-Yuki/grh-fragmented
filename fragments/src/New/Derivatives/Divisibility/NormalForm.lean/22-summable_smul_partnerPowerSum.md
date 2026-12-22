@@ -41,15 +41,15 @@ content_hash: 911b6c3dddc5
 - [`le_order_partnerPowerSum`](21-le_order_partnerPowerSum.md#frag-65fe3fe4)
 
 **Used by:**
-- [`residue_coeff_pderiv_couplingSum_eq`](24-residue_coeff_pderiv_couplingSum_eq.md#frag-419a2595)
 - [`dvd_pderiv_couplingSum_sub`](23-dvd_pderiv_couplingSum_sub.md#frag-6e15c44d)
+- [`residue_coeff_pderiv_couplingSum_eq`](24-residue_coeff_pderiv_couplingSum_eq.md#frag-419a2595)
 <!-- /frag:links -->
 
 <a id="frag-fe999204"></a>
 ## 1 · `summable_smul_partnerPowerSum` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f81275cc4767 noted=f81275cc4767 -->

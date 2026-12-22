@@ -46,7 +46,7 @@ content_hash: ad27aaec3daa
 ## 1 · `IsMayerVietorisExact` — structure
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=927173e920c3 noted=927173e920c3 -->

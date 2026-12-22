@@ -51,7 +51,7 @@ content_hash: 2ecc6f53d353
 ## 1 · `IsHeckeStableAt` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=750dce5ede22 noted=750dce5ede22 -->

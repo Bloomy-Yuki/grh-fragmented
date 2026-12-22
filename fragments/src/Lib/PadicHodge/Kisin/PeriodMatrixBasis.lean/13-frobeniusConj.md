@@ -48,7 +48,7 @@ content_hash: 0dd835348aeb
 ## 1 · `frobeniusConj` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=08a73d818fc7 noted=08a73d818fc7 -->

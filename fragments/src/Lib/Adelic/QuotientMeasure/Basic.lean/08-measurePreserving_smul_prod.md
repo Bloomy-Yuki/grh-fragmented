@@ -39,8 +39,8 @@ content_hash: 9b3b5edc53ea
 
 **Used by:**
 - [`IsCutoff.measurePreserving`](09-IsCutoff.measurePreserving.md#frag-79c06237)
-- [`integral_quotMeasure_eq_integral_withDensity`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/12-integral_quotMeasure_eq_integral_withDensity.md#frag-e3a79efa) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
 - [`New.integral_quotMeasure_eq_zero_of_mean`](../UnfoldingInStages.lean/11-New.integral_quotMeasure_eq_zero_of_mean.md#frag-fcda5b26) · `src/Lib/Adelic/QuotientMeasure/UnfoldingInStages.lean`
+- [`integral_quotMeasure_eq_integral_withDensity`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/12-integral_quotMeasure_eq_integral_withDensity.md#frag-e3a79efa) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
 <!-- /frag:links -->
 
 <a id="frag-f43bb59a"></a>

@@ -50,8 +50,8 @@ content_hash: f1bb981b3539
 - [`framePoint_apply`](07-framePoint_apply.md#frag-640a4911)
 
 **Used by:**
-- [`exists_framePoint_eq_of_posProj_eq`](12-exists_framePoint_eq_of_posProj_eq.md#frag-8ef55360)
 - [`signMatrix_mulVec_framePoint`](09-signMatrix_mulVec_framePoint.md#frag-f491afd9)
+- [`exists_framePoint_eq_of_posProj_eq`](12-exists_framePoint_eq_of_posProj_eq.md#frag-8ef55360)
 <!-- /frag:links -->
 
 <a id="frag-9e4a2ce4"></a>

@@ -49,7 +49,7 @@ content_hash: efde22f07c7c
 ## 1 · `sq_eq_neg_natCast_of_sq_eq_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5228e030de99 noted=5228e030de99 -->

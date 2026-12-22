@@ -49,7 +49,7 @@ content_hash: d7ee0608e7db
 ## 1 · `isUnit_of_piPrimeInt_dvd_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9cf934118f86 noted=9cf934118f86 -->

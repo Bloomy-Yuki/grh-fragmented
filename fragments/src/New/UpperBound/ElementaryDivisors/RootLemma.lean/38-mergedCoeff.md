@@ -43,15 +43,15 @@ content_hash: 7a3bb0574a83
 **Used by:**
 - [`mergedCoeff_add`, `mergedCoeff_sub`, `mergedCoeff_shiftCoeff`](39-mergedCoeff_add-and-2-more.md#frag-057a95ea)
 - [`pow_dvd_coeff_mergedCoeff`](40-pow_dvd_coeff_mergedCoeff.md#frag-22e26f96)
-- [`HasBoundedIncrements.weight_zeroOrder_mul_card_le`](43-HasBoundedIncrements.weight_zeroOrder_mul_card_le.md#frag-36e86cf5)
 - [`coeff_mergedCoeff_aeval_mainSubst`](42-coeff_mergedCoeff_aeval_mainSubst.md#frag-5de0daea)
+- [`HasBoundedIncrements.weight_zeroOrder_mul_card_le`](43-HasBoundedIncrements.weight_zeroOrder_mul_card_le.md#frag-36e86cf5)
 <!-- /frag:links -->
 
 <a id="frag-2eaa0a4b"></a>
 ## 1 · `mergedCoeff` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2f39363a5486 noted=2f39363a5486 -->

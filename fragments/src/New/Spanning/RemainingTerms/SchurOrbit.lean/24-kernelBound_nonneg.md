@@ -41,15 +41,15 @@ content_hash: a54e8122cee1
 - [`kernelBound`](10-initialIsotropicIndex-and-3-more.md#frag-07424f15)
 
 **Used by:**
-- [`tsum_schurIntegral_le`](27-tsum_schurIntegral_le.md#frag-38b6b3bb)
 - [`prod_kernelBound_le`](25-prod_kernelBound_le.md#frag-47f65c26)
+- [`tsum_schurIntegral_le`](27-tsum_schurIntegral_le.md#frag-38b6b3bb)
 <!-- /frag:links -->
 
 <a id="frag-95537a11"></a>
 ## 1 · `kernelBound_nonneg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7f9e4b3e3600 noted=7f9e4b3e3600 -->

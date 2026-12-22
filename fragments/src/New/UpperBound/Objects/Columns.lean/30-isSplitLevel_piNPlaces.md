@@ -47,28 +47,28 @@ content_hash: c34046f98eab
 - [`mem_star_place`](../../../../Lib/Adelic/Adeles/Basic.lean/31-mem_star_place.md#frag-726c9f20) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`scalarFin_scalingGenerator_mem_chosenLevel`](../../Size/ShortColumns.lean/27-scalarFin_scalingGenerator_mem_maxCompactAt-and-1-more.md#frag-017c0b2a) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`eq_zero_of_poleColumn_mem_integralBox`](../../Divisibility/ChainDatumExpansion.lean/04-eq_zero_of_poleColumn_mem_integralBox.md#frag-02f18d46) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`inclXFin_mem_chosenLevel`](../../Seesaw/UnfoldingStages.lean/14-inclXFin_mem_chosenLevel.md#frag-05c6bac4) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`natCast_notMem_and_star_notMem_piNPlaces_of_ne`](../../Divisibility/ChainValuation.lean/02-natCast_notMem_and_star_notMem_piNPlaces_of_ne.md#frag-1f167741) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`vacuumProjFinPart_translateDatum`](../../Divisibility/ChainDatumExpansion.lean/03-vacuumProjFinPart_translateDatum.md#frag-24585745) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
-- [`notMem_Q_of_mem_piNPlaces`](../../Seesaw/UnfoldingStages.lean/37-notMem_Q_of_mem_piNPlaces.md#frag-2aa15715) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`mem_ramified_of_mem_ramifiedSourceForms`](../../Divisibility/SetupAtLevel.lean/11-mem_ramified_of_mem_ramifiedSourceForms.md#frag-2b1c5646) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
-- [`directDatum_conj_ne_zero_iff`](../../Divisibility/SetupAtLevel.lean/08-directDatum_conj_ne_zero_iff.md#frag-3bfc1d8b) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
 - [`filling`](../../../Spanning/Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
 - [`relIndex_latticeStabilizer`](../../../Spanning/Unfolding/FillingAdmissible.lean/13-relIndex_latticeStabilizer.md#frag-4e38e5a9) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`liftInPairs_gluedDoubleLiftDatum`](../../Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
-- [`GaugeLe.restrictToY_of_diag`](../../Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-6c29516e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
-- [`isSplitSquarefree_piNIdele`](../Rows.lean/11-isSplitSquarefree_piNIdele.md#frag-72bbd163) · `src/New/UpperBound/Objects/Rows.lean`
-- [`scalarFin_scalingGenerator_pow_mem_levelX_iff`](../../Size/ShortColumns.lean/28-scalarFin_scalingGenerator_pow_mem_levelX_iff.md#frag-794d3082) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`exists_isScalingAt_valuation_pow_iff`](../../Size/ShortColumns.lean/23-exists_isScalingAt_valuation_pow_iff.md#frag-90b4935f) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`vacuumProjFinPart_translateDatum`](../../Divisibility/ChainDatumExpansion.lean/03-vacuumProjFinPart_translateDatum.md#frag-24585745) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`eq_zero_of_poleColumn_mem_integralBox`](../../Divisibility/ChainDatumExpansion.lean/04-eq_zero_of_poleColumn_mem_integralBox.md#frag-02f18d46) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`heisenbergFinPart_translateDatum_of_disjoint`](../../Divisibility/ChainDatumExpansion.lean/06-heisenbergFinPart_translateDatum_of_disjoint.md#frag-f3c006ff) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
 - [`gluingTuple_mem_supportedTranslations`](../../Divisibility/ChainDatumExpansion.lean/12-gluingTuple_mem_supportedTranslations.md#frag-a4d17219) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`natCast_notMem_and_star_notMem_piNPlaces_of_ne`](../../Divisibility/ChainValuation.lean/02-natCast_notMem_and_star_notMem_piNPlaces_of_ne.md#frag-1f167741) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`GaugeLe.restrictToY_of_diag`](../../Divisibility/ChainValuation.lean/11-GaugeLe.restrictToY_of_diag.md#frag-6c29516e) · `src/New/UpperBound/Divisibility/ChainValuation.lean`
+- [`directDatum_conj_ne_zero_iff`](../../Divisibility/SetupAtLevel.lean/08-directDatum_conj_ne_zero_iff.md#frag-3bfc1d8b) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`mem_levelX_of_mem_mirabolic`](../../Divisibility/SetupAtLevel.lean/10-mem_levelX_of_mem_mirabolic.md#frag-b5ade06b) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`mem_ramified_of_mem_ramifiedSourceForms`](../../Divisibility/SetupAtLevel.lean/11-mem_ramified_of_mem_ramifiedSourceForms.md#frag-2b1c5646) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`liftInPairs_gluedDoubleLiftDatum`](../../Divisibility/ValuationAtLevel.lean/14-liftInPairs_gluedDoubleLiftDatum.md#frag-550698a3) · `src/New/UpperBound/Divisibility/ValuationAtLevel.lean`
 - [`liftKernel_omega_scaling`](../CharactersAtLevel.lean/04-liftKernel_omega_scaling.md#frag-aa8cdbea) · `src/New/UpperBound/Objects/CharactersAtLevel.lean`
 - [`card_piNPlaces`](31-card_piNPlaces.md#frag-b255f9e2)
-- [`mem_levelX_of_mem_mirabolic`](../../Divisibility/SetupAtLevel.lean/10-mem_levelX_of_mem_mirabolic.md#frag-b5ade06b) · `src/New/UpperBound/Divisibility/SetupAtLevel.lean`
+- [`isSplitSquarefree_piNIdele`](../Rows.lean/11-isSplitSquarefree_piNIdele.md#frag-72bbd163) · `src/New/UpperBound/Objects/Rows.lean`
 - [`isAdmissibleEval_doubleLiftEvalY`](../../Seesaw/GoodDatum.lean/08-isAdmissibleEval_doubleLiftEvalY.md#frag-b5e07b70) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`inclXFin_mem_chosenLevel`](../../Seesaw/UnfoldingStages.lean/14-inclXFin_mem_chosenLevel.md#frag-05c6bac4) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`notMem_Q_of_mem_piNPlaces`](../../Seesaw/UnfoldingStages.lean/37-notMem_Q_of_mem_piNPlaces.md#frag-2aa15715) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`unfoldStage_eq_zero_of_latticeSplitsAt`](../../Seesaw/UnfoldingStages.lean/38-unfoldStage_eq_zero_of_latticeSplitsAt.md#frag-c8071916) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`heisenbergFinPart_translateDatum_of_disjoint`](../../Divisibility/ChainDatumExpansion.lean/06-heisenbergFinPart_translateDatum_of_disjoint.md#frag-f3c006ff) · `src/New/UpperBound/Divisibility/ChainDatumExpansion.lean`
+- [`exists_isScalingAt_valuation_pow_iff`](../../Size/ShortColumns.lean/23-exists_isScalingAt_valuation_pow_iff.md#frag-90b4935f) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`scalarFin_scalingGenerator_mem_chosenLevel`](../../Size/ShortColumns.lean/27-scalarFin_scalingGenerator_mem_maxCompactAt-and-1-more.md#frag-017c0b2a) · `src/New/UpperBound/Size/ShortColumns.lean`
+- [`scalarFin_scalingGenerator_pow_mem_levelX_iff`](../../Size/ShortColumns.lean/28-scalarFin_scalingGenerator_pow_mem_levelX_iff.md#frag-794d3082) · `src/New/UpperBound/Size/ShortColumns.lean`
 <!-- /frag:links -->
 
 <a id="frag-bd5febb1"></a>

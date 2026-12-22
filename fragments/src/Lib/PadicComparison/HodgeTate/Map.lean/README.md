@@ -48,7 +48,7 @@
 | 36 | [`HodgeTatePair.hasPartitions_scalarCoeff`](36-HodgeTatePair.hasPartitions_scalarCoeff.md) | lemma | 814–840 | — | — | ⬜ | *not described yet* |
 | 37 | [`IsChartCovered.pairRestrictBijective`](37-IsChartCovered.pairRestrictBijective.md) | lemma | 843–925 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [PeriodCoefficients.lean](../../Primitive/PeriodCoefficients.lean/README.md)
+**Uses files:** [`src/Lib/PadicComparison/Primitive/PeriodCoefficients.lean`](../../Primitive/PeriodCoefficients.lean/README.md)
 
-**Used by files:** [ProjectiveNonvanishing.lean](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/README.md) · [GaloisWeight.lean](../GaloisWeight.lean/README.md)
+**Used by files:** [`src/Lib/Cohomology/PointClass/ProjectiveNonvanishing.lean`](../../../Cohomology/PointClass/ProjectiveNonvanishing.lean/README.md) · [`src/Lib/PadicComparison/HodgeTate/GaloisWeight.lean`](../GaloisWeight.lean/README.md)
 <!-- /frag:index -->

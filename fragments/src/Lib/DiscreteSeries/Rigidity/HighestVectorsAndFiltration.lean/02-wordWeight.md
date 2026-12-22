@@ -39,16 +39,16 @@ content_hash: 6dec76161c14
 
 **Used by:**
 - [`abs_wordWeight_sub_le`](05-abs_wordWeight_sub_le.md#frag-0167b932)
-- [`New.casimirKValue_lowestKType_add_le`](16-New.casimirKValue_lowestKType_add_le.md#frag-6ac98f1b)
-- [`HCParam.IsKHighest.norm_apply_le_mul_norm`](14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-a7bda0bb)
 - [`HCParam.IsKHighest.finite_filtration`](08-HCParam.IsKHighest.finite_filtration.md#frag-a9e83c81)
+- [`HCParam.IsKHighest.norm_apply_le_mul_norm`](14-HCParam.IsKHighest.norm_apply_le_mul_norm.md#frag-a7bda0bb)
+- [`New.casimirKValue_lowestKType_add_le`](16-New.casimirKValue_lowestKType_add_le.md#frag-6ac98f1b)
 <!-- /frag:links -->
 
 <a id="frag-14251f5d"></a>
 ## 1 · `wordWeight` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=229df1bb272f noted=229df1bb272f -->

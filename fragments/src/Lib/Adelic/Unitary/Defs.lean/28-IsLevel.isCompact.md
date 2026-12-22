@@ -42,23 +42,23 @@ content_hash: 51e34e75ebfa
 - [`isCompact_stdLevel`](20-mem_localLevel-and-3-more.md#frag-bd9884a0)
 
 **Used by:**
+- [`Space.norm_le_of_oscillation`](../../AutomorphicForms/Cuspidality.lean/22-Space.norm_le_of_oscillation.md#frag-e81ea1b3) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 - [`hasFiniteType_of_isLevel`](../../Reduction/DefiniteClassSums.lean/06-hasFiniteType_of_isLevel.md#frag-14308542) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
-- [`partialKernel_convIndicator_eq_sum`](../../TraceFormula/OrbitalUnfolding.lean/13-partialKernel_convIndicator_eq_sum.md#frag-23af06e6) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`New.Space.exists_kernel_form`](../../TraceFormula/OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`trace_comparison`](../../TraceFormula/TraceComparison.lean/21-trace_comparison.md#frag-32446259) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
-- [`_root_.New.Grading.exists_integral_eq_sum_over_cut`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/14-_root_.New.Grading.exists_integral_eq_sum_over_cut.md#frag-3c1fae5a) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
-- [`integral_quotMeasure_eq_classSum`](../../Reduction/DefiniteClassSums.lean/12-integral_quotMeasure_eq_classSum.md#frag-5be3235c) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
 - [`measureReal_pos_of_isLevel`](../../Reduction/DefiniteClassSums.lean/08-measureReal_eq_inv_stdLevelIndex-and-1-more.md#frag-5e365ed5) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
+- [`integral_quotMeasure_eq_classSum`](../../Reduction/DefiniteClassSums.lean/12-integral_quotMeasure_eq_classSum.md#frag-5be3235c) · `src/Lib/Adelic/Reduction/DefiniteClassSums.lean`
+- [`trace_eq_of_isCuspidalAt`](../../TraceFormula/CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-bf6c731a) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
+- [`New.Space.exists_kernel_form`](../../TraceFormula/OrbitalUnfolding.lean/02-New.Space.exists_kernel_form.md#frag-2e74c1a0) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`partialKernel_convIndicator_eq_sum`](../../TraceFormula/OrbitalUnfolding.lean/13-partialKernel_convIndicator_eq_sum.md#frag-23af06e6) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`volume_mul_trace_eq`](../../TraceFormula/OrbitalUnfolding.lean/14-volume_mul_trace_eq.md#frag-f6e70eef) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
+- [`trace_comparison`](../../TraceFormula/TraceComparison.lean/21-trace_comparison.md#frag-da05420e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
+- [`instance [h : IsLevel K] : CompactSpace K`](29-instance-h-IsLevel-K-CompactSpace-K-and-2-more.md#frag-a5177273)
+- [`exists_integral_eq_mul_integral_besselReal`](../../../Weil/Periods/RealAndFinitePoints.lean/07-exists_integral_eq_mul_integral_besselReal.md#frag-7fa6db5e) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
+- [`trace_mul_tupleIdem_eq`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-d7f7af86) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
+- [`cutPoints`](../../../../New/UpperBound/Seesaw/Cut.lean/06-cutPoints.md#frag-8b21d353) · `src/New/UpperBound/Seesaw/Cut.lean`
 - [`exists_index_stabilizer_dvd_pow`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/07-exists_index_stabilizer_dvd_pow.md#frag-62f60c41) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
 - [`exists_finset_coverMultiplicity_dvd_pow`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/08-exists_finset_coverMultiplicity_dvd_pow.md#frag-67c07d55) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
-- [`exists_integral_eq_mul_integral_besselReal`](../../../Weil/Periods/RealAndFinitePoints.lean/07-exists_integral_eq_mul_integral_besselReal.md#frag-7fa6db5e) · `src/Lib/Weil/Periods/RealAndFinitePoints.lean`
-- [`cutPoints`](../../../../New/UpperBound/Seesaw/Cut.lean/06-cutPoints.md#frag-8b21d353) · `src/New/UpperBound/Seesaw/Cut.lean`
-- [`instance [h : IsLevel K] : CompactSpace K`](29-instance-h-IsLevel-K-CompactSpace-K-and-2-more.md#frag-a5177273)
+- [`_root_.New.Grading.exists_integral_eq_sum_over_cut`](../../../../New/UpperBound/Seesaw/IntegralAsCosetSum.lean/14-_root_.New.Grading.exists_integral_eq_sum_over_cut.md#frag-3c1fae5a) · `src/New/UpperBound/Seesaw/IntegralAsCosetSum.lean`
 - [`N_sub_one_le_relIndex_levelX`](../../../../New/UpperBound/Size/ShortColumns.lean/40-N_sub_one_le_relIndex_levelX.md#frag-b1912cd6) · `src/New/UpperBound/Size/ShortColumns.lean`
-- [`trace_eq_of_isCuspidalAt`](../../TraceFormula/CuspidalComparison.lean/04-trace_eq_of_isCuspidalAt.md#frag-bf6c731a) · `src/Lib/Adelic/TraceFormula/CuspidalComparison.lean`
-- [`volume_mul_trace_eq`](../../TraceFormula/OrbitalUnfolding.lean/14-volume_mul_trace_eq.md#frag-d22fbce9) · `src/Lib/Adelic/TraceFormula/OrbitalUnfolding.lean`
-- [`trace_mul_tupleIdem_eq`](../../../../New/Spanning/Multiplicities/EqualMultiplicities.lean/07-trace_mul_tupleIdem_eq.md#frag-d7f7af86) · `src/New/Spanning/Multiplicities/EqualMultiplicities.lean`
-- [`Space.norm_le_of_oscillation`](../../AutomorphicForms/Cuspidality.lean/22-Space.norm_le_of_oscillation.md#frag-e81ea1b3) · `src/Lib/Adelic/AutomorphicForms/Cuspidality.lean`
 <!-- /frag:links -->
 
 <a id="frag-e2bd54df"></a>

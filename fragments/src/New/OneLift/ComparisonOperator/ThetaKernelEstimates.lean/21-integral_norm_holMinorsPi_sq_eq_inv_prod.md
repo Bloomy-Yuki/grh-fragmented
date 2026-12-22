@@ -45,15 +45,15 @@ content_hash: ac34cc3004ac
 - [`formalDegree`](../../../../Lib/DiscreteSeries/FlenstedJensen/Defs.lean/07-HasLargeGap-and-6-more.md#frag-dea33a6e) · `src/Lib/DiscreteSeries/FlenstedJensen/Defs.lean`
 
 **Used by:**
-- [`integral_norm_holMinorsPi_mul_pow_le`](23-integral_norm_holMinorsPi_mul_pow_le.md#frag-51ec09b5)
 - [`integral_norm_holMinorsPi_sq_pos`](22-integral_norm_holMinorsPi_sq_pos.md#frag-8407c39c)
+- [`integral_norm_holMinorsPi_mul_pow_le`](23-integral_norm_holMinorsPi_mul_pow_le.md#frag-51ec09b5)
 <!-- /frag:links -->
 
 <a id="frag-8fb60b16"></a>
 ## 1 · `integral_norm_holMinorsPi_sq_eq_inv_prod` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fe15c278d964 noted=fe15c278d964 -->

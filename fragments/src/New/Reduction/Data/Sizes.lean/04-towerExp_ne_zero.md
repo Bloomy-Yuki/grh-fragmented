@@ -38,9 +38,9 @@ The exponent $s$ of the tower, defined by $2^s=m^{22}$ for the number $m\ge 2$ o
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`f_even`](08-f_even-and-1-more.md#frag-0dfa22c8)
-- [`x₁_pow_le_sqrt_b`](05-x1_pow_le_sqrt_b.md#frag-5e5dc723)
 - [`error_le_padicValNat_lossProduct`](../../../Derivatives/Sharpness/NearPairs.lean/25-error_le_padicValNat_lossProduct.md#frag-abc03a9c) · `src/New/Derivatives/Sharpness/NearPairs.lean`
+- [`x₁_pow_le_sqrt_b`](05-x1_pow_le_sqrt_b.md#frag-5e5dc723)
+- [`f_even`](08-f_even-and-1-more.md#frag-0dfa22c8)
 <!-- /frag:links -->
 
 <a id="frag-eb2c5155"></a>

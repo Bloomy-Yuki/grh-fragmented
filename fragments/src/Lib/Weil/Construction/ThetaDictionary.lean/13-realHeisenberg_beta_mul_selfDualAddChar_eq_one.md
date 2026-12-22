@@ -54,7 +54,7 @@ content_hash: e44176141ee2
 ## 1 · `realHeisenberg_beta_mul_selfDualAddChar_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=62d629473d61 noted=62d629473d61 -->

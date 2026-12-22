@@ -40,11 +40,11 @@ content_hash: 3b83e44aefac
 - [`_root_.New.besselQuotMeasure`](../../../../Lib/DiscreteSeries/Bessel/Basic.lean/30-_root_.New.Shape.besselHaar0-and-3-more.md#frag-64c8b005) · `src/Lib/DiscreteSeries/Bessel/Basic.lean`
 
 **Used by:**
-- [`IsCutBessel.enorm_quotientPairing_sub_le`](12-IsCutBessel.enorm_quotientPairing_sub_le.md#frag-04671964)
-- [`IsCutBessel.setLIntegral_quotientPairing_sq_le`](18-IsCutBessel.setLIntegral_quotientPairing_sq_le.md#frag-0ec1e066)
-- [`IsCutBessel.norm_floorForm_zero_le`](22-IsCutBessel.norm_floorForm_zero_le.md#frag-1e88ceaa)
-- [`IsCutBessel.formIntegrandL1Norm_zero_eq`](13-IsCutBessel.formIntegrandL1Norm_zero_eq.md#frag-2fe7897e)
 - [`exists_besselSystem`](../../Bessel/FillingData.lean/14-exists_besselSystem.md#frag-c65938ee) · `src/New/Spanning/Bessel/FillingData.lean`
+- [`IsCutBessel.enorm_quotientPairing_sub_le`](12-IsCutBessel.enorm_quotientPairing_sub_le.md#frag-04671964)
+- [`IsCutBessel.formIntegrandL1Norm_zero_eq`](13-IsCutBessel.formIntegrandL1Norm_zero_eq.md#frag-2fe7897e)
+- [`IsCutBessel.setLIntegral_quotientPairing_sq_le`](18-IsCutBessel.setLIntegral_quotientPairing_sq_le.md#frag-8b1443cf)
+- [`IsCutBessel.norm_floorForm_zero_le`](22-IsCutBessel.norm_floorForm_zero_le.md#frag-e6a90638)
 - [`exists_hasLocalBounds_of_isCutBessel`](26-exists_hasLocalBounds_of_isCutBessel.md#frag-fb5a7e2b)
 <!-- /frag:links -->
 
@@ -52,7 +52,7 @@ content_hash: 3b83e44aefac
 ## 1 · `quotientPairing` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2a4ca7b8fa02 noted=2a4ca7b8fa02 -->

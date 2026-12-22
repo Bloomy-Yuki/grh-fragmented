@@ -41,12 +41,12 @@ content_hash: 0cd13861ae2d
 - [`eventually_eqOn_of_isLocallyConstant_uncurry`](14-eventually_eqOn_of_isLocallyConstant_uncurry.md#frag-1bf3e4d2)
 
 **Used by:**
-- [`New.Exchange.map_shear_stdColDatum_eq`](../../../SiegelWeil/Tower/LineGaussSums.lean/12-New.Exchange.map_shear_stdColDatum_eq.md#frag-9dc504d4) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
-- [`match_mem_of_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/05-match_mem_of_stdColDatum.md#frag-b9d65646) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`TestFunction.exists_isOpen_subgroup_forall_mul_right_eq`](../../TraceFormula/FibreIntegral.lean/18-TestFunction.exists_isOpen_subgroup_forall_mul_right_eq.md#frag-cf5c5d16) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
-- [`instance [WeaklyLocallyCompactSpace G] : IsSmoothRep (TestF…`](../../TraceFormula/TestFunction.lean/09-instance-WeaklyLocallyCompactSpace-G-IsSmoothRep-TestF.md#frag-d09b2a09) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
-- [`exists_pow_smul_add_eq`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/03-exists_pow_smul_add_eq.md#frag-d81dfbae) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 - [`isLocallyConstant_fibreIntegral`](../../TraceFormula/FibreIntegral.lean/24-isLocallyConstant_fibreIntegral.md#frag-da875873) · `src/Lib/Adelic/TraceFormula/FibreIntegral.lean`
+- [`instance [WeaklyLocallyCompactSpace G] : IsSmoothRep (TestF…`](../../TraceFormula/TestFunction.lean/09-instance-WeaklyLocallyCompactSpace-G-IsSmoothRep-TestF.md#frag-d09b2a09) · `src/Lib/Adelic/TraceFormula/TestFunction.lean`
+- [`New.Exchange.map_shear_stdColDatum_eq`](../../../SiegelWeil/Tower/LineGaussSums.lean/12-New.Exchange.map_shear_stdColDatum_eq.md#frag-9dc504d4) · `src/Lib/SiegelWeil/Tower/LineGaussSums.lean`
+- [`exists_pow_smul_add_eq`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/03-exists_pow_smul_add_eq.md#frag-d81dfbae) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
+- [`match_mem_of_stdColDatum`](../../../../New/Determinant/Exchange/StableSpacesStandardData.lean/05-match_mem_of_stdColDatum.md#frag-b9d65646) · `src/New/Determinant/Exchange/StableSpacesStandardData.lean`
 <!-- /frag:links -->
 
 <a id="frag-68b3e92f"></a>

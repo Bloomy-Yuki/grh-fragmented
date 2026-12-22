@@ -41,34 +41,34 @@ content_hash: d80320cefa40
 - [`expSubst`](../../../../Lib/General/Algebra/IntegralPowerSeries.lean/10-expSubst.md#frag-cf0d0d23) · `src/Lib/General/Algebra/IntegralPowerSeries.lean`
 
 **Used by:**
+- [`hasSum_couplingSum`, `constantCoeff_couplingSum`](05-hasSum_couplingSum-and-1-more.md#frag-b3dc2d28)
+- [`hasSum_subst_couplingSum`](06-hasSum_subst_couplingSum.md#frag-6ff42be3)
+- [`rescale_couplingSum`](07-rescale_couplingSum.md#frag-347df845)
 - [`le_order_subst_coupling_pow`](13-le_order_subst_coupling_pow.md#frag-1216bb50)
 - [`dvd_pderiv_coupling_sub`](18-dvd_pderiv_coupling_sub.md#frag-2b01b445)
-- [`dvd_sum_subst_sub_couplingSum`](../../FormalGroup/ThetaProducts.lean/12-dvd_sum_subst_sub_couplingSum.md#frag-2c3ea3ca) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
-- [`rescale_couplingSum`](07-rescale_couplingSum.md#frag-347df845)
-- [`piPrimeInt_dvd_sum_linearSeries_sub_coupling`](../../FormalGroup/ThetaProducts.lean/11-piPrimeInt_dvd_sum_linearSeries_sub_coupling.md#frag-5d8559e0) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`dvd_pderiv_couplingSum_sub`](23-dvd_pderiv_couplingSum_sub.md#frag-6e15c44d)
-- [`hasSum_subst_couplingSum`](06-hasSum_subst_couplingSum.md#frag-6ff42be3)
-- [`hasSum_couplingSum`, `constantCoeff_couplingSum`](05-hasSum_couplingSum-and-1-more.md#frag-b3dc2d28)
-- [`IsCouplingFamily.norm_coeff_pairExponent`](../../Sharpness/Couplings.lean/21-IsCouplingFamily.norm_coeff_pairExponent.md#frag-2de38d86) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`piPrimeInt_dvd_sum_linearSeries_sub_coupling`](../../FormalGroup/ThetaProducts.lean/11-piPrimeInt_dvd_sum_linearSeries_sub_coupling.md#frag-b9e84d2f) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`dvd_sum_subst_sub_couplingSum`](../../FormalGroup/ThetaProducts.lean/12-dvd_sum_subst_sub_couplingSum.md#frag-2c3ea3ca) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`HasNormalForm.of_dvd_sub`](09-HasNormalForm.of_dvd_sub.md#frag-3e8637da)
-- [`residue_coeff_pderiv_couplingSum_eq`](24-residue_coeff_pderiv_couplingSum_eq.md#frag-419a2595)
 - [`HasNormalForm.exists_subst_eq_mul_expSubst`](10-HasNormalForm.exists_subst_eq_mul_expSubst.md#frag-527378e1)
-- [`leastValLE_partnerDegree_of_isCouplingFamily`](../../Sharpness/Couplings.lean/27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-74475a75) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`residue_coeff_pderiv_couplingSum`](25-residue_coeff_pderiv_couplingSum.md#frag-a16ea25d)
-- [`IsCouplingFamily.isLowestTerm_pderiv_couplingSum`](../../Sharpness/Couplings.lean/12-IsCouplingFamily.isLowestTerm_pderiv_couplingSum.md#frag-a4cc9c43) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`exists_hasNormalForm`](../../FormalGroup/ThetaProducts.lean/16-exists_hasNormalForm.md#frag-a63ee18b) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
 - [`HasNormalForm.rescale`](11-HasNormalForm.rescale.md#frag-b645ad3c)
 - [`HasNormalForm.exists_of_norm_eq`](12-HasNormalForm.exists_of_norm_eq.md#frag-baa8b3f7)
 - [`dvd_coeff_subst_couplingSum`](14-dvd_coeff_subst_couplingSum.md#frag-bdd9eec9)
-- [`exists_eq_single_of_residue_coeff_pderiv_ne_zero`](26-exists_eq_single_of_residue_coeff_pderiv_ne_zero.md#frag-cb704d9c)
-- [`IsCouplingFamily.norm_coeff_powerDegree`](../../Sharpness/Couplings.lean/14-IsCouplingFamily.norm_coeff_powerDegree.md#frag-e5cf6320) · `src/New/Derivatives/Sharpness/Couplings.lean`
 - [`HasNormalForm.norm_coeff_subst_le_one`](15-HasNormalForm.norm_coeff_subst_le_one.md#frag-ff8ccad6)
-- [`norm_jet_minorProd_le_of_hasNormalForm`](../Count.lean/33-norm_jet_minorProd_le_of_hasNormalForm.md#frag-00980006) · `src/New/Derivatives/Divisibility/Count.lean`
-- [`exists_hasNormalForm_resolutionForms`](../../Sharpness/Cases.lean/13-exists_hasNormalForm_resolutionForms.md#frag-4ecce95c) · `src/New/Derivatives/Sharpness/Cases.lean`
-- [`exists_hasNormalForm_jetSeries`](../../Vacuum/Divisibility.lean/05-exists_hasNormalForm_jetSeries.md#frag-6ff6e55c) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`residue_coeff_pderiv_couplingSum_eq`](24-residue_coeff_pderiv_couplingSum_eq.md#frag-c0155c92)
+- [`residue_coeff_pderiv_couplingSum`](25-residue_coeff_pderiv_couplingSum.md#frag-a16ea25d)
+- [`exists_eq_single_of_residue_coeff_pderiv_ne_zero`](26-exists_eq_single_of_residue_coeff_pderiv_ne_zero.md#frag-cb704d9c)
+- [`exists_hasNormalForm`](../../FormalGroup/ThetaProducts.lean/16-exists_hasNormalForm.md#frag-a63ee18b) · `src/New/Derivatives/FormalGroup/ThetaProducts.lean`
+- [`IsCouplingFamily.isLowestTerm_pderiv_couplingSum`](../../Sharpness/Couplings.lean/12-IsCouplingFamily.isLowestTerm_pderiv_couplingSum.md#frag-a4cc9c43) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`IsCouplingFamily.norm_coeff_powerDegree`](../../Sharpness/Couplings.lean/14-IsCouplingFamily.norm_coeff_powerDegree.md#frag-e5cf6320) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`IsCouplingFamily.norm_coeff_pairExponent`](../../Sharpness/Couplings.lean/21-IsCouplingFamily.norm_coeff_pairExponent.md#frag-2de38d86) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`leastValLE_partnerDegree_of_isCouplingFamily`](../../Sharpness/Couplings.lean/27-leastValLE_partnerDegree_of_isCouplingFamily.md#frag-74475a75) · `src/New/Derivatives/Sharpness/Couplings.lean`
 - [`norm_jet_minorProd_le_of_isChargeExponent`](../Count.lean/31-norm_jet_minorProd_le_of_isChargeExponent.md#frag-85124ff1) · `src/New/Derivatives/Divisibility/Count.lean`
-- [`leastValLE_six_of_isCouplingFamily`](../../Sharpness/Couplings.lean/28-leastValLE_six_of_isCouplingFamily.md#frag-b581003d) · `src/New/Derivatives/Sharpness/Couplings.lean`
 - [`norm_jet_minorProd_le_of_charges`](../Count.lean/32-norm_jet_minorProd_le_of_charges.md#frag-e8919968) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`norm_jet_minorProd_le_of_hasNormalForm`](../Count.lean/33-norm_jet_minorProd_le_of_hasNormalForm.md#frag-00980006) · `src/New/Derivatives/Divisibility/Count.lean`
+- [`exists_hasNormalForm_resolutionForms`](../../Sharpness/Cases.lean/13-exists_hasNormalForm_resolutionForms.md#frag-56d44a89) · `src/New/Derivatives/Sharpness/Cases.lean`
+- [`leastValLE_six_of_isCouplingFamily`](../../Sharpness/Couplings.lean/28-leastValLE_six_of_isCouplingFamily.md#frag-b581003d) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`exists_hasNormalForm_jetSeries`](../../Vacuum/Divisibility.lean/05-exists_hasNormalForm_jetSeries.md#frag-6ff6e55c) · `src/New/Derivatives/Vacuum/Divisibility.lean`
 <!-- /frag:links -->
 
 <a id="frag-cee72af1"></a>

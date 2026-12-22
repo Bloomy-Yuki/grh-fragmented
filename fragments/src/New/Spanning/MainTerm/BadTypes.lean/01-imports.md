@@ -35,16 +35,17 @@ content_hash: d5a769b08630
 <!-- frag:links -->
 **Source:** [`src/New/Spanning/MainTerm/BadTypes.lean` L2–42](../../../../../../src/New/Spanning/MainTerm/BadTypes.lean#L2-L42) · **File overview:** [BadTypes.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/Analytic/Primes.lean`](../../../../Lib/Analytic/Primes.lean/README.md)
+- [`src/New/Spanning/RemainingTerms/Size.lean`](../../RemainingTerms/Size.lean/README.md)
+- [`src/New/UpperBound/Objects/LabelsAndIndexTypes.lean`](../../../UpperBound/Objects/LabelsAndIndexTypes.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-9b804a3d"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=77536e1533e7 noted=77536e1533e7 -->
@@ -57,10 +58,7 @@ import New.UpperBound.Objects.LabelsAndIndexTypes
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-fc609773"></a>

@@ -38,19 +38,19 @@ content_hash: f04d60a0f086
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`mem_denominator`, `denominator_ne_bot`](03-mem_denominator-and-1-more.md#frag-5cbd04e3)
 - [`exists_mem_algebraMap_eq_mul`](04-exists_mem_algebraMap_eq_mul.md#frag-203fc008)
 - [`exists_coset_label`](05-exists_coset_label.md#frag-38834d45)
 - [`absNorm_denominator_le`](../GlobalSieve.lean/08-absNorm_denominator_le.md#frag-44aacebd) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`mem_denominator`, `denominator_ne_bot`](03-mem_denominator-and-1-more.md#frag-5cbd04e3)
+- [`frequency_term_le`](../GlobalSieve.lean/09-frequency_term_le.md#frag-f820a5bf) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 - [`sum_frequencies_le`](../GlobalSieve.lean/10-sum_frequencies_le.md#frag-62b632b2) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
-- [`frequency_term_le`](../GlobalSieve.lean/09-frequency_term_le.md#frag-b6940a37) · `src/New/Spanning/MainTerm/GlobalSieve.lean`
 <!-- /frag:links -->
 
 <a id="frag-623abaff"></a>
 ## 1 · `denominator` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6afcab9754e7 noted=6afcab9754e7 -->

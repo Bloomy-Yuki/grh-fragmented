@@ -44,9 +44,9 @@ content_hash: 15521ef4c3d6
 - [`isCovolOneLattice_ratVectors.finite_preimage`](../../../Adelic/Adeles/AdditiveCharacter.lean/25-finite_setOf_toAdele_mem-and-2-more.md#frag-09a542b9) · `src/Lib/Adelic/Adeles/AdditiveCharacter.lean`
 
 **Used by:**
-- [`exists_isThetaFunctional`](35-exists_isThetaFunctional.md#frag-0443393e)
-- [`tendsto_sum_modelInner_heisenbergOp`](32-tendsto_sum_modelInner_heisenbergOp.md#frag-648317e1)
 - [`hasSum_modelInner`](31-hasSum_modelInner.md#frag-c3d34f91)
+- [`tendsto_sum_modelInner_heisenbergOp`](32-tendsto_sum_modelInner_heisenbergOp.md#frag-648317e1)
+- [`exists_isThetaFunctional`](35-exists_isThetaFunctional.md#frag-0443393e)
 <!-- /frag:links -->
 
 <a id="frag-28ef4e3e"></a>

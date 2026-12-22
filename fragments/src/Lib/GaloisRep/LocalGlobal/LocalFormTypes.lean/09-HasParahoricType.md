@@ -48,9 +48,9 @@ content_hash: 606072c8e9cd
 - [`blockHom`](../../../General/Groups/BesselGroups.lean/09-blockHom.md#frag-8b60c436) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
+- [`HasParahoricType.hasProductLabel`](13-HasParahoricType.hasProductLabel.md#frag-74230fe1)
 - [`hasParahoricType_chosenGLRep`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/02-hasParahoricType_chosenGLRep.md#frag-1ce11e54) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
 - [`hasTwistParahoricType_levelSpace`](../../../../New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean/15-hasTwistParahoricType_levelSpace.md#frag-51e295e5) · `src/New/Congruences/GaloisRepresentations/BaseLevelOfLabel.lean`
-- [`HasParahoricType.hasProductLabel`](13-HasParahoricType.hasProductLabel.md#frag-74230fe1)
 - [`HasTwistParahoricType`](../../../../New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean/19-HasTwistParahoricType.md#frag-b35e62bc) · `src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean`
 - [`exists_isMainSummand_descentPair`](../../../../New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean/16-exists_isMainSummand_descentPair.md#frag-e14de469) · `src/New/Congruences/GaloisRepresentations/RowsFromEigensystems.lean`
 <!-- /frag:links -->

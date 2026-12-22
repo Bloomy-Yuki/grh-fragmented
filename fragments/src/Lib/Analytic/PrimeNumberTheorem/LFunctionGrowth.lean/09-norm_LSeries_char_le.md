@@ -38,8 +38,8 @@ content_hash: 75d5ff7da08b
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`pow_three_le_mul_norm_regularL_pow`](../ZeroFreeRegion.lean/03-pow_three_le_mul_norm_regularL_pow.md#frag-40639e01) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
 - [`norm_regularL_le_sq`](16-norm_regularL_le_sq.md#frag-f47e8e61)
+- [`pow_three_le_mul_norm_regularL_pow`](../ZeroFreeRegion.lean/03-pow_three_le_mul_norm_regularL_pow.md#frag-40639e01) · `src/Lib/Analytic/PrimeNumberTheorem/ZeroFreeRegion.lean`
 <!-- /frag:links -->
 
 <a id="frag-c46b84c7"></a>

@@ -47,15 +47,15 @@ content_hash: fa9e2dcaba3f
 - [`hasSum_constTerm_out`](../ConstantTerm.lean/23-hasSum_constTerm_out.md#frag-ca0cbd4d) · `src/Lib/Weil/Periods/ConstantTerm.lean`
 
 **Used by:**
-- [`integral_besselGroup_unfold`](26-integral_besselGroup_unfold.md#frag-77893188)
 - [`tsum_agreeingTranslates`](20-tsum_agreeingTranslates.md#frag-e15579b6)
+- [`integral_besselGroup_unfold`](26-integral_besselGroup_unfold.md#frag-77893188)
 <!-- /frag:links -->
 
 <a id="frag-81cab361"></a>
 ## 1 · `tsum_classTerm` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6467829ed22b noted=6467829ed22b -->

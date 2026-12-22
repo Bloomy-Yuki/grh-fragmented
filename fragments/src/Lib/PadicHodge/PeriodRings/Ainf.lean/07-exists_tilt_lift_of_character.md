@@ -43,9 +43,9 @@ content_hash: db558cafddc3
 - [`untilt_mapMonoidHom_idealQuotientMk`](06-untilt_mapMonoidHom_idealQuotientMk.md#frag-f6ca2803)
 
 **Used by:**
+- [`exists_tilt_lift_compatibleRootsOfUnity`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/21-exists_tilt_lift_compatibleRootsOfUnity.md#frag-218d762d) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 - [`epsPow`](08-epsPow.md#frag-03d55bd2)
 - [`isPrimitiveRoot_untilt_epsPow`](09-isPrimitiveRoot_untilt_epsPow.md#frag-05828a72)
-- [`exists_tilt_lift_compatibleRootsOfUnity`](../../../Cohomology/ProjectiveLine/TiltedLineFormula.lean/21-exists_tilt_lift_compatibleRootsOfUnity.md#frag-218d762d) · `src/Lib/Cohomology/ProjectiveLine/TiltedLineFormula.lean`
 <!-- /frag:links -->
 
 <a id="frag-ddd46c35"></a>

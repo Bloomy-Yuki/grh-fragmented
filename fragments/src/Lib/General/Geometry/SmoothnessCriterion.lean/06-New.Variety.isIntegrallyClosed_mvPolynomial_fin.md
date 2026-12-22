@@ -46,7 +46,7 @@ content_hash: f7e4f83c4c8f
 ## 1 · `New.Variety.isIntegrallyClosed_mvPolynomial_fin` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7af4dd587d6d noted=7af4dd587d6d -->

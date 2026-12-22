@@ -48,7 +48,7 @@ content_hash: 3db05ef8f673
 ## 1 · `tendsto_pow_pow_of_residue_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b7ec150ab14a noted=b7ec150ab14a -->

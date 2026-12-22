@@ -45,7 +45,7 @@ content_hash: 89e47f2faa6c
 ## 1 · `New.Selmer.sum_half_pow_mul_log_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=0086277710ee noted=0086277710ee -->

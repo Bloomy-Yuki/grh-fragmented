@@ -41,10 +41,10 @@ content_hash: fc6fa4ecb133
 
 **Used by:**
 - [`isIntegralUnit_iff_v_eq_one`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/15-isIntegralUnit_iff_v_eq_one.md#frag-3189e9c2) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
-- [`norm_eq_one`](../../../Weil/TameGaussSum.lean/03-norm_eq_one.md#frag-3f5174ef) · `src/Lib/Weil/TameGaussSum.lean`
-- [`New.invOnUnits_mul`](../../../Weil/TameGaussSum.lean/12-New.invOnUnits_mul.md#frag-8b98d524) · `src/Lib/Weil/TameGaussSum.lean`
 - [`localChar_apply_of_isUnit`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/17-localChar_apply_of_isUnit.md#frag-98e970b6) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
 - [`tameLocalChar`](../../../ClassField/HeckeCharacter/SplitTameCharacters.lean/19-tameLocalChar.md#frag-b31147da) · `src/Lib/ClassField/HeckeCharacter/SplitTameCharacters.lean`
+- [`norm_eq_one`](../../../Weil/TameGaussSum.lean/03-norm_eq_one.md#frag-3f5174ef) · `src/Lib/Weil/TameGaussSum.lean`
+- [`New.invOnUnits_mul`](../../../Weil/TameGaussSum.lean/12-New.invOnUnits_mul.md#frag-8b98d524) · `src/Lib/Weil/TameGaussSum.lean`
 - [`exists_localDatum_adjointDatum_eq_smul`](../../../../New/Determinant/Exchange/TheoremForPartners.lean/08-exists_localDatum_adjointDatum_eq_smul.md#frag-d012575e) · `src/New/Determinant/Exchange/TheoremForPartners.lean`
 - [`detCharAt_inclGL`](../../../../New/UpperBound/Objects/Columns.lean/18-detCharAt_inclGL.md#frag-fa91b482) · `src/New/UpperBound/Objects/Columns.lean`
 <!-- /frag:links -->

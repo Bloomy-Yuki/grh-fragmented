@@ -48,7 +48,7 @@ content_hash: 52e392a82c06
 ## 1 · `continuous_adelicTent` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4a6d32963aef noted=4a6d32963aef -->

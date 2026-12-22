@@ -44,13 +44,13 @@ content_hash: 3f75a438db4a
 - [`form_mul_inv_eq`](../../../General/Groups/CongruenceSubgroups.lean/22-form_mul_inv_eq-and-4-more.md#frag-79991397) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`frameGram_translateByClassReps`](../../../../New/Spanning/Unfolding/Terms.lean/27-frameGram_translateByClassReps.md#frag-06eb490b) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`neg_mul_frameImage_mulVec_z_eq`](../../../../New/Spanning/Unfolding/Terms.lean/13-neg_mul_frameImage_mulVec_z_eq.md#frag-42079606) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`frameProducts_mulVec_of_frameImage_eq`](../../../../New/Spanning/Unfolding/Terms.lean/10-frameProducts_mulVec_of_frameImage_eq.md#frag-54b674d8) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`frameImage_mulVec_eStar_eq_zero`](../../../../New/Spanning/Unfolding/Terms.lean/12-frameImage_mulVec_eStar_eq_zero.md#frag-6eb0f71a) · `src/New/Spanning/Unfolding/Terms.lean`
-- [`eq_one_of_mul_eq_mul_of_termDisc_ne_zero`](../../../../New/Spanning/RemainingTerms/Size.lean/10-eq_one_of_mul_eq_mul_of_termDisc_ne_zero.md#frag-24531b73) · `src/New/Spanning/RemainingTerms/Size.lean`
+- [`neg_mul_frameImage_mulVec_z_eq`](../../../../New/Spanning/Unfolding/Terms.lean/13-neg_mul_frameImage_mulVec_z_eq.md#frag-42079606) · `src/New/Spanning/Unfolding/Terms.lean`
+- [`frameGram_translateByClassReps`](../../../../New/Spanning/Unfolding/Terms.lean/27-frameGram_translateByClassReps.md#frag-06eb490b) · `src/New/Spanning/Unfolding/Terms.lean`
 - [`enorm_integral_pairKernel_cut_le`](../../../../New/Spanning/Bessel/OpenCellPairing.lean/09-enorm_integral_pairKernel_cut_le.md#frag-517b4914) · `src/New/Spanning/Bessel/OpenCellPairing.lean`
 - [`toRows₁_gram_framePair_isotropicFramePair`](../../../../New/Spanning/RemainingTerms/OrthogonalLifts.lean/17-toRows1_gram_framePair_isotropicFramePair.md#frag-797bf6ff) · `src/New/Spanning/RemainingTerms/OrthogonalLifts.lean`
+- [`eq_one_of_mul_eq_mul_of_termDisc_ne_zero`](../../../../New/Spanning/RemainingTerms/Size.lean/10-eq_one_of_mul_eq_mul_of_termDisc_ne_zero.md#frag-24531b73) · `src/New/Spanning/RemainingTerms/Size.lean`
 <!-- /frag:links -->
 
 <a id="frag-37cd7dbb"></a>

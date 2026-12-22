@@ -52,7 +52,7 @@ content_hash: b94ff2332216
 ## 1 · `coe_eval_zero_groupRingEval_lineChar` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=753c85671a50 noted=753c85671a50 -->

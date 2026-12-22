@@ -35,16 +35,15 @@ content_hash: 19feffb7c821
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/Objects/InsertBlock.lean` L2–36](../../../../../../src/New/UpperBound/Objects/InsertBlock.lean#L2-L36) · **File overview:** [InsertBlock.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/DiscreteSeries/Theta/BlockRule.lean`](../../../../Lib/DiscreteSeries/Theta/BlockRule.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-db5eb98a"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f538e141414c noted=f538e141414c -->
@@ -55,10 +54,7 @@ import Lib.DiscreteSeries.Theta.BlockRule
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-66c68503"></a>

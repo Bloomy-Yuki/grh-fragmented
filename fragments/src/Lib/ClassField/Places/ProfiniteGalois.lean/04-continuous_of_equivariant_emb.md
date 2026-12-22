@@ -40,13 +40,13 @@ content_hash: cd0fcda9618e
 - [`isLocallyConstant_smul`](03-isLocallyConstant_smul-and-1-more.md#frag-e984a3ad)
 
 **Used by:**
-- [`exists_galois_restrict`](08-exists_galois_restrict.md#frag-2681def8)
 - [`artin_reciprocity_cyclotomic`](../../Global/ArtinReciprocity.lean/05-artin_reciprocity_cyclotomic.md#frag-5a5079a4) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
-- [`isClosedEmbedding_of_smul_eq_smul`](09-isClosedEmbedding_of_smul_eq_smul.md#frag-5c5ca237)
-- [`New.OddPart.exists_detecting_points_cocycles`](../../../Cyclotomic/OddSha.lean/08-New.OddPart.exists_detecting_points_cocycles.md#frag-66b43912) · `src/Lib/Cyclotomic/OddSha.lean`
 - [`continuous_conjGal`](../../Global/CMSplittingCharacters.lean/32-idOrConjInv_true-and-5-more.md#frag-bda7b6fe) · `src/Lib/ClassField/Global/CMSplittingCharacters.lean`
 - [`continuous_cyclotomicChar`](../DecompositionCyclotomic.lean/19-continuous_cyclotomicChar.md#frag-c6542e4d) · `src/Lib/ClassField/Places/DecompositionCyclotomic.lean`
 - [`toAlgAut_surjective`](05-toAlgAut_surjective.md#frag-da295774)
+- [`exists_galois_restrict`](08-exists_galois_restrict.md#frag-2681def8)
+- [`isClosedEmbedding_of_smul_eq_smul`](09-isClosedEmbedding_of_smul_eq_smul.md#frag-5c5ca237)
+- [`New.OddPart.exists_detecting_points_cocycles`](../../../Cyclotomic/OddSha.lean/08-New.OddPart.exists_detecting_points_cocycles.md#frag-66b43912) · `src/Lib/Cyclotomic/OddSha.lean`
 <!-- /frag:links -->
 
 <a id="frag-99849dfb"></a>

@@ -47,9 +47,9 @@ content_hash: 528f80e4fb41
 **Used by:**
 - [`KummerChart.PairingSide.trivialLattice`](../../../../New/Congruences/Lifting/CupProductBound.lean/04-KummerChart.PairingSide.trivialLattice-and-2-more.md#frag-0cfba20d) · `src/New/Congruences/Lifting/CupProductBound.lean`
 - [`tateLattice`](../../../../New/Congruences/Lifting/SidePoints.lean/09-tateLattice.md#frag-8b75fb5f) · `src/New/Congruences/Lifting/SidePoints.lean`
+- [`InClass.dual`](19-InClass.dual.md#frag-f6539968)
 - [`New.Selmer.hasFewLowJumps_tateDual_of_isMainSummandWeights`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/16-New.Selmer.hasFewLowJumps_tateDual_of_isMainSummandWeights.md#frag-07baf6e9) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
 - [`New.Selmer.subset_Icc_of_jump_eq_single`](../../../../New/Congruences/LocalLoss/CrystallineDefect.lean/17-New.Selmer.subset_Icc_of_jump_eq_single.md#frag-e29f3761) · `src/New/Congruences/LocalLoss/CrystallineDefect.lean`
-- [`InClass.dual`](19-InClass.dual.md#frag-f6539968)
 <!-- /frag:links -->
 
 <a id="frag-cf88894f"></a>

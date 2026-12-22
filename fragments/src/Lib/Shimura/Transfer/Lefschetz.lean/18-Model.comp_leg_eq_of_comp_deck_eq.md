@@ -49,7 +49,7 @@ content_hash: 94a58b4f3aa8
 ## 1 · `Model.comp_leg_eq_of_comp_deck_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a4569541a405 noted=a4569541a405 -->

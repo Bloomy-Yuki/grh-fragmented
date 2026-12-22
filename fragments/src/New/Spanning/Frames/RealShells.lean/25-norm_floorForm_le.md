@@ -57,8 +57,8 @@ content_hash: cd86e3a9012b
 - [`shell_bound_le_dampedPower`](23-shell_bound_le_dampedPower.md#frag-bbf0cf6c)
 
 **Used by:**
-- [`IsCutBessel.norm_floorForm_heads_le`](../RealBandLimits.lean/24-IsCutBessel.norm_floorForm_heads_le.md#frag-d6106d16) · `src/New/Spanning/Frames/RealBandLimits.lean`
 - [`IsCutBessel.norm_floorForm_wave_le`](../RealBandLimits.lean/23-IsCutBessel.norm_floorForm_wave_le.md#frag-dc2808b1) · `src/New/Spanning/Frames/RealBandLimits.lean`
+- [`IsCutBessel.norm_floorForm_heads_le`](../RealBandLimits.lean/24-IsCutBessel.norm_floorForm_heads_le.md#frag-d6106d16) · `src/New/Spanning/Frames/RealBandLimits.lean`
 <!-- /frag:links -->
 
 <a id="frag-0fd883e5"></a>

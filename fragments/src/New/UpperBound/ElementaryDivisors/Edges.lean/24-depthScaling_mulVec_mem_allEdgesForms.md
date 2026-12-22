@@ -48,7 +48,7 @@ content_hash: 186edf8979e7
 ## 1 · `depthScaling_mulVec_mem_allEdgesForms` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bc6312393fb0 noted=bc6312393fb0 -->

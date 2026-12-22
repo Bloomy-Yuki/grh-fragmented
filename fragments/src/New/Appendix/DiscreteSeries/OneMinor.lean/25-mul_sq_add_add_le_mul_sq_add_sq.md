@@ -46,7 +46,7 @@ content_hash: 0affe0032a85
 ## 1 · `mul_sq_add_add_le_mul_sq_add_sq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=64374b61c9c6 noted=64374b61c9c6 -->

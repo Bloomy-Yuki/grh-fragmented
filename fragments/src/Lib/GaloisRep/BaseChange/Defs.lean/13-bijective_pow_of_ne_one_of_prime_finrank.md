@@ -39,13 +39,13 @@ content_hash: 56fd10c5c296
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_isTameAtLevel_intAdeleMap`](../CongruenceLevelMatching.lean/34-exists_isTameAtLevel_intAdeleMap.md#frag-0b56b9ab) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
-- [`New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq`](../TwistedTraceIdentity.lean/10-New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq.md#frag-4011d192) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
-- [`locMap_localNorm_eq_prod`](../IwahoriEigenforms.lean/17-locMap_localNorm_eq_prod.md#frag-653a33cb) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
-- [`mem_range_finAdeleIncl_of_adeleMap_eq`](../../../Adelic/Landherr.lean/16-mem_range_finAdeleIncl_of_adeleMap_eq.md#frag-8040ed86) · `src/Lib/Adelic/Landherr.lean`
 - [`mem_range_algebraMap_of_fixed_of_prime`](../../../Adelic/Landherr.lean/15-mem_range_algebraMap_of_fixed_of_prime.md#frag-8944dc74) · `src/Lib/Adelic/Landherr.lean`
-- [`isMatchingPairAbove_of_mem_biInvariantPairs`](../StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`mem_range_finAdeleIncl_of_adeleMap_eq`](../../../Adelic/Landherr.lean/16-mem_range_finAdeleIncl_of_adeleMap_eq.md#frag-8040ed86) · `src/Lib/Adelic/Landherr.lean`
+- [`exists_isTameAtLevel_intAdeleMap`](../CongruenceLevelMatching.lean/34-exists_isTameAtLevel_intAdeleMap.md#frag-0b56b9ab) · `src/Lib/GaloisRep/BaseChange/CongruenceLevelMatching.lean`
+- [`locMap_localNorm_eq_prod`](../IwahoriEigenforms.lean/17-locMap_localNorm_eq_prod.md#frag-653a33cb) · `src/Lib/GaloisRep/BaseChange/IwahoriEigenforms.lean`
 - [`FinPlace.induction_on_comap`](../PrimeDegreeTransfer.lean/17-FinPlace.induction_on_comap.md#frag-bc9c6936) · `src/Lib/GaloisRep/BaseChange/PrimeDegreeTransfer.lean`
+- [`isMatchingPairAbove_of_mem_biInvariantPairs`](../StepMatchingPairs.lean/14-isMatchingPairAbove_of_mem_biInvariantPairs.md#frag-9b6968b5) · `src/Lib/GaloisRep/BaseChange/StepMatchingPairs.lean`
+- [`New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq`](../TwistedTraceIdentity.lean/10-New.exists_trace_mul_weightRep_eq_of_twistedNorm_eq.md#frag-4011d192) · `src/Lib/GaloisRep/BaseChange/TwistedTraceIdentity.lean`
 <!-- /frag:links -->
 
 <a id="frag-c8c87dca"></a>

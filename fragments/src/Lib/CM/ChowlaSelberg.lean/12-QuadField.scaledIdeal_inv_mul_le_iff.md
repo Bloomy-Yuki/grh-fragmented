@@ -40,15 +40,15 @@ content_hash: 2182cd4cf749
 - [`QuadField.scaledIdeal`](../GoodReduction.lean/03-QuadField.scaledIdeal.md#frag-333f8d6b) · `src/Lib/CM/GoodReduction.lean`
 
 **Used by:**
-- [`CMLattice.latticeModule_galConjugate_eq_mul`](15-CMLattice.latticeModule_galConjugate_eq_mul.md#frag-77556591)
 - [`CMLattice.prod_norm_eq_one`](13-CMLattice.prod_norm_eq_one.md#frag-f2e8c5b0)
+- [`CMLattice.latticeModule_galConjugate_eq_mul`](15-CMLattice.latticeModule_galConjugate_eq_mul.md#frag-77556591)
 <!-- /frag:links -->
 
 <a id="frag-157bccd8"></a>
 ## 1 · `QuadField.scaledIdeal_inv_mul_le_iff` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=1f684d5643db noted=1f684d5643db -->

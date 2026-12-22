@@ -38,17 +38,17 @@ content_hash: 7ddea35fb6b7
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`derivative_nodal_sign_of_strictAnti`](06-derivative_nodal_sign_of_strictAnti.md#frag-033553ce)
-- [`one_le_abs_derivative_nodal`](../../../../New/Appendix/DiscreteSeries/StationaryPosition.lean/12-one_le_abs_derivative_nodal.md#frag-1722220d) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
-- [`derivative_nodal_sign_of_strictMono`](07-derivative_nodal_sign_of_strictMono.md#frag-67472968)
 - [`sum_eval_div_eval_derivative_nodal`](03-sum_eval_div_eval_derivative_nodal.md#frag-e28f337c)
+- [`derivative_nodal_sign_of_strictAnti`](06-derivative_nodal_sign_of_strictAnti.md#frag-033553ce)
+- [`derivative_nodal_sign_of_strictMono`](07-derivative_nodal_sign_of_strictMono.md#frag-67472968)
+- [`one_le_abs_derivative_nodal`](../../../../New/Appendix/DiscreteSeries/StationaryPosition.lean/12-one_le_abs_derivative_nodal.md#frag-1722220d) · `src/New/Appendix/DiscreteSeries/StationaryPosition.lean`
 <!-- /frag:links -->
 
 <a id="frag-35c9a5ae"></a>
 ## 1 · `eval_derivative_nodal` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=a0837312746c noted=a0837312746c -->

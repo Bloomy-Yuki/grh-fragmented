@@ -54,8 +54,8 @@ content_hash: 5d33bde96f37
 - [`hodgeFil_anti`](../../../../Lib/PadicHodge/TateSen.lean/12-mem_hodgeFil-and-3-more.md#frag-f3cdb36c) · `src/Lib/PadicHodge/TateSen.lean`
 
 **Used by:**
-- [`wittPairing_mem_withOrders`](24-wittPairing_mem_withOrders.md#frag-9417896f)
 - [`wittPairing_mem_kisinAinf`](23-wittPairing_mem_kisinAinf.md#frag-b7e411a6)
+- [`wittPairing_mem_withOrders`](24-wittPairing_mem_withOrders.md#frag-9417896f)
 <!-- /frag:links -->
 
 <a id="frag-87b3d39d"></a>

@@ -43,25 +43,25 @@ content_hash: f80e95170116
 - [`sqrtNegDInE`](07-betaKInE-and-1-more.md#frag-ad30895e)
 
 **Used by:**
-- [`two_div_and_inv_sqrt_deltaE_mem_Icc`](../../../Spanning/Unfolding/FrameMass.lean/06-two_div_and_inv_sqrt_deltaE_mem_Icc.md#frag-0976d2e9) · `src/New/Spanning/Unfolding/FrameMass.lean`
-- [`infinitePlace_apply_deltaE`](26-infinitePlace_apply_deltaE.md#frag-0c640d1c)
+- [`exists_abs_log_le_and_apply_deltaE_eq`](../ChosenPlaces.lean/19-exists_abs_log_le_and_apply_deltaE_eq.md#frag-93c052d0) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`abs_log_deltaE_sub_log_rootDiscr_le`](../ChosenPlaces.lean/20-abs_log_deltaE_sub_log_rootDiscr_le.md#frag-5f6dd712) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`hasLogBound_deltaE`](../ChosenPlaces.lean/21-hasLogBound_deltaE.md#frag-ae085237) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`rootDisc_mem_Icc`](../ChosenPlaces.lean/22-rootDisc_mem_Icc.md#frag-30deddd9) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-- [`differentIdeal_eq_span_deltaE`, `star_deltaE`, `deltaE_def`](23-deltaE_def-and-2-more.md#frag-345053b4)
-- [`gradingY`](../../../UpperBound/Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
-- [`abs_log_deltaE_sub_log_rootDiscr_le`](../ChosenPlaces.lean/20-abs_log_deltaE_sub_log_rootDiscr_le.md#frag-401600cb) · `src/New/Derivatives/Field/ChosenPlaces.lean`
+- [`deltaE_def`, `star_deltaE`, `differentIdeal_eq_span_deltaE`](23-deltaE_def-and-2-more.md#frag-b75eef36)
+- [`prod_deltaE_eq_rootDiscr_pow`](24-prod_deltaE_eq_rootDiscr_pow.md#frag-74301870)
+- [`infinitePlace_apply_deltaE`](26-infinitePlace_apply_deltaE.md#frag-0c640d1c)
+- [`norm_gal_vacuumRoot`](../WeilData.lean/31-norm_gal_vacuumRoot.md#frag-8bbd8502) · `src/New/Derivatives/Field/WeilData.lean`
 - [`one_le_norm_phi_relDifferentGen`](../../Vacuum/ShortVectors.lean/36-one_le_norm_phi_relDifferentGen.md#frag-425b851e) · `src/New/Derivatives/Vacuum/ShortVectors.lean`
 - [`filling`](../../../Spanning/Bessel/FillingData.lean/17-filling.md#frag-4c42e12d) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`prod_deltaE_eq_rootDiscr_pow`](24-prod_deltaE_eq_rootDiscr_pow.md#frag-74301870)
-- [`inv_unitSphereMass_le_pow`](../../../Spanning/Unfolding/FrameMass.lean/10-inv_unitSphereMass_le_pow.md#frag-7694ba64) · `src/New/Spanning/Unfolding/FrameMass.lean`
-- [`norm_gal_vacuumRoot`](../WeilData.lean/31-norm_gal_vacuumRoot.md#frag-8bbd8502) · `src/New/Derivatives/Field/WeilData.lean`
-- [`exists_abs_log_le_and_apply_deltaE_eq`](../ChosenPlaces.lean/19-exists_abs_log_le_and_apply_deltaE_eq.md#frag-93c052d0) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-- [`unitSphereMass`](../../../Spanning/Unfolding/FrameMass.lean/07-unitSphereMass-and-1-more.md#frag-99ba4539) · `src/New/Spanning/Unfolding/FrameMass.lean`
-- [`hasLogBound_deltaE`](../ChosenPlaces.lean/21-hasLogBound_deltaE.md#frag-ae085237) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-- [`one_le_inv_unitSphereMass`](../../../Spanning/Unfolding/FrameMass.lean/09-one_le_inv_unitSphereMass.md#frag-e1591922) · `src/New/Spanning/Unfolding/FrameMass.lean`
-- [`unitSphereMass_pos`](../../../Spanning/Unfolding/FrameMass.lean/08-unitSphereMass_pos-and-1-more.md#frag-f4578391) · `src/New/Spanning/Unfolding/FrameMass.lean`
 - [`instance : D.filling.IsAdmissible`](../../../Spanning/Unfolding/FillingAdmissible.lean/27-instance-D.filling.IsAdmissible.md#frag-f69222f3) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`log_prod_unitSphereMass`](../../../Spanning/Unfolding/FrameMass.lean/13-log_prod_unitSphereMass.md#frag-f7cd262d) · `src/New/Spanning/Unfolding/FrameMass.lean`
 - [`apply_deltaE_mem_Icc`](../../../Spanning/Unfolding/FrameMass.lean/05-apply_deltaE_mem_Icc.md#frag-f9f0125a) · `src/New/Spanning/Unfolding/FrameMass.lean`
+- [`two_div_and_inv_sqrt_deltaE_mem_Icc`](../../../Spanning/Unfolding/FrameMass.lean/06-two_div_and_inv_sqrt_deltaE_mem_Icc.md#frag-0976d2e9) · `src/New/Spanning/Unfolding/FrameMass.lean`
+- [`unitSphereMass`](../../../Spanning/Unfolding/FrameMass.lean/07-unitSphereMass-and-1-more.md#frag-99ba4539) · `src/New/Spanning/Unfolding/FrameMass.lean`
+- [`unitSphereMass_pos`](../../../Spanning/Unfolding/FrameMass.lean/08-unitSphereMass_pos-and-1-more.md#frag-f4578391) · `src/New/Spanning/Unfolding/FrameMass.lean`
+- [`one_le_inv_unitSphereMass`](../../../Spanning/Unfolding/FrameMass.lean/09-one_le_inv_unitSphereMass.md#frag-e1591922) · `src/New/Spanning/Unfolding/FrameMass.lean`
+- [`inv_unitSphereMass_le_pow`](../../../Spanning/Unfolding/FrameMass.lean/10-inv_unitSphereMass_le_pow.md#frag-7694ba64) · `src/New/Spanning/Unfolding/FrameMass.lean`
+- [`log_prod_unitSphereMass`](../../../Spanning/Unfolding/FrameMass.lean/13-log_prod_unitSphereMass.md#frag-f7cd262d) · `src/New/Spanning/Unfolding/FrameMass.lean`
+- [`gradingY`](../../../UpperBound/Seesaw/EdgePairEvaluation.lean/54-gradingY.md#frag-35f3045e) · `src/New/UpperBound/Seesaw/EdgePairEvaluation.lean`
 - [`v_gradingY_genericConst_eq_ideleA_mul_star`](../../../UpperBound/Seesaw/LevelIdeles.lean/05-v_gradingY_genericConst_eq_ideleA_mul_star.md#frag-fa54f425) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
 <!-- /frag:links -->
 
@@ -69,7 +69,7 @@ content_hash: f80e95170116
 ## 1 · `deltaE` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3689a8efd3b6 noted=3689a8efd3b6 -->

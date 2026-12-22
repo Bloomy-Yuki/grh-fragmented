@@ -47,9 +47,9 @@ content_hash: 66e750e5c3de
 - [`fillingMatrix`](../SchurModule/TensorModel.lean/11-fillingMatrix-and-1-more.md#frag-36185f97) · `src/Lib/GLn/SchurModule/TensorModel.lean`
 
 **Used by:**
-- [`exists_isDualPairing_of_isHCParam`](41-exists_isDualPairing_of_isHCParam.md#frag-66febdd1)
-- [`nonempty_mixedCartanEmbedding`](21-nonempty_mixedCartanEmbedding.md#frag-8ed77274)
 - [`exists_dual_isometry`](16-exists_dual_isometry.md#frag-fb0978f7)
+- [`nonempty_mixedCartanEmbedding`](21-nonempty_mixedCartanEmbedding.md#frag-8ed77274)
+- [`exists_isDualPairing_of_isHCParam`](41-exists_isDualPairing_of_isHCParam.md#frag-66febdd1)
 <!-- /frag:links -->
 
 <a id="frag-e0da6825"></a>

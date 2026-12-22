@@ -52,7 +52,7 @@ content_hash: 60862e0bd2d9
 ## 1 · `HasCellRank.subframeMinor_ne_zero` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=fc37bbe9bacc noted=fc37bbe9bacc -->

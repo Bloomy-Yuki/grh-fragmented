@@ -45,10 +45,10 @@ content_hash: ce674302c346
 - [`nablaCombination_transpose_mulVec`](14-fillingMatrixOver_mulVec_weylEval-and-2-more.md#frag-709e2391)
 
 **Used by:**
-- [`exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec`](../LeadingRows.lean/25-exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec.md#frag-51dd3880) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
-- [`weylGramOver_posDef`](../WeylKernel.lean/24-weylGramOver_posDef.md#frag-989e25c9) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
-- [`exists_fillingMatrix_mulVec_eq_iff_mem_span`](19-exists_fillingMatrix_mulVec_eq_iff_mem_span.md#frag-a96187a8)
 - [`GL.exists_int_duality_matrix`](../../Dual.lean/13-GL.exists_int_duality_matrix.md#frag-f68bde57) · `src/Lib/GLn/Dual.lean`
+- [`exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec`](../LeadingRows.lean/25-exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec.md#frag-51dd3880) · `src/Lib/GLn/SchurModule/LeadingRows.lean`
+- [`exists_fillingMatrix_mulVec_eq_iff_mem_span`](19-exists_fillingMatrix_mulVec_eq_iff_mem_span.md#frag-a96187a8)
+- [`weylGramOver_posDef`](../WeylKernel.lean/24-weylGramOver_posDef.md#frag-989e25c9) · `src/Lib/GLn/SchurModule/WeylKernel.lean`
 <!-- /frag:links -->
 
 <a id="frag-ff70d18e"></a>

@@ -55,7 +55,7 @@ content_hash: 5821bb821b9f
 ## 1 · `IsLocalGalois.map_conj_eq_pow_of_isFrob` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=bbc4456eebb2 noted=bbc4456eebb2 -->

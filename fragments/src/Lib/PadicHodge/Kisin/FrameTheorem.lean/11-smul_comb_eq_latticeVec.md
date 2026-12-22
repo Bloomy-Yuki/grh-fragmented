@@ -47,9 +47,9 @@ content_hash: 0f5bde890be6
 - [`frobGroup_smul_smul`](../Modules.lean/10-frobGroup_smul_smul.md#frag-3b4cd8af) · `src/Lib/PadicHodge/Kisin/Modules.lean`
 
 **Used by:**
-- [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](32-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-57da4c1a)
 - [`tau_pow_smul_sum_eq_latticeVec`](12-tau_pow_smul_sum_eq_latticeVec.md#frag-c4f825cf)
 - [`frobE_pow_smul_apply_comb`](15-frobE_pow_smul_apply_comb.md#frag-d927bdd5)
+- [`frobEUnit_pow_smul_phi_smul_mem_kisinModule`](32-frobEUnit_pow_smul_phi_smul_mem_kisinModule.md#frag-57da4c1a)
 <!-- /frag:links -->
 
 <a id="frag-8e9ac8bc"></a>

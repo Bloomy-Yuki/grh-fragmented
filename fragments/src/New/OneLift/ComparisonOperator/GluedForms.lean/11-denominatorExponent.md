@@ -51,7 +51,7 @@ content_hash: "258121302597"
 ## 1 · `denominatorExponent` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4cab8f2cb1e6 noted=4cab8f2cb1e6 -->

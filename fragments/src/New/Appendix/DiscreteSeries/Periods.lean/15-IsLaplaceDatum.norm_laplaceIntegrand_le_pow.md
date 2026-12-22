@@ -48,8 +48,8 @@ content_hash: 017a7093d404
 - [`DiscreteSeries.norm_dsCoeff_le_pow`](../../../../Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean/11-DiscreteSeries.norm_dsCoeff_le_pow.md#frag-5af1def7) · `src/Lib/DiscreteSeries/FlenstedJensen/SquareIntegrability.lean`
 
 **Used by:**
-- [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add`](18-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add.md#frag-348b2541)
 - [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_pow`](17-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add_mul_p.md#frag-932c417b)
+- [`IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add`](18-IsLaplaceDatum.norm_laplaceIntegrand_le_two_mul_re_add.md#frag-348b2541)
 <!-- /frag:links -->
 
 <a id="frag-c9c3d8ad"></a>

@@ -46,9 +46,9 @@ content_hash: e087bfb50852
 **Used by:**
 - [`exists_cyclic_lower_triangular`](../../Branching/IntegralMap.lean/03-exists_cyclic_lower_triangular.md#frag-4b16d312) · `src/Lib/GLn/Branching/IntegralMap.lean`
 - [`weylRep_mulVec_cartanProduct`](../../Dual.lean/33-weylRep_mulVec_cartanProduct.md#frag-b313ce99) · `src/Lib/GLn/Dual.lean`
-- [`exists_unitary_schur_rep`](../../../../New/Spanning/Bessel/FillingData.lean/04-exists_unitary_schur_rep.md#frag-bad1abd7) · `src/New/Spanning/Bessel/FillingData.lean`
-- [`realPairWeil_schurCoeffPoly`](../../../Weil/CompactLift/ThetaKernelDefs.lean/14-realPairWeil_schurCoeffPoly.md#frag-cd2f51c5) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
 - [`schur_smul`](28-schur_smul.md#frag-f2811d9e)
+- [`realPairWeil_schurCoeffPoly`](../../../Weil/CompactLift/ThetaKernelDefs.lean/14-realPairWeil_schurCoeffPoly.md#frag-cd2f51c5) · `src/Lib/Weil/CompactLift/ThetaKernelDefs.lean`
+- [`exists_unitary_schur_rep`](../../../../New/Spanning/Bessel/FillingData.lean/04-exists_unitary_schur_rep.md#frag-bad1abd7) · `src/New/Spanning/Bessel/FillingData.lean`
 <!-- /frag:links -->
 
 <a id="frag-9bb84340"></a>

@@ -39,20 +39,20 @@ content_hash: 8ae2d256060d
 
 **Used by:**
 - [`IsCouplingFamily.isLowestTerm_pderiv_couplingSum`](../Couplings.lean/12-IsCouplingFamily.isLowestTerm_pderiv_couplingSum.md#frag-a4cc9c43) · `src/New/Derivatives/Sharpness/Couplings.lean`
-- [`isLowestTerm_thetaProd`](18-constantCoeff_thetaProd-and-3-more.md#frag-aba98bb4)
-- [`IsLowestTerm.prod`](04-IsLowestTerm.prod.md#frag-bf239d3c)
+- [`isLowestTerm_zero_one`](../Couplings.lean/13-isLowestTerm_zero_one.md#frag-f317e1d9) · `src/New/Derivatives/Sharpness/Couplings.lean`
 - [`IsCouplingFamily.norm_coeff_powerDegree`](../Couplings.lean/14-IsCouplingFamily.norm_coeff_powerDegree.md#frag-c2a30f41) · `src/New/Derivatives/Sharpness/Couplings.lean`
 - [`IsLowestTerm.mul`](03-IsLowestTerm.mul.md#frag-c4938d46)
-- [`leastValLE_zero_of_span`](31-leastValLE_zero_of_span.md#frag-d2bf53ad)
+- [`IsLowestTerm.prod`](04-IsLowestTerm.prod.md#frag-bf239d3c)
 - [`IsLowestTerm.pow`](05-IsLowestTerm.pow.md#frag-e7cad332)
-- [`isLowestTerm_zero_one`](../Couplings.lean/13-isLowestTerm_zero_one.md#frag-f317e1d9) · `src/New/Derivatives/Sharpness/Couplings.lean`
+- [`isLowestTerm_thetaProd`](18-constantCoeff_thetaProd-and-3-more.md#frag-aba98bb4)
+- [`leastValLE_zero_of_span`](31-leastValLE_zero_of_span.md#frag-d2bf53ad)
 <!-- /frag:links -->
 
 <a id="frag-b87b296a"></a>
 ## 1 · `IsLowestTerm` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f588f1379df8 noted=f588f1379df8 -->

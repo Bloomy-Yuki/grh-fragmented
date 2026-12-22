@@ -46,7 +46,7 @@ content_hash: 706eced071eb
 ## 1 · `exists_finset_subset_span_of_isIntegral` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=41a6cda4d567 noted=41a6cda4d567 -->

@@ -55,7 +55,7 @@ content_hash: 6479a59e0c53
 ## 1 · `mem_thetaSpace_iff_isThetaFunction` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=3f82ea5b2bd8 noted=3f82ea5b2bd8 -->

@@ -41,7 +41,7 @@
 | 29 | [`eq_one_of_taylorVia_twistedTranslate_theta`](29-eq_one_of_taylorVia_twistedTranslate_theta.md) | lemma | 689–739 | — | — | ⬜ | *not described yet* |
 | 30 | [`exists_taylorVia_twistedTranslate_theta`](30-exists_taylorVia_twistedTranslate_theta.md) | lemma | 742–812 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [GoodReduction.lean](../GoodReduction.lean/README.md)
+**Uses files:** [`src/Lib/CM/GoodReduction.lean`](../GoodReduction.lean/README.md)
 
-**Used by files:** [ChowlaSelberg.lean](../ChowlaSelberg.lean/README.md)
+**Used by files:** [`src/Lib/CM/ChowlaSelberg.lean`](../ChowlaSelberg.lean/README.md)
 <!-- /frag:index -->

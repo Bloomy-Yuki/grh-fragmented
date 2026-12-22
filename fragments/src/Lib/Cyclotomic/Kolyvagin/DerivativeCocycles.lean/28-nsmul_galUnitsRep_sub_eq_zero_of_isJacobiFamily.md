@@ -44,9 +44,9 @@ content_hash: e1639e23975d
 - [`galUnitsRep`](../../../GaloisRep/Main/SelmerModules.lean/16-inertiaOff-and-3-more.md#frag-a84d90ff) · `src/Lib/GaloisRep/Main/SelmerModules.lean`
 
 **Used by:**
-- [`derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily`](34-derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily.md#frag-1bd0b674)
-- [`nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob`](32-nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob.md#frag-4e798793)
 - [`rootPowHom_commutatorLog_of_isJacobiFamily`](29-rootPowHom_commutatorLog_of_isJacobiFamily.md#frag-7cc2d929)
+- [`nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob`](32-nsmul_floorDiff_mul_sub_commutatorLog_eq_of_isFrob.md#frag-4e798793)
+- [`derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily`](34-derivativeSum_commutatorLog_mul_eq_of_isJacobiFamily.md#frag-1bd0b674)
 - [`sum_mul_commutatorLog_eq_of_isJacobiFamily`](37-sum_mul_commutatorLog_eq_of_isJacobiFamily.md#frag-b1cf1bd9)
 <!-- /frag:links -->
 
@@ -54,7 +54,7 @@ content_hash: e1639e23975d
 ## 1 · `nsmul_galUnitsRep_sub_eq_zero_of_isJacobiFamily` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c56ce888e90b noted=c56ce888e90b -->

@@ -45,12 +45,12 @@ content_hash: 5239141bf9ae
 
 **Used by:**
 - [`New.GaloisRep.avatarCompatAt_of_isSplit`](../../ClassField/Avatar/LocalGlobalCompatibility.lean/04-New.GaloisRep.avatarCompatAt_of_isSplit.md#frag-296b99a6) · `src/Lib/ClassField/Avatar/LocalGlobalCompatibility.lean`
-- [`isRepOfType_of_hasProductLabel`](../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-4db5655f) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
-- [`AvatarCompatAt.isSphericalAbove_of_unramified`](50-AvatarCompatAt.isSphericalAbove_of_unramified.md#frag-587b1cc5)
-- [`New.Selmer.isRepOfType_one`](../../../New/Congruences/FitTwistsExist.lean/13-New.Selmer.isRepOfType_one.md#frag-5eb1f62a) · `src/New/Congruences/FitTwistsExist.lean`
+- [`GaloisRep.Attached.local_global_of_eigencharacter_of_unramified`](../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/12-GaloisRep.Attached.local_global_of_eigencharacter_of_unramif.md#frag-c5e4acc0) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
 - [`New.GaloisRep.exists_rep_span_diagonal`](../../GaloisRep/Main/CuspidalTypes.lean/11-New.GaloisRep.exists_rep_span_diagonal.md#frag-864429a7) · `src/Lib/GaloisRep/Main/CuspidalTypes.lean`
 - [`IsWeakBaseChange.isCompatibleAt_of_attached`](../../GaloisRep/Main/OddRank.lean/11-IsWeakBaseChange.isCompatibleAt_of_attached.md#frag-c326a983) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`GaloisRep.Attached.local_global_of_eigencharacter_of_unramified`](../../GaloisRep/LocalGlobal/IwahoriCompatibility.lean/12-GaloisRep.Attached.local_global_of_eigencharacter_of_unramif.md#frag-c5e4acc0) · `src/Lib/GaloisRep/LocalGlobal/IwahoriCompatibility.lean`
+- [`AvatarCompatAt.isSphericalAbove_of_unramified`](50-AvatarCompatAt.isSphericalAbove_of_unramified.md#frag-587b1cc5)
+- [`New.Selmer.isRepOfType_one`](../../../New/Congruences/FitTwistsExist.lean/13-New.Selmer.isRepOfType_one.md#frag-5eb1f62a) · `src/New/Congruences/FitTwistsExist.lean`
+- [`isRepOfType_of_hasProductLabel`](../../../New/Congruences/GaloisRepresentations/AttachedRepresentations.lean/20-isRepOfType_of_hasProductLabel.md#frag-4db5655f) · `src/New/Congruences/GaloisRepresentations/AttachedRepresentations.lean`
 <!-- /frag:links -->
 
 <a id="frag-a03f0fd4"></a>

@@ -42,18 +42,18 @@ content_hash: b4b06799ff9d
 - [`pointChar`](../AuxiliaryPrimes.lean/11-unionWithConj-and-2-more.md#frag-d0740b0a) · `src/New/Congruences/Selmer/AuxiliaryPrimes.lean`
 
 **Used by:**
-- [`exists_mem_inertiaAbove_twist_eq`](09-exists_mem_inertiaAbove_twist_eq.md#frag-16c566b3)
-- [`isSmallTwist_twist`](12-isSmallTwist_twist.md#frag-198c65e4)
+- [`twist_apply`, `twist_pow`, `twist_pow_eq_one`, `isFromU1_twist`](08-twist_apply-and-4-more.md#frag-d24c8173)
+- [`exists_mem_inertiaAbove_twist_eq`](09-exists_mem_inertiaAbove_twist_eq.md#frag-59f7cd45)
+- [`ellVal_twist_tameGenerator_sub_one_le`](10-ellVal_twist_tameGenerator_sub_one_le.md#frag-df08f339)
 - [`sum_ellVal_twist_tameGenerator_sub_one_le`](11-sum_ellVal_twist_tameGenerator_sub_one_le.md#frag-19a60c66)
-- [`ellVal_twist_tameGenerator_sub_one_le`](10-ellVal_twist_tameGenerator_sub_one_le.md#frag-6277cc12)
-- [`twist_pow_eq_one`, `twist_pow`, `twist_apply`, `isFromU1_twist`](08-twist_apply-and-4-more.md#frag-772e46e7)
+- [`isSmallTwist_twist`](12-isSmallTwist_twist.md#frag-51fba7f5)
 <!-- /frag:links -->
 
 <a id="frag-7eda752a"></a>
 ## 1 · `twist` — abbrev
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=4712fd82b0fa noted=4712fd82b0fa -->

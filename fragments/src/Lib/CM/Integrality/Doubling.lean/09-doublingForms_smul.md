@@ -47,7 +47,7 @@ content_hash: 1111222deab9
 ## 1 · `doublingForms_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=6fae3ed037d8 noted=6fae3ed037d8 -->

@@ -38,21 +38,21 @@ content_hash: 225ad8622c16
 **Depends on:** nothing else in this project.
 
 **Used by:**
+- [`map_constMap_eq_of_forall_affine_eq`](../FixedPointFormula.lean/23-map_constMap_eq_of_forall_affine_eq.md#frag-dbc13143) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`fractionClass`](../GrothendieckSymbol.lean/17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`snocRel.reindexWitness_comp_split`](../GrothendieckSymbol.lean/32-snocRel.reindexWitness_comp_split.md#frag-0fb45353) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`symbolClass_succ`](../GrothendieckSymbol.lean/35-symbolClass_succ.md#frag-490ceaeb) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
-- [`HodgeTest.scaleModule`](20-HodgeTest.scaleModule.md#frag-9f3f719e)
-- [`EtaleChart.bijective_pointMap_univPoint`](28-EtaleChart.bijective_pointMap_univPoint.md#frag-ac5d3265)
-- [`fractionClass`](../GrothendieckSymbol.lean/17-formOfExteriorPower-and-1-more.md#frag-b9ae5d21) · `src/Lib/Cohomology/Hodge/GrothendieckSymbol.lean`
 - [`exists_basis_forms_lerayHirsch`](../Kunneth.lean/04-exists_basis_forms_lerayHirsch.md#frag-c3d80c53) · `src/Lib/Cohomology/Hodge/Kunneth.lean`
+- [`HodgeTest.scaleModule`](20-HodgeTest.scaleModule.md#frag-9f3f719e)
 - [`HodgeTest.existsUnique_lift_away`](22-HodgeTest.existsUnique_lift_away.md#frag-d3e326c6)
-- [`map_constMap_eq_of_forall_affine_eq`](../FixedPointFormula.lean/23-map_constMap_eq_of_forall_affine_eq.md#frag-dbc13143) · `src/Lib/Cohomology/Hodge/FixedPointFormula.lean`
+- [`EtaleChart.bijective_pointMap_univPoint`](28-EtaleChart.bijective_pointMap_univPoint.md#frag-ac5d3265)
 <!-- /frag:links -->
 
 <a id="frag-022e9c53"></a>
 ## 1 · `HodgeTest.hom_ext` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9f20c6dd3537 noted=9f20c6dd3537 -->

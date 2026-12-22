@@ -43,15 +43,15 @@ content_hash: 5512d7c409b2
 - [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
-- [`IsScalingAtM.star_idem_mul_apply`](27-IsScalingAtM.star_idem_mul_apply.md#frag-749370f8)
 - [`mul_neighbourCoeff`](17-mul_neighbourCoeff.md#frag-d91a2801)
+- [`IsScalingAtM.star_idem_mul_apply`](27-IsScalingAtM.star_idem_mul_apply.md#frag-749370f8)
 <!-- /frag:links -->
 
 <a id="frag-925217be"></a>
 ## 1 · `IsScalingAtM.star_idem_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b95c7a4e4a1f noted=b95c7a4e4a1f -->

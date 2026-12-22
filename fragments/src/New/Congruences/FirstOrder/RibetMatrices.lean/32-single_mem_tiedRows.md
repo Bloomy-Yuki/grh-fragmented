@@ -49,7 +49,7 @@ content_hash: d21f13cf79a5
 ## 1 · `single_mem_tiedRows` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=00f8f100682a noted=00f8f100682a -->

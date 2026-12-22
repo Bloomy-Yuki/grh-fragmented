@@ -46,8 +46,8 @@ content_hash: f47aee7728f8
 
 **Used by:**
 - [`petersson_realConv_comm`](24-petersson_realConv_comm.md#frag-1f61bffb)
-- [`realConv_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/RallisInner/SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-7171c42d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`IsForm.petersson_realConv_realConv`](28-IsForm.petersson_realConv_realConv.md#frag-74211e7c)
+- [`realConv_eq_zero_of_lift_eq_zero`](../../../SiegelWeil/RallisInner/SharpData.lean/12-realConv_eq_zero_of_lift_eq_zero.md#frag-7171c42d) · `src/Lib/SiegelWeil/RallisInner/SharpData.lean`
 - [`IsEdge.exists_petersson_lift_eq_mul`](../../../Weil/Lift.lean/30-IsEdge.exists_petersson_lift_eq_mul.md#frag-db19c7cd) · `src/Lib/Weil/Lift.lean`
 <!-- /frag:links -->
 
@@ -55,7 +55,7 @@ content_hash: f47aee7728f8
 ## 1 · `Space.petersson_realConv_right` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=deca3fb7b3bc noted=deca3fb7b3bc -->

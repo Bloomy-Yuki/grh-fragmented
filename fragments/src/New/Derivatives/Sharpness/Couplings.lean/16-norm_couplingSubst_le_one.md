@@ -46,7 +46,7 @@ content_hash: b16031bc45cb
 ## 1 · `norm_couplingSubst_le_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=c16a9da90b90 noted=c16a9da90b90 -->

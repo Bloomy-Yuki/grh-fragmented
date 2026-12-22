@@ -45,7 +45,7 @@
 | 33 | [`exists_mem_eigenPart_of_heckeSplit_eq_smul`](33-exists_mem_eigenPart_of_heckeSplit_eq_smul.md) | lemma | 490–505 | — | — | ⬜ | *not described yet* |
 | 34 | [`iSup_eigenPart_eq_top`](34-iSup_eigenPart_eq_top.md) | lemma | 508–540 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [LevelAlgebra.lean](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/README.md) · [Rows.lean](../../../UpperBound/Objects/Rows.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/TraceFormula/LevelAlgebra.lean`](../../../../Lib/Adelic/TraceFormula/LevelAlgebra.lean/README.md) · [`src/New/UpperBound/Objects/Rows.lean`](../../../UpperBound/Objects/Rows.lean/README.md)
 
-**Used by files:** [AdjointThetaLift.lean](../../../Determinant/Norms/AdjointThetaLift.lean/README.md)
+**Used by files:** [`src/New/Determinant/Norms/AdjointThetaLift.lean`](../../../Determinant/Norms/AdjointThetaLift.lean/README.md)
 <!-- /frag:index -->

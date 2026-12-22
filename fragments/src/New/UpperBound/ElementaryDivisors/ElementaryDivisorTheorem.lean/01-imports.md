@@ -35,16 +35,18 @@ content_hash: "0262e0921322"
 <!-- frag:links -->
 **Source:** [`src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean` L2–57](../../../../../../src/New/UpperBound/ElementaryDivisors/ElementaryDivisorTheorem.lean#L2-L57) · **File overview:** [ElementaryDivisorTheorem.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/New/Reduction/Lattices/Colength.lean`](../../../Reduction/Lattices/Colength.lean/README.md)
+- [`src/New/UpperBound/ElementaryDivisors/AveragingMap.lean`](../AveragingMap.lean/README.md)
+- [`src/New/UpperBound/ElementaryDivisors/DefectCount.lean`](../DefectCount.lean/README.md)
+- [`src/New/UpperBound/ElementaryDivisors/Depth.lean`](../Depth.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-b18d3c66"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=eea86738b9a9 noted=eea86738b9a9 -->
@@ -58,10 +60,7 @@ import New.UpperBound.ElementaryDivisors.Depth
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-c0bc8b96"></a>

@@ -48,7 +48,7 @@ content_hash: c2d335da36ed
 ## 1 · `theta_rat_mul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dcce5891c9fd noted=dcce5891c9fd -->

@@ -53,7 +53,7 @@ content_hash: f938a0985daa
 ## 1 · `index_rangeParabolic_inl_eq` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=15d6574beb08 noted=15d6574beb08 -->

@@ -46,7 +46,7 @@ content_hash: 3cabb1804a8f
 ## 1 · `integral_sphereDensity_div_two` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=5d3651e1b93f noted=5d3651e1b93f -->

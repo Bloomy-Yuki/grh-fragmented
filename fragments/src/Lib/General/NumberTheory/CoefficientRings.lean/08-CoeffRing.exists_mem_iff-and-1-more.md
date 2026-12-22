@@ -39,8 +39,8 @@ content_hash: 947be8f59394
 - [`CoeffRing`](07-CoeffRing-and-1-more.md#frag-6781965f)
 
 **Used by:**
-- [`CoeffRing.dvd_iff_norm_le`](11-CoeffRing.dvd_iff_norm_le.md#frag-886f8c6b)
 - [`instance : Module.Finite ℤ_[ℓ] O`](10-instance-Module.Finite-Z_-l-O.md#frag-f8570090)
+- [`CoeffRing.dvd_iff_norm_le`](11-CoeffRing.dvd_iff_norm_le.md#frag-886f8c6b)
 - [`CoeffRing.toIntQpBar`](../CoefficientInclusion.lean/02-CoeffRing.toIntQpBar.md#frag-a5948727) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
 - [`CoeffRing.dvd_iff_ellVal_le`](../CoefficientInclusion.lean/03-CoeffRing.coe_toIntQpBar-and-4-more.md#frag-b3db35e6) · `src/Lib/General/NumberTheory/CoefficientInclusion.lean`
 - [`restrictToCoeffRing`](../../../../New/Congruences/FirstOrder/TraceRelations.lean/13-restrictToCoeffRing.md#frag-bab204d4) · `src/New/Congruences/FirstOrder/TraceRelations.lean`

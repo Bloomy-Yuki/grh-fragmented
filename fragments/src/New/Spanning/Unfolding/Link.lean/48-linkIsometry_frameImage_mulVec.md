@@ -50,8 +50,8 @@ content_hash: b2a55d6836fc
 - [`linkIsometry_linkSource`](38-linkIsometry_linkSource-and-1-more.md#frag-0c266c8a)
 
 **Used by:**
-- [`mul_dotProduct_comp_indexX₀_eq_sub`](49-mul_dotProduct_comp_indexX0_eq_sub.md#frag-1a2bd25e)
 - [`HasCellRank.termDisc_eq_mul_linkIsometry_symm`](../../RemainingTerms/LinkVectors.lean/13-HasCellRank.termDisc_eq_mul_linkIsometry_symm.md#frag-c7c82cbc) · `src/New/Spanning/RemainingTerms/LinkVectors.lean`
+- [`mul_dotProduct_comp_indexX₀_eq_sub`](49-mul_dotProduct_comp_indexX0_eq_sub.md#frag-1a2bd25e)
 - [`exists_frameImage_eq_of_frameProducts_mulVec_eq_zero`](51-exists_frameImage_eq_of_frameProducts_mulVec_eq_zero.md#frag-db6ec591)
 <!-- /frag:links -->
 

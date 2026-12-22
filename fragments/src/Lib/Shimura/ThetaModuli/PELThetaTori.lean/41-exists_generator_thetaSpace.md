@@ -43,8 +43,8 @@ content_hash: 97c544ea5a4a
 - [`isAppellHumbert_latticeOver_lagrangian`](32-isAppellHumbert_periodLattice-and-1-more.md#frag-bab8650b)
 
 **Used by:**
-- [`lagrangianTheta_ne_zero`, `exists_smul_lagrangianTheta_eq`, `lagrangianTheta_mem_thetaSpace_lagrangian`](43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-087ee75b)
 - [`lagrangianTheta`](42-lagrangianTheta.md#frag-9ef8e3a9)
+- [`lagrangianTheta_mem_thetaSpace_lagrangian`, `lagrangianTheta_ne_zero`, `exists_smul_lagrangianTheta_eq`](43-lagrangianTheta_mem_thetaSpace_lagrangian-and-2-more.md#frag-f1810b7a)
 <!-- /frag:links -->
 
 <a id="frag-29b67f37"></a>

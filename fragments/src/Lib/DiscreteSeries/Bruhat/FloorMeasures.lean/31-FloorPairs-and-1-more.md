@@ -39,22 +39,22 @@ content_hash: cec175eebbe0
 - [`SplitIndex`, `Shape.BesselIndex`](../../../General/Groups/BesselGroups.lean/07-SplitIndex-and-9-more.md#frag-0a67783e) · `src/Lib/General/Groups/BesselGroups.lean`
 
 **Used by:**
-- [`HyperbolicBasis.col_floorBasis`](33-HyperbolicBasis.col_floorBasis.md#frag-2d1d4d6d)
-- [`mem_vecsOfSize_of_floorBasis_mulVec`](../../../../New/Spanning/Frames/QuadricVolumes.lean/02-mem_vecsOfSize_of_floorBasis_mulVec.md#frag-2d521b56) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`HyperbolicBasis.floorBasis_mulVec_eq_zero`](../../../../New/Spanning/Frames/StandardLevel.lean/12-HyperbolicBasis.floorBasis_mulVec_eq_zero.md#frag-32b54f11) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`volume_pow_mul_le`](../../../../New/Spanning/Frames/QuadricVolumes.lean/05-volume_pow_mul_le.md#frag-414cde3c) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`HyperbolicBasis.gram_floorBasis`](34-HyperbolicBasis.gram_floorBasis.md#frag-44abbf5e)
-- [`HyperbolicBasis.isDisintegration_floorVolume`](56-HyperbolicBasis.isDisintegration_floorVolume.md#frag-4633935b)
-- [`HyperbolicBasis.floorBasis`](32-HyperbolicBasis.floorBasis.md#frag-46a38783)
-- [`exists_isSolvedIn`](../../../../New/Spanning/Frames/QuadricVolumes.lean/04-exists_isSolvedIn.md#frag-4fd19cc1) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`HyperbolicBasis.floorQuadricMeasure`](55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda)
 - [`leFibreMeasure_floorQuadric`](../FloorFibre.lean/12-leFibreMeasure_floorQuadric.md#frag-6f6e88ac) · `src/Lib/DiscreteSeries/Bruhat/FloorFibre.lean`
-- [`setLIntegral_orthonormalPart_le`](../../../../New/Spanning/Frames/QuadricVolumes.lean/07-setLIntegral_orthonormalPart_le.md#frag-73e6bcc6) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-7685be68) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`HyperbolicBasis.floorBasis`](32-HyperbolicBasis.floorBasis.md#frag-46a38783)
+- [`HyperbolicBasis.col_floorBasis`](33-HyperbolicBasis.col_floorBasis.md#frag-2d1d4d6d)
+- [`HyperbolicBasis.gram_floorBasis`](34-HyperbolicBasis.gram_floorBasis.md#frag-44abbf5e)
+- [`HyperbolicBasis.map_floorBasis_volume`](36-HyperbolicBasis.map_floorBasis_volume.md#frag-dccac244)
+- [`HyperbolicBasis.floorQuadricMeasure`](55-HyperbolicBasis.floorQuadricMeasure.md#frag-57fadeda)
+- [`HyperbolicBasis.isDisintegration_floorVolume`](56-HyperbolicBasis.isDisintegration_floorVolume.md#frag-4633935b)
 - [`floorMassLe_one_of_le`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/03-floorMassLe_one_of_le.md#frag-8d30291e) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
 - [`fourierSqNormLe_floorQuadricMeasure`](../../../../New/Spanning/Frames/QuadricPlancherel.lean/05-fourierSqNormLe_floorQuadricMeasure.md#frag-928b2325) · `src/New/Spanning/Frames/QuadricPlancherel.lean`
+- [`mem_vecsOfSize_of_floorBasis_mulVec`](../../../../New/Spanning/Frames/QuadricVolumes.lean/02-mem_vecsOfSize_of_floorBasis_mulVec.md#frag-d4b69341) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`exists_isSolvedIn`](../../../../New/Spanning/Frames/QuadricVolumes.lean/04-exists_isSolvedIn.md#frag-4fd19cc1) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`volume_pow_mul_le`](../../../../New/Spanning/Frames/QuadricVolumes.lean/05-volume_pow_mul_le.md#frag-d8b8b1ba) · `src/New/Spanning/Frames/QuadricVolumes.lean`
 - [`setLIntegral_map_floorBasis_le`](../../../../New/Spanning/Frames/QuadricVolumes.lean/06-setLIntegral_map_floorBasis_le.md#frag-9ebeaaec) · `src/New/Spanning/Frames/QuadricVolumes.lean`
-- [`HyperbolicBasis.map_floorBasis_volume`](36-HyperbolicBasis.map_floorBasis_volume.md#frag-dccac244)
+- [`setLIntegral_orthonormalPart_le`](../../../../New/Spanning/Frames/QuadricVolumes.lean/07-setLIntegral_orthonormalPart_le.md#frag-73e6bcc6) · `src/New/Spanning/Frames/QuadricVolumes.lean`
+- [`HyperbolicBasis.floorBasis_mulVec_eq_zero`](../../../../New/Spanning/Frames/StandardLevel.lean/12-HyperbolicBasis.floorBasis_mulVec_eq_zero.md#frag-32b54f11) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`IntegralPlace.exists_measure_floorGroup_top`](../../../../New/Spanning/Frames/StandardLevel.lean/17-IntegralPlace.exists_measure_floorGroup_top.md#frag-7685be68) · `src/New/Spanning/Frames/StandardLevel.lean`
 - [`groupMeasure_boxSet_le`](../../../../New/Spanning/Frames/StandardLevel.lean/33-groupMeasure_boxSet_le.md#frag-e5f48a67) · `src/New/Spanning/Frames/StandardLevel.lean`
 <!-- /frag:links -->
 

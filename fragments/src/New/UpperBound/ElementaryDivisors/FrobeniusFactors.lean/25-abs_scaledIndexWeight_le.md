@@ -52,7 +52,7 @@ content_hash: 2941896e3e8f
 ## 1 · `abs_scaledIndexWeight_le` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=87e940ef13cc noted=87e940ef13cc -->

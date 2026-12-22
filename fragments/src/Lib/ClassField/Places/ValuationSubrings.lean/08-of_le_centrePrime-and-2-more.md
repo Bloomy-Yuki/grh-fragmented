@@ -49,8 +49,8 @@ content_hash: 28f210bccfd3
 - [`isEquiv_placeOfEmb`](25-isEquiv_placeOfEmb-and-1-more.md#frag-98b83728)
 - [`ramification_in_tower`](../DecompositionCompletion.lean/34-ramification_in_tower.md#frag-c2b42346) · `src/Lib/ClassField/Places/DecompositionCompletion.lean`
 - [`unique`](10-valuationVia_eq_one_iff-and-6-more.md#frag-13de4dac)
-- [`exists_ringHom_centrePrime_le_ker`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/08-exists_ringHom_centrePrime_le_ker.md#frag-26acb425) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`IsPlaceOver.exists_smul`](22-IsPlaceOver.exists_smul.md#frag-2a9f5cf3)
+- [`exists_ringHom_centrePrime_le_ker`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/08-exists_ringHom_centrePrime_le_ker.md#frag-26acb425) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 - [`IsTameExponent.exists_tower_of_unramified`](../../../GaloisRep/LocalGlobal/LabelCompatibility.lean/10-IsTameExponent.exists_tower_of_unramified.md#frag-916e533d) · `src/Lib/GaloisRep/LocalGlobal/LabelCompatibility.lean`
 <!-- /frag:links -->
 

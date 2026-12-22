@@ -47,13 +47,13 @@ content_hash: 4aa35af8f41b
 - [`smul_algebraMap_eq_algebraMap_smul`](../../../General/Algebra/AdicCompletion.lean/22-smul_algebraMap_eq_algebraMap_smul-and-1-more.md#frag-a7ee6c14) · `src/Lib/General/Algebra/AdicCompletion.lean`
 
 **Used by:**
+- [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../../Global/AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
 - [`QZChar.eventually_artinAt_eq_one`](../../Global/ArtinMap.lean/09-QZChar.eventually_artinAt_eq_one.md#frag-280dbd1c) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`abelianLift_artinMap_eq_finprod`](../../Global/ArtinMap.lean/10-abelianLift_artinMap_eq_finprod.md#frag-fef6e36b) · `src/Lib/ClassField/Global/ArtinMap.lean`
+- [`finite_mulSupport_abelianLift_artinAt`](../../Global/ArtinReciprocity.lean/09-finite_mulSupport_abelianLift_artinAt.md#frag-8d7338c7) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 - [`New.chebotarev`](../../Global/Chebotarev.lean/02-New.chebotarev.md#frag-39929866) · `src/Lib/ClassField/Global/Chebotarev.lean`
 - [`exists_dvd_coprime_sup_idelesUnitOff_eq_top`](../../GreenbergWiles/SelmerRelations.lean/05-exists_dvd_coprime_sup_idelesUnitOff_eq_top.md#frag-65757bd6) · `src/Lib/ClassField/GreenbergWiles/SelmerRelations.lean`
-- [`finite_mulSupport_abelianLift_artinAt`](../../Global/ArtinReciprocity.lean/09-finite_mulSupport_abelianLift_artinAt.md#frag-8d7338c7) · `src/Lib/ClassField/Global/ArtinReciprocity.lean`
 - [`IsWeakBaseChange.attached_comp_stepKerInclusion`](../../../GaloisRep/Main/OddRank.lean/09-IsWeakBaseChange.attached_comp_stepKerInclusion.md#frag-eaa4904a) · `src/Lib/GaloisRep/Main/OddRank.lean`
-- [`exists_map_norm_eq_of_abelianLift_artinAt_eq_one`](../../Global/AlbertBrauerHasseNoether.lean/28-exists_map_norm_eq_of_abelianLift_artinAt_eq_one.md#frag-ec95b5f5) · `src/Lib/ClassField/Global/AlbertBrauerHasseNoether.lean`
-- [`abelianLift_artinMap_eq_finprod`](../../Global/ArtinMap.lean/10-abelianLift_artinMap_eq_finprod.md#frag-fef6e36b) · `src/Lib/ClassField/Global/ArtinMap.lean`
 <!-- /frag:links -->
 
 <a id="frag-bc511650"></a>

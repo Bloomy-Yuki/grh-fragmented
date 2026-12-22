@@ -43,23 +43,23 @@ content_hash: afaacda2757b
 - [`IsChosen.not_star`](../LiftChains.lean/32-IsChosen.not_star.md#frag-3c5dedd8) · `src/New/UpperBound/Objects/LiftChains.lean`
 
 **Used by:**
-- [`v_star_piM_mul_chosenRatio`](../../Seesaw/GoodDatum.lean/04-v_star_piM_mul_chosenRatio.md#frag-1ce1cd28) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`chosenRatio_mul_star`](../../Seesaw/GoodDatum.lean/03-chosenRatio_mul_star-and-2-more.md#frag-2a1209f9) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
-- [`chosenIdele_apply_of_not_isChosen`, `valued_chosenIdele`](09-valued_chosenIdele-and-1-more.md#frag-3cfe1f61)
-- [`v_chosenIdele`](../../Seesaw/LevelIdeles.lean/03-v_chosenIdele.md#frag-50fa7074) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
-- [`twistIdele`](../../Seesaw/UnfoldingStages.lean/32-twistIdele.md#frag-6fb128af) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
-- [`v_alpha_mul_star_eq_ideleA_norm_mul_M`](../../Seesaw/LevelIdeles.lean/04-v_alpha_mul_star_eq_ideleA_norm_mul_M.md#frag-9393f75b) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
-- [`flipScale_mul_divStar_ideleA`](../../Seesaw/GoodDatum.lean/05-flipScale_mul_divStar_ideleA.md#frag-9460297d) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`valued_chosenIdele`, `chosenIdele_apply_of_not_isChosen`](09-valued_chosenIdele-and-1-more.md#frag-a8dee445)
 - [`ideleA`](10-ideleA-and-1-more.md#frag-a914e09a)
-- [`valued_twistIdele`](../../Seesaw/UnfoldingStages.lean/33-valued_twistIdele.md#frag-bca9ca75) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 - [`chosenRatio`](../../Seesaw/GoodDatum.lean/02-chosenRatio.md#frag-bfb0cf17) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`chosenRatio_mul_star`](../../Seesaw/GoodDatum.lean/03-chosenRatio_mul_star-and-2-more.md#frag-2a1209f9) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`v_star_piM_mul_chosenRatio`](../../Seesaw/GoodDatum.lean/04-v_star_piM_mul_chosenRatio.md#frag-1ce1cd28) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`flipScale_mul_divStar_ideleA`](../../Seesaw/GoodDatum.lean/05-flipScale_mul_divStar_ideleA.md#frag-9460297d) · `src/New/UpperBound/Seesaw/GoodDatum.lean`
+- [`v_chosenIdele`](../../Seesaw/LevelIdeles.lean/03-v_chosenIdele.md#frag-50fa7074) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
+- [`v_alpha_mul_star_eq_ideleA_norm_mul_M`](../../Seesaw/LevelIdeles.lean/04-v_alpha_mul_star_eq_ideleA_norm_mul_M.md#frag-9393f75b) · `src/New/UpperBound/Seesaw/LevelIdeles.lean`
+- [`twistIdele`](../../Seesaw/UnfoldingStages.lean/32-twistIdele.md#frag-6fb128af) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
+- [`valued_twistIdele`](../../Seesaw/UnfoldingStages.lean/33-valued_twistIdele.md#frag-bca9ca75) · `src/New/UpperBound/Seesaw/UnfoldingStages.lean`
 <!-- /frag:links -->
 
 <a id="frag-f3545908"></a>
 ## 1 · `chosenIdele` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=9218ca63acf8 noted=9218ca63acf8 -->

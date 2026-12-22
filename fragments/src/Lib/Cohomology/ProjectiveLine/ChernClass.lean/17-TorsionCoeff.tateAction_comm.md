@@ -54,8 +54,8 @@ content_hash: b801bf2f3c69
 - [`comp_assoc`](../../Hodge/CupProduct.lean/16-comp_assoc.md#frag-e615fa6d) · `src/Lib/Cohomology/Hodge/CupProduct.lean`
 
 **Used by:**
-- [`etaAt_naturality`](54-etaAt_naturality.md#frag-2fb61a2d)
 - [`TorsionCoeff.mulClass_naturality`](20-TorsionCoeff.mulClass_naturality.md#frag-b06a048b)
+- [`etaAt_naturality`](54-etaAt_naturality.md#frag-2fb61a2d)
 <!-- /frag:links -->
 
 <a id="frag-30529181"></a>

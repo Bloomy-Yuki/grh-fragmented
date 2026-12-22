@@ -65,9 +65,9 @@ content_hash: 6c7b392986e3
 - [`sign_varY_eq_one_or_neg_one`](15-sign_varX-and-9-more.md#frag-62dc9270)
 - [`polyAction_swapTransvection_X`](22-polyAction_swapTransvection_X.md#frag-708709e8)
 - [`HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFiltration`](30-HasBoundedIncrements.aeval_mem_and_sub_mem_iteratedGaussFilt.md#frag-51ca31a8)
+- [`shiftCoeff_aeval_swapTransvection_X`](34-shiftCoeff_aeval_swapTransvection_X.md#frag-fedd8c10)
 - [`HasBoundedIncrements.subst_swapVar_mem_iteratedGaussFiltration`](35-HasBoundedIncrements.subst_swapVar_mem_iteratedGaussFiltrati.md#frag-b159881b)
 - [`HasBoundedIncrements.add_le_sub_zeroOrder_mul_slope_add_two`](36-HasBoundedIncrements.add_le_sub_zeroOrder_mul_slope_add_two.md#frag-da031c04)
-- [`shiftCoeff_aeval_swapTransvection_X`](34-shiftCoeff_aeval_swapTransvection_X.md#frag-fedd8c10)
 <!-- /frag:links -->
 
 <a id="frag-db64ecd8"></a>

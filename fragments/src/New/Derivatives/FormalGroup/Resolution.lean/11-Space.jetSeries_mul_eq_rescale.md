@@ -44,17 +44,17 @@ content_hash: b3b9e1422a98
 - [`ext`](../../../../Lib/Adelic/Unitary/RationalPoints.lean/06-G.continuous_reindex-and-2-more.md#frag-2cba938b) · `src/Lib/Adelic/Unitary/RationalPoints.lean`
 
 **Used by:**
-- [`norm_jet_jetSeries_le_pow`](../../Vacuum/Divisibility.lean/03-norm_jet_jetSeries_le_pow.md#frag-51dda11e) · `src/New/Derivatives/Vacuum/Divisibility.lean`
-- [`Space.jet_jetSeries_of_isHomogeneous`](../../Vacuum/Scale.lean/03-Space.jet_jetSeries_of_isHomogeneous.md#frag-57748e7e) · `src/New/Derivatives/Vacuum/Scale.lean`
 - [`norm_jet_jetSeries_le_one`](../../Vacuum/Divisibility.lean/02-norm_jet_jetSeries_le_one.md#frag-92fc07ad) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`norm_jet_jetSeries_le_pow`](../../Vacuum/Divisibility.lean/03-norm_jet_jetSeries_le_pow.md#frag-51dda11e) · `src/New/Derivatives/Vacuum/Divisibility.lean`
 - [`exists_hasNormalForm_jetSeries`](../../Vacuum/Divisibility.lean/05-exists_hasNormalForm_jetSeries.md#frag-af352d42) · `src/New/Derivatives/Vacuum/Divisibility.lean`
+- [`Space.jet_jetSeries_of_isHomogeneous`](../../Vacuum/Scale.lean/03-Space.jet_jetSeries_of_isHomogeneous.md#frag-57748e7e) · `src/New/Derivatives/Vacuum/Scale.lean`
 <!-- /frag:links -->
 
 <a id="frag-6a0db075"></a>
 ## 1 · `Space.jetSeries_mul_eq_rescale` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=23a8eb8b708e noted=23a8eb8b708e -->

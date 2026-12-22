@@ -39,12 +39,12 @@ content_hash: "0792023202e2"
 - [`CMType`, `𝔸`, `𝔸f`](../../Adeles/Basic.lean/03-instance-priority-and-9-more.md#frag-93c4a67f) · `src/Lib/Adelic/Adeles/Basic.lean`
 
 **Used by:**
-- [`exists_isBoundedDualBasis`](10-exists_isBoundedDualBasis.md#frag-1714416e)
 - [`IsBoundedDualBasis`](07-IsBoundedDualBasis.md#frag-3dd7d98b)
+- [`exists_isBoundedDualBasis`](10-exists_isBoundedDualBasis.md#frag-1714416e)
 - [`New.Variety.finite_isSignedFrame_classes`](../../../Shimura/TraceFormula/DefiniteTrace.lean/08-New.Variety.finite_isSignedFrame_classes.md#frag-ca73edd8) · `src/Lib/Shimura/TraceFormula/DefiniteTrace.lean`
-- [`exists_siegel_set`](../../../SiegelWeil/Formula/WeilRange.lean/04-exists_siegel_set.md#frag-3ad3749d) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
 - [`star_frame_mul_gram_eq_star_dyadicDiag_inv_mul`](08-star_frame_mul_gram_eq_star_dyadicDiag_inv_mul.md#frag-7c8eeaeb)
-- [`star_dyadicDiag_inv_mul_projectionOff`](09-star_dyadicDiag_inv_mul_projectionOff.md#frag-67f616f4)
+- [`exists_siegel_set`](../../../SiegelWeil/Formula/WeilRange.lean/04-exists_siegel_set.md#frag-3ad3749d) · `src/Lib/SiegelWeil/Formula/WeilRange.lean`
+- [`star_dyadicDiag_inv_mul_projectionOff`](09-star_dyadicDiag_inv_mul_projectionOff.md#frag-d59ac6ad)
 <!-- /frag:links -->
 
 <a id="frag-fd126479"></a>

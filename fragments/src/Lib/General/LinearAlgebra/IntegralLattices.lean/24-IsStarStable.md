@@ -38,36 +38,36 @@ content_hash: 79daf2e9c552
 **Depends on:** nothing else in this project.
 
 **Used by:**
-- [`exists_isAddHaarMeasure_skewAdjoint`](../../../../New/Spanning/MainTerm/FillingLevel.lean/13-exists_isAddHaarMeasure_skewAdjoint.md#frag-05d999d3) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`mem_unitaryLevel`](33-mem_unitaryLevel.md#frag-06213fc8)
-- [`isIntMatrix_skewSolution`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/20-isIntMatrix_skewSolution.md#frag-1497c0ee) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`instance [IsCMField E] : IsStarStable (Ô E)`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-f62fb7d2) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
+- [`instance [HasPrimitiveRoot5040 E] : IsAdelic (O : Subring (…`](../../../Adelic/Adeles/SemilocalProducts.lean/24-instance-HasPrimitiveRoot5040-E-IsAdelic-O-Subring.md#frag-7c2cb267) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
+- [`mem_intGL_of_isIntMatrix`](../../../DiscreteSeries/Bruhat/BigCell.lean/06-weylElem_congr-and-1-more.md#frag-c4cbc5e8) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`heisenbergElem_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/07-heisenbergElem_mem_intGL.md#frag-27025b32) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`exists_mem_classUnipotent₀_frameImage_mul_eq`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/30-exists_mem_classUnipotent0_frameImage_mul_eq.md#frag-2c300bfe) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
-- [`volume_intUnits_le_weylLaw_boxSet`](../../../../New/Spanning/Frames/StandardLevel.lean/35-volume_intUnits_le_weylLaw_boxSet.md#frag-5df0f1c2) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`frameModulus_mem_integralAdeles_of_isIntegral`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/29-frameModulus_mem_integralAdeles_of_isIntegral.md#frag-5e27044f) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
-- [`isUnimodular`](../../NumberTheory/LatticeCovolumes.lean/19-isUnimodular.md#frag-639f0512) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`weylOn_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/08-weylOn_mem_intGL.md#frag-ffb6f447) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-8bdf33ab) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`exists_integral_big_cell_decomp`](../../../DiscreteSeries/Bruhat/BigCell.lean/11-exists_integral_big_cell_decomp.md#frag-9931bd4b) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`exists_big_cell_decomp`](../../../DiscreteSeries/Bruhat/BigCell.lean/12-exists_big_cell_decomp.md#frag-e456a887) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`big_cell_factors_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/16-big_cell_factors_mem_intGL.md#frag-69ccbec9) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
 - [`IsAdelic`](25-IsAdelic.md#frag-70545a74)
-- [`instance [HasPrimitiveRoot5040 E] : IsAdelic (O : Subring (…`](../../../Adelic/Adeles/SemilocalProducts.lean/24-instance-HasPrimitiveRoot5040-E-IsAdelic-O-Subring.md#frag-7c2cb267) · `src/Lib/Adelic/Adeles/SemilocalProducts.lean`
-- [`IntegralPlace.exists_isIntMatrix_hyperbolicBasis`](../../../../New/Spanning/Frames/StandardLevel.lean/10-IntegralPlace.exists_isIntMatrix_hyperbolicBasis.md#frag-824f6b0c) · `src/New/Spanning/Frames/StandardLevel.lean`
-- [`exists_eq_mul_floorWeyl_mul_of_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/10-exists_eq_mul_floorWeyl_mul_of_mem_intGL.md#frag-8bdf33ab) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`isStarStable_comap_Ô`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/22-isStarStable_comap_O-and-2-more.md#frag-96c28d81) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
-- [`exists_integral_big_cell_decomp`](../../../DiscreteSeries/Bruhat/BigCell.lean/11-exists_integral_big_cell_decomp.md#frag-9931bd4b) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`exists_plancherel_kernel`](../../../../New/Spanning/MainTerm/FillingLevel.lean/14-exists_plancherel_kernel.md#frag-a44a7c13) · `src/New/Spanning/MainTerm/FillingLevel.lean`
-- [`instance {E : Type} [Field E] [NumberField E] [IsCMField E]…`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/06-instance-E-Type-Field-E-NumberField-E-IsCMField-E.md#frag-c1099cdd) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
-- [`mem_intGL_of_isIntMatrix`](../../../DiscreteSeries/Bruhat/BigCell.lean/06-weylElem_congr-and-1-more.md#frag-c4cbc5e8) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`exists_big_cell_decomp`](../../../DiscreteSeries/Bruhat/BigCell.lean/12-exists_big_cell_decomp.md#frag-e456a887) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
-- [`instance [IsCMField E] : IsStarStable (Ô E)`](../../../Adelic/Adeles/IdeleModulus.lean/11-instance-IsCMField-E-IsStarStable-O-E-and-1-more.md#frag-f62fb7d2) · `src/Lib/Adelic/Adeles/IdeleModulus.lean`
 - [`IsIntMatrix.conjTranspose`](30-_root_.Membership.mem.isIntMatrix-and-4-more.md#frag-faf51d96)
+- [`mem_unitaryLevel`](33-mem_unitaryLevel.md#frag-06213fc8)
+- [`isUnimodular`](../../NumberTheory/LatticeCovolumes.lean/19-isUnimodular.md#frag-639f0512) · `src/Lib/General/NumberTheory/LatticeCovolumes.lean`
+- [`instance {E : Type} [Field E] [NumberField E] [IsCMField E]…`](../../../SiegelWeil/SingularForms/UnimodularCoefficients.lean/06-instance-E-Type-Field-E-NumberField-E-IsCMField-E.md#frag-c1099cdd) · `src/Lib/SiegelWeil/SingularForms/UnimodularCoefficients.lean`
+- [`IntegralPlace.exists_isIntMatrix_hyperbolicBasis`](../../../../New/Spanning/Frames/StandardLevel.lean/10-IntegralPlace.exists_isIntMatrix_hyperbolicBasis.md#frag-824f6b0c) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`volume_intUnits_le_weylLaw_boxSet`](../../../../New/Spanning/Frames/StandardLevel.lean/35-volume_intUnits_le_weylLaw_boxSet.md#frag-5df0f1c2) · `src/New/Spanning/Frames/StandardLevel.lean`
+- [`exists_isAddHaarMeasure_skewAdjoint`](../../../../New/Spanning/MainTerm/FillingLevel.lean/13-exists_isAddHaarMeasure_skewAdjoint.md#frag-05d999d3) · `src/New/Spanning/MainTerm/FillingLevel.lean`
+- [`exists_plancherel_kernel`](../../../../New/Spanning/MainTerm/FillingLevel.lean/14-exists_plancherel_kernel.md#frag-a44a7c13) · `src/New/Spanning/MainTerm/FillingLevel.lean`
 - [`isStarStable_integralOff`](../../../../New/Spanning/MainTerm/GlobalToLocal.lean/08-isStarStable_integralOff.md#frag-fe9ac974) · `src/New/Spanning/MainTerm/GlobalToLocal.lean`
-- [`weylOn_mem_intGL`](../../../DiscreteSeries/Bruhat/BigCell.lean/08-weylOn_mem_intGL.md#frag-ffb6f447) · `src/Lib/DiscreteSeries/Bruhat/BigCell.lean`
+- [`isIntMatrix_skewSolution`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/20-isIntMatrix_skewSolution.md#frag-1497c0ee) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`isStarStable_comap_Ô`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/22-isStarStable_comap_O-and-2-more.md#frag-96c28d81) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`exists_mem_classUnipotent₀_frameImage_mul_eq`](../../../../New/Spanning/RemainingTerms/FrameCount.lean/30-exists_mem_classUnipotent0_frameImage_mul_eq.md#frag-2c300bfe) · `src/New/Spanning/RemainingTerms/FrameCount.lean`
+- [`frameModulus_mem_integralAdeles_of_isIntegral`](../../../../New/Spanning/RemainingTerms/FrameParts.lean/29-frameModulus_mem_integralAdeles_of_isIntegral.md#frag-5e27044f) · `src/New/Spanning/RemainingTerms/FrameParts.lean`
 <!-- /frag:links -->
 
 <a id="frag-c9dfa82b"></a>
 ## 1 · `IsStarStable` — class
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=ac01911d1d98 noted=ac01911d1d98 -->

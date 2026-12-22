@@ -39,15 +39,15 @@ content_hash: d2dcdc054826
 - [`New.SiegelWeil.qPochhammer`](../../../General/Combinatorics.lean/02-New.SiegelWeil.qPochhammer-and-1-more.md#frag-4461dc29) · `src/Lib/General/Combinatorics.lean`
 
 **Used by:**
-- [`New.SiegelWeil.sum_norm_transferWeight_lt`](34-New.SiegelWeil.sum_norm_transferWeight_lt.md#frag-8ef53946)
 - [`New.SiegelWeil.norm_transferWeight`](33-New.SiegelWeil.norm_transferWeight.md#frag-91cd974b)
+- [`New.SiegelWeil.sum_norm_transferWeight_lt`](34-New.SiegelWeil.sum_norm_transferWeight_lt.md#frag-8ef53946)
 <!-- /frag:links -->
 
 <a id="frag-e4b46964"></a>
 ## 1 · `New.SiegelWeil.norm_qPochhammer_neg` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e901408dcf35 noted=e901408dcf35 -->

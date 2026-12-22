@@ -47,17 +47,17 @@ content_hash: 88edaf67856a
 
 **Used by:**
 - [`exists_local_norm_eq`](14-exists_local_norm_eq.md#frag-2f865d60)
-- [`cocyclesSplit_comap_proIwahori`](18-cocyclesSplit_comap_proIwahori.md#frag-316c1828)
-- [`locMap_localNorm_eq_prod`](17-locMap_localNorm_eq_prod.md#frag-653a33cb)
-- [`map_evalAt_twistedNorm_one_add_idem_smul`](19-map_evalAt_twistedNorm_one_add_idem_smul.md#frag-b58112dd)
 - [`locMap_pow_finrank_eq_one`](15-locMap_pow_finrank_eq_one.md#frag-e71b33a6)
+- [`locMap_localNorm_eq_prod`](17-locMap_localNorm_eq_prod.md#frag-653a33cb)
+- [`cocyclesSplit_comap_proIwahori`](18-cocyclesSplit_comap_proIwahori.md#frag-316c1828)
+- [`map_evalAt_twistedNorm_one_add_idem_smul`](19-map_evalAt_twistedNorm_one_add_idem_smul.md#frag-b58112dd)
 <!-- /frag:links -->
 
 <a id="frag-3ede781c"></a>
 ## 1 · `iterate_adeleMap_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=2ec646371d24 noted=2ec646371d24 -->

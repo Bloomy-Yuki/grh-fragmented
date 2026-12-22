@@ -48,7 +48,7 @@ content_hash: db17a8291969
 ## 1 · `of_eq_isOfFinOrder_smul` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=387275f71569 noted=387275f71569 -->

@@ -51,7 +51,7 @@ content_hash: 7b09ef8f1125
 ## 1 · `zeroTerm_homSource_congr` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=f4e3b31f87e6 noted=f4e3b31f87e6 -->

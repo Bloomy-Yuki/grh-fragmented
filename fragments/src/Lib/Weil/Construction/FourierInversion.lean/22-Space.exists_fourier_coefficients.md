@@ -53,15 +53,15 @@ content_hash: 8ddfd03d5b3a
 - [`card_representatives_idealLattice`](17-card_representatives_idealLattice.md#frag-e12a3ace)
 
 **Used by:**
-- [`exists_intVacuum_eq_sum_of_isThetaFunction`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/17-exists_intVacuum_eq_sum_of_isThetaFunction.md#frag-9563f0cf) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 - [`exists_smul_vac_eq_sum`](../../../../New/Derivatives/Vacuum/IntegralVacuum.lean/03-exists_smul_vac_eq_sum.md#frag-a1156a15) · `src/New/Derivatives/Vacuum/IntegralVacuum.lean`
+- [`exists_intVacuum_eq_sum_of_isThetaFunction`](../../../../New/Derivatives/Vacuum/StandardDataProducts.lean/17-exists_intVacuum_eq_sum_of_isThetaFunction.md#frag-9563f0cf) · `src/New/Derivatives/Vacuum/StandardDataProducts.lean`
 <!-- /frag:links -->
 
 <a id="frag-d74b0149"></a>
 ## 1 · `Space.exists_fourier_coefficients` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=68e5db156aee noted=68e5db156aee -->

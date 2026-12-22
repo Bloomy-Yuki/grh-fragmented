@@ -48,7 +48,7 @@ content_hash: 2228857bfd95
 ## 1 · `substitutionOperator_frobeniusCycle_map` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d4c93d4fef67 noted=d4c93d4fef67 -->

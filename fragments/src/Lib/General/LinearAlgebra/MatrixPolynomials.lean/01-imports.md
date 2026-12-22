@@ -35,16 +35,15 @@ content_hash: b8a31b440357
 <!-- frag:links -->
 **Source:** [`src/Lib/General/LinearAlgebra/MatrixPolynomials.lean` L2–38](../../../../../../src/Lib/General/LinearAlgebra/MatrixPolynomials.lean#L2-L38) · **File overview:** [MatrixPolynomials.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/GaloisRep/BaseChange/Defs.lean`](../../../GaloisRep/BaseChange/Defs.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-c3a81508"></a>
 ## 1 · imports
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=d41ecc5c1b91 noted=d41ecc5c1b91 -->
@@ -55,10 +54,7 @@ import Lib.GaloisRep.BaseChange.Defs
 <!-- /frag:code -->
 
 <!-- frag:notes -->
-TODO(agent): a short explanation of what this code does.
-
-- **Can do:** TODO(agent)
-- **Limits:** TODO(agent)
+TODO(agent): one line on what a reviewer should notice here, or that nothing is unusual.
 <!-- /frag:notes -->
 
 <a id="frag-ebf5fd60"></a>

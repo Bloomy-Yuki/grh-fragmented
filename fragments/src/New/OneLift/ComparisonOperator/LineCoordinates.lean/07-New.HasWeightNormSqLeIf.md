@@ -42,17 +42,17 @@ content_hash: 559a088fdb28
 - [`weylNormSq`](../../../../Lib/GLn/SchurModule/GramMatrix.lean/14-weylNormSq.md#frag-8c23c94e) · `src/Lib/GLn/SchurModule/GramMatrix.lean`
 
 **Used by:**
-- [`hasWeightNormSqLeIf_stackedDetProd`](23-hasWeightNormSqLeIf_stackedDetProd.md#frag-582fe4ae)
-- [`New.HasWeightNormSqLeIf.prod`](09-New.HasWeightNormSqLeIf.prod.md#frag-8c96076f)
 - [`New.hasWeightNormSqLeIf_iff`](08-New.hasWeightNormSqLeIf_iff.md#frag-bafdd600)
+- [`New.HasWeightNormSqLeIf.prod`](09-New.HasWeightNormSqLeIf.prod.md#frag-8c96076f)
 - [`hasWeightNormSqLeIf_stackedDet`](22-hasWeightNormSqLeIf_stackedDet.md#frag-c7016f27)
+- [`hasWeightNormSqLeIf_stackedDetProd`](23-hasWeightNormSqLeIf_stackedDetProd.md#frag-bc3835a0)
 <!-- /frag:links -->
 
 <a id="frag-e90ade64"></a>
 ## 1 · `New.HasWeightNormSqLeIf` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e30247ac0ab8 noted=e30247ac0ab8 -->

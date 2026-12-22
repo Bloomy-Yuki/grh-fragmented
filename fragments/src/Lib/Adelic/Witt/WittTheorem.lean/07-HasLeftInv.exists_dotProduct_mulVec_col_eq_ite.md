@@ -47,7 +47,7 @@ content_hash: 4ffc540c5b93
 ## 1 · `HasLeftInv.exists_dotProduct_mulVec_col_eq_ite` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=7760ac49f6d3 noted=7760ac49f6d3 -->

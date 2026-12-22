@@ -47,7 +47,7 @@ content_hash: ed6e5d337da7
 ## 1 · `char_eventually_eq_one` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=b00f942a6ba8 noted=b00f942a6ba8 -->

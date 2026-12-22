@@ -45,7 +45,7 @@ content_hash: 8b10d35326d5
 ## 1 · `completionAction` — instance
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=e7d3cf0f6ba1 noted=e7d3cf0f6ba1 -->

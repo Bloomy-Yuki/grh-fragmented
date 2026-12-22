@@ -39,7 +39,7 @@ content_hash: a19e24485804
 - [`intQpBar`](../../../../Lib/PadicHodge/PeriodRings/AxTheorem.lean/11-instance-IsDomain-PreTilt-R-p-and-4-more.md#frag-ab47c153) · `src/Lib/PadicHodge/PeriodRings/AxTheorem.lean`
 
 **Used by:**
-- [`eval_freeCoordinate`](22-eval_freeCoordinate.md#frag-326349b5)
+- [`eval_freeCoordinate`](22-eval_freeCoordinate.md#frag-375cae40)
 - [`exists_ellVal_eval_update_le_add`](23-exists_ellVal_eval_update_le_add.md#frag-7e3d5bb4)
 <!-- /frag:links -->
 
@@ -47,7 +47,7 @@ content_hash: a19e24485804
 ## 1 · `freeCoordinate` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8492910214d7 noted=8492910214d7 -->

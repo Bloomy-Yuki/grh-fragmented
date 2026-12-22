@@ -58,7 +58,7 @@ content_hash: c9654112f27f
 ## 1 · `coe_offAction_mul_localAction_apply` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=374ac2174172 noted=374ac2174172 -->

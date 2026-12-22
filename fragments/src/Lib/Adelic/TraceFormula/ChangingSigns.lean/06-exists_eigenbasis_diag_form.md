@@ -47,8 +47,8 @@ content_hash: da1f6c8409e2
 - [`diagGL`](../../../General/Groups/CongruenceSubgroups.lean/09-diagGL.md#frag-e14a7f88) · `src/Lib/General/Groups/CongruenceSubgroups.lean`
 
 **Used by:**
-- [`exists_ratEmbed_eq_diagTorus`](../TraceComparison.lean/08-exists_ratEmbed_eq_diagTorus.md#frag-987b8908) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`posDef_mul_interpolate_iff`](08-posDef_mul_interpolate_iff.md#frag-c65f0c71)
+- [`exists_ratEmbed_eq_diagTorus`](../TraceComparison.lean/08-exists_ratEmbed_eq_diagTorus.md#frag-987b8908) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 - [`card_perm_posDef`](../TraceComparison.lean/17-card_perm_posDef.md#frag-cde7a38e) · `src/Lib/Adelic/TraceFormula/TraceComparison.lean`
 <!-- /frag:links -->
 

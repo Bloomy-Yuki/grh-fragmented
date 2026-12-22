@@ -50,7 +50,7 @@ content_hash: b309d52aa4e8
 ## 1 · `selfDualChar_eq_one_of_mem` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=16375e9383ef noted=16375e9383ef -->

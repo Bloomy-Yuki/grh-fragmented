@@ -48,7 +48,7 @@ content_hash: 5cae3c4c37c8
 ## 1 · `New.U.mul_star_eq_one_of_mem_roots_of_dvd` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=8ae834da4740 noted=8ae834da4740 -->

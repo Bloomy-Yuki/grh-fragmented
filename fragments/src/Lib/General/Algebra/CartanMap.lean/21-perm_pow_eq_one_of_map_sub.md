@@ -46,7 +46,7 @@ content_hash: e02f7dcd1bb3
 ## 1 · `perm_pow_eq_one_of_map_sub` — lemma
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=32a9367e5a44 noted=32a9367e5a44 -->

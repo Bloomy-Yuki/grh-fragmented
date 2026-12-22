@@ -44,25 +44,25 @@ content_hash: c2df7041f26e
 - [`algFormCentralRep`](13-algFormCentralRep.md#frag-972b40f6)
 
 **Used by:**
-- [`centralRep_scalingGenerator_pow_eq_one`](32-centralRep_scalingGenerator_pow_eq_one.md#frag-2095a5a4)
-- [`exists_poincareAt_eq_poincareMap_comp`](../../../Spanning/Unfolding/SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-312c1f4c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
-- [`finrank_ker_ramifyingOp_le`](45-finrank_ker_ramifyingOp_le.md#frag-347c7643)
-- [`coe_centralRep_apply`](30-coe_centralRep_apply.md#frag-4d41544e)
-- [`ramifyingOp`](35-ramifyingOp.md#frag-528a8cb8)
-- [`ramifyingOp_cons`](44-ramifyingOp_empty-and-1-more.md#frag-5680243c)
-- [`exists_eq_sub_scalingGenerator`](38-exists_eq_sub_scalingGenerator.md#frag-662a7ce0)
-- [`finrank_ker_one_sub_scalingGenerator_le`](42-finrank_ker_one_sub_scalingGenerator_le.md#frag-97f694a7)
-- [`ramifiedSourceForms_eq_range`](36-ramifiedSourceForms_eq_range.md#frag-a3a7ded7)
 - [`sourceFormCoords`](../../../Spanning/Unfolding/FillingAdmissible.lean/04-sourceFormCoords.md#frag-a5d8780a) · `src/New/Spanning/Unfolding/FillingAdmissible.lean`
-- [`coe_mem_levelSpace_sup_zpowers`](41-coe_mem_levelSpace_sup_zpowers.md#frag-d6374bc4)
+- [`exists_poincareAt_eq_poincareMap_comp`](../../../Spanning/Unfolding/SeriesPeriod.lean/28-exists_poincareAt_eq_poincareMap_comp.md#frag-312c1f4c) · `src/New/Spanning/Unfolding/SeriesPeriod.lean`
+- [`coe_centralRep_apply`](30-coe_centralRep_apply.md#frag-4d41544e)
+- [`centralRep_scalingGenerator_pow_eq_one`](32-centralRep_scalingGenerator_pow_eq_one.md#frag-2095a5a4)
 - [`ramifiedSourceForms`](33-ramifiedSourceForms.md#frag-dbacd0b7)
+- [`ramifyingOp`](35-ramifyingOp.md#frag-528a8cb8)
+- [`ramifiedSourceForms_eq_range`](36-ramifiedSourceForms_eq_range.md#frag-a3a7ded7)
+- [`exists_eq_sub_scalingGenerator`](38-exists_eq_sub_scalingGenerator.md#frag-662a7ce0)
+- [`coe_mem_levelSpace_sup_zpowers`](41-coe_mem_levelSpace_sup_zpowers.md#frag-d6374bc4)
+- [`finrank_ker_one_sub_scalingGenerator_le`](42-finrank_ker_one_sub_scalingGenerator_le.md#frag-97f694a7)
+- [`ramifyingOp_cons`](44-ramifyingOp_empty-and-1-more.md#frag-5680243c)
+- [`finrank_ker_ramifyingOp_le`](45-finrank_ker_ramifyingOp_le.md#frag-347c7643)
 <!-- /frag:links -->
 
 <a id="frag-4f15abe0"></a>
 ## 1 · `centralRep` — def
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=66a7381d8719 noted=66a7381d8719 -->

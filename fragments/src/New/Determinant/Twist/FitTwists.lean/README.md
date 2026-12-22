@@ -23,7 +23,7 @@
 | 11 | [`HasSmallRatios`](11-HasSmallRatios.md) | structure | 232–242 | — | — | ⬜ | *not described yet* |
 | 12 | [`IsRegularFamily`](12-IsRegularFamily.md) | structure | 245–254 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [CharacterLiftNorm.lean](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/README.md) · [TestedForms.lean](../../../OneLift/TestedForms.lean/README.md) · [Heights.lean](../../../Reduction/Lattices/Heights.lean/README.md)
+**Uses files:** [`src/New/OneLift/HeckeValues/CharacterLiftNorm.lean`](../../../OneLift/HeckeValues/CharacterLiftNorm.lean/README.md) · [`src/New/OneLift/TestedForms.lean`](../../../OneLift/TestedForms.lean/README.md) · [`src/New/Reduction/Lattices/Heights.lean`](../../../Reduction/Lattices/Heights.lean/README.md)
 
-**Used by files:** [PathData.lean](../../AuxiliaryForms/PathData.lean/README.md) · [FirstFactors.lean](../../../OneLift/ComparisonOperator/FirstFactors.lean/README.md) · [TwistedRatio.lean](../../../OneLift/HeckeValues/TwistedRatio.lean/README.md)
+**Used by files:** [`src/New/Determinant/AuxiliaryForms/PathData.lean`](../../AuxiliaryForms/PathData.lean/README.md) · [`src/New/OneLift/ComparisonOperator/FirstFactors.lean`](../../../OneLift/ComparisonOperator/FirstFactors.lean/README.md) · [`src/New/OneLift/HeckeValues/TwistedRatio.lean`](../../../OneLift/HeckeValues/TwistedRatio.lean/README.md)
 <!-- /frag:index -->

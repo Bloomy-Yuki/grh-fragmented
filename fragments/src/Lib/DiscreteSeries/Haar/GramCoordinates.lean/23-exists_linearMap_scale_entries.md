@@ -45,7 +45,7 @@ content_hash: 2bb63f9489bd
 ## 1 · `exists_linearMap_scale_entries` — theorem
 
 <!-- frag:intro -->
-TODO(agent): one line saying what this block is.
+
 <!-- /frag:intro -->
 
 <!-- frag:code sha=dfab7494e07e noted=dfab7494e07e -->

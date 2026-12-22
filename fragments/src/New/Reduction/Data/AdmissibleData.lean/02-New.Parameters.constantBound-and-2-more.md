@@ -52,34 +52,34 @@ Here $\bar\kappa$ is the geometric mean of the weights at the infinite places of
 - [`Core.numInfPlaces`](../../../../Lib/General/NumberTheory/EmbeddingsAndDifferent.lean/04-Core.numInfPlaces.md#frag-a6324b4d) · `src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean`
 
 **Used by:**
-- [`scale_inequalities`](../Magnitudes.lean/04-scale_inequalities.md#frag-04d5c15c) · `src/New/Reduction/Data/Magnitudes.lean`
-- [`Parameters.IsLargeScale`](../Existence.lean/27-Parameters.IsLargeScale.md#frag-07088e63) · `src/New/Reduction/Data/Existence.lean`
-- [`instance : D.HasLogUpper P.constantBound (Real.log D.logB)`](../Magnitudes.lean/22-instance-HasLogBound-D-u-if-u-then-4-else-0-and-3-more.md#frag-0be537e9) · `src/New/Reduction/Data/Magnitudes.lean`
-- [`norm_map_intVacuum_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/15-norm_map_intVacuum_le.md#frag-0ddb98c4) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`Parameters.norm_jet_le_of_isVacuumCombination`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-1462e8ae) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`New.Data`](03-New.Data.md#frag-19156a9a)
-- [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-201e92a3) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`Parameters.exists_eventually_isLargeScale`](../Existence.lean/28-Parameters.exists_eventually_isLargeScale.md#frag-2bf3731b) · `src/New/Reduction/Data/Existence.lean`
-- [`M_pow_mul_card_mul_exp_le`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/11-M_pow_mul_card_mul_exp_le.md#frag-2c4a8ed6) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
-- [`abs_log_deltaE_sub_log_rootDiscr_le`](../../../Derivatives/Field/ChosenPlaces.lean/20-abs_log_deltaE_sub_log_rootDiscr_le.md#frag-401600cb) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-- [`hasLogBound_f`](../Magnitudes.lean/26-hasLogBound_f-and-3-more.md#frag-54bd8836) · `src/New/Reduction/Data/Magnitudes.lean`
-- [`norm_modKernelScale_mul_modKernelStdSpace_le`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/12-norm_modKernelScale_mul_modKernelStdSpace_le.md#frag-59123c27) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
-- [`New.Data.CriticalPair.norm_map_integralAlgebraicPart_le`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/05-New.Data.CriticalPair.norm_map_integralAlgebraicPart_le.md#frag-6f7e660c) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
-- [`Parameters.jetSizeBound`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/27-Parameters.jetSizeBound.md#frag-7877986f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
-- [`le_constantBound`](../Magnitudes.lean/03-le_constantBound.md#frag-7cbacf74) · `src/New/Reduction/Data/Magnitudes.lean`
-- [`instance {u : Bool} : D.HasLogBound u (P.bigOmega D.towerEx…`](../LevelAndTwists.lean/12-instance-u-Bool-D.HasLogBound-u-P.bigOmega-D.towerEx.md#frag-8eb5608a) · `src/New/Reduction/Data/LevelAndTwists.lean`
 - [`exists_abs_log_le_and_apply_deltaE_eq`](../../../Derivatives/Field/ChosenPlaces.lean/19-exists_abs_log_le_and_apply_deltaE_eq.md#frag-93c052d0) · `src/New/Derivatives/Field/ChosenPlaces.lean`
-- [`Parameters.jetSizeBound_eq`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/28-Parameters.jetSizeBound_eq.md#frag-a4420308) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`abs_log_deltaE_sub_log_rootDiscr_le`](../../../Derivatives/Field/ChosenPlaces.lean/20-abs_log_deltaE_sub_log_rootDiscr_le.md#frag-5f6dd712) · `src/New/Derivatives/Field/ChosenPlaces.lean`
 - [`norm_map_mul_intVacuum_le`](../../../Derivatives/Sharpness/BoundAttained.lean/13-norm_map_mul_intVacuum_le.md#frag-a7b6e4ba) · `src/New/Derivatives/Sharpness/BoundAttained.lean`
+- [`New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/02-New.Data.CriticalPair.sqrt_weylNormSq_pointKernel_le.md#frag-201e92a3) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`New.Data.CriticalPair.norm_map_integralAlgebraicPart_le`](../../../OneLift/HeckeValues/AlgebraicPartSize.lean/05-New.Data.CriticalPair.norm_map_integralAlgebraicPart_le.md#frag-6f7e660c) · `src/New/OneLift/HeckeValues/AlgebraicPartSize.lean`
+- [`New.Data`](03-New.Data.md#frag-19156a9a)
+- [`Parameters.IsLargeScale`](../Existence.lean/27-Parameters.IsLargeScale.md#frag-07088e63) · `src/New/Reduction/Data/Existence.lean`
+- [`Parameters.exists_eventually_isLargeScale`](../Existence.lean/28-Parameters.exists_eventually_isLargeScale.md#frag-2bf3731b) · `src/New/Reduction/Data/Existence.lean`
+- [`instance {u : Bool} : D.HasLogBound u (P.bigOmega D.towerEx…`](../LevelAndTwists.lean/12-instance-u-Bool-D.HasLogBound-u-P.bigOmega-D.towerEx.md#frag-8eb5608a) · `src/New/Reduction/Data/LevelAndTwists.lean`
+- [`le_constantBound`](../Magnitudes.lean/03-le_constantBound.md#frag-c1b11e9d) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`scale_inequalities`](../Magnitudes.lean/04-scale_inequalities.md#frag-04d5c15c) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`instance : D.HasLogUpper P.constantBound (Real.log D.logB)`](../Magnitudes.lean/22-instance-HasLogBound-D-u-if-u-then-4-else-0-and-3-more.md#frag-0be537e9) · `src/New/Reduction/Data/Magnitudes.lean`
+- [`hasLogBound_f`](../Magnitudes.lean/26-hasLogBound_f-and-3-more.md#frag-54bd8836) · `src/New/Reduction/Data/Magnitudes.lean`
 - [`isLargeDegree_of_le_card`](../../../UpperBound/Divisibility/MarkOperator.lean/02-isLargeDegree_of_le_card.md#frag-bb335539) · `src/New/UpperBound/Divisibility/MarkOperator.lean`
+- [`M_pow_mul_card_mul_exp_le`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/11-M_pow_mul_card_mul_exp_le.md#frag-5f4734e4) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
+- [`norm_modKernelScale_mul_modKernelStdSpace_le`](../../../UpperBound/Kernels/DefiniteKernelSize.lean/12-norm_modKernelScale_mul_modKernelStdSpace_le.md#frag-59123c27) · `src/New/UpperBound/Kernels/DefiniteKernelSize.lean`
+- [`norm_map_intVacuum_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/15-norm_map_intVacuum_le.md#frag-fb13c34f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`Parameters.norm_jet_translate_le`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/23-Parameters.norm_jet_translate_le.md#frag-bcf5ecc0) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`Parameters.jetSizeBound`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/27-Parameters.jetSizeBound.md#frag-7877986f) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`Parameters.jetSizeBound_eq`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/28-Parameters.jetSizeBound_eq.md#frag-a4420308) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
+- [`Parameters.norm_jet_le_of_isVacuumCombination`](../../../UpperBound/Kernels/JetConjugatesAndBounds.lean/30-Parameters.norm_jet_le_of_isVacuumCombination.md#frag-1462e8ae) · `src/New/UpperBound/Kernels/JetConjugatesAndBounds.lean`
 - [`sqrt_weylNormSq_jetMap_le`](../../../UpperBound/Size/ArchimedeanSize.lean/09-sqrt_weylNormSq_jetMap_le.md#frag-dce0a014) · `src/New/UpperBound/Size/ArchimedeanSize.lean`
-- [`Parameters.exists_isSparse_of_ranks`](../Existence.lean/22-Parameters.exists_isSparse_of_ranks.md#frag-311d4df9) · `src/New/Reduction/Data/Existence.lean`
-- [`Parameters.exists_isSparse`](../Existence.lean/08-Parameters.exists_isSparse.md#frag-664ab7f5) · `src/New/Reduction/Data/Existence.lean`
 - [`Parameters.exists_large_isSparse`](../Existence.lean/07-Parameters.exists_large_isSparse.md#frag-79d79c19) · `src/New/Reduction/Data/Existence.lean`
+- [`Parameters.exists_isSparse`](../Existence.lean/08-Parameters.exists_isSparse.md#frag-664ab7f5) · `src/New/Reduction/Data/Existence.lean`
+- [`Parameters.exists_isSparse_of_ranks`](../Existence.lean/22-Parameters.exists_isSparse_of_ranks.md#frag-311d4df9) · `src/New/Reduction/Data/Existence.lean`
 - [`Parameters.IsAdmissibleData`](../Existence.lean/25-Parameters.IsAdmissibleData.md#frag-f85b0181) · `src/New/Reduction/Data/Existence.lean`
-- [`Parameters.exists_prime_log_mem_Icc_mul_star_eq`](../Existence.lean/23-Parameters.exists_prime_log_mem_Icc_mul_star_eq.md#frag-3fab85d5) · `src/New/Reduction/Data/Existence.lean`
 - [`Parameters.logLevelMin_mem_Icc`](11-Parameters.logLevelMin_mem_Icc.md#frag-749a43f4)
+- [`Parameters.exists_prime_log_mem_Icc_mul_star_eq`](../Existence.lean/23-Parameters.exists_prime_log_mem_Icc_mul_star_eq.md#frag-3fab85d5) · `src/New/Reduction/Data/Existence.lean`
 - [`logLevelTarget_eq_logLevelMin`](../LevelAndTwists.lean/14-logLevelTarget_eq_logLevelMin-and-4-more.md#frag-ab138bab) · `src/New/Reduction/Data/LevelAndTwists.lean`
 <!-- /frag:links -->
 

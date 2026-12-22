@@ -35,7 +35,7 @@
 | 23 | [`iwasawa`](23-iwasawa.md) | lemma | 642–661 | — | — | ⬜ | *not described yet* |
 | 24 | [`exists_eq_radicalElement_mul_levi_mul_isAdapted`](24-exists_eq_radicalElement_mul_levi_mul_isAdapted.md) | lemma | 664–696 | — | — | ⬜ | *not described yet* |
 
-**Uses files:** [Landherr.lean](../../Landherr.lean/README.md) · [Basic.lean](../../../Cohomology/Etale/Basic.lean/README.md) · [PolarDecomposition.lean](../../../General/LinearAlgebra/PolarDecomposition.lean/README.md) · [IsotropicSplitting.lean](../../../Weil/MixedModel/IsotropicSplitting.lean/README.md)
+**Uses files:** [`src/Lib/Adelic/Landherr.lean`](../../Landherr.lean/README.md) · [`src/Lib/Cohomology/Etale/Basic.lean`](../../../Cohomology/Etale/Basic.lean/README.md) · [`src/Lib/General/LinearAlgebra/PolarDecomposition.lean`](../../../General/LinearAlgebra/PolarDecomposition.lean/README.md) · [`src/Lib/Weil/MixedModel/IsotropicSplitting.lean`](../../../Weil/MixedModel/IsotropicSplitting.lean/README.md)
 
-**Used by files:** [CentreCoefficients.lean](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/README.md) · [WeilAction.lean](../../../Weil/DualPair/WeilAction.lean/README.md)
+**Used by files:** [`src/Lib/SiegelWeil/SingularForms/CentreCoefficients.lean`](../../../SiegelWeil/SingularForms/CentreCoefficients.lean/README.md) · [`src/Lib/Weil/DualPair/WeilAction.lean`](../../../Weil/DualPair/WeilAction.lean/README.md)
 <!-- /frag:index -->

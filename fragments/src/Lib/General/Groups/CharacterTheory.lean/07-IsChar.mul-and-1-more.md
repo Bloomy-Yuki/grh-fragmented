@@ -39,9 +39,9 @@ content_hash: 997ccd884f79
 - [`IsChar`](02-finMean-and-5-more.md#frag-630a779a)
 
 **Used by:**
-- [`exists_norm_char_semidirect`](../../../LocalGL/Shintani/CosetDescent.lean/20-exists_norm_char_semidirect.md#frag-39028ed7) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
-- [`IsChar.exists_sum_addChar_zpowers`](11-IsChar.exists_sum_addChar_zpowers.md#frag-585ac130)
 - [`virtualChars`](08-virtualChars.md#frag-a84b3dc0)
+- [`IsChar.exists_sum_addChar_zpowers`](11-IsChar.exists_sum_addChar_zpowers.md#frag-585ac130)
+- [`exists_norm_char_semidirect`](../../../LocalGL/Shintani/CosetDescent.lean/20-exists_norm_char_semidirect.md#frag-39028ed7) · `src/Lib/LocalGL/Shintani/CosetDescent.lean`
 <!-- /frag:links -->
 
 <a id="frag-87ab1613"></a>

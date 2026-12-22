@@ -35,9 +35,8 @@ Sets up a basis-free substitute for colength of modules over a commutative ring 
 <!-- frag:links -->
 **Source:** [`src/New/Reduction/Lattices/Colength.lean` L2–29](../../../../../../src/New/Reduction/Lattices/Colength.lean#L2-L29) · **File overview:** [Colength.lean](README.md)
 
-**Depends on:** nothing else in this project.
-
-**Used by:** nothing found in this project (an entry point, test, public API, or called dynamically).
+**Depends on:**
+- [`src/Lib/General/Algebra/FittingIdealsAndLengths.lean`](../../../../Lib/General/Algebra/FittingIdealsAndLengths.lean/README.md)
 <!-- /frag:links -->
 
 <a id="frag-dfc4c911"></a>
